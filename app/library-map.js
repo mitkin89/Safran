@@ -418,15 +418,23 @@ window.LibraryMap = (() => {
     if (!host.view || !host.view.group) return []; const ch = host.auChapter(); if (ch == null) return [];
     return BR.filter(r => { const m = r.ref.match(/^(.*) (\d+):/); return m && m[1] === host.view.group.title && +m[2] === ch; });
   }
+  // Was die Zahlen bedeuten: je Linie Nummer, wer dort zieht (map/wer.js) und Länge; Überfahren hebt die Linie hervor, Klick misst sie
+  function wegListe(R) {
+    const t = I18N.t.bind(I18N), W = (window.WEGE_WER || {})[R.id] || {}, sp = a => a[I18N.lang === 'de' ? 0 : 1], n = R.lines.length, ohne = R.o?.length || 0;
+    return `${W[0] ? `<div class="wegWer"><span class="muted">${host.esc(t('Wer hier zieht'))}:</span> <b>${host.esc(sp(W[0]))}</b></div>` : ''}<ol class="wegL">${R.lines.map((l, k) => `<li><button type="button" data-rl="${k}" title="${host.esc(t('Als Messung übernehmen (Länge, Höhenprofil)'))}">${n > 1 ? `<i${R.o?.includes(k) ? ' class="ohne"' : ''}>${k + 1}</i>` : ''}<span>${W[k + 1] ? host.esc(sp(W[k + 1])) + ' · ' : ''}<span class="muted">${Math.round(mapLen(l))} km</span></span></button></li>`).join('')}</ol>`
+      + `<div class="sub wegH">${n > 1 ? host.esc(t('Die Zahl steht am Anfang eines Weges, der schwarze Punkt am Ende. Die Zahlen sind keine zeitliche Reihenfolge.')) : ohne ? '' : host.esc(t('Der grüne Punkt ist der Anfang, der schwarze das Ende.'))}${ohne ? ' ' + host.esc(t('Grau und ohne Pfeile: Der Text nennt keine Richtung.')) : ''}</div>`;
+  }
+  const wegQuelle = () => `<div class="sub rcred">${host.esc(I18N.t('Routen: UBS MARBLE / Leen Ritmeyer (CC BY-SA 4.0). Bibelstelle, Richtung und wer dort zieht: von Safran zugeordnet, ungefähr.'))}</div>`;
+  const mapText = (s, jahr) => window.__zeitStationen?.verlinkt ? window.__zeitStationen.verlinkt(s, jahr) : host.esc(s); // Stellen und Namen im Fließtext
   function mapRouteBox() {
     const R = MP.route, t = I18N.t.bind(I18N); let h = '';
-    if (R) { const tot = R.lines.map(mapLen); h += `<div class="rt"><h4>${host.esc(mapRouteTitle(R))}${I18N.lang === 'de' ? '' : ''} <span class="chip" data-rt="">✕ ${host.esc(t('Route ausblenden'))}</span></h4><div class="sub">${mapRefLinkTxt(R.ref)} · ${R.lines.length} ${host.esc(t(R.lines.length > 1 ? 'Linien' : 'Linie'))} · ≈ ${Math.round(tot.reduce((a, b) => a + b, 0))} km (${host.esc(t('Luftlinie'))})<br>${R.lines.map((l, k) => `<span class="chip" data-rl="${k}" title="${host.esc(t('Als Messung übernehmen (Länge, Höhenprofil)'))}">📏 ${k + 1} · ${Math.round(tot[k])} km</span>`).join(' ')}</div><div class="sub rcred">${host.esc(t('Routen: UBS MARBLE / Leen Ritmeyer (CC BY-SA 4.0). Bibelstelle und Richtung von Safran zugeordnet, ungefähr.'))}</div></div>`; }
+    if (R) { const tot = R.lines.map(mapLen); h += `<div class="rt"><h4>${host.esc(mapRouteTitle(R))}${I18N.lang === 'de' ? '' : ''} <span class="chip" data-rt="">✕ ${host.esc(t('Route ausblenden'))}</span></h4><div class="sub">${mapRefLinkTxt(R.ref)} · ${R.lines.length} ${host.esc(t(R.lines.length > 1 ? 'Linien' : 'Linie'))} · ≈ ${Math.round(tot.reduce((a, b) => a + b, 0))} km (${host.esc(t('Luftlinie'))})</div>${wegListe(R)}${wegQuelle()}</div>`; }
     const bh = host.view?.group ? (window.KARTEN_BLAETTER || []).filter(b => [b.ref, ...(b.auch || [])].some(r => r.startsWith(`${host.view.group.title} ${host.auChapter()}:`))) : []; const gh = gebHier(); if (bh.length || gh.length) h += `<div class="sub blatt">${gh.map(x => `<button type="button" class="blB" data-gebw="${x.id}">▦ ${host.esc(gebSpr(x.name))}</button>`).join('')}${bh.map(b => `<button type="button" class="blB" data-blauf="${b.id}">🗂 ${host.esc(gebSpr(b.n))}</button>`).join('')}</div>`;
     const here = mapRoutesHere().filter(r => !R || r.id !== R.id);
     if (here.length) h += `<div class="sub">${host.esc(t('Routen in diesem Kapitel'))}: ${here.map(r => `<span class="chip" data-rt="${host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>`;
     return h;
   }
-  const mapRefLinkTxt = ref => `<a data-ref="${host.esc(ref)}">${host.esc(ref)}</a>`;
+  const mapRefLinkTxt = ref => `<a data-ref="${host.esc(ref)}">${host.esc((I18N.lang === 'de' && window.LibraryChronologie?.refLabel(ref, true)) || ref)}</a>`;
   // Knöpfe 🏛 / 🪨 / Jerusalem zeigen, ob ihre Auswahl gerade auf der Karte liegt
   function mapSelBtns() { const L = MP.over?.label || '', on = (id, lab) => { const b = host.$(id); if (b) { const x = L === I18N.t(lab); b.classList.toggle('on', x); b.setAttribute('aria-pressed', x ? 'true' : 'false'); } };
     on('#mapAnetAll', 'ANET · alle Fundorte (COS, TUAT)'); on('#mapInscrAll', 'Inschriften · alle Fundorte'); const j = host.$('#mapJerB'); if (j) { j.classList.toggle('on', !!MP.jer); j.setAttribute('aria-pressed', MP.jer ? 'true' : 'false'); } }
@@ -464,6 +472,7 @@ window.LibraryMap = (() => {
     const picked = !!MP.over?.siteTexts?.[MP.sel]?.length; // aus dem ANET-/Inschriften-Reiter geöffnet: dort sind die Funde der Grund des Besuchs und bleiben oben
     MP.pacts = window.__placeActs ? window.__placeActs(MP.sel) : [];
     el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
+      ((window.KARTEN_ASSYR || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In assyrischen Inschriften'))}: ${host.esc(window.KARTEN_ASSYR[`${p[0]}|${p[2]}`])}</div>` : '') +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
       (nb.length ? `<div class="sub">${host.esc(t('Daneben'))}: ${nb.map(o => `<span class="chip" data-i="${o.i}">${mapName(o.i)}</span>`).join(' ')}</div>` : '') +
       (picked ? mapOverTexts(MP.sel) : '') + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here) + (picked ? '' : mapPlaceTexts(MP.sel)) + mapMentions(MP.sel); // „Hier gefunden“ und „Hier erwähnt“ stehen zusammen ganz unten
@@ -912,9 +921,10 @@ window.LibraryMap = (() => {
       const b = [0, -22, 22, -44, 44].map(d => ({ x: cx - tw / 2 - 3 * r, y: cy + d * r - px / 2 - 2 * r, w: tw + 6 * r, h: px + 4 * r })).find(q => inside(q) && !hit(q) && gebDrin(x, cx, q.y + q.h / 2)); if (!b) continue; boxes.push(b); txt(t, b.x + 3 * r, b.y + b.h / 2, gebFarbe(x)[0], 4, 'rgba(255,255,255,.88)'); }
     g.restore();
   }
+  const gebJahr = G => MP.over?.zeit && ZT.list?.[ZT.k] ? ZT.list[ZT.k].jahr : (G.von + G.bis) / 2;
   function gebInfo() {
     const G = gebStand(); if (!G) return ''; const t = I18N.t.bind(I18N), an = gebOffen(), arten = [...new Set(G.g.map(x => x.a))];
-    return `<div class="geb"><h5>${host.esc(G.titel ? gebSpr(G.titel) : MP.over?.zeit ? t('Reiche der Zeit') : gebSpr(G.name))} <small>${host.esc(gebSpr(G.wann))}</small> <span class="chip${an ? ' on' : ''}" data-geb="an">${host.esc(t(an ? 'ausblenden' : 'einblenden'))}</span>${an ? ` <span class="chip" data-geb="ganz">${host.esc(t('ganz zeigen'))}</span>` : ''}</h5>${an ? arten.map(a => a === 'z' ? `<div class="gebS">${[...G.g].sort((x, y) => (x.e || 0) - (y.e || 0)).map(x => `<a data-ref="${host.esc(x.r)}" style="--gc:${BLF[x.c]}"><i></i>${host.esc(gebSpr(x.n))}</a>`).join('')}</div>` : a === 'k' && G.g.some(x => x.a === 'k' && x.c != null) ? G.g.filter(x => x.a === a).map(x => `<div class="gebZ"><i style="--gc:${gebFarbe(x)[0]}" class="ga-k"></i><b>${host.esc(gebSpr(x.n))}</b></div>`).join('') : `<div class="gebZ"><i style="--gc:${gebFarbe(G.g.find(x => x.a === a))[0]}" class="ga-${a}"></i><span><span class="muted">${host.esc(t(GEB[a][2]))}:</span> ${host.esc(G.g.filter(x => x.a === a).map(x => gebSpr(x.n)).join(', '))}</span></div>`).join('') + `<p>${host.esc(gebSpr(G.t))}</p><p class="muted">${host.esc(gebSpr(G.u))}</p><p class="rcred">${host.esc(gebSpr(G.q))}</p>` : ''}</div>`;
+    return `<div class="geb"><h5>${host.esc(G.titel ? gebSpr(G.titel) : MP.over?.zeit ? t('Reiche der Zeit') : gebSpr(G.name))} <small>${host.esc(gebSpr(G.wann))}</small> <span class="chip${an ? ' on' : ''}" data-geb="an">${host.esc(t(an ? 'ausblenden' : 'einblenden'))}</span>${an ? ` <span class="chip" data-geb="ganz">${host.esc(t('ganz zeigen'))}</span>` : ''}</h5>${an ? arten.map(a => a === 'z' ? `<div class="gebS">${[...G.g].sort((x, y) => (x.e || 0) - (y.e || 0)).map(x => `<a data-ref="${host.esc(x.r)}" style="--gc:${BLF[x.c]}"><i></i>${host.esc(gebSpr(x.n))}</a>`).join('')}</div>` : a === 'k' && G.g.some(x => x.a === 'k' && x.c != null) ? G.g.filter(x => x.a === a).map(x => `<div class="gebZ"><i style="--gc:${gebFarbe(x)[0]}" class="ga-k"></i><b>${host.esc(gebSpr(x.n))}</b></div>`).join('') : `<div class="gebZ"><i style="--gc:${gebFarbe(G.g.find(x => x.a === a))[0]}" class="ga-${a}"></i><span><span class="muted">${host.esc(t(GEB[a][2]))}:</span> ${host.esc(G.g.filter(x => x.a === a).map(x => gebSpr(x.n)).join(', '))}</span></div>`).join('') + `<p>${mapText(gebSpr(G.t), gebJahr(G))}</p><p class="muted">${mapText(gebSpr(G.u), gebJahr(G))}</p><p class="rcred">${mapText(gebSpr(G.q))}</p>` : ''}</div>`;
   }
   function gebWahl() { // Auswahl unter „Ebenen“; mit Zeitleiste gilt das Häkchen „Reiche der Zeit“
     const s = host.$('#mapGebW'), z = !!MP.over?.zeit; host.$('#mapGebL').hidden = !z; host.$('#mapGebWL').hidden = z; if (s.dataset.l !== I18N.lang) { s.dataset.l = I18N.lang; s.innerHTML = `<option value="">${host.esc(I18N.t('aus'))}</option>` + (window.GEBIETE || []).map(x => `<option value="${x.id}">${host.esc(gebSpr(x.name))}</option>`).join(''); } s.value = MP.geb || '';
@@ -933,8 +943,8 @@ window.LibraryMap = (() => {
     cancelAnimationFrame(ZT.raf); zeitFit(); MP.fit = [MP.s, MP.tx, MP.ty]; mapInfo(); mapDraw();
   }
   function blattWeg(g, r) { // Weg eines Blattes (w: [{ p: Punkte, s: 1 = nur vermutet }]): Pfeil am Ende jedes Stücks
-    const B = blattAn(); if (!B?.w) return; g.save(); g.lineJoin = 'round'; g.lineCap = 'round'; const f = '#a4161a';
-    for (const l of B.w) { const P = l.p.map(c => { const [X, Y] = mapXY(...c); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }), zug = () => { g.beginPath(); P.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); };
+    const B = blattAn(); if (!B?.w) return; g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
+    for (const l of B.w) { const f = l.c == null ? '#a4161a' : BLF[l.c], P = l.p.map(c => { const [X, Y] = mapXY(...c); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }), zug = () => { g.beginPath(); P.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); };
       g.setLineDash([]); g.lineWidth = 6 * r; g.strokeStyle = 'rgba(255,255,255,.8)'; zug(); g.lineWidth = 3 * r; g.strokeStyle = f; if (l.s) g.setLineDash([7 * r, 7 * r]); zug(); g.setLineDash([]);
       for (let k = 1; k < P.length; k++) { const [a, b] = [P[k - 1], P[k]]; if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 34 * r) continue; const w = Math.atan2(b[1] - a[1], b[0] - a[0]), x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2, q = (d, n) => [x + Math.cos(w + d) * n * r, y + Math.sin(w + d) * n * r]; g.beginPath(); g.moveTo(...q(0, 8)); g.lineTo(...q(2.5, 7)); g.lineTo(...q(-2.5, 7)); g.closePath(); g.fillStyle = f; g.fill(); g.lineWidth = r; g.strokeStyle = '#fff'; g.stroke(); } }
     g.restore();
@@ -947,7 +957,7 @@ window.LibraryMap = (() => {
   }
   function blattInfo(s) {
     const l = blaetter(s), B = blattAn(), e = host.esc; if (!l.length) return '';
-    return `<div class="blatt">${l.map(b => `<button type="button" class="blB${b === B ? ' on' : ''}" data-blatt="${b.id}" aria-pressed="${b === B}">🗂 ${e(gebSpr(b.n))}${b === B ? ' ✕' : ''}</button>`).join('')}${B ? `<p>${e(gebSpr(B.t))}</p><ol>${B.g.map((x, k) => `<li style="--gc:${blFarbe(x, k)}"><i>${x.z || ''}</i><span>${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${x.o.length && !B.kurz ? ' ' : ''}${B.kurz ? '' : x.o.map((o, n) => B.i[k][n] < 0 ? e(gebSpr(o.slice(1))) : `<span class="chip" data-i="${B.i[k][n]}">${e(gebSpr(o.slice(1)))}</span>`).join(' ')}</span></li>`).join('')}</ol><p class="muted">${e(gebSpr(B.u))}</p><p class="rcred">${e(gebSpr(B.q))}</p>` : ''}</div>`;
+    return `<div class="blatt">${l.map(b => `<button type="button" class="blB${b === B ? ' on' : ''}" data-blatt="${b.id}" aria-pressed="${b === B}">🗂 ${e(gebSpr(b.n))}${b === B ? ' ✕' : ''}</button>`).join('')}${B ? `<p>${mapText(gebSpr(B.t), s.jahr)}</p><ol>${B.g.map((x, k) => `<li style="--gc:${blFarbe(x, k)}"><i>${x.z || ''}</i><span>${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${x.o.length && !B.kurz ? ' ' : ''}${B.kurz ? '' : x.o.map((o, n) => B.i[k][n] < 0 ? e(gebSpr(o.slice(1))) : `<span class="chip" data-i="${B.i[k][n]}">${e(gebSpr(o.slice(1)))}</span>`).join(' ')}</span></li>`).join('')}</ol><p class="muted">${mapText(gebSpr(B.u), s.jahr)}</p><p class="rcred">${mapText(gebSpr(B.q))}</p>` : ''}</div>`;
   }
   const zeitWeg = id => BR.find(r => r.id === id) || null;
   function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
@@ -971,7 +981,7 @@ window.LibraryMap = (() => {
   function zeitInfo() {
     const s = ZT.list[ZT.k], t = I18N.t.bind(I18N), fo = s.orte.filter(o => o.f).map(o => o.n), W = s.wege.map(zeitWeg).filter(Boolean);
     return window.__zeitStationen.text(s.id) + blattInfo(s) + `<div class="sub">${fo.length ? `${host.esc(t('Gefunden in'))} ${host.esc(fo.join(', '))} · ` : ''}${s.i.map((i, n) => i < 0 ? '' : `<span class="chip" data-i="${i}">${host.esc(s.orte[n].n)}</span>`).join(' ')}</div>` +
-      (W.length ? `<div class="sub">${host.esc(t('Wege'))}: ${W.map(r => `<span class="chip${MP.route === r ? ' on' : ''}" data-rt="${MP.route === r ? '' : host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>${MP.route ? `<div class="sub rcred">${host.esc(t('Routen: UBS MARBLE / Leen Ritmeyer (CC BY-SA 4.0). Bibelstelle und Richtung von Safran zugeordnet, ungefähr.'))}</div>` : ''}` : '') + gebInfo();
+      (W.length ? `<div class="sub">${host.esc(t('Wege'))}: ${W.map(r => `<span class="chip${MP.route === r ? ' on' : ''}" data-rt="${MP.route === r ? '' : host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>${MP.route ? `<div class="rt"><div class="sub"><b>${host.esc(mapRouteTitle(MP.route))}</b> · ${mapRefLinkTxt(MP.route.ref)}</div>${wegListe(MP.route)}${wegQuelle()}</div>` : ''}` : '') + gebInfo();
   }
   function zeitStand() { // Leiste passend zum Zustand der Karte
     const on = !!MP.over?.zeit, b = host.$('#mapZeit'); if (!b) return; b.hidden = !on; host.$('#mapWrap').classList.toggle('zeit', on); host.$('#mapZeitB').classList.toggle('on', on); host.$('#mapZeitB').setAttribute('aria-pressed', String(on)); zeitForm(); if (!on) { zeitLauf(false); return; }
@@ -1036,6 +1046,7 @@ window.LibraryMap = (() => {
     { const jb = host.$('#mapJer'), set = () => jb.classList.toggle('min', !!JER.opt.min); set(); jb.querySelector('b').onclick = () => { JER.opt.min = JER.opt.min ? 0 : 1; try { localStorage.setItem('jerOpt', JSON.stringify(JER.opt)); } catch { /* egal */ } set(); mapDraw(); }; } // Kasten der Jerusalem-Ebenen einklappbar
     { const sv = () => { try { localStorage.setItem('jerOpt', JSON.stringify(JER.opt)); } catch { /* egal */ } }, bind = (id, k) => { const el = host.$(id); el.checked = !!JER.opt[k]; el.onchange = () => { JER.opt[k] = el.checked ? 1 : 0; sv(); mapDraw(); }; };
       bind('#jerWil', 'wil'); bind('#jerOsm', 'osm'); bind('#jerRel', 'rel'); bind('#jerLab', 'lab'); host.$('#jerOp').value = JER.opt.op; host.$('#jerOp').oninput = () => { JER.opt.op = +host.$('#jerOp').value; sv(); mapDraw(); }; }
+    document.addEventListener('safran:zeitda', () => { if (!host.$('#mapPanel').hidden && MP.sel < 0) mapInfo(); });
     host.$('#mapRoute').onchange = () => mapRouteSet(host.$('#mapRoute').value);
     if (BM.nOrig && BM.nOrig < BM.books.length) host.$('#mapCredit').textContent += ' · Orte bei Josephus und in den Makkabäerbüchern: ToposText (topostext.org, ODC-BY)';
     if (BM.alma && BM.alma.size) host.$('#mapCredit').textContent += ' · Orte in der rabbinischen Literatur: ALMA (Ido Wachtel, Hebrew University GIS)';
@@ -1088,6 +1099,7 @@ window.LibraryMap = (() => {
       const ba = e.target.closest('[data-blauf]'); if (ba) { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === ba.dataset.blauf).st[0], ba.dataset.blauf); return; }
       const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
       const gb = e.target.closest('[data-geb]'); if (gb) { if (gb.dataset.geb === 'ganz') gebGanz(); else if (!MP.over?.zeit) gebSetz(null); else { host.$('#mapGeb').click(); mapInfo(); } return; }
+      const wr = e.target.closest('[data-wer]'); if (wr) { mapFull(false); window.__zeitStationen.wer(wr.dataset.wer, wr.dataset.wo); return; }
       const zt = e.target.closest('[data-zeit]'); if (zt) { window.__zeitleiste(zt.dataset.zeit); return; }
       const pa = e.target.closest('[data-pa]'); if (pa) { MP.pacts?.[+pa.dataset.pa]?.run(); return; }
       const rt = e.target.closest('[data-rt]'); if (rt) { mapRouteSet(rt.dataset.rt); return; }

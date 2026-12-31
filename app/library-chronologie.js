@@ -481,14 +481,35 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   }
   // Station, die zum offenen Kapitel passt
   function stationZu(book, ch) { return forChapter(D.it.filter(it => kartenOrt(it)), book, ch)?.[0]; }
+  // Fließtext auf der Karte: Bibelstellen als Links (mit Vorschau), Namen als Links zur Namenskarte. jahr: grenzt gleichnamige Könige ein
+  const WEITERE = { Mescha: ['4338', 'II Kings 3:4', 'Mesha'], Mosche: ['4872', 'Exodus 2:10', 'Moses'], Chiram: ['2438', 'I Kings 5:15', 'Hiram'], Aharon: ['175', 'Exodus 4:14', 'Aaron'] }; // ohne eigenen Balken in der Zeitleiste
+  const IMMER = new Set(['awraham', 'jizchak', 'jaakow', 'josef', 'david', 'schlomo']); // auch weit nach ihrer Zeit gemeint („Haus David“)
+  const werAttr = (key, ref) => `data-wer="${esc(key)}" data-wo="${esc(ref)}" title="${esc(t('Namenskarte'))}"`;
+  function namen(jahr) {
+    const m = new Map(), spr = de() ? 5 : 6; for (const n in WEITERE) m.set(de() ? n : WEITERE[n][2], WEITERE[n]);
+    const l = Object.keys(V.ps).map(id => byId.get(id)).filter(it => it && (IMMER.has(it[0]) || it[1] !== 'e')), fern = it => Math.max(0, jahr - it[2], it[3] - jahr);
+    for (const it of l.filter(it => IMMER.has(it[0]) || jahr != null && fern(it) <= 40).sort((a, b) => (jahr == null ? 0 : fern(b) - fern(a)))) { // der zeitlich nächste zuletzt: er gilt
+      if (/ (und|and) /.test(it[spr])) continue; m.set(it[spr].replace(/ \(.*/, '').replace(/ [IV]+\.?$/, '').replace(/ (wird|kommt|is|comes) .*/, ''), V.ps[it[0]].slice(1, 3)); }
+    return m;
+  }
+  function verlinkt(text, jahr) {
+    if (!V && !verlinkt.laedt) { verlinkt.laedt = true; load().then(() => document.dispatchEvent(new Event('safran:zeitda')), () => {}); } // Namen kommen mit den Daten der Zeitleiste nach
+    let h = window.AutoRef ? window.AutoRef.link(esc(text)) : esc(text); const N = V ? namen(jahr) : new Map();
+    h = h.replace(/<a class="aref" data-sref="([^"]*)"[^>]*>/g, '<a data-ref="$1">');
+    const teile = (s, f) => { let a = 0; return s.split(/(<[^>]*>)/).map(p => { if (p[0] === '<') { a += /^<a/.test(p) ? 1 : /^<\/a/.test(p) ? -1 : 0; return p; } return a ? p : f(p); }).join(''); };
+    h = teile(h, p => p.replace(/((?:[12] )?\p{Lu}\p{Ll}{1,5}) (\d+)(?:[–-](\d+))?(?![\d,:.]|–)/gu, (m, b, c, d) => { const T = window.AutoRef?.titleOf(b); return T && BOOK[T] ? `<a data-ref="${esc(T)} ${c}${d ? '-' + d : ''}">${m}</a>` : m; })); // ganze Kapitel: „Ri 1“
+    if (!N.size) return h; const re = new RegExp('(?<![\\p{L}-])(' + [...N.keys()].sort((a, b) => b.length - a.length).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?=(?:[s’\']|’s)?(?![\\p{L}-]))', 'gu');
+    return teile(h, p => p.replace(re, m => { const [key, ref] = N.get(m); return `<a class="wer" ${werAttr(key, ref)}>${m}</a>`; }));
+  }
   // Text unter der Karte: Bild, Erklärung, Stellen und wer damals regierte
   function stationText(id) {
     const it = byId.get(id), f = it[1] === 'f' ? it : D.fu.find(x => x[11].zu?.includes(id)), n = D.fu.indexOf(f), S = sameTime(D, it);
-    const wer = ['j', 'i', 'k', 'r', 'ho', 'ha', 'p', 'ge', 'g'].filter(k => S[k]).map(k => `<span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].slice(0, 4).map(x => `<button type="button" class="mzLink" data-zeit="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}`).join(' · ');
-    return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${esc(it[de() ? 9 : 10])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
+    const wer = ['j', 'i', 'k', 'r', 'ho', 'ha', 'p', 'ge', 'g'].filter(k => S[k]).map(k => `<span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].slice(0, 4).map(x => `<button type="button" class="mzLink" ${V.ps[x[0]] ? werAttr(V.ps[x[0]][1], V.ps[x[0]][2]) : `data-zeit="${x[0]}"`}>${esc(pick(x, 5))}</button>`).join(', ')}`).join(' · ');
+    return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${verlinkt(it[de() ? 9 : 10], it[2])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
   }
+  function wer(key, ref) { const p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
-  return { open, load, vorschlaege, zeige, verlassen, wieder, get voll() { return voll && !!dlg?.open; }, find: () => { if (!dlg?.open || !dlg.checkVisibility()) return false; find(); return true; }, person, stellen, rabbi, vers, brief, karte, stationen, stationZu, stationText };
+  return { open, load, vorschlaege, zeige, verlassen, wieder, get voll() { return voll && !!dlg?.open; }, find: () => { if (!dlg?.open || !dlg.checkVisibility()) return false; find(); return true; }, person, stellen, rabbi, vers, brief, karte, stationen, stationZu, stationText, verlinkt, wer };
 }
 return { create, forSection, ZEITBUCH, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, packRows, forChapter, refLabel, parse, nameHits, nameTop };
 })();
