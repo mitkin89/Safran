@@ -145,3 +145,11 @@ test('Gliederung und Karte: zu einem Abschnitt gehört der passende Eintrag', ()
   assert.equal(id('The Book of Maccabees I', '4:35', '5:1'), 'chanukka'); assert.equal(id('The Antiquities of the Jews', '14:4', '', 2), 'pompejus');
   for (const b of C.ZEITBUCH) for (const s of JSON.parse(fs.readFileSync(path.join(ROOT, 'outlines', b + '.json'), 'utf8')).sections) for (const i of s.items) { const x = z(b, i.ref); assert.ok(!x || !['jesus', 'kreuzigung', 'jakobus'].includes(x.id)); }
 });
+
+test('Sprungfeld: Einträge der Zeitleiste zu einem Namen in jeder Schreibung', () => {
+  const { fold } = require('../dict-schreibung.js'), ids = q => C.nameHits(D, q, fold).map(x => x[0][0]);
+  for (const q of ['joschua', 'Josua', 'Joshua', 'Jehoschua', 'יהושע']) assert.ok(ids(q).includes('jehoschua') && ids(q).includes('einzug'), q);
+  assert.equal(ids('joschua')[0], 'jehoschua'); assert.ok(ids('Jericho').includes('f-jericho'));
+  assert.deepEqual(ids('der'), []); assert.deepEqual(ids('jo'), []);
+  const top = C.nameTop(C.nameHits(D, 'joschua', fold), 4).map(x => x[0]); assert.equal(top.length, 4); assert.ok(top.some(x => x[0] === 'einzug'));
+});

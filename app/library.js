@@ -1771,7 +1771,7 @@
   const jumpFold = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05C7]/g, '').toLowerCase().replace(/ß/g, 'ss');
   const jumpHtml = (key, q, ...rest) => esc(I18N.t(key, '\u0000', ...rest)).replace('\u0000', `<span dir="auto">${esc(q)}</span>`);
   let jumpLemLoading = null, jumpCtxLoading = null, jumpPsLoading = null;
-  function jumpLater(promise, again, input) { if (promise.__jumpDone) return; const v = input.value; promise.then(() => { if (promise.__jumpDone) return; promise.__jumpDone = true; if (document.activeElement === input && input.value === v) again(); }); } // nur einmal neu zeichnen: schlägt das Nachladen fehl, entstünde sonst eine Endlosschleife
+  function jumpLater(promise, again, input) { if (promise.__jumpDone) return; const v = input.value; promise.then(() => { if (promise.__jumpDone || document.activeElement !== input || input.value !== v) return; promise.__jumpDone = true; again(); }); } // nur einmal neu zeichnen: schlägt das Nachladen fehl, entstünde sonst eine Endlosschleife
   async function openCardFor(ids) {
     if (ids.length > 1) { try { const D = await wordCardsUI.loadForms(); let best = -1, pick = ids[0]; for (const id of ids) { const m = window.Forms.model(D, id), n = m ? m.total : 0; if (n > best) { best = n; pick = id; } } ids = [pick]; } catch { ids = [ids[0]]; } }
     wordCardsUI.openForms(ids[0], null, 'card');
@@ -1792,6 +1792,14 @@
   function jumpTopics(q, again, input) {
     if (jumpTp.q !== q) { const p = window.LibraryRegister.findTopics(q, { max: 4 }).then(l => { jumpTp = { q, l }; }); jumpLater(p, again, input); return []; }
     return jumpTp.l.map(x => ({ act: 'topic', html: `🏷 ${esc(window.LibraryRegister.hitName(x))}${x.he && I18N.lang !== 'he' ? ` <span lang="he" dir="rtl">${esc(x.he)}</span>` : ''}`, sub: I18N.t(x.n === 1 ? '1 Quelle' : '{} Quellen', x.n), run: () => window.LibraryRegister.openTopic(x.s) }));
+  }
+  let jumpZlLoading = null;
+  function jumpTimeline(q, again, input) { // Zeitleiste: Ereignisse, Personen und Funde zu diesem Namen
+    const f = jumpFold(q).trim(), Z = window.__zeitSuche; if (!Z || f.length < (/[א-ת]/.test(f) ? 2 : 3)) return [];
+    const r = Z.vorschlaege(q); if (!r) { jumpZlLoading ||= Z.load().catch(() => null); jumpLater(jumpZlLoading, again, input); return []; }
+    const out = r.l.map(x => ({ act: 'zeit', html: `⏳ ${esc(x.name)}`, sub: x.wann, run: () => window.__zeitleiste(x.id) }));
+    if (r.n > out.length) out.push({ act: 'zeit', html: `⏳ ${esc(I18N.t('Alle {} Treffer in der Zeitleiste', r.n))}`, run: () => Z.zeige(q) });
+    return out;
   }
   function jumpTargets(q, again, input) {
     const out = [], f = jumpFold(q).trim(), he = /[\u05D0-\u05EA]/.test(q);
@@ -1875,7 +1883,8 @@
         const tg = jumpTargets(book, show, input);
         if (tg.length && list.length > 5) list = list.slice(0, 5 + pars.length); // bei vielen Titeln sonst unten außer Sicht
         const tp = jumpTopics(book, show, input); if (tp.length) { tp[0].head = I18N.t('Themen'); if (list.length > 5) list = list.slice(0, 5 + pars.length); }
-        list.push(...tg, ...tp, { search: book, head: tp.length ? I18N.t('Suchen') : '' }, ...jumpSearches(book), ...byAuthor.slice(0, tg.length || tp.length ? 3 : 6));
+        const zl = jumpTimeline(book, show, input); if (zl.length) { zl[0].head = I18N.t('Zeitleiste'); if (list.length > 5) list = list.slice(0, 5 + pars.length); }
+        list.push(...tg, ...zl, ...tp, { search: book, head: tp.length || zl.length ? I18N.t('Suchen') : '' }, ...jumpSearches(book), ...byAuthor.slice(0, tg.length || tp.length ? 3 : 6));
       } else list.push(...byAuthor);
       if (!list.length) { hide(); return; }
       sel = -1;
@@ -3260,6 +3269,7 @@
     openPerson: (key, place) => wordCardsUI.openForms(key, { lemma: key, place, person: true }, 'card'),
     current: () => chronHier() });
   window.__zeitStationen = { liste: () => chronUI.stationen(), zu: (b, c) => chronUI.stationZu(b, c), text: id => chronUI.stationText(id), hier: () => chronHier() };
+  window.__zeitSuche = { load: () => chronUI.load(), vorschlaege: q => chronUI.vorschlaege(q), zeige: q => chronUI.zeige(q) };
   window.__zeitleiste = id => chronUI.open(id); window.__zeitStellen = () => chronUI.stellen(); window.__zeitPerson = i => chronUI.person(i); window.__zeitVers = id => chronUI.vers(id); window.__zeitRabbi = x => chronUI.rabbi(x); window.__zeitBrief = ids => chronUI.brief(ids); window.__zeitKarte = id => chronUI.karte(id);
   if (!IS_PANE2) window.__wortkarte = hash => wordCardsUI.openShared(hash); // geteilter Link zu einer Wortkarte
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)

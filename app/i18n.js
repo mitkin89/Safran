@@ -1493,6 +1493,7 @@
     'ohne Bestimmung': 'no parsing',
     'Alle in der Septuaginta belegten Formen dieses Wortes als Tabelle': 'All forms of this word attested in the Septuagint, as a table',
     'Zuletzt geöffnet': 'Recently opened', 'Zuletzt gesucht': 'Recent searches',
+    "Alle {} Treffer in der Zeitleiste": "All {} results in the timeline",
     "Zeitleiste": "Timeline",
     "Zeit": "Time",
     "Wege": "Routes",

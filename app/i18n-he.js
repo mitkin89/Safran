@@ -718,6 +718,7 @@ window.I18N_HE = {
 "Update-Suche fehlgeschlagen: {}": "בדיקת העדכונים נכשלה: {}",
 "Zuletzt geöffnet": "נפתחו לאחרונה",
 "Zuletzt gesucht": "חיפושים אחרונים",
+"Alle {} Treffer in der Zeitleiste": "כל {} התוצאות בציר הזמן",
 "Zeitleiste": "ציר הזמן",
 "Zeit": "זמן",
 "Wege": "דרכים",
