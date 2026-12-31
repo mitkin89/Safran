@@ -10,6 +10,7 @@ const J = ['Jerusalem|35.234', 'Jerusalem', 'Jerusalem', 'ירושלים'], BA =
 const RE = [[35.498, 32.457], 'Tel Rechow', 'Tel Rehov', 'תל רחוב'];
 const f = p => [p[0], p[1], p[2], p[3], 'f'];
 return {
+  wueste: { o: [['Kadesh-barnea|34.422', 'Kadesch Barnea', 'Kadesh-barnea', 'קדש ברנע']], r: ['044'] },
   // Ausgrabungen im Norden (Sergi)
   'norden-ende': { o: [ME, ['Jokneam|35.108', 'Jokneam', 'Jokneam', 'יקנעם'], RE] }, 'omri-palaeste': { o: [ME, [[35.328, 32.558], 'Jesreel', 'Jezreel', 'יזרעאל'], SO] },
   'hasael-norden': { o: [RE, ME, [[35.328, 32.558], 'Jesreel', 'Jezreel', 'יזרעאל'], ['Hazor|35.569', 'Hazor', 'Hazor', 'חצור'], DA] }, adschrud: { o: [[[34.428, 30.186], 'Kuntillet Adschrud', 'Kuntillet Ajrud', 'כונתילת עג׳רוד']] },
@@ -25,7 +26,7 @@ return {
   schimschon: { o: [['Gaza|34.464', 'Asa', 'Gaza', 'עזה']], r: ['072'] }, jiftach: { o: [['Mizpah|35.777', 'Mizpa in Gilad', 'Mizpah in Gilead', 'מצפה גלעד']], r: ['071'] },
   afek: { o: [['Aphek|34.93', 'Afek', 'Aphek', 'אפק'], ['Shiloh|35.29', 'Schilo', 'Shiloh', 'שילה']], r: ['077', '078'] }, schmuel: { o: [['Ramah|35.232', 'Rama', 'Ramah', 'רמה']], r: ['080', '079'] },
   // Königszeit
-  schaul: { o: [['Gibeah|35.231', 'Giwa', 'Gibeah', 'גבעה']], r: ['081', '082', '083'] }, david: { o: [HE], r: ['087', '088', '089', '090'] }, 'isch-boschet': { o: [['Mahanaim|35.687', 'Machanajim', 'Mahanaim', 'מחניים'], HE], r: ['090'] }, 'jerusalem-david': { o: [J], r: ['091', '093'] }, tempelbau: { o: [J], r: ['100', '102'] },
+  schaul: { o: [['Gibeah|35.231', 'Giwa', 'Gibeah', 'גבעה']], r: ['081', '082', '083', '089'] }, david: { o: [HE], r: ['090', '087', '088'] }, 'isch-boschet': { o: [['Mahanaim|35.687', 'Machanajim', 'Mahanaim', 'מחניים'], HE], r: ['090'] }, 'jerusalem-david': { o: [J], r: ['091', '093'] }, tempelbau: { o: [J], r: ['100', '102'] },
   schlomo: { o: [J, ['Ezion-geber|34.86', 'Ezjon Gewer', 'Ezion-geber', 'עציון גבר']], r: ['103', '104', '100'] }, teilung: { o: [SI, J], r: ['107a'] }, 'schischak-e': { o: [ME, J], r: ['110'] }, bascha: { o: [['Tirzah|35.338', 'Tirza', 'Tirzah', 'תרצה']], r: ['111'] }, elijahu: { o: [['Mount Carmel|35.023', 'Karmel', 'Mount Carmel', 'הר הכרמל']], r: ['115', '116', '114'] }, elischa: { o: [SO], r: ['122', '126'] },
   karkar: { o: [[[36.33, 35.74], 'Karkar', 'Qarqar', 'קרקר'], RG], r: ['120'] }, mescha: { o: [['Dibon|35.777', 'Diwon', 'Dibon', 'דיבון']], r: ['125', '124'] }, jehoschafat: { o: [J, ['Engedi|35.383', 'En-Gedi', 'En-gedi', 'עין גדי']], r: ['123'] }, 'jehu-e': { o: [RG, ['Jezreel|35.328', 'Jisreel', 'Jezreel', 'יזרעאל']], r: ['132'] }, 'joasch-e': { o: [SO, KA] }, jerowam2: { o: [SO], r: ['137'] },
   'menachem-e': { o: [SO, KA] }, 'krieg-aram': { o: [DA, SO, J], r: ['139'] }, galil: { o: [['Hazor|35.569', 'Chazor', 'Hazor', 'חצור']], r: ['138'] }, 'fall-schomron': { o: [SO], r: ['141', '140'] }, 'sanherib-e': { o: [LA, J], r: ['144'] },
@@ -54,3 +55,12 @@ return {
   'f-ration': { o: [f(BA)] }, 'f-loewe': { o: [f(BA)] }, 'f-zylinder': { o: [f(BA)] }, 'f-koreschgrab': { o: [[[53.167, 30.194], 'Pasargadae', 'Pasargadae', 'פסרגדה', 'f']] },
 };
 })();
+// Die übrigen Wege aus map/routes.js, nach ihrer Bibelstelle dem passenden Eintrag zugeordnet (r oben: Weg, der gleich gezeichnet wird).
+// Ohne eigene Datierung: Dan und Binjamin stehen bei Otniel, weil Ri 18,30 und 20,28 Enkel Mosches und Aharons nennen; Rut bei David, dessen Urgroßmutter sie ist (Rut 4,17–22).
+window.CHRONOLOGIE_WEGE = {
+  awraham: ['002', '004', '007', '008', '009', '012', '013', '015', '016', '017', '018', '020', '021'], jizchak: ['023', '024'], josef: ['033'], 'jaakow-aegypten': ['036', '037'],
+  unterdrueckung: ['041'], wueste: ['046', '047', '048', '049', '050'], einzug: ['053', '057', '059', '060', '062', '063'], otniel: ['073', '074'], schmuel: ['076'], schaul: ['084'],
+  david: ['075', '085', '086', '094', '095', '096', '097'], 'jerusalem-david': ['092'], tempelbau: ['099', '101'], schlomo: ['105', '106'],
+  teilung: ['107b', '108'], bascha: ['112'], karkar: ['118'], elijahu: ['117', '119', '121'], elischa: ['127', '128', '129', '130'], 'jehu-e': ['131'], 'hasael-norden': ['133'], 'joasch-e': ['134', '135'],
+  jerowam2: ['155'], 'usija-krank': ['136'], 'f-sargon': ['142'], 'sanherib-e': ['143', '145'], tunnel: ['146'], rolle: ['147'],
+};

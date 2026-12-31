@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, routes in the timeline:** the routes now stand under their event in ⏳ Time (*David and Goliath* under David) instead of in a separate menu. Many have telling titles now, and several of David’s routes point to the right chapter. The map names the places along the chosen route, and the search field of the map finds routes too. The years in the wilderness are a new stage.
 - **Map, the exodus after Kitchen:** three new routes, from Rameses to Sinai, on to Kadesh and to the plains of Moab. The timeline shows them first; Ritmeyer's two routes stay as alternatives.
 - **Map and timeline in the whole tab:** the large map now leaves the tab bar free, and the timeline has a ⛶ button that spreads it over the reading tab. Both belong to their tab: switch away and back, and they stand where you left them. 🗺 or ⏳ on the tab shows where they are. This also holds for tabs without a book, where a place was looked up straight away.
 - **Map, three more theme sheets:** who fought with Ahab against Assyria at Qarqar, how Assyria drew closer (campaigns of 853, 841, 796, 734 and 733–732), and where the returnees came from (Ezra 2). The place card now gives the name in Assyrian inscriptions.
