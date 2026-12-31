@@ -2,9 +2,10 @@
 
 ### Unreleased
 
+- **Map, 2 Kings 15:29:** the sheet now shows the campaigns of 733 and 732 separately, to Galilee, Gilead and Damascus.
 - **Map, the exodus after Kitchen:** three new routes, from Rameses to Sinai, on to Kadesh and to the plains of Moab. The timeline shows them first; Ritmeyer's two routes stay as alternatives.
 - **Map and timeline in the whole tab:** the large map now leaves the tab bar free, and the timeline has a ⛶ button that spreads it over the reading tab. Both belong to their tab: switch away and back, and they stand where you left them. 🗺 or ⏳ on the tab shows where they are. This also holds for tabs without a book, where a place was looked up straight away.
-- **Map, three more theme sheets:** who fought with Ahab against Assyria at Qarqar, how Assyria drew closer (campaigns of 853, 841, 796, 734 and 733–732), and where the returnees came from (Ezra 2). The place card now gives the name in Assyrian inscriptions.
+- **Map, three more theme sheets:** who fought with Ahab against Assyria at Qarqar, how Assyria drew closer (campaigns of 853, 841, 796, 738, 734 and 733–732), and where the returnees came from (Ezra 2). The place card now gives the name in Assyrian inscriptions.
 - **Map, from Jeroboam II to the Persians:** five new stages: Israel and Judah under Jeroboam II, Israel after 732, the land after the fall of Samaria, Judah after Sennacherib, and Yehud under the Persians. They follow the timeline, can be chosen under ☰ Layers and are offered while reading. Two new theme sheets: what Tiglath-pileser took from Israel (2 Kgs 15:29) and who built the wall of Jerusalem (Neh 3).
 - **Map, routes:** below a route a list now says what each number on the map stands for and, where the text makes it clear, who is moving there. The route that led from Moab by En-gedi towards Jerusalem was wrongly attached to 2 Kings 3; it belongs to 2 Chronicles 20.
 - **Map, texts:** passages in the explanations are now links with a preview, and names such as Ahab, Mesha or Hazael open the name card.
