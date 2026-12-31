@@ -12,7 +12,7 @@ function fitLabels(bar,selector,fits=()=>bar.scrollWidth<=bar.clientWidth+1){
  });
  for(const b of candidates){if(fits())break;b.classList.add('icon-only');}
 }
-function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=>true,empty=()=>'',paired=()=>false,side="right",sideOf=()=>"right",assignSide=()=>{},peerVisible=()=>false,onOther=()=>{},onFocus=()=>{},focusSide=()=>"right",launchers=[]}){ // launchers: Knöpfe, die ein eigenes Fenster öffnen (Zeitleiste): { after, icon, label, title, run }
+function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=>true,empty=()=>'',paired=()=>false,side="right",sideOf=()=>"right",assignSide=()=>{},peerVisible=()=>false,onOther=()=>{},onFocus=()=>{},focusSide=()=>"right",launchers=[],inner={}}){ // launchers: Knöpfe, die ein eigenes Fenster öffnen (Zeitleiste): { after, icon, label, title, run }
  const labels={cmt:'Kommentare',forms:'Wortkarte',all:'Überblick',outline:'Gliederung',dict:'Wörterbuch',topic:'Themen',link:'Verknüpfungen',textcrit:'Apparatus',masora:'Masora',map:'Karte',anet:'ANET',inscr:'Inschriften',abarb:'Fragen',vfv:'Schlagworte'};
  const icons={forms:'א',cmt:'💬',textcrit:'≠',masora:'מ',all:'✦',outline:'≡',link:'🔗',topic:'🏷',map:'🗺',dict:'📖',anet:'🏛',inscr:'🪨',abarb:'❔',vfv:'🔖'};
  const order=Object.keys(labels),history=[],scrolls=new Map(),left=side==='left',barId=left?'leftDockTabs':'dockTabs',bodyClass=left?'has-left-dock-tabs':'has-dock-tabs';let preferred=null,switching=false,frame=0;
@@ -59,7 +59,8 @@ function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=
   other.title=I18N.t(left||peerVisible()?'Linken Werkzeugbereich schließen':'Werkzeugbereich links öffnen');other.setAttribute('aria-label',other.title);if(!left)other.setAttribute('aria-expanded',String(peerVisible()));
   pin.setAttribute('aria-pressed',String(docked));pin.title=I18N.t(docked?'Gesamte Seitenleiste lösen':'Gesamte Seitenleiste anpinnen');pin.setAttribute('aria-label',pin.title);pin.querySelector('.dock-tab-label').textContent=I18N.t(docked?'Lösen':'Anpinnen');
   while(history.length&&(!available(history.at(-1))||history.at(-1)===current))history.pop();
-  back.disabled=!history.length;back.title=history.length?I18N.t('Zurück zu {}',I18N.t(labels[history.at(-1)])):I18N.t('Zurück');back.setAttribute('aria-label',back.title);
+  const drin=current&&inner[current]?.()?.can()?inner[current]():null; // Schritte innerhalb des Werkzeugs zuerst (Wörterbuch: Artikel → Trefferliste)
+  back.disabled=!drin&&!history.length;back.title=drin?I18N.t('Zurück zu {}',drin.label()):history.length?I18N.t('Zurück zu {}',I18N.t(labels[history.at(-1)])):I18N.t('Zurück');back.setAttribute('aria-label',back.title);
   const trigger=$('#studyBtn');if(trigger){trigger.setAttribute('aria-expanded',String(!bar.hidden||peerVisible()));trigger.classList.toggle('active',!bar.hidden||peerVisible());}
   document.body.classList.toggle('dual-dock-open',!bar.hidden&&peerVisible());
   schedule();
@@ -79,7 +80,7 @@ function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=
   }finally{switching=false;}
   requestAnimationFrame(()=>{if(!keepsOwn)for(const [el,t,l]of scrolls.get(key)||[])if(el.isConnected){el.scrollTop=t;el.scrollLeft=l;}schedule();});return true;
  }
- function goBack(){while(history.length){const k=history.pop();if(k!==preferred&&usable(k)){activate(k,true);return;}}sync();}
+ function goBack(){const drin=visible().includes(preferred)&&inner[preferred]?.();if(drin?.can()){drin.go();return;}while(history.length){const k=history.pop();if(k!==preferred&&usable(k)){activate(k,true);return;}}sync();}
  back.onclick=goBack;
  function close(){const shown=visible(),before=preferred;switching=true;try{shown.forEach(k=>{remember(k);const b=$(panels[k][1]);if(b.onclick)b.onclick.call(b,new MouseEvent('click'));else b.click();});}finally{switching=false;preferred=before;}sync();}
  function toggle(){if(visible().length)close();else activate([preferred,...(left?['dict','all','cmt','outline']:['all','dict','cmt','outline'])].find(k=>k&&usable(k))||'all');}
