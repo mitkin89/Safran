@@ -37,7 +37,7 @@ test('Achaw und Mescha: jeder Ort liegt nur in seinem Reich; Mescha nimmt Israel
 });
 test('Vorschläge des Tübinger Bibelatlas stehen in der Liste der möglichen Lagen', () => {
   require('../map/lagen.js'); for (const [k, n] of Object.entries(window.KARTEN_LAGEN)) { const p = window.BMAP.places.find(q => `${q[0]}|${q[2]}` === k); assert.ok(p && p[6].some(a => a[0] === n), k); }
-  for (const k of Object.keys(window.KARTEN_ASSYR)) assert.ok(window.BMAP.places.some(q => `${q[0]}|${q[2]}` === k), k);
+  for (const k of [...Object.keys(window.KARTEN_ASSYR), ...Object.keys(window.KARTEN_AMARNA)]) assert.ok(window.BMAP.places.some(q => `${q[0]}|${q[2]}` === k), k);
 });
 test('Regen: Beerscheba liegt nahe der 200-mm-Linie, alle Linien haben runde Werte', () => {
   require('../map/regen.js'); const R = window.BREGEN; assert.ok(R.every(([mm]) => [100, 200, 300, 400, 600, 800].includes(mm)));
