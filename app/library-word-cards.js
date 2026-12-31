@@ -363,11 +363,14 @@ window.LibraryWordCards = (() => {
   }
   const wcGloss = g => String(g || '').replace(/\.\s+(Vergleiche|Siehe auch|Compare|See also)\b.*$/, '').trim();
   const WC_POS = { V: 'Verb', N: 'Substantiv', A: 'Adjektiv', Np: 'Eigenname', D: 'Adverb', P: 'Pronomen', R: 'Präposition', C: 'Konjunktion', T: 'Partikel' };
+  // Eigenname: ohne Grammatikfilter; „Eigenname“ mit 👤 (Person) oder 📍 (Ort) steht oben neben „Wortkarte“
+  const isName = (id, family) => { const p = (window.OSHB_LEMMA_POS || {})[id], l = (window.OSHB_LEMMAS || {})[id]; return !family && !!l && (p ? p[0] === 'Np' : /^[A-Z]/.test(l[1] || '')); };
+  const wcArt = sym => { const el = host.$('#fmArt'); if (el) { el.hidden = sym == null; el.textContent = sym == null ? '' : (sym ? sym + ' ' : '') + I18N.t('Eigenname'); } };
   const wcPos = id => { const p = (window.OSHB_LEMMA_POS || {})[id]; return p && WC_POS[p[0]] ? I18N.t(WC_POS[p[0]]) : ''; };
   async function openForms(lemma, info, tab, rest) { // rest: Verlaufseintrag, dessen Zustand wiederhergestellt wird (Zurück/Vor)
     fmHistOpen(false, lemma, info, tab, rest);corpora.reset();
     const p = host.$('#formsPanel'), body = host.$('#fmBody'), card = host.$('#wcBody'), LEM = window.OSHB_LEMMAS || {}, lem = LEM[lemma];
-    const token = ++wcToken;
+    const token = ++wcToken; wcArt(null);
     fmRest = rest ? { h: rest, token } : null;
     p.hidden = false; fmCur = null; fmTrData = null; fmShowTab(tab || 'card');
     host.$('#fmHead').innerHTML = lem ? `<span class="fmLem" dir="rtl" lang="he">${host.esc(lem[0])}</span><span class="fmGloss">${host.esc(wcGloss(I18N.lang === 'de' && lem[2] ? lem[2] : lem[1]))}</span>${usualDe(lemma)}` : '';
@@ -391,11 +394,12 @@ window.LibraryWordCards = (() => {
     if (!mdl) { body.innerHTML = card.innerHTML = `<p class="muted">${host.esc(I18N.t('Zu diesem Wort sind keine Formen verzeichnet.'))}</p>`; return; }
     fmCur = { D, mdl, lemma, lem, family, F: window.Forms, place: info?.place };
     if (family) host.$('#fmHead').innerHTML = `<span class="fmLem" dir="rtl" lang="he">${host.esc(family.root)}</span><span class="fmGloss">${host.esc(I18N.t('Wurzel'))}</span>`;
-    corpora.attach({D,mdl,F:window.Forms,head:lem?.[0]||lemma,heads:family?mdl.members.map(m=>(window.OSHB_LEMMAS[m.lemma]||[])[0]).filter(Boolean):null,greek:false,restore:rest?.corpus},()=>token===wcToken);
+    corpora.attach({D,mdl,F:window.Forms,head:lem?.[0]||lemma,heads:family?mdl.members.map(m=>(window.OSHB_LEMMAS[m.lemma]||[])[0]).filter(Boolean):null,greek:false,name:isName(lemma,family),restore:rest?.corpus},()=>token===wcToken);
     fmShowTab();
     host.$('#fmHead .fmGloss')?.insertAdjacentHTML('afterend',fmHomonyms(D,lemma,mdl.members));
+    const name = isName(lemma, family); if (name) wcArt('');
     const cur = info && info.m ? window.Forms.analyze(info.word, info.m, info.l) : null;
-    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Strong-Nummer: Nummer des Eintrags in Strongs Konkordanz, die übliche Zählung hebräischer Wörter'))}"`}>${!family && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : (window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen · Strong {}', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds), lemma) : I18N.t('{} Belege im Tanach · Strong {}', wcNum(mdl.total), lemma)))}</span>`);
+    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Formen: verschiedene Schreibungen des Wortes im Text, mit Vokalen, Vorsilben und Endungen gezählt'))}"`}>${!family && !name && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : (!name && window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds)) : I18N.t('{} Belege im Tanach', wcNum(mdl.total))))}</span>`);
     if (!family) registerRow({ lemma }, token);
     if (!family && window.LibraryThings) window.LibraryThings.categoriesOf(lemma).then(cats => { // SDBH-Kategorie neben der Wortart
       const cnt = host.$('#fmHead .fmCnt'); if (token !== wcToken || !cats.length || !cnt || cnt.querySelector('.fmCat')) return;
@@ -422,6 +426,7 @@ window.LibraryWordCards = (() => {
     if (!family && lem && window.__mapPlacesForHe && /^[A-ZÄÖÜ]/.test(lem[1] || '')) {
       const places = window.__mapPlacesForHe(lem[0]).slice(0, 2);
       if (places.length) {
+        if (isName(lemma) && !/👤/.test(host.$('#fmArt')?.textContent || '')) wcArt('📍');
         const sec = document.createElement('section'); sec.className = 'wcSec plSec';
         const render = () => {
           sec.innerHTML = places.map(i => {
@@ -443,10 +448,10 @@ window.LibraryWordCards = (() => {
       }
     }
     // Person(en) dieses Namens mit Verwandten und Stellen (STEPBible TIPNR); die der angeklickten Stelle zuerst
-    if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label), who: info?.who }).then(sec => {
-      if (!sec || token !== wcToken) return;
-      wcSlot(card, 'person', sec);
-      if (info?.person && !rest) setTimeout(() => { if (token === wcToken) sec.scrollIntoView({ block: 'start' }); }, 250); // aus der Zeitleiste geöffnet: gleich zur Person
+    if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label), who: info?.who }).then(r => {
+      if (!r || token !== wcToken) return;
+      if (isName(lemma)) wcArt(r.ort ? '📍' : '👤'); host.$('#fmHead').append(r.kopf); // die gemeinte Person gleich unter dem Namen
+      if (r.sec) wcSlot(card, 'person', r.sec);
     });
     // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
     info?.syntax?.then(context => {
@@ -772,7 +777,7 @@ window.LibraryWordCards = (() => {
     if (set) sm?.insertAdjacentHTML('afterend', ` <button type="button" class="wcPsF" title="${host.esc(I18N.t('Filter aufheben'))}">${host.esc(I18N.t('nur {}', label))} ✕</button>`);
     const all = card.querySelector('.wcAll small'); if (all) all.textContent = wcNum(total);
     const open = host.$('#wcBookRefs')?.dataset.b; wcBookRefs(open || null);
-    if (!set) card.querySelectorAll('.psFilter').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    if (!set) host.$$('#formsPanel .psFilter').forEach(b => b.setAttribute('aria-pressed', 'false'));
   }
   // Stellen eines Kartenorts nach Quelle: „42 Stellen im Tanach · 26 in der rabbinischen Literatur · 3 bei Josephus“
   function wcPlaceCounts(P) {

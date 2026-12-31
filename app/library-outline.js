@@ -461,7 +461,18 @@ window.LibraryOutline = (() => {
     }
     return (out + plain(src.slice(at))).replace(/\*/g, '').replace(/\n\s*\n/g, '<br><br>');
   };
-  const REL = { 'is-a': 'Ist ein', 'parent-of': 'Übergeordnet zu', 'child-of': 'Untergeordnet zu', 'related-to': 'Verwandt', 'member-of': 'Gehört zu', 'has-role': 'Rolle', 'participates-in': 'Beteiligt an', 'person-participates-in-event': 'Beteiligte', 'spouse-of': 'Ehepartner', 'sibling-of': 'Geschwister', 'opposed': 'Gegensatz', 'has-relationship': 'Beziehungen' };
+  // Verwandte Themen in höchstens drei Zeilen: Familie, übergeordnete Themen, „Mehr dazu“ (Ereignisse, Beziehungen, Verwandtes zusammen).
+  // Weggelassen: „Rolle“ und „Gegensatz“ sowie „Awraham und Sara“, wenn Sara schon bei der Familie steht.
+  const TP_FAM = [['child-of', 'Eltern'], ['spouse-of', 'Ehepartner'], ['sibling-of', 'Geschwister'], ['parent-of', 'Kinder']], TP_MEHR = ['person-participates-in-event', 'has-relationship', 'participates-in', 'related-to'], TP_MAX = 6;
+  function tpRelated(d) {
+    const L = d.links || {}, seen = new Set(), neu = x => !seen.has(x.t) && seen.add(x.t), a = x => `<a data-slug="${host.esc(x.t)}">${host.esc(tpName(x))}</a>`, key = k => `<span class="muted">${host.esc(I18N.t(k))}</span> `, dot = '<span class="muted"> · </span>';
+    const viele = xs => xs.slice(0, TP_MAX).map(a).join(dot) + (xs.length > TP_MAX ? `<span class="tpRest" hidden>${dot}${xs.slice(TP_MAX).map(a).join(dot)}</span> <button type="button" data-act="rest">${host.esc(I18N.t('+{} weitere', xs.length - TP_MAX))}</button>` : '');
+    const fam = TP_FAM.map(([k, n]) => [n, (L[k] || []).filter(neu)]).filter(([, xs]) => xs.length), oben = ['is-a', 'member-of'].flatMap(k => L[k] || []).filter(neu);
+    const namen = new Set(fam.flatMap(([, xs]) => xs.map(x => tpName(x)))), ich = tpName(d), doppelt = n => [...namen].some(v => ['und', 'and'].some(u => n === `${ich} ${u} ${v}`));
+    const mehr = TP_MEHR.flatMap(k => L[k] || []).filter(neu).filter(x => !doppelt(tpName(x)));
+    const z = [fam.map(([n, xs]) => `<span class="tpG">${key(n)}${viele(xs)}</span>`).join(''), oben.length && key('Gehört zu') + viele(oben), mehr.length && key('Mehr dazu') + viele(mehr)].filter(Boolean);
+    return z.length ? `<div class="tpRel">${z.map(x => `<div>${x}</div>`).join('')}</div>` : '';
+  }
   async function renderTopicPanel() {
     const body = host.$('#tpBody'); const fl = host.$('#tpFilter'); fl.hidden = !!tpS.slug; fl.placeholder = I18N.t('Thema suchen (z. B. Abraham, Pessach) …'); if (fl.value !== tpS.q) fl.value = tpS.q;
     if (!tpS.slug) {
@@ -496,13 +507,11 @@ window.LibraryOutline = (() => {
     const list = tab === 'notable' ? notableSorted : notable.concat(others).sort(tpSort);
     const slugs = new Set((tpIdx || []).map(x => x.s));
     const text = d.desc && (d.desc[lang] || d.desc.en || d.desc.he);
-    const chips = Object.entries(d.links || {}).map(([k, arr]) => `<div><span class="muted">${host.esc(I18N.t(REL[k] || k))}:</span> <span class="tpChips">${arr.slice(0, 14).map(x => `<button data-slug="${host.esc(x.t)}">${host.esc(tpName(x))}</button>`).join('')}</span></div>`).join('');
-    body.innerHTML = `<button data-act="back">←</button>
-      ${d.he && I18N.lang !== 'he' ? `<div class="he" lang="he"><b>${host.esc(d.he)}</b></div>` : ''}
+    const chips = tpRelated(d);
+    body.innerHTML = `<div class="tpKopf"><button data-act="back">←</button>${d.he && I18N.lang !== 'he' ? `<b lang="he" dir="rtl">${host.esc(d.he)}</b>` : ''}<span id="tpReg" class="rgRow" hidden></span></div>
       ${text ? `<p class="tpDesc">${tpMd(text, x => slugs.has(x))}</p>` : ''}
       <div id="tpLex" hidden></div>
       ${chips}
-      <div id="tpReg" class="rgRow" hidden></div>
       <input id="tpSq" class="tpSq" value="${host.esc(tpS.sq)}" placeholder="${host.esc(I18N.t('Quellen filtern (z. B. Rashi, Genesis) …'))}">
       <div class="tpTabs">
         ${allN.length ? `<button data-tab="notable" class="${tab === 'notable' ? 'on' : ''}">${host.esc(I18N.t('Ausgewählte Quellen'))} (${notable.length})</button>` : ''}
@@ -510,21 +519,34 @@ window.LibraryOutline = (() => {
         <span class="spacer"></span>
         <select data-act="sort"><option value="rel"${tpS.sort === 'rel' ? ' selected' : ''}>${host.esc(I18N.t('Relevanz'))}</option><option value="chrono"${tpS.sort === 'chrono' ? ' selected' : ''}>${host.esc(I18N.t('Chronologisch'))}</option></select>
       </div>` + list.slice(0, tpS.n).map(x => {
-        const de = x.d && (x.d[lang] || x.d.en || x.d.he);
-        return `<div class="tpSrc"><a data-ref="${host.esc(x.r)}">${host.esc(tpRef(x.r))}</a>${de ? `<div class="tpD">${de.t ? `<b>${host.esc(de.t)}</b><br>` : ''}${tpMd(de.p)}</div>` : ''}</div>`;
+        const de = x.d && x.d[lang]; // Einführungen von Sefaria nur in der Sprache der Oberfläche (auf Deutsch gibt es keine), sonst steht der Wortlaut für sich
+        return `<div class="tpSrc"><a data-ref="${host.esc(x.r)}">${host.esc(tpRef(x.r))}</a>${de ? `<div class="tpD">${de.t ? `<b>${host.esc(de.t)}</b><br>` : ''}${tpMd(de.p)}</div>` : ''}<div class="tpQ" data-q="${host.esc(x.r)}"></div></div>`;
       }).join('') + (!list.length ? `<p class="muted">${host.esc(I18N.t('Keine Quellen für diesen Filter.'))}</p>` : '') + (list.length > tpS.n ? `<button data-act="more">${host.esc(I18N.t('Mehr anzeigen'))} (${list.length - tpS.n})</button>` : '');
-    topicRegister(d.slug);
+    topicRegister(d.slug); tpQuotes(body);
+  }
+  // Wortlaut unter jeder Quelle, geladen, sobald die Zeile in Sicht kommt; lange Abschnitte gekürzt, Klick klappt sie auf
+  let tpSeen = null; const tpCache = new Map();
+  function tpQuotes(body) {
+    tpSeen?.disconnect(); if (!host.hovApi?.quote) return;
+    tpSeen = new IntersectionObserver(es => es.forEach(async ({ isIntersecting, target: q }) => {
+      if (!isIntersecting) return; tpSeen.unobserve(q); const r = q.dataset.q, k = I18N.lang + '|' + r;
+      if (!tpCache.has(k)) { tpCache.set(k, host.hovApi.quote(r).catch(() => null)); if (tpCache.size > 400) tpCache.delete(tpCache.keys().next().value); }
+      const x = await tpCache.get(k); if (!q.isConnected) return; if (!x || !x.html.trim()) { q.remove(); return; }
+      q.innerHTML = x.html; q.title = x.vt; q.dir = x.he ? 'rtl' : 'ltr'; if (x.he) q.lang = 'he'; q.classList.add('da');
+      if (q.scrollHeight > q.clientHeight + 2) q.classList.add('lang');
+    }), { root: null, rootMargin: '300px 0px' });
+    body.querySelectorAll('.tpQ').forEach(q => tpSeen.observe(q));
   }
   // Wo dieselbe Person, derselbe Ort oder dieselbe Sache in Safran sonst steht (gemeinsames Register)
   async function topicRegister(slug) {
     const lex = await (window.LibraryRegister?.topicExcerpts(slug) || []), lx = host.$('#tpLex'); if (tpS.slug !== slug) return;
     if (lex.length && lx) {
       const art = (x, i) => `<div class="tpArt"><p>${host.esc(x.text)}</p><button type="button" class="rgGo" data-i="${i}" title="${host.esc(I18N.t('Ganzen Artikel im Wörterbuch lesen'))}">${host.esc(x.werk)}: ${host.esc(x.head)} →</button></div>`;
-      lx.innerHTML = `<h4>${host.esc(I18N.t('Im Lexikon'))}</h4>` + lex.slice(0, 2).map(art).join('') + (lex.length > 2 ? `<details><summary>${host.esc(I18N.t(lex.length === 3 ? '1 weiterer Artikel' : '{} weitere Artikel', lex.length - 2))}</summary>${lex.slice(2).map((x, i) => art(x, i + 2)).join('')}</details>` : '');
+      lx.innerHTML = `<h4>${host.esc(I18N.t('Im Lexikon'))}</h4>` + art(lex[0], 0) + (lex.length > 1 ? `<details><summary>${host.esc(I18N.t(lex.length === 2 ? '1 weiterer Artikel' : '{} weitere Artikel', lex.length - 1))}</summary>${lex.slice(1).map((x, i) => art(x, i + 1)).join('')}</details>` : '');
       lx.onclick = e => { const b = e.target.closest('.rgGo'); if (b) { e.stopPropagation(); lex[+b.dataset.i].run(); } }; lx.hidden = false;
     }
     const shown = new Set(lex.map(x => x.key)), ls = (await (window.LibraryRegister?.topicLinks(slug) || [])).filter(l => !shown.has(l.key)), box = host.$('#tpReg'); if (!ls.length || !box || tpS.slug !== slug) return;
-    box.innerHTML = `<span class="muted">${host.esc(I18N.t('In Safran:'))}</span>` + ls.map((l, i) => `<button type="button" class="rgGo" data-i="${i}" title="${host.esc(l.title)}">${host.esc(l.label)}</button>`).join('');
+    box.innerHTML = ls.map((l, i) => `<button type="button" class="rgGo" data-i="${i}" title="${host.esc(l.title)}">${host.esc(l.label)}</button>`).join('');
     box.onclick = e => { const b = e.target.closest('.rgGo'); if (b) { e.stopPropagation(); ls[+b.dataset.i].run(); } }; box.hidden = false;
   }
   function openTopic(slug, push = true) {
@@ -553,7 +575,9 @@ window.LibraryOutline = (() => {
   host.$('#tpFilter').oninput = e => { tpS.q = e.target.value.trim(); renderTopicPanel(); };
   host.$('#tpBody').addEventListener('input', async e => { if (e.target.id !== 'tpSq') return; const p = e.target.selectionStart; tpS.sq = e.target.value.trim(); tpS.n = 60; await renderTopicPanel(); const n = host.$('#tpSq'); if (n) { n.focus(); n.setSelectionRange(p, p); } });
   host.$('#tpBody').addEventListener('click', e => {
+    const q = e.target.closest('.tpQ.lang'); if (q && !String(getSelection())) { q.classList.toggle('auf'); return; }
     const t = e.target.closest('button, a'); if (!t) return;
+    if (t.dataset.act === 'rest') { t.previousElementSibling.hidden = false; t.remove(); return; }
     if (t.dataset.slug) return openTopic(t.dataset.slug);
     if (t.dataset.ref) { host.hovApi && host.hovApi.hide(); return host.jumpTo(t.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), host.BG(e)); }
     if (t.dataset.tab) { tpS.tab = t.dataset.tab; tpS.n = 60; return renderTopicPanel(); }

@@ -194,7 +194,8 @@ window.LibraryPersons = (() => {
       const kz = ([label]) => esc(label);
       // ↗ öffnet die Karte dieser Person unter ihrem eigenen Namen; der Artikel in DAHPN steht als Link unten in der Karte
       const auf = i => { const n = name(i); return n.key ? ` <button type="button" class="psAuf wcHL" data-hl="${esc(n.key)}" data-who="${i}" title="${esc(I18N.t('Karte dieser Person öffnen'))}" aria-label="${esc(I18N.t('Karte dieser Person öffnen'))}">↗</button>` : ''; };
-      const quelle = ks => { const l = ks.filter(([, id], j) => id && ks.findIndex(x => x[1] === id) === j); return l.length ? `<div class="psQu muted">${l.map(([label, id]) => `<a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(label)}">${esc(t('Artikel bei DAHPN'))}</a>`).join(' · ')}</div>` : ''; };
+      const TIP = '<span title="' + esc(t('Personen, Verwandte und Stellen')) + '">STEPBible TIPNR</span>';
+      const quelle = (ks, haupt) => { const l = ks.filter(([, id], j) => id && ks.findIndex(x => x[1] === id) === j).map(([label, id]) => `<a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(label)}">${esc(t('Artikel bei DAHPN'))}</a>`); if (haupt) l.push(TIP); return l.length ? `<div class="psQu muted">${l.join(' · ')}</div>` : ''; };
       const verses = n => esc(I18N.t(n === 1 ? '1 Vers' : '{} Verse', n));
       const person = ({ i, here }, k) => {
         const p = T.p[i], refs = [...filterRefs(i)], f = p[0].find(x => x[2] === num(lemma)) || p[0][0], ks = kzAll(i, f[0]);
@@ -204,26 +205,28 @@ window.LibraryPersons = (() => {
           return `<details class="psPerson psOther"><summary><span class="psTitle"><span>${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}${auf(i)}</span></span><span class="psN muted">${verses(refs.length)}</span></summary>`
             + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
-        return `<details class="psPerson psMain" open><summary><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)} <small>${esc(nm.alt !== nm.show ? nm.alt : f[1] !== nm.show ? f[1] : '')}</small></span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
-          + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></summary>`
-          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
+        return `<div class="psPerson psMain"><div class="psKopfZ"><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)}</span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
+          + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></div>`
+          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${list.length > 1 || p[0].length > 1 ? refsHtml(i, num(lemma)) : ''}${quelle(ks, true)}</div></div>`;
       };
+      // kopf: die gemeinte Person, kommt kompakt in den Kopf der Wortkarte; sec: die weiteren Namensträger (null, wenn es keine gibt)
+      const ps = list.slice(0, 40).map(person), kopf = document.createElement('div'); kopf.className = 'psSec psKopf'; kopf.innerHTML = ps[0];
       const sec = document.createElement('section'); sec.className = 'wcSec psSec';
-      const ps = list.slice(0, 40).map(person);
-      sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Wer ist gemeint?'))}${list.length > 1 ? ` <small>${esc(I18N.t('{} Personen dieses Namens', list.length))}</small>` : ''}<span class="wcSrc">STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></span></h4>`
-        + ps[0] + (ps.length > 1 ? `<div class="psOthersH muted">${esc(t('Weitere Namensträger'))}</div>` + ps.slice(1).join('') : '');
+      sec.innerHTML = `<h4>${esc(t('Weitere Namensträger'))} <small>${esc(I18N.t('{} Personen dieses Namens', list.length))}</small><span class="wcSrc">STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></span></h4>` + ps.slice(1).join('');
+      const alle = sel => [kopf, sec].flatMap(x => [...x.querySelectorAll(sel)]);
       // Zeitleiste: Jahre, Erklärung und Fund oben in die Karte der Person (library-chronologie.js)
-      if (window.__zeitPerson) sec.querySelectorAll('.psPerson').forEach((el, k) => window.__zeitPerson(list[k].i).then(h => { if (h) el.querySelector('.psBody')?.insertAdjacentHTML('afterbegin', h); }).catch(() => {}));
-      sec.addEventListener('click', e => {
+      if (window.__zeitPerson) alle('.psPerson').forEach((el, k) => window.__zeitPerson(list[k].i).then(h => { if (h) el.querySelector('.psBody')?.insertAdjacentHTML('afterbegin', h); }).catch(() => {}));
+      const klick = e => {
         const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); return; }
         const ro = e.target.closest('.psRoute'); if (ro) { window.__safranShowRoute?.(ro.dataset.route); return; }
         const mo = e.target.closest('.psMore'); if (mo) { mo.hidden = true; mo.nextElementSibling.hidden = false; return; }
         const fb = e.target.closest('.psFilter'); if (fb && filter) { const on = fb.getAttribute('aria-pressed') !== 'true';
-          sec.querySelectorAll('.psFilter').forEach(x => x.setAttribute('aria-pressed', String(on && x === fb)));
+          alle('.psFilter').forEach(x => x.setAttribute('aria-pressed', String(on && x === fb)));
           filter(on ? filterRefs(+fb.dataset.psI) : null, fb.dataset.psLabel); return; }
         const d = e.target.closest('.dahpnSrc'); if (d) { e.preventDefault(); e.stopPropagation(); window.api?.openExternal?.(d.dataset.url); }
-      });
-      return sec;
+      };
+      kopf.addEventListener('click', klick); sec.addEventListener('click', klick);
+      return { kopf, sec: ps.length > 1 ? sec : null, ort: [2741, 2742, 2745].includes(list[0].i) }; // Gedor, Giwon, Schechem: in TIPNR als Person geführt, gemeint ist der Ort
     });
   }
   // Für die Zeitleiste: Beschreibung, Familie, Stellen je Buch und Wege einer Person als Daten; Verwandte als { i, name, he, key, ref, flag }

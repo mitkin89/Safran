@@ -2,6 +2,9 @@
 
 ### Unreleased
 
+- **Word card, names:** the person meant now stands compactly right under the name, and “👤 Proper noun” (📍 for places) next to the title. For names the grammar filter is gone, and the Strong number no longer takes up space on any card.
+- **Topics:** every source now quotes its text; long passages are shortened and open with a click. Related topics take three lines at most: family, what it belongs to, more on this. Introductions by Sefaria appear only in the language of the interface.
+- **Map:** the passage of a route is shown large above it.
 - **Map, hover hints:** pointing at a territory outlines it and shows what the legend says about it; a place on a theme sheet shows its entry.
 - **Map, finds:** ‹ › and ▶ now step through events only. The 48 finds wait at the end of their period in the list, folded away, and the filter still finds them.
 - **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.

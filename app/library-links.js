@@ -652,7 +652,13 @@ window.LibraryLinks = (() => {
         }
       }, 350);
     };
-    hovApi = { start: startHov, hide: hideHov, current: () => hovRef,
+    // Wortlaut einer Quelle für Listen (Themen): in der Sprache der Oberfläche, sonst was es gibt
+    const quote = async ref => {
+      const L = I18N.lang, one = async l => { const r = await LK.preview(ref, [l], undefined, { he: host.disp.pvHe || '', de: host.disp.pvDe || '', x: host.disp.pvX || '' }).catch(() => null), p = r?.parts?.[0]; return p?.items?.length ? p : r?.items?.length ? { items: r.items, he: r.he, versionTitle: r.versionTitle } : null; };
+      let p = null; for (const l of L === 'he' ? ['he'] : L === 'de' ? ['de', 'en', 'he'] : ['en', 'he']) if ((p = await one(l))) break;
+      return p && { he: !!p.he, vt: p.versionTitle || '', html: p.items.slice(0, 12).map(x => host.R.cleanHtml(host.R.splitFootnotes(p.he ? host.stripHe(x) : x).main.replace(/<sup[^>]*>.*?<\/sup>/g, ''))).join(' ') };
+    };
+    hovApi = { start: startHov, quote, hide: hideHov, current: () => hovRef,
       hideWithin(node) { if (hovAnchor && node.contains(hovAnchor)) hideNow(); } };
     window.pvClear = () => pvCache.clear(); // nach Wechsel der bevorzugten Vorschau-Fassung
     host.$('#lkBody').addEventListener('mouseover', e => {
