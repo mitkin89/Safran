@@ -111,7 +111,7 @@ function forSection(D, V, book, ref, bis, stufen) {
 const WEB = 'https://safran.talmud.de/safran/';
 const hash = id => '#Zeitleiste' + (id ? '=' + id : '');
 const fromHash = h => { const m = /^#Zeitleiste(?:=([\w-]*))?$/i.exec(h || ''); return m && (m[1] || ''); }; // null: kein Link zur Zeitleiste
-function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, openArticle, openTopic, openPerson, openSage, current }) {
+function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, openArticle, openTopic, openPerson, openSage, current, onVoll = () => {}, vollGeht = () => false }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const abJahr = s => s[4], bisJahr = s => s[5], inSec = (s, it) => it[2] <= abJahr(s) && it[2] > bisJahr(s); // jeder Eintrag beginnt in genau einem Abschnitt
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
@@ -128,7 +128,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   const querGeht = () => innerWidth >= 900, quer = () => querAn && querGeht();
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.lang = L(); dlg.setAttribute('aria-labelledby', 'zlTitle');
-    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlVollB" data-voll="1"></button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
     const f = dlg.querySelector('.zlFind input'); f.addEventListener('input', () => { suche(f.value); if (treffer.length) zuTreffer(0); });
@@ -141,9 +141,16 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     box().addEventListener('wheel', e => { const b = box(); if (!quer() || e.ctrlKey || e.shiftKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return; if (e.deltaY > 0 ? b.scrollTop + b.clientHeight < b.scrollHeight - 2 : b.scrollTop > 2) return; // passt nicht alles in die Höhe, rollt das Rad erst dorthin
       e.preventDefault(); b.scrollLeft += e.deltaY * (e.deltaMode === 1 ? 30 : 1); }, { passive: false }); // Mausrad rollt durch die Zeit
     dlg.addEventListener('cancel', () => merken(false)); // Esc
-    dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; });
+    dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; if (voll && !dlg.open) { voll = false; dlg.classList.remove('voll'); onVoll(); } });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && voll && dlg.checkVisibility() && $('#ctxMenu')?.hidden !== false && !document.querySelector('dialog[open]:not(#zlDlg)')) { e.preventDefault(); setVoll(false); } }); // Esc: zurück ins Fenster
     addEventListener('resize', () => { clearTimeout(widthT); widthT = setTimeout(() => { if (dlg.open) keep(render); }, 200); });
   }
+  // Im ganzen Tab: kein Fenster über allem, sondern Teil des Lesetabs. Die Tableiste bleibt frei, library.js merkt sich je Tab, wo man war
+  let voll = false;
+  function zeigen() { dlg.classList.toggle('voll', voll); if (!dlg.open) { if (voll) dlg.show(); else dlg.showModal(); } const b = dlg.querySelector('.zlVollB'); b.hidden = !vollGeht(); b.textContent = voll ? '🗗' : '⛶'; b.title = t(voll ? 'Zurück ins Fenster (Esc)' : 'Im ganzen Tab zeigen – beim Tabwechsel bleibt sie stehen'); b.setAttribute('aria-label', b.title); }
+  function setVoll(an) { merken(false); const m = stand; voll = false; dlg.close(); voll = an; zeigen(); render(); zurueck(m); onVoll(); }
+  function verlassen() { if (!dlg?.open || !voll) return null; merken(false); const m = stand; dlg.close(); voll = false; dlg.classList.remove('voll'); return m; }
+  function wieder(m) { voll = true; stand = m; zeigen(); render(); zurueck(m); }
   function lupe(f) {
     clearTimeout(lupeT); dlg.querySelector('.zlLupe')?.remove(); if (!f || !f.isConnected || !dlg.open) return;
     const it = byId.get(f.dataset.id), p = bild.get(it[11].b); if (!p) return;
@@ -263,7 +270,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   }
   function find() { const f = dlg.querySelector('.zlFind'), i = f.querySelector('input'); f.hidden = false; i.focus(); i.select(); if (i.value) suche(i.value); }
   function findZu() { const f = dlg.querySelector('.zlFind'); f.hidden = true; treffer = []; ti = -1; malTreffer(); box().focus({ preventScroll: true }); }
-  document.addEventListener('keydown', e => { if (dlg?.open && (e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f') { e.preventDefault(); e.stopImmediatePropagation(); find(); } }, true);
+  document.addEventListener('keydown', e => { if (dlg?.open && dlg.checkVisibility() && (e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f') { e.preventDefault(); e.stopImmediatePropagation(); find(); } }, true);
   function mark(id) { sel = id; for (const x of dlg.querySelectorAll('[data-id]')) x.classList.toggle('on', x.dataset.id === id); }
   function info(id) {
     const it = byId.get(id), x = it[11], a = dlg.querySelector('.zlInfo'), he = it[7], first = it[8][0], ort = x.p ? placeIndex(x.p) : null;
@@ -366,7 +373,8 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   function onClick(e) {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
     if (d.zu || d.lex || d.sage || d.person || d.thema || d.ref || d.urim || d.ort || d.station || d.cos || d.wer || d.weg) merken(!d.zu);
-    if (d.zu) dlg.close();
+    if (d.voll) setVoll(!voll);
+    else if (d.zu) dlg.close();
     else if (d.teil) teile(b);
     else if (d.info) shut();
     else if (d.find) { if (d.find === 'auf') find(); else if (d.find === 'zu') findZu(); else if (treffer.length) zuTreffer(ti + +d.find, true); }
@@ -383,7 +391,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     else if (d.hin) { const x = byId.get(d.hin); if (hidden.has(x[1])) toggle(x[1]); info(d.hin); scrollTo(dlg.querySelector(`.zlScroll [data-id="${d.hin}"]`), box().clientHeight * 0.2, true); }
     else if (d.fund) { if (hidden.has('f')) toggle('f'); info(d.fund); scrollTo(dlg.querySelector(`.zlFund[data-id="${d.fund}"]`), box().clientHeight * 0.3, true); }
     else if (d.id) { if (sel === d.id && !dlg.querySelector('.zlInfo').hidden) shut(); else { info(d.id); if (quer()) { const e = b.getBoundingClientRect(), o = box().getBoundingClientRect(); if (Math.min(e.right, e.left + 200) > o.right) scrollTo(b, 1, true); } } }
-    else if (d.ref) { dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
+    else if (d.ref) { if (!voll || !(e.metaKey || e.ctrlKey)) dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
     else if (d.urim) { dlg.close(); Promise.resolve(jumpTo(d.urim)).then(() => window.__teilenOeffnen?.({ ref: d.urim, k: 'Urim' })); }
     else if (d.ort) { dlg.close(); showPlace(+d.ort); }
     else if (d.wer) { const p = parse(d.wo); dlg.close(); openPerson(d.wer, { book: p.book, chap: String(p.ch), verse: p.v }); }
@@ -435,7 +443,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   async function open(id) {
     await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {}), window.loadScript('chronologie-karte.js', () => window.CHRONOLOGIE_KARTE).catch(() => {})]);
     bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
-    const m = !dlg.open && (!id || stand?.id === id) && stand; if (!dlg.open) dlg.showModal(); render();
+    const m = !dlg.open && (!id || stand?.id === id) && stand; zeigen(); render();
     if (m && (id || m.link || m.kap === kapitel())) return zurueck(m); // sonst wurde inzwischen ein anderes Kapitel aufgeschlagen: dorthin
     const sec = D.sec.find(s => s[0] === id); if (sec) { if (!dlg.querySelector('.zlInfo').hidden) shut(); scrollTo(dlg.querySelector('#zl-' + id), 0); return; }
     const c = current?.(), ba = !id && c && V.bk[c.book]?.[c.ch], gen = /^gen-(\w+)$/.exec(id || ba || '')?.[1];
@@ -480,7 +488,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${esc(it[de() ? 9 : 10])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
   }
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
-  return { open, load, vorschlaege, zeige, find: () => { if (!dlg?.open) return false; find(); return true; }, person, stellen, rabbi, vers, brief, karte, stationen, stationZu, stationText };
+  return { open, load, vorschlaege, zeige, verlassen, wieder, get voll() { return voll && !!dlg?.open; }, find: () => { if (!dlg?.open || !dlg.checkVisibility()) return false; find(); return true; }, person, stellen, rabbi, vers, brief, karte, stationen, stationZu, stationText };
 }
 return { create, forSection, ZEITBUCH, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, packRows, forChapter, refLabel, parse, nameHits, nameTop };
 })();

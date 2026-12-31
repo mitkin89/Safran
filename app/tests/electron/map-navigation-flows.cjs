@@ -21,7 +21,8 @@ module.exports=async({win,js,waitFor})=>{
   await js("document.querySelector('#mapFold').click()");assert(await has('mapOff'),'Text eingeklappt');
   assert(await js("document.querySelector('#mapWrap').getBoundingClientRect().height*document.querySelector('#mapWrap').getBoundingClientRect().width")>hoch,'eingeklappt ist die Karte größer');
   await js("document.querySelector('#mapFull').click()");assert(await has('mapFull'),'ganzes Fenster');
-  assert(await js("(b=>b.left===0&&b.top===0&&Math.round(b.width)===document.documentElement.clientWidth&&Math.round(b.height)===innerHeight)(document.querySelector('#mapPanel').getBoundingClientRect())"),'Karte füllt das Fenster');
+  assert(await js("((b,h)=>b.left===0&&Math.abs(b.top-h.bottom)<=1&&Math.round(b.width)===document.documentElement.clientWidth&&Math.round(b.bottom)===innerHeight)(document.querySelector('#mapPanel').getBoundingClientRect(),document.querySelector('body > header').getBoundingClientRect())"),'Karte füllt das Fenster unter der Tableiste');
+  assert(await js("(b=>!!document.elementFromPoint(b.left+15,b.top+b.height/2)?.closest('#tabbar'))(document.querySelector('#tabbar .tab.active').getBoundingClientRect())"),'Tabs bleiben bei großer Karte anklickbar');
   assert(await js("(b=>document.elementFromPoint(b.left+b.width/2,b.top+b.height/2)?.id==='mapQ')(document.querySelector('#mapQ').getBoundingClientRect())"),'Ortssuche im ganzen Fenster erreichbar');
   await js(esc);assert(await js("document.querySelector('#mapOpts').hidden")&&await has('mapFull'),'Esc schließt zuerst die Ebenen');
   await js(esc);assert(!(await has('mapFull'))&&await js("!document.querySelector('#mapPanel').hidden"),'Esc verlässt das ganze Fenster');

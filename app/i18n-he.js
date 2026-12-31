@@ -775,6 +775,8 @@ window.I18N_HE = {
 "Link zur Zeitleiste teilen": "שיתוף קישור לציר הזמן",
 "Link zu diesem Eintrag teilen": "שיתוף קישור לערך זה",
 "Link kopiert": "הקישור הועתק",
+"Zurück ins Fenster (Esc)": "חזרה לחלון (Esc)",
+"Im ganzen Tab zeigen – beim Tabwechsel bleibt sie stehen": "הצגה בכל הלשונית – נשארת גם במעבר בין לשוניות",
 "In der Zeitleiste suchen": "חיפוש בציר הזמן",
 "Name, Ereignis oder Jahr …": "שם, אירוע או שנה …",
 "Link zu dieser Wortkarte oder Tabelle teilen": "שיתוף קישור לכרטיס המילה או לטבלה",

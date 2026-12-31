@@ -169,7 +169,7 @@ window.LibraryMap = (() => {
     const r1 = cv.getBoundingClientRect(); if (MP.ok && r0.width) { MP.tx -= (r1.left - r0.left) * d; MP.ty -= (r1.top - r0.top) * d; mapClamp(); if (fitted) MP.fit = [MP.s, MP.tx, MP.ty]; } // das Gelände bleibt am Bildschirm stehen
   }
   function mapFull(on) { const P = host.$('#mapPanel'), b = host.$('#mapFull'); if (P.classList.contains('mapFull') === on) return; P.classList.toggle('mapFull', on); b.classList.toggle('on', on); b.title = I18N.t(on ? 'Zurück zur normalen Größe (Esc)' : 'Karte im ganzen Fenster (Esc: zurück)');
-    if (P.hidden) return; mapLay(); MP.sel >= 0 ? mapSelect(MP.sel, true) : mapFit(); mapDraw(); }
+    host.onVoll?.(); if (P.hidden) return; mapLay(); MP.sel >= 0 ? mapSelect(MP.sel, true) : mapFit(); mapDraw(); }
   const mapFitted = () => !!MP.fit && MP.fit[0] === MP.s && MP.fit[1] === MP.tx && MP.fit[2] === MP.ty; // seit dem Einpassen nicht bewegt
   function mapFit() { mapLay(); mapFit0(); MP.fit = [MP.s, MP.tx, MP.ty]; }
   function mapFit0() {
@@ -752,6 +752,10 @@ window.LibraryMap = (() => {
   function mapJerBtn() { host.$('#mapJerB')?.classList.toggle('on', !!MP.jer); }
   function mapPush() { if (host.$('#mapPanel').hidden) return; MHIST.push({ s: MP.s, tx: MP.tx, ty: MP.ty, jer: !!MP.jer, over: MP.over, cur: MP.cur, sel: MP.sel, grp: MP.grp, vsel: MP.vsel, vnum: MP.vnum, ol: !host.$('#mapOl').hidden }); if (MHIST.length > 30) MHIST.shift(); mapBackBtn(); }
   function mapBack() { const h = MHIST.pop(); mapBackBtn(); if (!h) return; if (MP.over?.zeit && !h.over?.zeit) MP.route = null; Object.assign(MP, { s: h.s, tx: h.tx, ty: h.ty, jer: h.jer, over: h.over, cur: h.cur, sel: h.sel, grp: h.grp, vsel: h.vsel, vnum: h.vnum }); host.$('#mapOl').hidden = !h.ol; mapJerBtn(); zeitStand(); mapDraw(); mapInfo(); }
+  // Für den Lesetab: Ansicht der großen Karte merken und beim Zurückkommen wieder herstellen
+  const mapVoll = () => { const P = host.$('#mapPanel'); return !P.hidden && P.classList.contains('mapFull'); };
+  function mapMerken() { if (!mapVoll()) return null; const h = { k: ZT.k, route: MP.route, m: {} }; for (const x of ['s', 'tx', 'ty', 'jer', 'over', 'cur', 'sel', 'grp', 'vsel', 'vnum']) h.m[x] = MP[x]; h.ol = !host.$('#mapOl').hidden; return h; }
+  function mapWieder(h) { mapFull(true); Object.assign(MP, h.m); MP.route = h.route; ZT.k = h.k; host.$('#mapOl').hidden = !h.ol; mapJerBtn(); zeitStand(); mapDraw(); mapInfo(); }
   function mapHistClear() { MHIST.length = 0; mapBackBtn(); }
   function mapZoom(f, mx, my) { if (MP.jer && f < 1 && MP.s * f < JER_T * 0.6) { MP.jer = false; mapJerBtn(); } // nicht weiter hinaus, als die ganze Karte passt; hinein bis MAPZ, im Ausschnitt der feinen Kacheln bis MAPZH, nur in Jerusalem (Detailkarte) weiter
     const { w, h } = mapSize(), lo = Math.min(w / BM.w, h / BM.h), [lon, lat] = mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), hi = MP.jer && mapNearJer(lon, lat) ? 6000 : mapInHi((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s) ? MAPZH : MAPZ; let ns = Math.max(lo, MP.s * f); if (ns > hi) ns = Math.max(hi, Math.min(MP.s, ns)); MP.tx = mx - (mx - MP.tx) * ns / MP.s; MP.ty = my - (my - MP.ty) * ns / MP.s; MP.s = ns; mapClamp(); mapDrawSoon(); }
@@ -1026,7 +1030,7 @@ window.LibraryMap = (() => {
     host.$('#mapEbB').onclick = () => ebenen(host.$('#mapOpts').hidden); host.$('#mapCv').addEventListener('mousedown', () => ebenen(false));
     host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
     host.$('#mapFull').onclick = () => mapFull(!host.$('#mapPanel').classList.contains('mapFull'));
-    host.$('#mapInfo').addEventListener('click', e => { if (e.target.closest('a[data-ref], .olr[data-ref], .evall, .plsearch, .mapText[data-text]')) mapFull(false); }); // Stelle öffnen: der Text soll zu sehen sein
+    host.$('#mapInfo').addEventListener('click', e => { if (e.target.closest('a[data-ref], .olr[data-ref], .evall, .plsearch, .mapText[data-text]') && !host.BG(e)) mapFull(false); }); // Stelle öffnen: der Text soll zu sehen sein
     new MutationObserver(() => { if (host.$('#mapPanel').hidden) { mapFull(false); zeitLauf(false); } }).observe(host.$('#mapPanel'), { attributes: true, attributeFilter: ['hidden'] });
     host.$('#mapJerB').onclick = mapJerGo;
     host.$('#mapLegB').onclick = () => { const l = host.$('#mapLegend'); l.hidden = !l.hidden; host.$('#mapLegB').classList.toggle('on', !l.hidden); mapDraw(); };
@@ -1117,6 +1121,7 @@ window.LibraryMap = (() => {
       get mapVerseSet() { return mapVerseSet; },
       get mapVerseShow() { return mapVerseShow; },
       get MP() { return MP; },
+      get mapFull() { return mapFull; }, get mapVoll() { return mapVoll; }, get mapMerken() { return mapMerken; }, get mapWieder() { return mapWieder; },
     };
   }
   return { create };
