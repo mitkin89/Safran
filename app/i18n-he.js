@@ -760,6 +760,8 @@ window.I18N_HE = {
 "Regen im Jahr": "גשם בשנה",
 "Regen im Jahr in Millimetern, heutige Werte. Unter etwa 200 mm wächst Getreide ohne Bewässerung kaum noch.": "כמות הגשם בשנה במילימטרים, ערכים של ימינו. מתחת לכ־200 מ״מ כמעט אין גידול תבואה בלי השקיה.",
 "Tübinger Bibelatlas": "אטלס המקרא של טיבינגן",
+"assyrische Provinz": "פחווה אשורית",
+"Nachbarn im Perserreich": "שכנים בממלכת פרס",
 "Zur selben Zeit": "באותו זמן",
 "Was das Buch erzählt": "מה מספר הספר",
 "Alle {} zeigen": "להציג את כל ה־{}",

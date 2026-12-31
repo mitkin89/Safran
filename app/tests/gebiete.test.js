@@ -42,3 +42,13 @@ test('Regen: Beerscheba liegt nahe der 200-mm-Linie, alle Linien haben runde Wer
   require('../map/regen.js'); const R = window.BREGEN; assert.ok(R.every(([mm]) => [100, 200, 300, 400, 600, 800].includes(mm)));
   assert.ok(R.some(([mm, p]) => mm === 200 && p.some(([x, y]) => Math.hypot((x - 34.79) * 0.86, y - 31.25) < 0.1)));
 });
+test('Jerowam II. bis Perser: jeder Ort liegt nur in dem Gebiet, dem die Quellen ihn zuweisen; die Zeiten schließen aneinander an', () => {
+  const nord = 'Megiddo Hazor|35.569 Dan Acco Beth-shan|35.503 Jezreel|35.328', berg = 'Samaria|35.19 Bethel|35.241 Jericho|35.445 Gezer', kern = 'Jerusalem|35.234 Mizpeh|35.21 Beth-zur Hebron Engedi Beersheba|34.841 Arad', tief = 'Lachish Azekah Beth-shemesh|34.975 Mareshah Keilah';
+  const S = { jerowam: { Israel: `${nord} ${berg} Dor Ramoth-gilead`, Jehuda: `${kern} ${tief} Gath|34.847 Elath|35 Kadesh-barnea`, Philister: 'Ekron Ashdod Gaza', Moab: 'Heshbon|35.809 Dibon|35.777' },
+    nach732: { Israel: berg, Megiddo: nord, Dor: 'Dor', Gilad: 'Ramoth-gilead Mahanaim', Jehuda: `${kern} ${tief} Kadesh-barnea`, 'Damaskus und Karnajim': 'Damascus Karnaim' },
+    nach722: { 'Samerina (Schomron)': berg, Megiddo: nord, Jehuda: `${kern} ${tief}` }, nach701: { Jehuda: kern, 'Aschdod, Ekron, Asa': `${tief} Ekron Ashdod Gaza` },
+    jehud: { Jehud: 'Jerusalem|35.234 Mizpeh|35.21 Bethel|35.241 Jericho|35.445 Beth-zur Keilah Zanoah|35.001 Tekoa|35.21 Engedi', 'Edomiter und Araber': 'Hebron Lachish Mareshah Beersheba|34.841 Arad Gaza', Aschdod: 'Ashdod Ekron Azekah', Schomron: 'Samaria|35.19 Shechem|35.282' } };
+  for (const [id, soll] of Object.entries(S)) { const G = window.GEBIETE.find(g => g.id === id).g; for (const [land, l] of Object.entries(soll)) for (const o of l.split(' ')) assert.deepEqual(G.filter(x => drin(x.p, ort(...o.split('|')))).map(x => x.n[0]), [land], `${id} ${o}`); }
+  const Z = Object.keys(S).slice(0, 4).map(id => window.GEBIETE.find(g => g.id === id)); Z.slice(1).forEach((g, i) => assert.equal(g.von, Z[i].bis));
+  for (const g of window.GEBIETE) for (const b of Object.keys(g.lesen)) assert.ok(window.BMAP.books.includes(b), b);
+});
