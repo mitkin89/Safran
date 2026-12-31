@@ -4175,17 +4175,19 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #mapPanel.mapWide #mapSplit { grid-area: 2 / 2 / 3 / 3; cursor: col-resize; border-top: 1px solid var(--line); } #mapPanel.mapWide #mapSplit::after { left: 2px; right: auto; top: 42%; bottom: 42%; width: 2px; height: auto; }
 #mapPanel.mapWide #mapFold { left: 0; bottom: auto; top: 50%; transform: translateY(-50%); width: 16px; height: 46px; border: 1px solid rgba(0,0,0,.25); border-left: 0; border-radius: 0 7px 7px 0; }
 #mapPanel.mapOff :is(#mapScroll, #mapSplit) { display: none; } #mapPanel.mapOff #mapWrap { flex: 1 1 auto !important; } #mapPanel.mapWide.mapOff #mapWrap { grid-column: 1 / 4; }
-body #mapPanel.mapFull.mapFull { left: 0 !important; right: 0 !important; top: 0 !important; bottom: 0 !important; width: auto !important; height: auto !important; max-width: none !important; max-height: none !important; z-index: 48 !important; transform: none; border: 0; }
+body #mapPanel.mapFull.mapFull { left: 0 !important; right: 0 !important; top: var(--vollTop, 0px) !important; bottom: 0 !important; width: auto !important; height: auto !important; max-width: none !important; max-height: none !important; z-index: 48 !important; transform: none; border: 0; }
 html:not(.handy) #mapPanel:not(.mapWide) > .lhead { gap: 6px; } html:not(.handy) #mapPanel:not(.mapWide) > .lhead > b, html:not(.handy) #mapPanel:not(.mapWide) #mapBack:disabled { display: none; } /* schmal: eine Zeile, der Reiter nennt die Karte schon */
 html:not(.handy) #mapPanel:not(.mapWide) > .lhead > * { margin: 0; } html:not(.handy) #mapPanel:not(.mapWide) #mapQBox { flex: 1 1 110px; min-width: 0; } html:not(.handy) #mapPanel:not(.mapWide) #mapQ { width: 100%; box-sizing: border-box; } html:not(.handy) #mapPanel:not(.mapWide) #mapRoute { flex: 1 1 90px; width: 90px; min-width: 0; }
-body:has(#mapPanel.mapFull:not([hidden])) > header { visibility: hidden; } /* sonst läge die Kopfzeile über der Ortssuche */
+html:not(.handy) body:has(:is(#mapPanel.mapFull:not([hidden]), #zlDlg.voll[open])) > header { transform: none; pointer-events: auto; } /* die Tableiste bleibt frei, damit man wechseln kann */
+html.handy body #mapPanel.mapFull.mapFull { top: 0 !important; } html.handy body:has(#mapPanel.mapFull:not([hidden])) > header { visibility: hidden; }
+#zlDlg.voll { position: fixed; inset: var(--vollTop, 0px) 0 0; width: 100%; height: auto; margin: 0; border: 0; border-radius: 0; box-shadow: none; z-index: 49; } html[data-tab]:not([data-tab=read]) #zlDlg.voll { visibility: hidden; }
 
 /* Zeitleiste (library-chronologie.js): Zeit von oben nach unten */
 #zlDlg { --zlA: 48px; --zlB: 118px; width: min(1240px, calc(100vw - 32px)); height: calc(100dvh - 32px); max-width: none; max-height: none; padding: 0; overflow: hidden; background: var(--bg); }
 #zlDlg[open] { display: flex; flex-direction: column; }
 #zlDlg::backdrop { background: #0007; }
 #zlDlg button { font: inherit; }
-#zlDlg .zlHead { position: relative; display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 12px; padding: 10px 116px 6px 16px; }
+#zlDlg .zlHead { position: relative; display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 12px; padding: 10px 150px 6px 16px; }
 #zlDlg .zlHead b { font-size: 17px; } #zlDlg .zlSrc { font-size: 12px; }
 #zlDlg .zlLeiste { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 20px; padding: 2px 16px 10px; border-bottom: 1px solid var(--line); }
 #zlDlg .zlNav { display: flex; flex-wrap: wrap; gap: 5px; }
@@ -4233,6 +4235,7 @@ body:has(#mapPanel.mapFull:not([hidden])) > header { visibility: hidden; } /* so
 #zlDlg .zlTeil { position: absolute; top: 8px; inset-inline-end: 44px; display: inline-flex; align-items: center; height: 28px; padding: 0 7px; border: 0; border-radius: 6px; background: none; color: var(--muted); font-size: 12.5px; cursor: pointer; } #zlDlg .zlTeil:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); } #zlDlg .zlTeil.ok { color: var(--accent); background: var(--card); }
 #zlDlg .zlTeil svg { width: 16px; height: 16px; }
 #zlDlg .zlLupeB { position: absolute; top: 8px; inset-inline-end: 76px; height: 28px; padding: 0 7px; border: 0; border-radius: 6px; background: none; font-size: 13px; cursor: pointer; } #zlDlg .zlLupeB:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+#zlDlg .zlVollB { position: absolute; top: 8px; inset-inline-end: 110px; height: 28px; padding: 0 7px; border: 0; border-radius: 6px; background: none; color: var(--muted); font-size: 15px; cursor: pointer; } #zlDlg .zlVollB:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); } #zlDlg .zlVollB[hidden] { display: none; }
 #zlDlg .zlFind { display: flex; align-items: center; gap: 6px; padding: 2px 16px 8px; } #zlDlg .zlFind[hidden] { display: none; } #zlDlg .zlFind input { flex: 1; min-width: 0; max-width: 340px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: inherit; font-size: 14px; } #zlDlg .zlFind output { min-width: 42px; font-size: 12.5px; font-variant-numeric: tabular-nums; } #zlDlg .zlFind button { min-width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 7px; background: none; color: inherit; cursor: pointer; }
 #zlDlg .treffer:not(.on) { box-shadow: inset 0 0 0 2px #e0a800; } #zlDlg .zlE.treffer { border-radius: 6px; } #zlDlg .zlE.treffer:not(.on) { background: #e0a80033; box-shadow: none; } #zlDlg .zlFund.treffer { outline: 3px solid #e0a800; } 
 #zlDlg .zlGen { position: absolute; left: 0; right: 0; height: 0; border-top: 2px solid var(--accent); color: var(--accent); font-size: 12px; font-weight: 600; text-align: end; pointer-events: none; z-index: 2; }

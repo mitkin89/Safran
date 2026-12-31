@@ -2,7 +2,7 @@
 window.LibraryTabs = (() => {
   'use strict';
   function create({ $, esc, state, isPane2, showTab, showView, saveSession,
-    resetCalendar, loadView, jumpTo, leave = () => {}, enter = () => {} }) {
+    resetCalendar, loadView, jumpTo, leave = () => {}, enter = () => {}, mark = () => '' }) {
     // Fenstertitel: zeigt, wo man gerade liest („Mishneh Torah, Foundations of the Torah · Kapitel 1“); in den anderen Reitern der App-Name
     function updateTitle(name) {
       if (isPane2()) return;
@@ -15,7 +15,8 @@ window.LibraryTabs = (() => {
         if (s) t.label = s.label;
         const name = t.group ? t.group.title + (t.label ? ' · ' + I18N.tr(t.label) : '') : t.sres ? I18N.t('Suche') + ': ' + t.sres.q : I18N.t('Neuer Tab');
         if (i === state.tabIdx) updateTitle(t.group || t.sres ? name : ''); // erst hier: t.label ist oben gerade aktualisiert worden
-        return `<div class="tab${i === state.tabIdx ? ' active' : ''}" data-i="${i}" title="${esc(name)}"><span>${esc(name)}</span><button data-x="${i}" title="Tab schließen">✕</button></div>`;
+        const gross = mark(t, i === state.tabIdx); // 🗺/⏳: Karte oder Zeitleiste füllt diesen Tab
+        return `<div class="tab${i === state.tabIdx ? ' active' : ''}" data-i="${i}" title="${esc(name)}"><span>${gross ? gross + ' ' : ''}${esc(name)}</span><button data-x="${i}" title="Tab schließen">✕</button></div>`;
       }).join('') + '<button id="tabNew" title="Neuer Tab (Cmd+T)">＋</button>';
       if (!state.tabs.length) updateTitle('');
       const act = $('#tabbar .tab.active'); if (act) act.scrollIntoView({ inline: 'nearest', block: 'nearest' }); // bei vielen Tabs immer den geöffneten zeigen
@@ -48,7 +49,7 @@ window.LibraryTabs = (() => {
       state.tabIdx = i; state.view = state.tabs[i];
       showTab('read');
       showView();
-      if (state.view.group) { enter(state.view); await loadTabView(); }
+      enter(state.view); if (state.view.group) await loadTabView();
     }
     const closedTabs = []; // zuletzt geschlossene Tabs (Cmd+Shift+T öffnet sie wieder, wie im Browser)
     async function closeTab(i) {
@@ -63,7 +64,7 @@ window.LibraryTabs = (() => {
         state.tabIdx = Math.min(i, state.tabs.length - 1);
         state.view = state.tabs[state.tabIdx];
         showView();
-        if (state.view.group) { enter(state.view); await loadTabView(); }
+        enter(state.view); if (state.view.group) await loadTabView();
       } else renderTabs();
     }
     async function reopenTab() {
@@ -75,7 +76,7 @@ window.LibraryTabs = (() => {
       state.tabs.splice(i, 0, c.t); state.tabIdx = i; state.view = c.t;
       showTab('read');
       showView();
-      if (state.view.group) { enter(state.view); await loadTabView(); }
+      enter(state.view); if (state.view.group) await loadTabView();
     }
     $('#tabbar').addEventListener('click', e => {
       if (e.target.id === 'tabNew') return newTab();

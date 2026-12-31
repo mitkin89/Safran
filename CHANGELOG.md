@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map and timeline in the whole tab:** the large map now leaves the tab bar free, and the timeline has a ⛶ button that spreads it over the reading tab. Both belong to their tab: switch away and back, and they stand where you left them. 🗺 or ⏳ on the tab shows where they are.
 - **Map, Israel and Judah in the time of Ahab:** two new stages, about 885–852 and after Mesha’s revolt until 841, with Moab, Edom, Ammon, Aram, the Philistines and the Phoenician cities. They follow the timeline, can be chosen under ☰ Layers and are offered while reading 1 Kgs 16–22 and 2 Kgs 1, 3 and 8.
 - **Reading tabs:** every tab remembers which tools (map, commentaries, outline …) were open in it. A map opened in one tab no longer appears in the others.
 - **Map, areas without the timeline:** the tribal areas and the realm of David and Solomon can now be switched on under ☰ Layers, and the map offers them while reading Josh 13–19, 2 Sam 8 and 10, 1 Kgs 4–5. The borders on the coast now follow the shore.
