@@ -1564,6 +1564,7 @@
 "+ {} aus anderen Epochen": "+ {} from other periods",
 "Der Epochenfilter der Karte blendet sie aus": "Hidden by the period filter of the map",
 "Themenblatt auf der Karte zeigen": "Show the theme sheet on the map",
+"nicht in COS oder TUAT übersetzt": "not translated in COS or TUAT",
 "Quellen der Karte": "Map sources",
 "In der Zeitleiste suchen": "Search the timeline",
 "Name, Ereignis oder Jahr …": "Name, event or year …",
