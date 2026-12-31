@@ -721,6 +721,7 @@ window.I18N_HE = {
 "Alle {} Treffer in der Zeitleiste": "כל {} התוצאות בציר הזמן",
 "Zeitleiste": "ציר הזמן",
 "Zeit": "זמן",
+"Weg": "דרך",
 "Wege": "דרכים",
 "Gefunden in": "נמצא ב־",
 "Abspielen": "הפעלה",

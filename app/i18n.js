@@ -1496,6 +1496,7 @@
     "Alle {} Treffer in der Zeitleiste": "All {} results in the timeline",
     "Zeitleiste": "Timeline",
     "Zeit": "Time",
+    "Weg": "Route",
     "Wege": "Routes",
     "Gefunden in": "Found at",
     "Abspielen": "Play",

@@ -153,3 +153,10 @@ test('Sprungfeld: Einträge der Zeitleiste zu einem Namen in jeder Schreibung', 
   assert.deepEqual(ids('der'), []); assert.deepEqual(ids('jo'), []);
   const top = C.nameTop(C.nameHits(D, 'joschua', fold), 4).map(x => x[0]); assert.equal(top.length, 4); assert.ok(top.some(x => x[0] === 'einzug'));
 });
+
+test('Karte: jeder Weg gehört zu einem Eintrag der Zeitleiste', () => {
+  const x = {}; for (const f of ['map/routes.js', 'chronologie-karte.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(x);
+  const ids = new Set([...D.it, ...D.fu].map(i => i[0])), R = new Set(x.BROUTES.map(r => r.id)), auf = new Set(Object.values(x.CHRONOLOGIE_KARTE).flatMap(k => k.r || []));
+  for (const [id, l] of Object.entries(x.CHRONOLOGIE_WEGE)) { assert.ok(ids.has(id), id); for (const r of l) { assert.ok(R.has(r), r); auf.add(r); } }
+  assert.deepEqual([...R].filter(r => !auf.has(r)), []); assert.ok(x.CHRONOLOGIE_WEGE.david.includes('085'));
+});

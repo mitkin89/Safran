@@ -1071,7 +1071,6 @@ html.split #mapPanel { right: var(--p2w); }
 #mapInfo .pn { margin-top: 8px; border-top: 1px solid rgba(128,128,128,.25); padding-top: 4px; }
 #mapInfo .pnote { margin: 3px 0; padding: 3px 6px; border-left: 3px solid #b8570a; background: rgba(184,87,10,.08); border-radius: 3px; font-size: 12.5px; cursor: pointer; white-space: pre-wrap; }
 #mapInfo .pnadd { cursor: pointer; }
-#mapRoute { max-width: 170px; font-size: 12px; margin-left: 10px; }
 #mapInfo .rt { margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(128,128,128,.25); } #mapInfo .rcred { font-size: 11px; opacity: .7; }
 #mapResize { position: absolute; left: -4px; top: 0; bottom: 0; width: 8px; cursor: col-resize; z-index: 2; }
 #mapResize:hover { background: rgba(120,160,255,.35); }
@@ -4177,7 +4176,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #mapPanel.mapOff :is(#mapScroll, #mapSplit) { display: none; } #mapPanel.mapOff #mapWrap { flex: 1 1 auto !important; } #mapPanel.mapWide.mapOff #mapWrap { grid-column: 1 / 4; }
 body #mapPanel.mapFull.mapFull { left: 0 !important; right: 0 !important; top: var(--vollTop, 0px) !important; bottom: 0 !important; width: auto !important; height: auto !important; max-width: none !important; max-height: none !important; z-index: 48 !important; transform: none; border: 0; }
 html:not(.handy) #mapPanel:not(.mapWide) > .lhead { gap: 6px; } html:not(.handy) #mapPanel:not(.mapWide) > .lhead > b, html:not(.handy) #mapPanel:not(.mapWide) #mapBack:disabled { display: none; } /* schmal: eine Zeile, der Reiter nennt die Karte schon */
-html:not(.handy) #mapPanel:not(.mapWide) > .lhead > * { margin: 0; } html:not(.handy) #mapPanel:not(.mapWide) #mapQBox { flex: 1 1 110px; min-width: 0; } html:not(.handy) #mapPanel:not(.mapWide) #mapQ { width: 100%; box-sizing: border-box; } html:not(.handy) #mapPanel:not(.mapWide) #mapRoute { flex: 1 1 90px; width: 90px; min-width: 0; }
+html:not(.handy) #mapPanel:not(.mapWide) > .lhead > * { margin: 0; } html:not(.handy) #mapPanel:not(.mapWide) #mapQBox { flex: 1 1 110px; min-width: 0; } html:not(.handy) #mapPanel:not(.mapWide) #mapQ { width: 100%; box-sizing: border-box; }
 html:not(.handy) body:has(:is(#mapPanel.mapFull:not([hidden]), #zlDlg.voll[open])) > header { transform: none; pointer-events: auto; } /* die Tableiste bleibt frei, damit man wechseln kann */
 html.handy body #mapPanel.mapFull.mapFull { top: 0 !important; } html.handy body:has(#mapPanel.mapFull:not([hidden])) > header { visibility: hidden; }
 #zlDlg.voll { position: fixed; inset: var(--vollTop, 0px) 0 0; width: 100%; height: auto; margin: 0; border: 0; border-radius: 0; box-shadow: none; z-index: 49; } html[data-tab]:not([data-tab=read]) #zlDlg.voll { visibility: hidden; }
@@ -4298,6 +4297,11 @@ html.handy body #mapPanel.mapFull.mapFull { top: 0 !important; } html.handy body
 #mapWrap.hoch #mapZeit .mzUnten { order: 3; justify-content: center; } #mapWrap.hoch #mapZeit .mzUnten button { flex: 1 1 0; } #mapWrap.hoch #mapZeit .mzUnten [data-z="-1"], #mapWrap.hoch #mapZeit .mzUnten [data-z="1"] { writing-mode: vertical-rl; }
 #mapWrap.hoch #mapZeit .mzListe { display: block; flex: 1 1 0; min-height: 0; overflow-y: auto; margin: 6px 0 2px; position: relative; } #mapZeit .mzListe h5 { position: sticky; top: 0; z-index: 1; margin: 0; padding: 5px 4px 3px; background: var(--bg); color: var(--muted); font-size: 11.5px; }
 #mapZeit .mzListe button { display: flex; align-items: baseline; gap: 8px; width: 100%; height: auto; padding: 4px; border: 0; border-inline-start: 3px solid var(--line); border-radius: 0; background: none; box-shadow: none; color: var(--fg); font-size: 12.5px; line-height: 1.3; text-align: start; cursor: pointer; }
+/* Wege unter ihrem Ereignis */
+#mapZeit .mzListe em { margin-inline-start: auto; flex: none; font-style: normal; font-weight: 400; font-size: 11px; color: var(--muted); white-space: nowrap; }
+#mapZeit .mzWege { margin: 0 0 6px; border-inline-start: 3px solid var(--accent); } #mapZeit .mzWege[hidden] { display: none; }
+#mapZeit .mzWege button { border: 0; padding: 4px 6px 4px 84px; font-size: 12px; color: var(--muted); } html[dir=rtl] #mapZeit .mzWege button { padding: 4px 84px 4px 6px; }
+#mapZeit .mzWege button.on { color: var(--fg); background: color-mix(in srgb, #a4161a 26%, transparent); } #mapZeit .mzWege button.on::after { content: '✕'; margin-inline-start: auto; font-weight: 400; color: var(--muted); }
 #mapZeit .mzListe small { flex: 0 0 72px; color: var(--muted); font-size: 11px; } #mapZeit .mzListe button:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); } #mapZeit .mzListe button.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); font-weight: 600; }
 #mapPanel:not(.mapWide) #mapWrap.zeit #mapFold { bottom: 70px; } #mapWrap.zeit #mapJer { bottom: 78px; } #mapWrap.zeit.hoch #mapJer { bottom: 8px; } #mapWrap.zeit ~ #mapScroll #mapInfo .chip { display: inline-block; margin: 1px 0; } #mapPanel:not(.mapWide) #mapZeit select { max-width: 32%; }
 #zlDlg .zlBuch { white-space: nowrap; } #zlDlg .zlMehr .zlLink[aria-expanded="true"] { font-weight: 600; } #zlDlg .zlMehr p.zlStellen { margin: 6px 0 0; padding-inline-start: 10px; border-inline-start: 2px solid var(--line); line-height: 1.7; }
