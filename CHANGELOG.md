@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Phone, more room:** the map fills the screen, its text is folded away until you choose a place, a route, a theme sheet or ⏳, and ⛶ shows nothing but the map. Any tool pulled up to the top now also hides the bar at the bottom.
 - **Map, two more theme sheets:** Pharaohs in Canaan (Seti I, Ramesses II, Merneptah; Exodus 13:17) and the wars between Egypt and Syria (Daniel 11).
 - **Map, from the Maccabees to Bar Kokhba:** fourteen new stages show who ruled where, from 200 BCE to 220 CE, with the timeline and when reading Maccabees and Josephus. Two new theme sheets: the battles of the Maccabees and the war against Rome.
 - **Map, Maccabees:** the map now shows the places of the chapter when reading 1 and 2 Maccabees.

@@ -153,6 +153,8 @@ window.LibraryMap = (() => {
   // Punkte (Kartenpixel) einpassen; die Ränder zählen in Bildschirmpixeln: rechts bleibt Platz für Namen und die Knopfleiste
   function mapFitPts(pts, cap) {
     const { w, h, d } = mapSize(), all = Math.min(w / BM.w, h / BM.h);
+    if (!pts.length && document.documentElement.classList.contains('handy')) { // hohes, schmales Bild: Karte füllt es ganz, das Land in der Mitte
+      const [x, y] = mapXY(35.2, 32); MP.s = Math.max(w / BM.w, h / BM.h) * 1.5; MP.tx = Math.min(0, Math.max(w - BM.w * MP.s, w / 2 - x * MP.s)); MP.ty = Math.min(0, Math.max(h - BM.h * MP.s, h / 2 - y * MP.s)); return; }
     if (!pts.length) { MP.s = all; MP.tx = (w - BM.w * all) / 2; MP.ty = (h - BM.h * all) / 2; return; }
     const mL = Math.min(44 * d, w * 0.1), mR = Math.min(118 * d, w * 0.24), mT = MP.over?.zeit ? Math.min(66 * d, h * 0.28) : Math.min(34 * d, h * 0.1), mB = Math.min(40 * d, h * 0.12), aw = w - mL - mR, ah = h - mT - mB;
     const x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0])), y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1]));
@@ -160,11 +162,14 @@ window.LibraryMap = (() => {
     MP.tx = mL + aw / 2 - (x0 + x1) / 2 * MP.s; MP.ty = mT + ah / 2 - (y0 + y1) / 2 * MP.s;
   }
   // Aufteilung: im breiten Fenster steht der Text links neben der Karte, sonst darunter. Eingeklappt (wird gemerkt) kommt er für jeden neu gewählten Ort wieder.
-  const LAY = { fold: false, at: -1 }; try { LAY.fold = localStorage.getItem('mapFold') === '1'; } catch { /* egal */ }
+  const LAY = { fold: false, at: -1, hzu: true, hat: '' }; try { LAY.fold = localStorage.getItem('mapFold') === '1'; LAY.hzu = localStorage.getItem('mapFoldH') !== '0'; } catch { /* egal */ }
+  // Am Handy ist der Text anfangs eingeklappt: Die Karte hat den Platz, bis man einen Ort, Weg, ein Themenblatt oder ⏳ wählt. layWas: das gerade Gewählte ('' = nichts)
+  const layWas = () => MP.sel >= 0 ? 'o' + MP.sel : MP.grp ? 'g' + MP.grp : MP.over?.blatt ? 'b' + MP.over.blatt.id : MP.route && !MP.over?.zeit ? 'w' + MP.route.id : MP.over?.zeit ? 'z' : '';
+  const layName = () => MP.sel >= 0 ? mapLoc(BM.places[MP.sel][0]) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
   function mapLay() {
     const P = host.$('#mapPanel'); if (!P || P.hidden) return;
-    const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = !phone && LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
-    b.textContent = wide ? (off ? '▸' : '◂') : (off ? '▴' : '▾'); b.title = I18N.t(off ? 'Text einblenden' : 'Text ausblenden'); b.setAttribute('aria-label', b.title);
+    const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = phone ? LAY.hzu && (!layWas() || layWas() === LAY.hat) : LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
+    b.textContent = wide ? (off ? '▸' : '◂') : (off ? '▴' : '▾'); b.title = I18N.t(off ? 'Text einblenden' : 'Text ausblenden'); b.setAttribute('aria-label', b.title); if (phone && BM) { b.textContent += ' ' + layName(); }
     if (P.classList.contains('mapWide') === wide && P.classList.contains('mapOff') === off) return;
     const cv = host.$('#mapCv'), d = window.devicePixelRatio || 1, r0 = cv.getBoundingClientRect(), fitted = mapFitted(); P.classList.toggle('mapWide', wide); P.classList.toggle('mapOff', off);
     const r1 = cv.getBoundingClientRect(); if (MP.ok && r0.width) { MP.tx -= (r1.left - r0.left) * d; MP.ty -= (r1.top - r0.top) * d; mapClamp(); if (fitted) MP.fit = [MP.s, MP.tx, MP.ty]; } // das Gelände bleibt am Bildschirm stehen
@@ -1059,7 +1064,7 @@ window.LibraryMap = (() => {
     host.$('#mapRulB').onclick = () => mapRulToggle();
     const ebenen = on => { const o = host.$('#mapOpts'); if (o.hidden === !on) return; o.hidden = !on; host.$('#mapEbB').classList.toggle('on', on); host.$('#mapEbB').setAttribute('aria-expanded', String(on)); mapDraw(); };
     host.$('#mapEbB').onclick = () => ebenen(host.$('#mapOpts').hidden); host.$('#mapCv').addEventListener('mousedown', () => ebenen(false));
-    host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
+    host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); if (document.documentElement.classList.contains('handy')) { LAY.hat = off ? layWas() : ''; if (off || !layWas()) { LAY.hzu = off; try { localStorage.setItem('mapFoldH', off ? '1' : '0'); } catch { /* egal */ } } else LAY.hat = '-'; mapLay(); mapDraw(); return; } LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
     host.$('#mapFull').onclick = () => mapFull(!host.$('#mapPanel').classList.contains('mapFull'));
     host.$('#mapInfo').addEventListener('click', e => { if (e.target.closest('a[data-ref], .olr[data-ref], .evall, .plsearch, .mapText[data-text]') && !host.BG(e)) mapFull(false); }); // Stelle öffnen: der Text soll zu sehen sein
     new MutationObserver(() => { if (host.$('#mapPanel').hidden) { mapFull(false); zeitLauf(false); } }).observe(host.$('#mapPanel'), { attributes: true, attributeFilter: ['hidden'] });

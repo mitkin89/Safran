@@ -182,7 +182,7 @@ grip.addEventListener('click', e => { const g = e.target.closest('[data-g]')?.da
   const end = e => { if (!drag) return; drag = false; const d = e.clientY - y0, h = h0 + d / innerHeight * 100; if (Math.abs(d) < 8) setH(height < 30 ? 44 : 9); else if (h > 66) { setH(44); closeDock(); } else setH(h < 5 || (h0 === 9 && d < -20) ? 0 : h < 27 ? 9 : 44); reveal(); sync(); const stop = x => { x.preventDefault(); x.stopPropagation(); }; addEventListener('click', stop, { capture: true, once: true }); setTimeout(() => removeEventListener('click', stop, { capture: true }), 350); }; grip.addEventListener('pointerup', end); grip.addEventListener('pointercancel', end); }
 // Wort: angetipptes Wort über das Wortblatt holen; die Wortkarte füllt fast den Schirm
 let pop = null; function word() { const w = $('#wpop'); if (w === pop) return; pop = w; if (!w || root.classList.contains('quer')) return; setTimeout(() => { const s = $('#rOut .w.sel, #rOut .sel'); if (!s || !w.isConnected) return; const d = s.getBoundingClientRect().bottom + 40 - w.getBoundingClientRect().top; if (d > 0) scrollBy({ top: d, behavior: 'smooth' }); }, 120); }
-let panel = ''; function panelChanged() { const d = dock(), id = d ? d.id : ''; if (id === panel) return; const was = panel; panel = id; const gross = /^(formsPanel|mapPanel)$/; if (gross.test(id)) { if (height) setH(9); } else if (!id || (gross.test(was) && height)) setH(44); if (id) setTimeout(() => { reveal(); $(`#dockTabs [aria-selected=true]`)?.scrollIntoView({ inline: 'center', block: 'nearest' }); }, 200); }
+let panel = '', vorKarte = 44; function panelChanged() { const d = dock(), id = d ? d.id : ''; if (id === panel) return; const was = panel; panel = id; const gross = /^(formsPanel|mapPanel)$/; if (id === 'mapPanel') { vorKarte = height; setH(0); } else { if (was === 'mapPanel' && !height) height = vorKarte || 0; if (gross.test(id)) setH(height && 9); else if (!id || (gross.test(was) && height)) setH(44); else setH(height); } if (id) setTimeout(() => { reveal(); $(`#dockTabs [aria-selected=true]`)?.scrollIntoView({ inline: 'center', block: 'nearest' }); }, 200); }
 
 // ---------- Vorschau: Stelle antippen zeigt erst den Text (am Rechner beim Überfahren), geöffnet wird mit dem Knopf ----------
 const PV = '#lkBody a[data-ref], #cmtBody a.aref[data-sref], #rOut a.aref[data-sref], #dictOut .dsrc[data-sref], #tpBody a[data-ref], #apBody a[data-ref], #inBody a[data-ref], #mapInfo :is(a, .olr)[data-ref], #formsPanel :is(.fmRL a[data-ref], .dbody .dsrc[data-sref], [data-cc-hit], a[data-pesh-ref], a[data-hover-ref])';
@@ -335,6 +335,7 @@ const down = () => document.body.dispatchEvent(new PointerEvent('pointerdown', {
 const LAYERS = [
   ['blatt', () => sheet.classList.contains('auf'), shut],
   ['dialog', () => $('dialog[open]'), () => { const d = [...document.querySelectorAll('dialog[open]')].pop(); if (d.dispatchEvent(new Event('cancel', { cancelable: true })) && d.open) d.close(); }],
+  ['kartevoll', () => tab() === 'read' && vis('#mapPanel.mapFull'), () => click('#mapFull')],
   ['fassungen', wahl, () => { $('#verList').hidePopover(); $('#verBox').open = false; }],
   ['anzeige', () => vis('#dispPanel'), () => click('#dispClose')],
   ['wort', () => $('#wpop'), () => click('#wpop .wx')], ['mischna', () => $('#mishnahMorphPopup, #mishnahNotesPopup'), down],
