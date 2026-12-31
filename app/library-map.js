@@ -7,14 +7,18 @@ window.LibraryMap = (() => {
   // Schauplatz ohne Ortsnamen: In Genesis 34 ist „Schechem“ immer der Mann, die Stadt heißt nur „die Stadt“ (vgl. 33:18). [Buch, Kapitel, Verse, Ort, Länge]
   const SCENES = [['Genesis', 34, [20, 24, 25, 27, 28], 'Shechem', 35.282]];
   if (BM) for (const [book, c, vs, name, lon] of SCENES) { const b = BM.books.indexOf(book), p = BM.places.find(x => x[0] === name && x[2] === lon); if (b >= 0 && p && !p[4].some(q => q[0] === b && q[1] === c)) p[4].push(...vs.map(v => [b, c, v])); }
+  // Derselbe Ort unter anderem Namen (map/gleiche.js): Nummer des vorhandenen Ortes oder -1; der andere Name kommt zu den weiteren Namen
+  const gleich = pl => { const z = (window.KARTEN_GLEICH || {})[pl[0]]; if (typeof z !== 'string') return -1; const [n, lon] = z.split('|'); return BM.places.findIndex(p => p[0] === n && String(p[2]).startsWith(lon)); };
+  const auchName = (p, n) => { const w = s => s.toLowerCase().replace(/[^a-z]/g, ''), l = String(p[9] || '').split(', ').filter(Boolean); if (n && w(n) !== w(p[0]) && !l.some(x => w(x) === w(n))) l.push(n); if (l.length) p[9] = l.join(', '); };
   // Orte der Werke des Josephus (ToposText, ODC-BY) werden zu den Bibelorten hinzugefügt; „Kapitel“ = Buch*1000+Kapitel (0 = Vorwort)
   if (BM && window.BMJOS) {
     BM.nOrig = BM.books.length; BM.j3 = new Set(); const km = (a, b) => Math.hypot((a[0] - b[0]) * 95, (a[1] - b[1]) * 111), nn = s => String(s).replace(/\(.*?\)/g, '').split('/')[0].toLowerCase().replace(/[^a-z]/g, ''), seen = new Map();
     window.BMJOS.forEach(w => {
       const bi = BM.books.push(w.title) - 1; if (w.depth3) BM.j3.add(bi); const map = w.places.map(pl => {
         const key = pl[0] + '|' + pl[2] + '|' + pl[3]; if (seen.has(key)) return seen.get(key);
-        let ix = BM.places.findIndex(p => !p[7] && nn(p[0]) === nn(pl[0]) && km([p[2], p[3]], [pl[2], pl[3]]) < 25); // gleicher Ort schon aus OpenBible?
-        if (ix < 0) { ix = BM.places.push([pl[0], pl[1], pl[2], pl[3], [], '', []]) - 1; }
+        const neu = (window.KARTEN_GLEICH || {})[pl[0]]?.n || pl[0]; let ix = gleich(pl); if (ix >= 0) auchName(BM.places[ix], pl[0].replace(/\(.*?\)/g, '').split(/[/,]/)[0].replace(/ (R|Mt)\b\.?| river| Lake/gi, '').trim());
+        else ix = BM.places.findIndex(p => !p[7] && nn(p[0]) === nn(pl[0]) && km([p[2], p[3]], [pl[2], pl[3]]) < 25); // gleicher Ort schon aus OpenBible?
+        if (ix < 0) { ix = BM.places.push([neu, pl[1], pl[2], pl[3], [], '', []]) - 1; if (neu !== pl[0]) auchName(BM.places[ix], pl[0].replace(/ \(.*/, '')); }
         if (!BM.places[ix][7]) BM.places[ix][7] = { g: pl[4], pl: pl[5], wd: pl[6] };
         seen.set(key, ix); return ix;
       });
@@ -54,10 +58,10 @@ window.LibraryMap = (() => {
       let bi = BM.books.indexOf(w.title); if (bi < 0) bi = BM.books.push(w.title) - 1; BM.alma.add(bi);
       const map = w.places.map(pl => {
         const key = pl[0] + '|' + pl[2] + '|' + pl[3]; if (seen.has(key)) return seen.get(key);
-        let ix = find(pl);
+        let ix = gleich(pl); if (ix < 0) ix = find(pl);
         if (ix < 0) { ix = BM.places.push([pl[0], pl[1], pl[2], pl[3], [], pl[4] || '', []]) - 1; KEY.push(mk(pl[0], pl[4], '')); }
         const p = BM.places[ix]; if (!p[5] && pl[4]) { p[5] = pl[4]; KEY[ix].h = heS(pl[4]); }
-        const more = [nn(pl[0]) !== nn(p[0]) ? pl[0] : '', ...String(pl[5] || '').split(/[,;]/)].map(x => x.trim()).filter(Boolean); // weitere Namen (auch die abweichende ALMA-Umschrift)
+        const more = [nn(pl[0]) !== nn(p[0]) ? gleich(pl) >= 0 || String(p[9] || '').split(', ').includes(pl[0].split('/')[0]) ? pl[0].split('/')[0] : pl[0] : '', ...String(pl[5] || '').split(/[,;]/)].map(x => x.trim()).filter(Boolean); // weitere Namen (auch die abweichende ALMA-Umschrift)
         if (more.length) { const have = String(p[9] || '').split(', ').filter(Boolean); more.forEach(x => { if (!have.some(y => nn(y) === nn(x)) && nn(x) !== nn(p[0])) have.push(x); }); if (have.length) { p[9] = have.join(', '); KEY[ix].a = alts(p[9]); } }
         seen.set(key, ix); return ix;
       });
@@ -471,7 +475,7 @@ window.LibraryMap = (() => {
     const me = MP.lay.find(o => o.i === MP.sel), nb = me ? MP.lay.filter(o => !o.bub && o.i !== MP.sel && Math.hypot(o.x - me.x, o.y - me.y) < 26 * (window.devicePixelRatio || 1)).slice(0, 8) : [];
     const picked = !!MP.over?.siteTexts?.[MP.sel]?.length; // aus dem ANET-/Inschriften-Reiter geöffnet: dort sind die Funde der Grund des Besuchs und bleiben oben
     MP.pacts = window.__placeActs ? window.__placeActs(MP.sel) : [];
-    el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
+    el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')) + (n < p[4].length ? ` · <span class="chip" data-peralle="1" title="${host.esc(t('Der Epochenfilter der Karte blendet sie aus'))}">${host.esc(t('+ {} aus anderen Epochen', p[4].length - n))}</span>` : ''), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
       ((window.KARTEN_AMARNA || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In den Briefen von Amarna'))}: ${host.esc(window.KARTEN_AMARNA[`${p[0]}|${p[2]}`])}</div>` : '') +
       ((window.KARTEN_ASSYR || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In assyrischen Inschriften'))}: ${host.esc(window.KARTEN_ASSYR[`${p[0]}|${p[2]}`])}</div>` : '') +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
@@ -1018,7 +1022,7 @@ window.LibraryMap = (() => {
     return (window.KARTEN_BLAETTER || []).map(b => ({ b, g: b.g.filter(x => x.o.some(da)) })).filter(x => x.g.length).sort((x, y) => (y.b === B) - (x.b === B)); };
   function blattOrtInfo(i) {
     const e = host.esc, l = blattOrt(i); if (!l.length) return '';
-    return `<div class="blatt blOrt"><b class="muted">${e(I18N.t('Ereignisse auf der Karte'))}</b>${l.map(({ b, g }) => `<div>${g.map(x => `<p>${x.z ? e(x.z) + ' ' : ''}${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${blattMehr(x)}</p>`).join('')}<button type="button" class="blB" data-blauf="${b.id}">🗂 ${e(gebSpr(b.n))}</button></div>`).join('')}</div>`;
+    return `<div class="blatt blOrt"><b class="muted">${e(I18N.t('Ereignisse auf der Karte'))}</b>${l.map(({ b, g }) => `<div>${g.map((x, n) => `<p>${x.z ? e(x.z) + ' ' : ''}${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${n ? '' : ` <a class="blZu" data-blauf="${b.id}" title="${e(I18N.t('Themenblatt auf der Karte zeigen'))}">🗂 ${e(gebSpr(b.n))}</a>`}${blattMehr(x)}</p>`).join('')}</div>`).join('')}</div>`;
   }
   const zeitWeg = id => BR.find(r => r.id === id) || null;
   function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
@@ -1179,6 +1183,7 @@ window.LibraryMap = (() => {
     cv.addEventListener('dblclick', e => { const [mx, my] = mc(e); mapZoom(2, mx, my); });
     host.$('#mapInfo').addEventListener('click', e => {
       const gw = e.target.closest('[data-gebw]'); if (gw) { gebSetz(gw.dataset.gebw); return; }
+      if (e.target.closest('[data-peralle]')) { MPORD.forEach(k => MPER.add(k)); perPaint(); try { localStorage.setItem('mapPer', JSON.stringify([...MPER])); } catch { /* egal */ } mapDraw(); mapInfo(); return; }
       const me = e.target.closest('[data-mehr]'); if (me) { blattMehrAuf(me.dataset.mehr); return; }
       const ba = e.target.closest('[data-blauf]'); if (ba) { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === ba.dataset.blauf).st[0], ba.dataset.blauf); return; }
       const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
