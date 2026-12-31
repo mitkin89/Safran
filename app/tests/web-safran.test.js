@@ -64,7 +64,8 @@ test('Handyansicht: eigene Schicht, Beschriftungen in drei Sprachen, bedient nur
   assert.match(html, /<script src="j\/handy-\w+\.js">/); assert.ok(fs.readFileSync(path.join(OUT, 'web.css'), 'utf8').includes('#hNav'));
   assert.match(fs.readFileSync(path.join(OUT, 'web.css'), 'utf8'), /\.web \.version-row \[data-remove-edition\][^}]*display: none/); // im Browser wird keine Fassung entfernt
   const T = vm.runInNewContext('(' + /const TXT = (\{[\s\S]*?\n\});/.exec(js)[1] + ')'); for (const [k, v] of Object.entries(T)) assert.ok(v.length === 3 && v.every(x => x.trim()), k); for (const [, k] of js.matchAll(/(?<!I18N\.)\bt\('(\w+)'\)/g)) assert.ok(T[k], k);
-  for (const id of ['prevSec', 'nextSec', 'rSection', 'rTitle', 'jump', 'navBack', 'verSummary', 'verBox', 'dispBtn', 'dispClose', 'fsPlus', 'fsMinus', 'olBtn', 'mapBtn', 'rResearchBtn', 'expBtn', 'addOwn', 'goGet', 'togglePanel', 'uiLang', 'uiTheme', 'cmtLang', 'cmtTitle', 'sCorpora']) { assert.ok(js.includes('#' + id), id); assert.ok(html.includes(`id="${id}"`), id + ' fehlt in library.html'); }
+  for (const id of ['prevSec', 'nextSec', 'rSection', 'rTitle', 'jump', 'navBack', 'verSummary', 'verBox', 'dispBtn', 'dispClose', 'fsPlus', 'fsMinus', 'olBtn', 'rResearchBtn', 'expBtn', 'addOwn', 'goGet', 'togglePanel', 'uiLang', 'uiTheme', 'cmtLang', 'cmtTitle', 'sCorpora']) { assert.ok(js.includes('#' + id), id); assert.ok(html.includes(`id="${id}"`), id + ' fehlt in library.html'); }
+  assert.ok(js.includes('nav [data-tab=karte]') && html.includes('data-tab="karte"'), 'Karte & Zeit unter „Mehr“');
   for (const r of css.split('}')) { const sel = r.split('{')[0].trim(); if (sel && !sel.startsWith('@')) assert.match(sel, /\.handy|^#hTop, #hNav|hTop:is|#hMeldung/, sel); } // die Rechneransicht bleibt unberührt
 });
 
