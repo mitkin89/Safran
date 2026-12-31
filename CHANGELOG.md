@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Map, hover hints:** pointing at a territory outlines it and shows what the legend says about it; a place on a theme sheet shows its entry.
+- **Map, finds:** ‹ › and ▶ now step through events only. The 48 finds wait at the end of their period in the list, folded away, and the filter still finds them.
 - **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.
 - **Map, one entry instead of three:** an event, its realm and its theme sheet now share one line in the list and open together, e.g. the revolt against Rome. Reigns are marked, so that “Herod reigns” is not mistaken for a single event.
 - **Map, period switches:** they only show or hide places. A place that is shown always lists everything there is about it, from all periods.

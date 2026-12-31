@@ -1532,6 +1532,7 @@
     "Liste": "List",
     "Nichts gefunden": "Nothing found",
     "regiert": "reigns",
+    "Funde aus dieser Zeit": "Finds from this time",
     "Zeit & Karten": "Time & maps",
     "Zeitleiste und alle Karten, nach Zeit geordnet": "Timeline and all maps, in order of time",
     "Ort oder Karte …": "Place or map …",

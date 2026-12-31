@@ -766,6 +766,7 @@ window.I18N_HE = {
 "Liste": "רשימה",
 "Nichts gefunden": "לא נמצא דבר",
 "regiert": "שולט",
+"Funde aus dieser Zeit": "ממצאים מן התקופה",
 "Zeit & Karten": "זמן ומפות",
 "Zeitleiste und alle Karten, nach Zeit geordnet": "ציר הזמן וכל המפות לפי סדר הזמן",
 "Ort oder Karte …": "מקום או מפה …",
