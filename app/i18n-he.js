@@ -762,6 +762,7 @@ window.I18N_HE = {
 "Tübinger Bibelatlas": "אטלס המקרא של טיבינגן",
 "assyrische Provinz": "פחווה אשורית",
 "Nachbarn im Perserreich": "שכנים בממלכת פרס",
+"In assyrischen Inschriften": "בכתובות אשוריות",
 "Zur selben Zeit": "באותו זמן",
 "Was das Buch erzählt": "מה מספר הספר",
 "Alle {} zeigen": "להציג את כל ה־{}",

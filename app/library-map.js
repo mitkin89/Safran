@@ -464,6 +464,7 @@ window.LibraryMap = (() => {
     const picked = !!MP.over?.siteTexts?.[MP.sel]?.length; // aus dem ANET-/Inschriften-Reiter geöffnet: dort sind die Funde der Grund des Besuchs und bleiben oben
     MP.pacts = window.__placeActs ? window.__placeActs(MP.sel) : [];
     el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
+      ((window.KARTEN_ASSYR || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In assyrischen Inschriften'))}: ${host.esc(window.KARTEN_ASSYR[`${p[0]}|${p[2]}`])}</div>` : '') +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
       (nb.length ? `<div class="sub">${host.esc(t('Daneben'))}: ${nb.map(o => `<span class="chip" data-i="${o.i}">${mapName(o.i)}</span>`).join(' ')}</div>` : '') +
       (picked ? mapOverTexts(MP.sel) : '') + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here) + (picked ? '' : mapPlaceTexts(MP.sel)) + mapMentions(MP.sel); // „Hier gefunden“ und „Hier erwähnt“ stehen zusammen ganz unten
@@ -929,8 +930,8 @@ window.LibraryMap = (() => {
     cancelAnimationFrame(ZT.raf); zeitFit(); MP.fit = [MP.s, MP.tx, MP.ty]; mapInfo(); mapDraw();
   }
   function blattWeg(g, r) { // Weg eines Blattes (w: [{ p: Punkte, s: 1 = nur vermutet }]): Pfeil am Ende jedes Stücks
-    const B = blattAn(); if (!B?.w) return; g.save(); g.lineJoin = 'round'; g.lineCap = 'round'; const f = '#a4161a';
-    for (const l of B.w) { const P = l.p.map(c => { const [X, Y] = mapXY(...c); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }), zug = () => { g.beginPath(); P.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); };
+    const B = blattAn(); if (!B?.w) return; g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
+    for (const l of B.w) { const f = l.c == null ? '#a4161a' : BLF[l.c], P = l.p.map(c => { const [X, Y] = mapXY(...c); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }), zug = () => { g.beginPath(); P.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); };
       g.setLineDash([]); g.lineWidth = 6 * r; g.strokeStyle = 'rgba(255,255,255,.8)'; zug(); g.lineWidth = 3 * r; g.strokeStyle = f; if (l.s) g.setLineDash([7 * r, 7 * r]); zug(); g.setLineDash([]);
       for (let k = 1; k < P.length; k++) { const [a, b] = [P[k - 1], P[k]]; if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 34 * r) continue; const w = Math.atan2(b[1] - a[1], b[0] - a[0]), x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2, q = (d, n) => [x + Math.cos(w + d) * n * r, y + Math.sin(w + d) * n * r]; g.beginPath(); g.moveTo(...q(0, 8)); g.lineTo(...q(2.5, 7)); g.lineTo(...q(-2.5, 7)); g.closePath(); g.fillStyle = f; g.fill(); g.lineWidth = r; g.strokeStyle = '#fff'; g.stroke(); } }
     g.restore();

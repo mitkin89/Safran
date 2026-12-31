@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, three more theme sheets:** who fought with Ahab against Assyria at Qarqar, how Assyria drew closer (campaigns of 853, 841, 796, 734 and 733–732), and where the returnees came from (Ezra 2). The place card now gives the name in Assyrian inscriptions.
 - **Map, from Jeroboam II to the Persians:** five new stages: Israel and Judah under Jeroboam II, Israel after 732, the land after the fall of Samaria, Judah after Sennacherib, and Yehud under the Persians. They follow the timeline, can be chosen under ☰ Layers and are offered while reading. Two new theme sheets: what Tiglath-pileser took from Israel (2 Kgs 15:29) and who built the wall of Jerusalem (Neh 3).
 - **Map, four new theme sheets:** the clans of Manasseh and the Samaria ostraca (Num 26, Josh 17), what Mesha tells on his stele (2 Kgs 3), the towns of Judah by landscape (Josh 15), copper and forts in the south (Num 33). ☰ Layers can now show the rain per year, and the place card marks where the Tübingen Bible Atlas prefers another site.
 - **Go-to field, timeline:** typing a name now also suggests events, people and finds from the timeline, in any spelling (*Joschua*, *Joshua*, *יהושע*), with their dates; the search inside the timeline understands these spellings too.

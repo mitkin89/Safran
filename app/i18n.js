@@ -1528,6 +1528,7 @@
     "Tübinger Bibelatlas": "Tübingen Bible Atlas",
     "assyrische Provinz": "Assyrian province",
     "Nachbarn im Perserreich": "neighbours in the Persian empire",
+    "In assyrischen Inschriften": "In Assyrian inscriptions",
     "Zur selben Zeit": "At the same time",
     "Was das Buch erzählt": "What the book tells",
     "Nachschlagen": "Look up",

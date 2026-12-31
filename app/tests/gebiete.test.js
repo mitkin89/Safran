@@ -11,7 +11,7 @@ test('David und Schlomo: jeder Ort liegt nur in seinem Gebiet', () => {
 });
 test('Themenblätter: Orte, Stellen und Einträge der Zeitleiste gibt es; zwölf Gaue in der Reihenfolge des Textes', () => {
   require('../map/blaetter.js'); require('../chronologie-karte.js'); const B = window.KARTEN_BLAETTER, books = window.BMAP.books;
-  for (const b of B) { for (const s of b.st) assert.ok(window.CHRONOLOGIE_KARTE[s], s); for (const g of b.g) for (const o of g.o) if (typeof o[0] === 'string') { const [n, l] = o[0].split('|'), p = window.BMAP.places.find(q => q[0] === n && String(q[2]).startsWith(l)); assert.ok(p && l, o[0]);
+  for (const b of B) { for (const s of b.st) assert.ok(window.CHRONOLOGIE_KARTE[s], s); for (const g of b.g) for (const o of g.o) if (typeof o[0] === 'string') { const [n, l] = o[0].split('|'), K = window.BMAP.places.filter(q => q[0] === n && String(q[2]).startsWith(l)), rm = /^(.*) (\d+):(\d+)$/.exec(g.r || ''), p = rm && K.find(q => q[4].some(e => e[0] === books.indexOf(rm[1]) && e[1] === +rm[2] && e[2] === +rm[3])) || K[0]; assert.ok(p && l, o[0]);
     if (g.r) { const m = /^(.*) (\d+):(\d+)$/.exec(g.r); assert.ok(p[4].some(e => e[0] === books.indexOf(m[1]) && e[1] === +m[2] && (e[2] === +m[3] || b.id === 'bezirke' && e[2] >= +m[3] && e[2] < +(b.g[b.g.indexOf(g) + 1]?.r.split(':')[1] || 63) || b.id === 'gaue' && o[2] === 'Dor')) || ['Dor'].includes(n), `${o[0]} ${g.r}`); } } }
   const G = B.find(b => b.id === 'gaue').g; assert.equal(G.length, 12); G.forEach((g, i) => assert.equal(g.r, `I Kings 4:${i + 8}`)); assert.deepEqual(G.map(g => g.z), ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']);
 });
@@ -37,6 +37,7 @@ test('Achaw und Mescha: jeder Ort liegt nur in seinem Reich; Mescha nimmt Israel
 });
 test('Vorschläge des Tübinger Bibelatlas stehen in der Liste der möglichen Lagen', () => {
   require('../map/lagen.js'); for (const [k, n] of Object.entries(window.KARTEN_LAGEN)) { const p = window.BMAP.places.find(q => `${q[0]}|${q[2]}` === k); assert.ok(p && p[6].some(a => a[0] === n), k); }
+  for (const k of Object.keys(window.KARTEN_ASSYR)) assert.ok(window.BMAP.places.some(q => `${q[0]}|${q[2]}` === k), k);
 });
 test('Regen: Beerscheba liegt nahe der 200-mm-Linie, alle Linien haben runde Werte', () => {
   require('../map/regen.js'); const R = window.BREGEN; assert.ok(R.every(([mm]) => [100, 200, 300, 400, 600, 800].includes(mm)));
