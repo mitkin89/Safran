@@ -39,10 +39,12 @@ test('JPS 1985 als Lesetext zu allen 39 Büchern, Vers für Vers neben dem Hebr�
   for (const e of en) { const t = (await call('off:read', e.rel)).text, h = (await call('off:read', lib.find(x => x.title === e.title && /^Westminster/.test(x.versionTitle)).rel)).text; assert.equal(t.length, h.length, e.title); if (!['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'].includes(e.title)) assert.deepEqual(Array.from(t, c => c.length), Array.from(h, c => c.length), e.title); }
   assert.match((await call('off:read', en.find(x => x.title === 'I Kings').rel)).text[2][0], /allied himself by marriage with Pharaoh/);
 });
-test('geschützte Übersetzungen und Lexikonartikel mit ungeklärter Schutzfrist fehlen', async () => {
+test('geschützte Übersetzungen fehlen; Lexikonartikel mit ungeklärter Schutzfrist stehen mit Hinweis im Volltext, noch geschützte ohne Text', async () => {
   const bad = /Dawidowicz|Rosenzweig|Martin Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
   const joseph = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /Joseph Breuer/.test(e.versionTitle)); assert.equal(joseph.length, 4); // mit Erlaubnis der Breuer Foundation
-  for (const s of [...TAB.dict['0a08d56b8c91'].a, ...TAB.dict['4c0e72b934f4'].a]) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
+  for (const id of ['0a08d56b8c91', '4c0e72b934f4']) { const web = TAB.dict[id].a.flatMap(s => JSON.parse(data(s))), app = JSON.parse(require('zlib').gunzipSync(fs.readFileSync(path.join(ROOT, `app/bundled/dict/${id}.json.gz`)))).html;
+    assert.equal(web.length, app.length); assert.ok(web.filter(h => /data-ej="u"/.test(h)).length > 700); web.forEach((h, i) => assert.equal(h, app[i])); }
+  for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
 });
 test('Dateien: keine über 25 MB, unter 20.000 (Grenze von Cloudflare)', () => {
   let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 19500, String(n));;

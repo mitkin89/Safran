@@ -7,7 +7,7 @@
 //   w/<Lemma>.json  Wortkarte;  a/<Wörterbuch>-<Nr/24>.json  Lexikonartikel, je 24;  p/<Werk>-<Abschnitt>.json  Midrasch;  q/<Nr>.json  Abarbanel
 //   x/<Buch>/<Kap>.json  alte Fassungen Wort für Wort unter dem Hebräischen; xl-<Fassung>.json Grundformen; xk-<Sprache>.json Bestimmungen
 //   s/<Fassung>.json  Suchtext;  k.json  Orte;  mo-<Sprache>.json  Bestimmungen;  m.json  Bücher, Wochenabschnitte;  o/*.json  Pakete zum Offline-Lesen
-// Nur gemeinfreie Übersetzungen (feste Liste), dazu JPS 1985 (© Jewish Publication Society, laut Sefaria CC BY-NC: nur nichtkommerziell, mit Nennung). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen hier nicht im Volltext.
+// Nur gemeinfreie Übersetzungen (feste Liste), dazu JPS 1985 (© Jewish Publication Society, laut Sefaria CC BY-NC: nur nichtkommerziell, mit Nennung). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen im Volltext, mit dem Hinweis im Artikel.
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), zlib = require('zlib');
 // Cloudflare (WORKERS_CI) liefert nur noch ganz Safran (/safran/); die Tora-Fassung gibt es dort nicht mehr, /lesen/ leitet um. GitHub Pages baut weiter unten nur die Tora-Fassung.
@@ -103,9 +103,8 @@ const images = new Set(), articles = new Map();
 function addArticle(dict, k) {
   const id = `${dict}-${k}`; if (articles.has(id)) return id;
   const D = dicts[dict]; if (D.html[k] == null) return null;
-  const open = dict === 'ej' && /data-ej="u"/.test(D.html[k]); // Schutzfrist ungeklärt: nur Stichwort und Fundort
   const src = (/<div class="dl dl-src">(.*?)<\/div>/.exec(D.html[k]) || [])[1] || DICT[dict][1];
-  articles.set(id, { t: D.heads[k][0], d: DICT[dict][1], s: src, ...(open ? { u: 1 } : { h: article(D.html[k].replace(/<div class="dl dl-src">.*?<\/div>/, '')) }) });
+  articles.set(id, { t: D.heads[k][0], d: DICT[dict][1], s: src, h: article(D.html[k].replace(/<div class="dl dl-src">.*?<\/div>/, '')) });
   return id;
 }
 
