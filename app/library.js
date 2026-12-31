@@ -246,7 +246,7 @@
   // ---------- Tabs ----------
   const tabs = [];
   let tabIdx = -1;
-  const tabsUI = window.LibraryTabs.create({ leave: v => { cmtLeave(v); dockLeave(v); vollLeave(v); }, enter: v => { dockEnter(v); vollEnter(v); }, mark: (v, da) => vollMark(v, da),
+  const tabsUI = window.LibraryTabs.create({ leave: v => { if (document.documentElement.dataset.tab === 'karte') showTab('read'); cmtLeave(v); dockLeave(v); vollLeave(v); }, enter: v => { dockEnter(v); vollEnter(v); }, mark: (v, da) => vollMark(v, da),
     $, esc, isPane2: () => IS_PANE2,
     state: {
       tabs,
@@ -3265,7 +3265,7 @@
   window.__safranSearchForm = o => searchUI.searchForm(o); // Wort-Popup → Wortmerkmal-Suche
   // Zeitleiste (Werkzeugleiste neben der Karte, am Handy auch unter „Mehr“): springt beim Öffnen zu der Zeit, von der das offene Kapitel erzählt
   const chronHier = () => { const ch = view?.group && (linksUI.TANAKH_BOOKS.has(view.group.title) || BACHER_SCANS[view.group.title]) ? parseInt((view.sections?.[view.idx]?.label || $('#rSection').selectedOptions[0]?.textContent || '').replace(/^\D+/, ''), 10) : NaN; return ch ? { book: view.group.title, ch } : null; };
-  const chronUI = window.LibraryChronologie.create({ onVoll: () => renderTabs(), vollGeht: () => !document.documentElement.classList.contains('handy') && document.documentElement.dataset.tab === 'read', $, esc, jumpTo, showCos: id => window.Xref.show('cos:' + id), showPlace: i => { showTab('read'); window.__mapShowPlace(i); }, showStation: id => { showTab('read'); window.__mapZeit(id); }, showRoute: id => { showTab('read'); window.__safranShowRoute(id); },
+  const chronUI = window.LibraryChronologie.create({ fest: () => document.documentElement.dataset.tab === 'karte', onVoll: () => { renderTabs(); kzWahl(); }, vollGeht: () => !document.documentElement.classList.contains('handy') && document.documentElement.dataset.tab === 'read', $, esc, jumpTo, showCos: id => window.Xref.show('cos:' + id), showPlace: i => { kzKarte(); window.__mapShowPlace(i); }, showStation: id => { kzKarte(); window.__mapZeit(id); }, showRoute: id => { kzKarte(); window.__safranShowRoute(id); },
     openArticle: (id, k, head) => window.LibraryRegister.openArticle(id, k, head), openTopic: slug => window.LibraryRegister.openTopic(slug),
     openSage: (word, sage) => wordCardsUI.openSage(word, sage),
     openPerson: (key, place) => wordCardsUI.openForms(key, { lemma: key, place, person: true }, 'card'),
@@ -3284,6 +3284,7 @@
       { icon: '⏳', label: 'Zeitleiste', run: () => chronUI.open() },
       { icon: '🔎', label: 'Suche', run: () => document.querySelector('nav button[data-tab=search]')?.click() },
       { icon: 'א', label: 'Suche nach Wortmerkmalen', run: () => { document.querySelector('nav button[data-tab=search]')?.click(); $$('#sModes [role="tab"]').find(b => b.dataset.mode === 'syntax')?.click(); } },
+      { icon: '🗺', label: 'Karte & Zeit', run: () => document.querySelector('nav button[data-tab=karte]')?.click() },
       { icon: '📕', label: 'Wörterbuch', run: () => document.querySelector('nav button[data-tab=dict]')?.click() },
       { icon: '📝', label: 'Notizen', run: () => document.querySelector('nav button[data-tab=notes]')?.click() },
       { icon: '📖', label: 'Lesen', run: () => document.querySelector('nav button[data-tab=read]')?.click() },
@@ -3674,7 +3675,7 @@
     getLinks: (v, section) => { const chap = linksUI.secChapOf(section); return chap == null ? [] : linksUI.LK.section(linksUI.secBook(v.group, section), chap); },
   });
 
-  var vollLeave = () => {}, vollEnter = () => {}, vollMark = () => ''; // Karte/Zeitleiste im ganzen Tab
+  var kzWahl = () => {}, kzKarte = () => {}, vollLeave = () => {}, vollEnter = () => {}, vollMark = () => ''; // Karte/Zeitleiste im ganzen Tab
   var dockLeave = () => {}, dockEnter = () => {}; // Werkzeuge je Lesetab (siehe dockTabs)
   let cmtTimer = null, lastCmtKey = '', lastCmtView = null;
   function cmtLeave(v) {
@@ -3860,7 +3861,7 @@
   let dockRun=0;
   // Füllen Karte oder Zeitleiste den ganzen Tab, gehören sie zu diesem Tab: beim Wechsel verschwinden sie, beim Zurückkommen stehen sie an derselben Stelle
   let vollRun=0;
-  vollMark=(v,da)=>{const a=da&&!v.vollWait?(chronUI.voll?'zeit':mapUI.mapVoll()?'karte':''):v.voll?.m.voll===false?'':v.voll?.art;return a==='zeit'?'⏳':a==='karte'?'🗺':'';};
+  vollMark=(v,da)=>{if(da&&document.documentElement.dataset.tab==='karte')return'';const a=da&&!v.vollWait?(chronUI.voll?'zeit':mapUI.mapVoll()?'karte':''):v.voll?.m.voll===false?'':v.voll?.art;return a==='zeit'?'⏳':a==='karte'?'🗺':'';};
   vollLeave=v=>{if(v!==view)return;vollRun++;if(v.vollWait){v.vollWait=false;return;}const z=chronUI.verlassen(),k=z?null:mapUI.mapMerken(!v.group);v.voll=z?{art:'zeit',m:z}:k?{art:'karte',m:k}:v.voll?.art==='zeit'&&document.documentElement.dataset.tab!=='read'?v.voll:null;if(k)mapUI.mapFull(false);};
   vollEnter=v=>{
     const run=++vollRun,h=v.voll;if(!h)return;if(h.art==='zeit'){v.voll=null;if(!chronUI.voll)chronUI.wieder(h.m);renderTabs();return;}
@@ -3875,9 +3876,32 @@
     },60);
   };
   new MutationObserver(()=>{ // Suche, Notizen usw.: die Zeitleiste des Lesetabs macht Platz und kommt danach wieder
-    if(!view)return;if(document.documentElement.dataset.tab!=='read'){const m=chronUI.verlassen();if(m)view.voll={art:'zeit',m};}else if(view.voll?.art==='zeit')vollEnter(view);
+    if(!view||document.documentElement.dataset.tab==='karte')return;if(document.documentElement.dataset.tab!=='read'){const m=chronUI.verlassen();if(m)view.voll={art:'zeit',m};}else if(view.voll?.art==='zeit')vollEnter(view);
   }).observe(document.documentElement,{attributes:true,attributeFilter:['data-tab']});
   { const hd=$('header'),hoehe=()=>document.documentElement.style.setProperty('--vollTop',hd.offsetHeight+'px');new ResizeObserver(hoehe).observe(hd);hoehe(); }
+  // Reiter „Karte & Zeit“: dieselbe Karte und dieselbe Zeitleiste, groß und unabhängig vom gelesenen Text. Beim Gehen steht im Lesen alles wieder wie vorher
+  { const R=document.documentElement,P=$('#mapPanel'),K={art:'karte',m:null,offen:true,lese:null,run:0},vor=onTabChange;
+    kzWahl=()=>$$('.kzW [data-kz]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.kz==='zeit')===!!chronUI.voll)));
+    const zeigen=async(art,id)=>{if(art==='zeit')await chronUI.open(id);else chronUI.verlassen();kzWahl();};
+    kzKarte=()=>{if(R.dataset.tab==='karte')void zeigen('karte');else showTab('read');};
+    onTabChange=(t,prev)=>{
+      vor?.(t,prev);
+      if(t==='karte'&&prev!=='karte'){
+        const run=++K.run,z=chronUI.verlassen();if(z&&view)view.voll={art:'zeit',m:z};
+        K.lese={zu:P.hidden,m:P.hidden?null:mapUI.mapMerken(true),auf:Object.keys(PINS).filter(k=>k!=='map'&&!$(PINS[k][0]).hidden)};
+        mapUI.mapOpen();mapUI.mapFull(true);
+        requestAnimationFrame(()=>requestAnimationFrame(()=>{if(run!==K.run||R.dataset.tab!=='karte')return;if(K.m)mapUI.mapWieder({...K.m,voll:true});if(K.offen)void mapUI.zeitListe(true);if(K.art==='zeit')void zeigen('zeit');kzWahl();}));
+      }else if(t!=='karte'&&prev==='karte'){
+        K.run++;K.art=chronUI.voll?'zeit':'karte';chronUI.verlassen();K.m=mapUI.mapMerken(true)||K.m;K.offen=$('#mapWrap').classList.contains('hoch');void mapUI.zeitListe(false);
+        const l=K.lese;K.lese=null;if(!l||l.zu)P.hidden=true;else mapUI.mapWieder(l.m);for(const k of l?.auf||[])if($(PINS[k][0]).hidden)(panelSide(k)==='left'?leftDockTabs:dockTabs).activate(k,true);
+      }
+    };
+    document.addEventListener('click',e=>{const b=e.target.closest?.('[data-kz]');if(b&&(b.dataset.kz==='zeit')!==!!chronUI.voll)void zeigen(b.dataset.kz,b.dataset.kz==='zeit'?mapUI.zeitId():null);});
+    // Öffnet ein Verweis ein Werkzeug des Lesers (Lexikon, Inschrift, Themen), geht es dort auf
+    const mo=new MutationObserver(l=>{if(R.dataset.tab==='karte'&&l.some(x=>x.oldValue!==null&&!x.target.hidden)){if(K.lese){K.lese.zu=true;K.lese.auf=[];}showTab('read');}});
+    for(const k in PINS)if(k!=='map')mo.observe($(PINS[k][0]),{attributes:true,attributeFilter:['hidden'],attributeOldValue:true});
+  }
+  $('#dictGross').onclick=()=>showTab(document.documentElement.dataset.tab==='dict'?'read':'dict');
   dockLeave=v=>{
     if(!v.group||v!==view||document.documentElement.dataset.tab!=='read')return;
     if(v.dockWait){v.dock=v.dockWait;return;} // schon wieder weg, bevor alles zurück war
@@ -3907,8 +3931,9 @@
   const verseTools=['cmt','all','textcrit','masora','link','anet','inscr','abarb'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   // Karte nach vorn holen (auch wenn sie offen, aber hinter einem anderen Reiter liegt), dann den Ort wählen
-  window.__karteZeigen=k=>{(panelSide('map')==='left'?leftDockTabs:dockTabs).activate('map');window.__karteGo(k);};
-  window.__mapShowPlace=i=>{(panelSide('map')==='left'?leftDockTabs:dockTabs).activate('map');window.__mapQGo(i);};
+  const karteVor=()=>{if(document.documentElement.dataset.tab==='karte')kzKarte();else (panelSide('map')==='left'?leftDockTabs:dockTabs).activate('map');};
+  window.__karteZeigen=k=>{karteVor();window.__karteGo(k);};
+  window.__mapShowPlace=i=>{karteVor();window.__mapQGo(i);};
   const syncDocks=key=>{dockTabs.sync(key);leftDockTabs.sync(key);if(verseTools.includes(key)&&panelSide(key)==='right'){lastVerseTool=key;try{localStorage.setItem('lastVerseTool',key);}catch{}}};
   dockController={sync:syncDocks};
   const panelVisible={};

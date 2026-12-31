@@ -111,7 +111,7 @@ function forSection(D, V, book, ref, bis, stufen) {
 const WEB = 'https://safran.talmud.de/safran/';
 const hash = id => '#Zeitleiste' + (id ? '=' + id : '');
 const fromHash = h => { const m = /^#Zeitleiste(?:=([\w-]*))?$/i.exec(h || ''); return m && (m[1] || ''); }; // null: kein Link zur Zeitleiste
-function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, openArticle, openTopic, openPerson, openSage, current, onVoll = () => {}, vollGeht = () => false }) {
+function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, openArticle, openTopic, openPerson, openSage, current, onVoll = () => {}, vollGeht = () => false, fest = () => false }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const abJahr = s => s[4], bisJahr = s => s[5], inSec = (s, it) => it[2] <= abJahr(s) && it[2] > bisJahr(s); // jeder Eintrag beginnt in genau einem Abschnitt
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
@@ -128,7 +128,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   const querGeht = () => innerWidth >= 900, quer = () => querAn && querGeht();
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.lang = L(); dlg.setAttribute('aria-labelledby', 'zlTitle');
-    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlVollB" data-voll="1"></button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="kzW" role="group" aria-label="${t('Ansicht')}"><button type="button" data-kz="karte">🗺 ${t('Karte')}</button><button type="button" data-kz="zeit">⏳ ${t('Zeitleiste')}</button></span><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlVollB" data-voll="1"></button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
     const f = dlg.querySelector('.zlFind input'); f.addEventListener('input', () => { suche(f.value); if (treffer.length) zuTreffer(0); });
@@ -142,7 +142,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
       e.preventDefault(); b.scrollLeft += e.deltaY * (e.deltaMode === 1 ? 30 : 1); }, { passive: false }); // Mausrad rollt durch die Zeit
     dlg.addEventListener('cancel', () => merken(false)); // Esc
     dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; if (voll && !dlg.open) { voll = false; dlg.classList.remove('voll'); onVoll(); } });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && voll && dlg.checkVisibility() && $('#ctxMenu')?.hidden !== false && !document.querySelector('dialog[open]:not(#zlDlg)')) { e.preventDefault(); setVoll(false); } }); // Esc: zurück ins Fenster
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && voll && !fest() && dlg.checkVisibility() && $('#ctxMenu')?.hidden !== false && !document.querySelector('dialog[open]:not(#zlDlg)')) { e.preventDefault(); setVoll(false); } }); // Esc: zurück ins Fenster
     addEventListener('resize', () => { clearTimeout(widthT); widthT = setTimeout(() => { if (dlg.open) keep(render); }, 200); });
   }
   // Im ganzen Tab: kein Fenster über allem, sondern Teil des Lesetabs. Die Tableiste bleibt frei, library.js merkt sich je Tab, wo man war
@@ -442,7 +442,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   }
   async function open(id) {
     await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {}), window.loadScript('chronologie-karte.js', () => window.CHRONOLOGIE_KARTE).catch(() => {})]);
-    bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
+    bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build(); if (fest()) { if (dlg.open && !voll) dlg.close(); voll = true; queueMicrotask(onVoll); }
     const m = !dlg.open && (!id || stand?.id === id) && stand; zeigen(); render();
     if (m && (id || m.link || m.kap === kapitel())) return zurueck(m); // sonst wurde inzwischen ein anderes Kapitel aufgeschlagen: dorthin
     const sec = D.sec.find(s => s[0] === id); if (sec) { if (!dlg.querySelector('.zlInfo').hidden) shut(); scrollTo(dlg.querySelector('#zl-' + id), 0); return; }

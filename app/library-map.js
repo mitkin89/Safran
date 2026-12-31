@@ -178,7 +178,8 @@ window.LibraryMap = (() => {
     const cv = host.$('#mapCv'), d = window.devicePixelRatio || 1, r0 = cv.getBoundingClientRect(), fitted = mapFitted(); P.classList.toggle('mapWide', wide); P.classList.toggle('mapOff', off);
     const r1 = cv.getBoundingClientRect(); if (MP.ok && r0.width) { MP.tx -= (r1.left - r0.left) * d; MP.ty -= (r1.top - r0.top) * d; mapClamp(); if (fitted) MP.fit = [MP.s, MP.tx, MP.ty]; } // das Gelände bleibt am Bildschirm stehen
   }
-  function mapFull(on) { const P = host.$('#mapPanel'), b = host.$('#mapFull'); if (P.classList.contains('mapFull') === on) return; P.classList.toggle('mapFull', on); b.classList.toggle('on', on); b.title = I18N.t(on ? 'Zurück zur normalen Größe (Esc)' : 'Karte im ganzen Fenster (Esc: zurück)');
+  function mapFull(on) { if (!on && document.documentElement.dataset.tab === 'karte') return; // im Reiter „Karte & Zeit“ ist sie immer groß
+    const P = host.$('#mapPanel'), b = host.$('#mapFull'); if (P.classList.contains('mapFull') === on) return; P.classList.toggle('mapFull', on); b.classList.toggle('on', on); b.title = I18N.t(on ? 'Zurück zur normalen Größe (Esc)' : 'Karte im ganzen Fenster (Esc: zurück)');
     host.onVoll?.(); if (P.hidden) return; mapLay(); MP.sel >= 0 ? mapSelect(MP.sel, true) : mapFit(); mapDraw(); }
   const mapFitted = () => !!MP.fit && MP.fit[0] === MP.s && MP.fit[1] === MP.tx && MP.fit[2] === MP.ty; // seit dem Einpassen nicht bewegt
   function mapFit() { mapLay(); mapFit0(); MP.fit = [MP.s, MP.tx, MP.ty]; }
@@ -922,6 +923,7 @@ window.LibraryMap = (() => {
   }
   function zeitListeAuf() { const D = host.$('#mapVz'); D.append(ZT.L); D.showModal(); ZT.L.querySelector('input').value = ''; if (matchMedia('(pointer: coarse)').matches) D.querySelector('.dclose').focus(); else ZT.L.querySelector('input').focus(); zeitFilter(); zeitRoll(); }
   function zeitListeZu() { const D = host.$('#mapVz'); if (D.open) D.close(); if (ZT.L && ZT.L.parentElement !== host.$('#mapZeit')) host.$('#mapZeit').append(ZT.L); }
+  async function zeitListe(an) { const da = host.$('#mapWrap').classList.contains('hoch'); if (!an) { ZT.offen = false; zeitForm(); } else if (!da && zeitPlatz() && !document.documentElement.classList.contains('handy')) await zeitKnopf(); } // für den Reiter „Karte & Zeit“
   // Funde sind meist nur ungefähr datiert: Beim Blättern überspringen, in der Liste am Ende ihrer Epoche einklappen
   const zeitPos = () => { let n = 0; ZT.E.forEach((k, i) => { if (k <= ZT.k) n = i; }); return n; }, zeitNach = d => d > 0 ? ZT.E.find(k => k > ZT.k) : ZT.E.filter(k => k < ZT.k).pop();
   function zeitBau() {
@@ -1270,7 +1272,7 @@ window.LibraryMap = (() => {
       get mapVerseSet() { return mapVerseSet; },
       get mapVerseShow() { return mapVerseShow; },
       get MP() { return MP; },
-      get mapFull() { return mapFull; }, get mapVoll() { return mapVoll; }, get mapMerken() { return mapMerken; }, get mapWieder() { return mapWieder; },
+      get mapFull() { return mapFull; }, get mapVoll() { return mapVoll; }, get mapMerken() { return mapMerken; }, get mapWieder() { return mapWieder; }, zeitListe, zeitId: () => MP.over?.zeit && ZT.list?.[ZT.k]?.id || null,
     };
   }
   return { create };
