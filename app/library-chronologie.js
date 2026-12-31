@@ -388,10 +388,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   // Gliederung und Ereignisse der Karte: Platzhalter <span class="zeitS" data-zs="Buch|Stelle|nächste Stelle|Stufen"> mit dem passenden Eintrag füllen.
   // Karte: an jeder Zeile. Gliederung (data-folge): Ereignisse und datierte Worte immer, Könige und Propheten nur, wo sie beginnen
   let fuellT = 0;
-  function stellen() { if (!fuellT) fuellT = setTimeout(async () => { fuellT = 0; if (!document.querySelector('.zeitS')) return; await load(); const da = new Map();
+  function stellen() { if (!fuellT) fuellT = setTimeout(async () => { fuellT = 0; if (!document.querySelector('.zeitS')) return; await load(); const da = new Map(), g = new Map(), fuer = el => { const [book, ref, bis, st] = el.dataset.zs.split('|'); return forSection(D, V, book, ref, bis, +st); };
+    const genau = wo => { if (!g.has(wo)) g.set(wo, new Set([...wo.querySelectorAll('.zeitS')].map(fuer).filter(z => z?.genau).map(z => z.id + z.wann))); return g.get(wo); };
     for (const el of document.querySelectorAll('.zeitS')) {
-      const [book, ref, bis, st] = el.dataset.zs.split('|'), z = forSection(D, V, book, ref, bis, +st), wo = el.closest('#olBody'); if (wo && !da.has(wo)) da.set(wo, new Set([...wo.querySelectorAll('.olzeit')].map(x => x.dataset.zeit + x.dataset.w)));
-      const seen = wo && da.get(wo); if (!z || seen && seen.has(z.id + z.wann)) { el.remove(); continue; } seen?.add(z.id + z.wann);
+      const z = fuer(el), wo = el.closest('#olBody'); if (wo && !da.has(wo)) da.set(wo, new Set([...wo.querySelectorAll('.olzeit')].map(x => x.dataset.zeit + x.dataset.w)));
+      const seen = wo && da.get(wo), k = z && z.id + z.wann; if (!z || seen && (seen.has(k) || !z.genau && genau(wo).has(k))) { el.remove(); continue; } // steht das Ereignis selbst in einem anderen Abschnitt, bekommt nur dieser das Datum
+      seen?.add(k);
       const name = z.name[de() ? 0 : L() === 'he' ? 2 : 1], text = !z.genau && GEBURT.has(z.id) ? '' : ' ' + era(z.wann); // z. B. Jaakows Flucht: das Geburtsdatum passt hier nicht
       el.outerHTML = `<button type="button" class="vfZeit ${wo ? 'evZeit olzeit' : 'evZeit'}" data-zeit="${esc(z.id)}" data-w="${esc(z.wann)}" title="${esc(t('In der Zeitleiste zeigen') + ': ' + name)}">⏳${esc(text)}</button>`;
     } }, 0); }

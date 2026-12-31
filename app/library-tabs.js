@@ -2,7 +2,7 @@
 window.LibraryTabs = (() => {
   'use strict';
   function create({ $, esc, state, isPane2, showTab, showView, saveSession,
-    resetCalendar, loadView, jumpTo, leave = () => {} }) {
+    resetCalendar, loadView, jumpTo, leave = () => {}, enter = () => {} }) {
     // Fenstertitel: zeigt, wo man gerade liest („Mishneh Torah, Foundations of the Torah · Kapitel 1“); in den anderen Reitern der App-Name
     function updateTitle(name) {
       if (isPane2()) return;
@@ -37,6 +37,7 @@ window.LibraryTabs = (() => {
       state.view = { group: null };
       addTab(state.view);
       showTab('read');
+      enter(state.view);
       showView();
     }
     function saveScroll() { if (state.view) { state.view.scroll = window.scrollY; leave(state.view); saveSession(); } }
@@ -47,7 +48,7 @@ window.LibraryTabs = (() => {
       state.tabIdx = i; state.view = state.tabs[i];
       showTab('read');
       showView();
-      if (state.view.group) await loadTabView();
+      if (state.view.group) { enter(state.view); await loadTabView(); }
     }
     const closedTabs = []; // zuletzt geschlossene Tabs (Cmd+Shift+T öffnet sie wieder, wie im Browser)
     async function closeTab(i) {
@@ -62,7 +63,7 @@ window.LibraryTabs = (() => {
         state.tabIdx = Math.min(i, state.tabs.length - 1);
         state.view = state.tabs[state.tabIdx];
         showView();
-        if (state.view.group) await loadTabView();
+        if (state.view.group) { enter(state.view); await loadTabView(); }
       } else renderTabs();
     }
     async function reopenTab() {
@@ -74,7 +75,7 @@ window.LibraryTabs = (() => {
       state.tabs.splice(i, 0, c.t); state.tabIdx = i; state.view = c.t;
       showTab('read');
       showView();
-      if (state.view.group) await loadTabView();
+      if (state.view.group) { enter(state.view); await loadTabView(); }
     }
     $('#tabbar').addEventListener('click', e => {
       if (e.target.id === 'tabNew') return newTab();
