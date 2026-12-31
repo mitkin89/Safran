@@ -3859,10 +3859,13 @@
   let dockRun=0;
   // Füllen Karte oder Zeitleiste den ganzen Tab, gehören sie zu diesem Tab: beim Wechsel verschwinden sie, beim Zurückkommen stehen sie an derselben Stelle
   let vollRun=0;
-  vollMark=(v,da)=>{const a=da&&!v.vollWait?(chronUI.voll?'zeit':mapUI.mapVoll()?'karte':''):v.voll?.art;return a==='zeit'?'⏳':a==='karte'?'🗺':'';};
-  vollLeave=v=>{if(v!==view)return;vollRun++;if(v.vollWait){v.vollWait=false;return;}const z=chronUI.verlassen(),k=z?null:mapUI.mapMerken();v.voll=z?{art:'zeit',m:z}:k?{art:'karte',m:k}:v.voll?.art==='zeit'&&document.documentElement.dataset.tab!=='read'?v.voll:null;if(k)mapUI.mapFull(false);};
+  vollMark=(v,da)=>{const a=da&&!v.vollWait?(chronUI.voll?'zeit':mapUI.mapVoll()?'karte':''):v.voll?.m.voll===false?'':v.voll?.art;return a==='zeit'?'⏳':a==='karte'?'🗺':'';};
+  vollLeave=v=>{if(v!==view)return;vollRun++;if(v.vollWait){v.vollWait=false;return;}const z=chronUI.verlassen(),k=z?null:mapUI.mapMerken(!v.group);v.voll=z?{art:'zeit',m:z}:k?{art:'karte',m:k}:v.voll?.art==='zeit'&&document.documentElement.dataset.tab!=='read'?v.voll:null;if(k)mapUI.mapFull(false);};
   vollEnter=v=>{
     const run=++vollRun,h=v.voll;if(!h)return;if(h.art==='zeit'){v.voll=null;if(!chronUI.voll)chronUI.wieder(h.m);renderTabs();return;}
+    if(!v.group){ // Tab ohne Buch (leer oder Suche): dort hängt die Karte an keinem Abschnitt, sie kommt gleich zurück
+      v.vollWait=true;mapUI.mapOpen();requestAnimationFrame(()=>requestAnimationFrame(()=>{if(run!==vollRun||view!==v)return;v.vollWait=false;v.voll=null;mapUI.mapWieder(h.m);renderTabs();}));return;
+    }
     v.vollWait=true;const t0=Date.now(),iv=setInterval(()=>{ // die Karte kommt mit den Werkzeugen des Tabs zurück, wenn der Abschnitt geladen ist
       if(run!==vollRun||view!==v)return clearInterval(iv);
       if(($('#mapPanel').hidden||v.dockWait)&&Date.now()-t0<6000)return;
