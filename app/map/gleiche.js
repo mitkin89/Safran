@@ -1,6 +1,6 @@
 // Derselbe Ort unter anderem Namen: Josephus und Makkabäer (ToposText, griechische Namen) und rabbinische Literatur (ALMA) → Bibelort „Name|Länge“ aus places.js.
 // So stehen alle Erwähnungen eines Ortes auf einer Karte beisammen. n: unter diesem Namen führen (kein Bibelort). Nur gesicherte Gleichsetzungen;
-// nicht aufgenommen: Idumäa/Edom (andere Gegend), Syrien/Aram, Thamna, Jotapata/Jotba, Cypros (Insel oder Festung).
+// Timna in Ber. R. 85,6 und j. Sota 1,8 ist das der Tora und Schimschons, nicht Jehoschuas Timnat-Cheres. nicht aufgenommen: Idumäa/Edom (andere Gegend), Syrien/Aram, Jotapata/Jotba, Gofna/Ofni, Cypros (Insel oder Festung).
 window.KARTEN_GLEICH = {
   'Scythopolis/Nysa (Palestine)': 'Beth-shan|35.503', 'Ake/Ptolemais (Israel)': 'Acco|35.088', 'Antipatris/Aphek (Palestina)': 'Aphek|34.93', 'Arados (Arwad)': 'Arvad|35.858', 'Azotos (Palestine)': 'Ashdod|34.658',
   'Ashqelon (Israel)': 'Ashkelon|34.546', 'Esbous/Heshbon (Syria)': 'Heshbon|35.809', 'Hierichous (Palestine)': 'Jericho|35.445', 'Ioppe (Israel)': 'Joppa|34.753', 'Ekbatana (Persia)': 'Ecbatana|48.516', 'Byblos (Lebanon)': 'Gebal|35.646',
@@ -9,4 +9,6 @@ window.KARTEN_GLEICH = {
   'Garizin Mt. (Palestine)': 'Mount Gerizim|35.273', 'Euphrates R. (Mesopotamia)': 'Euphrates|47.442', 'Jordan river (Palestine)': 'Jordan|35.558', 'Galilaea (Palestine)': 'Galilee|35.527', 'Iudaea (Palestine)': 'Judea|35.234', 'Aigyptos (Egypt)': 'Egypt|31.308',
   'Libanos Mt. (Phoenicia)': 'Lebanon|35.584', 'Tigris R (Mesopotamia)': 'Tigris|47.442', 'Persia': 'Persia|48.516', 'Media': 'Media|48.516', 'Assyria (Asia)': 'Assyria|43.153', 'Babylonia (Mesopotamia)': 'Babylonia|44.422', 'Nile River (Egypt)': 'Nile|30.367', 'Asphaltitis Lake (Palestine)': 'Salt Sea|35.5',
   'Neapolis': 'Shechem|35.282', 'Sevasti': 'Samaria|35.195', 'Dhiban': 'Dibon|35.777', "Beit Ba'al Me'on": 'Baal-meon|35.735', 'Pi-Rameses': 'Rameses|31.834', 'Socho': 'Socoh|34.975',
-  'Beirut': 'Berytus (Lebanon)|35.', 'Apamea': 'Apameia (Syria)|36.', 'Sartaba': 'Alexandreion (Palestine)|35.', 'Iamneia (Palestine)': { n: 'Yavneh' } };
+  'Beirut': 'Berytus (Lebanon)|35.', 'Apamea': 'Apameia (Syria)|36.', 'Sartaba': 'Alexandreion (Palestine)|35.', 'Iamneia (Palestine)': { n: 'Yavneh' }, 'Adiabeni': { n: 'Adiabene' }, 'Adiabene': 'Adiabene|', 'Italy': 'Italia region (Italy)|',
+  'Ammon': 'Ammon|35.934', 'Kiryat Arba': 'Hebron|35.102', 'Yavan': 'Javan|27.5', 'Red Sea': 'Red Sea|33', 'Sinai': 'Mount Sinai|33.973', 'Nile': 'Nile|30.367', 'Cyprus': 'Cyprus|33', 'Rhodos': 'Rhodes|28.211', 'Golan (of Bashan)': 'Golan|35.935',
+  'Beth Anath': 'Beth-anath|35.433', 'Kibroth Hattaavah': 'Kibroth-hattaavah|34.275', 'ha-Sharon': 'Sharon|34.883', 'Ein Eitam': 'Etam|35.179', 'Thamna/Timnath (Palestina)': 'Timnath-heres|35.107', 'Timnah': 'Timnah|34.91' };
