@@ -1526,6 +1526,8 @@
     "Regen im Jahr": "rain per year",
     "Regen im Jahr in Millimetern, heutige Werte. Unter etwa 200 mm wächst Getreide ohne Bewässerung kaum noch.": "Rain per year in millimetres, present-day values. Below about 200 mm grain hardly grows without irrigation.",
     "Tübinger Bibelatlas": "Tübingen Bible Atlas",
+    "assyrische Provinz": "Assyrian province",
+    "Nachbarn im Perserreich": "neighbours in the Persian empire",
     "Zur selben Zeit": "At the same time",
     "Was das Buch erzählt": "What the book tells",
     "Nachschlagen": "Look up",

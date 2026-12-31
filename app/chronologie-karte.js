@@ -16,6 +16,7 @@ return {
   // Väter und Auszug
   awraham: { o: [['Haran|39.033', 'Charan', 'Haran', 'חרן'], SI, HE], r: ['003', '001', '005', '019'] }, jizchak: { o: [BS, ['Gerar|34.606', 'Gerar', 'Gerar', 'גרר']], r: ['025', '026'] }, jaakow: { o: [['Beer-lahai-roi|34.333', 'Beer Lachai Roi', 'Beer-lahai-roi', 'באר לחי ראי'], ['Haran|39.033', 'Charan', 'Haran', 'חרן']], r: ['027', '028', '029'] },
   josef: { o: [HE, ['Dothan|35.24', 'Dotan', 'Dothan', 'דותן'], GO], r: ['031', '034'] }, 'jaakow-aegypten': { o: [BS, GO], r: ['035'] }, unterdrueckung: { o: [RA], r: ['039', '040'] }, 'auszug-e': { o: [RA], r: ['042', '043'] },
+  nechemja: { o: [J] },
   jerowam2: { o: [SO, ['Dan|35.652', 'Dan', 'Dan', 'דן']] },
   einzug: { o: [['Jericho|35.445', 'Jericho', 'Jericho', 'יריחו']], r: ['054', '055', '056', '061', '064'] }, merenptah: { o: [TH] },
   // Richter
