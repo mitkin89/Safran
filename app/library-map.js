@@ -846,9 +846,9 @@ window.LibraryMap = (() => {
   }
   function vzMalen() { const q = host.$('#mapVzQ').value.trim(), f = mqFold(q), g = window.DictSchreibung?.fold?.(q) || '', l = vzListe().filter(x => !f || vzPasst(x.such, f, g)); let e = -1;
     host.$('#mapVzL').innerHTML = l.map(x => { const n = VZE.findIndex(y => x.jahr > y[0]), h = n !== e ? `<h4>${host.esc(I18N.t(VZE[e = n][1]))}</h4>` : ''; return `${h}<button type="button" data-vz="${x.k}"><i>${vzBild(x.k)}</i><span>${host.esc(x.name)}</span><small>${host.esc(x.wann)}</small></button>`; }).join('') || `<p class="muted">${host.esc(I18N.t('Keine Karte gefunden.'))}</p>`; }
-  async function vzAuf() { try { await zeitLaden(); } catch { /* dann ohne Zeitangaben */ } const D = host.$('#mapVz'); host.$('#mapVzQ').value = ''; vzMalen(); if (!D.open) D.showModal(); host.$('#mapVzL').scrollTop = 0; if (matchMedia('(pointer: coarse)').matches) D.querySelector('.dclose').focus(); else host.$('#mapVzQ').focus(); }
-  if (BM) { host.$('#mapVzB').onclick = vzAuf; host.$('#mapVzQ').oninput = vzMalen; host.$('#mapVzQ').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); host.$('#mapVzL [data-vz]')?.click(); } };
-    host.$('#mapVz').onclick = e => { const b = e.target.closest('[data-vz]'); if (e.target.id === 'mapVz' || b?.dataset.vz === 'x') host.$('#mapVz').close(); else if (b) karteGo(b.dataset.vz); }; window.__karteFind = q => { if (!ZT.list) zeitLaden().catch(() => {}); return karteFind(q).filter(x => x.k[0] !== 't').map(x => ({ ...x, bild: vzBild(x.k) })); }; window.__karteGo = karteGo; }
+  async function vzAuf() { try { await zeitLaden(); } catch { /* dann ohne Zeitangaben */ } const D = host.$('#mapVz'); host.$('#mapVzQ').value = ''; vzMalen(); const an = !!MP.over?.zeit, z = host.$('#mapVzZ'); z.dataset.vz = an ? 'aus' : 't'; z.textContent = '⏳ ' + I18N.t(an ? 'Zeitleiste schließen' : 'Zeitleiste öffnen'); if (!D.open) D.showModal(); host.$('#mapVzL').scrollTop = 0; if (matchMedia('(pointer: coarse)').matches) D.querySelector('.dclose').focus(); else host.$('#mapVzQ').focus(); }
+  if (BM) { host.$('#mapVzQ').oninput = vzMalen; host.$('#mapVzQ').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); host.$('#mapVzL [data-vz]')?.click(); } };
+    host.$('#mapVz').onclick = e => { const b = e.target.closest('[data-vz]'); if (e.target.id === 'mapVz' || b?.dataset.vz === 'x') host.$('#mapVz').close(); else if (b?.dataset.vz === 'aus') { host.$('#mapVz').close(); zeitAus(); mapRefresh(); } else if (b) karteGo(b.dataset.vz); }; window.__karteFind = q => { if (!ZT.list) zeitLaden().catch(() => {}); return karteFind(q).filter(x => x.k[0] !== 't').map(x => ({ ...x, bild: vzBild(x.k) })); }; window.__karteGo = karteGo; }
   function mapQShow() {
     if (!ZT.list && !mapQShow.zt) { mapQShow.zt = 1; zeitLaden().then(() => { if (host.$('#mapQ').value.trim() && document.activeElement === host.$('#mapQ')) mapQShow(); }, () => {}); }
     if (!window.OSHB_LEMMAS && !mapQShow.ld) { mapQShow.ld = 1; window.loadScript('dict-schreibung.js', () => window.DictSchreibung).then(() => { if (host.$('#mapQ').value.trim()) mapQShow(); }, () => {}); const sc = document.createElement('script'); sc.src = 'oshb-lemmas.js'; sc.onload = () => { if (host.$('#mapQ').value.trim()) mapQShow(); }; document.head.appendChild(sc); }
@@ -1049,7 +1049,7 @@ window.LibraryMap = (() => {
     host.$('#mapZeit')?.querySelectorAll('.mzWege').forEach(d => { const an = +d.dataset.von === ZT.k; d.hidden = !an; d.previousElementSibling.setAttribute('aria-expanded', String(an)); if (an) d.querySelectorAll('[data-weg]').forEach(x => { const on = x.dataset.weg === MP.route?.id; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); }); });
   }
   function zeitStand() { // Leiste passend zum Zustand der Karte
-    const on = !!MP.over?.zeit, b = host.$('#mapZeit'); if (!b) return; b.hidden = !on; host.$('#mapWrap').classList.toggle('zeit', on); host.$('#mapZeitB').classList.toggle('on', on); host.$('#mapZeitB').setAttribute('aria-pressed', String(on)); zeitForm(); if (!on) { zeitLauf(false); return; }
+    const on = !!MP.over?.zeit, b = host.$('#mapZeit'); if (!b) return; b.hidden = !on; host.$('#mapWrap').classList.toggle('zeit', on); host.$('#mapZeitB').classList.toggle('on', on); zeitForm(); if (!on) { zeitLauf(false); return; }
     const k = ZT.list.findIndex(s => `${s.wann} · ${s.name}` === MP.over.label); if (k >= 0) ZT.k = k; const s = ZT.list[ZT.k];
     b.querySelector('.mzOben b').innerHTML = `<span>${host.esc(s.wann)}</span> ${host.esc(s.name)}`; const r = b.querySelector('input'); r.value = ZT.k; r.setAttribute('aria-valuetext', MP.over.label); b.querySelector(`option[data-s="${s.sec}"]`).selected = true;
     b.querySelector('[data-z="-1"]').disabled = !ZT.k; b.querySelector('[data-z="1"]').disabled = ZT.k === ZT.list.length - 1;
@@ -1077,7 +1077,7 @@ window.LibraryMap = (() => {
     try { host.$('#mapBord').checked = localStorage.getItem('mapBord') === '1'; } catch { /* egal */ }
     host.$('#mapBtn').onclick = () => { if (!host.$('#mapPanel').hidden) { host.$('#mapPanel').hidden = true; return; } mapHistClear(); MP.jer = false; mapJerBtn(); mapOpen(); };
     host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
-    host.$('#mapZeitB').onclick = () => { if (MP.over?.zeit) { zeitAus(); mapRefresh(); } else zeitAn(); };
+    host.$('#mapZeitB').onclick = vzAuf;
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
     host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
     const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { b.setAttribute('aria-pressed', String(MPER.has(b.dataset.p))); b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
