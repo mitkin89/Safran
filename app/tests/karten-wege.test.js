@@ -16,3 +16,6 @@ test('Wer dort zieht: jede Angabe gehört zu einer vorhandenen Linie', () => {
   require('../map/wer.js'); for (const [id, w] of Object.entries(window.WEGE_WER)) { assert.ok(R.get(id), id); for (const [n, x] of Object.entries(w)) { assert.ok(+n === 0 || R.get(id).lines[n - 1], id + '/' + n); assert.equal(x.length, 2); } assert.ok(!w[0] || Object.keys(w).length === 1, id); }
   assert.equal(R.get('123').ref, 'II Chronicles 20:1'); assert.equal(R.get('123').o, undefined); // über En-Gedi gegen Jehoschafat, nicht 2 Kön 3
 });
+test('Awrams Weg nach Ägypten steht nur einmal in der Liste (in der Quelle doppelt: 004 und 005)', () => {
+  const l = window.BROUTES.filter(r => /^Awram.*Ägypten/.test(r.de)); assert.deepEqual(l.map(r => [r.id, r.ref]), [['005', 'Genesis 12:10']]);
+});

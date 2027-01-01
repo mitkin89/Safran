@@ -24,7 +24,8 @@ module.exports=async({win,js,waitFor})=>{
   assert(await js("((b,h)=>b.left===0&&Math.abs(b.top-h.bottom)<=1&&Math.round(b.width)===document.documentElement.clientWidth&&Math.round(b.bottom)===innerHeight)(document.querySelector('#mapPanel').getBoundingClientRect(),document.querySelector('body > header').getBoundingClientRect())"),'Karte füllt das Fenster unter der Tableiste');
   assert(await js("(b=>!!document.elementFromPoint(b.left+15,b.top+b.height/2)?.closest('#tabbar'))(document.querySelector('#tabbar .tab.active').getBoundingClientRect())"),'Tabs bleiben bei großer Karte anklickbar');
   assert(await js("(b=>document.elementFromPoint(b.left+b.width/2,b.top+b.height/2)?.id==='mapQ')(document.querySelector('#mapQ').getBoundingClientRect())"),'Ortssuche im ganzen Fenster erreichbar');
-  await js(esc);assert(await js("document.querySelector('#mapOpts').hidden")&&await has('mapFull'),'Esc schließt zuerst die Ebenen');
+  // breite Karte: die Ebenen liegen fest in der oberen Leiste, Esc verlässt gleich das ganze Fenster; sonst schließt Esc zuerst die Ebenen
+  if(await js("document.querySelector('#mapOben').hidden")){await js(esc);assert(await js("document.querySelector('#mapOpts').hidden")&&await has('mapFull'),'Esc schließt zuerst die Ebenen');}
   await js(esc);assert(!(await has('mapFull'))&&await js("!document.querySelector('#mapPanel').hidden"),'Esc verlässt das ganze Fenster');
   await js("document.querySelector('#mapFold').click()");assert(!(await has('mapOff')),'Text wieder da');
   // Ortssuche: „Lachish“ / hebräisch

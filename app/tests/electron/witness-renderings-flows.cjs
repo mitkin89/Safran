@@ -35,7 +35,7 @@ module.exports=async({js,waitFor,win})=>{
  await js("document.querySelector('#wcTr .wcTrR.open').click();document.querySelector('#wcTr .wcTrSum').scrollIntoView({block:'start'})");
  await js("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
  await win.webContents.capturePage().then(image=>require('fs').writeFileSync('/tmp/safran-witness-renderings.png',image.toPNG()));
- await js("document.querySelector('#wcTr .wcTrCmpB').click();document.querySelector('#wcTr [data-src=Samaritan]').click()");
+ await js("document.querySelector('#wcTr .wcTrCmpB[data-cmp=Samaritan]').click()");
  await waitFor("document.querySelector('#wcTr .wcTrBody.cmp .wcTrP')",'Vergleich gruppierter Fassungen');
  await js("document.querySelector('#wcTr .wcTrP').click()");
  await waitFor("document.querySelector('#wcTr .ln2 .de[lang=syr]')",'Vergleich mit Originalformen');

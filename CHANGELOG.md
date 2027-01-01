@@ -2,12 +2,19 @@
 
 ### Unreleased
 
+- **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 of 5 verses”.
+- **People, passages from DAHPN:** parallel passages (“par. 1Chr …”) were read as verse numbers; about 250 wrong passages are gone, several bearers now sit with the right person (Nehemiah the cupbearer, Caleb son of Hezron).
+- **Downloads:** a late progress message no longer overwrites “Done”.
+- **Word card, choosing a version:** one button opens a list like the one of the versions, grouped by language, with the number of occurrences and “Compare” on every line. It replaces the crowd of buttons above the chart and above the form tables.
+- **Word card, “↗ Dictionary”:** opens the article in the dictionary of the tool bar, no longer in the large dictionary view; ← leads back to the card.
+- **Space & time:** the ▶ button of the list is gone. The tab has a new name, and its two buttons “Map” and “Timeline” are larger and fill the whole width of the list on the left.
+- **Map, routes:** Abram’s way to Egypt was listed twice in the source; it is now one route, “from the Negev to Egypt” (Genesis 12:10).
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
 - **Word card:** the button “Look up in the dictionary” is gone; the articles stand at the bottom of the card, and ↗ opens each dictionary.
 - **Places, reference works:** a button for Hamburger, the Encyclopaedia Judaica or the Jüdisches Lexikon appears only if there is an article, also under a slightly different spelling (Paddan-aram / Paddan Aram).
 - **Map, routes of a person:** opened from the word card, the map now shows the places the routes start and end at, not the places that were open before.
-- **Tab “Map & time”:** places, periods, borders, roads and rain stand open in the bar at the top; the menu on the map is no longer needed there. The map beside the text looks the same once it is wide enough; if there is no room for both columns, one opens as the other closes.
+- **Tab “Space & time”:** places, periods, borders, roads and rain stand open in the bar at the top; the menu on the map is no longer needed there. The map beside the text looks the same once it is wide enough; if there is no room for both columns, one opens as the other closes.
 - **Map:** the list “Time & maps” now stands on the left and the text on the right. Two slim handles at the edges of the map open and close them.
 - **Map, texts and inscriptions:** the two buttons 🏛 and 🪨 are gone. Ancient Near Eastern texts (COS, TUAT) and inscriptions with papyri are now maps of their own at the top of “Time & maps”: every findspot with its name and, if it is a single one, the name of the find; a number appears only where several fall together. The places stand on the left, and a click shows the texts. The ? and ⌂ buttons are gone too.
 - **Map, place:** the list of possible locations with percentages is gone, also on the map itself. If the identification is doubtful, the line under the name says “location uncertain”.
@@ -16,12 +23,12 @@
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
 - **Suggestions while typing Hebrew:** word cards and persons now appear from three letters on (אבימל → אֲבִימֶלֶךְ), not only once the whole word is typed.
 - **Word card:** the line “Most frequent: …” under the chart is gone, the bars show the same.
-- **New tab “Map & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.
+- **New tab “Space & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.
 - **Word card, names:** the person meant now stands compactly right under the name, and “👤 Proper noun” (📍 for places) next to the title. For names the grammar filter is gone, and the Strong number no longer takes up space on any card.
 - **Topics:** every source now quotes its text; long passages are shortened and open with a click. Related topics take three lines at most: family, what it belongs to, more on this. Introductions by Sefaria appear only in the language of the interface.
 - **Map:** the passage of a route is shown large above it.
 - **Map, hover hints:** pointing at a territory outlines it and shows what the legend says about it; a place on a theme sheet shows its entry.
-- **Map:** ‹ › and ▶ now step through events only.
+- **Map:** ‹ › now step through events only.
 - **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.
 - **Map, one entry instead of three:** an event, its realm and its theme sheet now share one line in the list and open together, e.g. the revolt against Rome. Reigns are marked, so that “Herod reigns” is not mistaken for a single event.
 - **Word card, bearers of the same name:** every person now has a short description (e.g. *Achish, king of Gath; called Abimelech in Psalm 34:1*), routes on the map appear only with the person meant, and the lines to open are easier to spot. In 1 Chronicles 12 each name now counts only in its own verse, not in all 38; links are readable in dark mode. The arrow ↗ next to a person, and the names of relatives, open that person’s own card; the DAHPN article is linked at the bottom of the card.

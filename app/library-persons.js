@@ -204,16 +204,19 @@ window.LibraryPersons = (() => {
       const TIP = '<span title="' + esc(t('Personen, Verwandte und Stellen')) + '">STEPBible TIPNR</span>';
       const quelle = (ks, haupt) => { const l = ks.filter(([, id], j) => id && ks.findIndex(x => x[1] === id) === j).map(([label, id]) => `<a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(label)}">${esc(t('Artikel bei DAHPN'))}</a>`); if (haupt) l.push(TIP); return l.length ? `<div class="psQu muted">${l.join(' · ')}</div>` : ''; };
       const verses = n => esc(I18N.t(n === 1 ? '1 Vers' : '{} Verse', n));
+      // Trägt die Person mehrere Namen, zählt zuerst der Name dieser Karte: „1 von 5 Versen“ (Awimelech ben Ewjatar heißt viermal Achimelech)
+      const zahl = i => { const n = filterRefs(i).size, da = formsOf(i).find(g => g.f[2] === num(lemma))?.refs.length ?? n;
+        return da < n ? `<span title="${esc(t('So oft steht die Person unter diesem Namen; die übrigen Verse nennen sie anders'))}">${esc(I18N.t('{} von {} Versen', da, n))}</span>` : verses(n); };
       const person = ({ i, here }, k) => {
-        const p = T.p[i], refs = [...filterRefs(i)], f = p[0].find(x => x[2] === num(lemma)) || p[0][0], ks = kzAll(i, f[0]);
+        const p = T.p[i], f = p[0].find(x => x[2] === num(lemma)) || p[0][0], ks = kzAll(i, f[0]);
         const fk = lemmaKey(f[2], f[0], f[3]), fl = fk && (window.OSHB_LEMMAS || {})[fk], fde = I18N.lang === 'de' && fl ? cleanGloss(fl[2]) : '';
         const alt = deOk(fde, f[1]) ? fde : '', nm = { ...name(i), show: I18N.lang === 'de' && eigen(f) || alt || f[1], alt: alt || f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         if (k > 0) // weitere Namensträger: eine Zeile – Kennzeichnung (oder Name), rechts die Zahl der Verse
-          return `<details class="psPerson psOther"><summary><span class="psTitle"><span>${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}${auf(i)}</span>${meistHtml(i, num(lemma), ks.map(x => x[0]).join(' '))}</span><span class="psN muted">${verses(refs.length)}</span></summary>`
+          return `<details class="psPerson psOther"><summary><span class="psTitle"><span>${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}${auf(i)}</span>${meistHtml(i, num(lemma), ks.map(x => x[0]).join(' '))}</span><span class="psN muted">${zahl(i)}</span></summary>`
             + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
         return `<div class="psPerson psMain"><div class="psKopfZ"><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)}</span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}${meistHtml(i, num(lemma), ks.map(x => x[0]).join(' '))}</span>`
-          + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></div>`
+          + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${zahl(i)}</span></span></div>`
           + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks, true)}</div></div>`;
       };
       // kopf: die gemeinte Person, kommt kompakt in den Kopf der Wortkarte; sec: die weiteren Namensträger (null, wenn es keine gibt)
