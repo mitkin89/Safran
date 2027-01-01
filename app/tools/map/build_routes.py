@@ -1,13 +1,13 @@
 # UBS Bible Routes (CC BY-SA 4.0, © United Bible Societies 2023, Leen Ritmeyer) -> map/routes.js
 # Aufruf: build_routes.py <ubs-bible-routes/GeoJsonRoutes> <out.js>
+# 004 (Negev -> Ägypten) ist in der Quelle derselbe Weg wie 005 und entfällt.
 # Die Bibelstellen (ref) und deutschen Titel sind unsere Zuordnung nach dem Dateinamen (grob: Anfang der Erzählung).
 import json, glob, os, re, sys
 src, out = sys.argv[1], sys.argv[2]
 T = """001|Abrams Reise nach Haran|Genesis 11:31
 002|Awrams Reise nach Damaskus|Genesis 15:2
 003|Awrams Reise nach Sichem|Genesis 12:6
-004|Awrams Reise vom Negev nach Ägypten|Genesis 12:9
-005|Awrams Reise nach Ägypten|Genesis 12:10
+005|Awrams Reise vom Negev nach Ägypten|Genesis 12:10|Abram's Journey from the Negev to Egypt
 007|Einfall der Könige aus Mesopotamien|Genesis 14:1
 008|Schlacht im Tal Siddim|Genesis 14:8
 009|Plünderung Sodoms|Genesis 14:11
