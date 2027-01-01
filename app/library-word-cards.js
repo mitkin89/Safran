@@ -695,7 +695,18 @@ window.LibraryWordCards = (() => {
   const wcNum = n => n.toLocaleString(I18N.loc);
   // Beschriftung über dem höchsten Balken: Buch und Zahl zusammen, damit sie sich nicht überdecken; am Rand bündig statt mittig, sonst wäre sie abgeschnitten
   const wcPeakHtml = (book, value, i, n) => `<span class="wcPeak${i < n * 0.12 ? ' l' : i > n * 0.88 ? ' r' : ''}">${host.esc(fmBook(book))} <b>${host.esc(value)}</b></span>`;
-  function wcPeakSet(card, book, value) { const l = [...card.querySelectorAll('#wcDist .wcBar')], i = l.findIndex(b => b.dataset.b === book); l.forEach(b => b.querySelector('.wcPeak')?.remove()); if (i >= 0) l[i].insertAdjacentHTML('beforeend', wcPeakHtml(book, value, i, l.length)); }
+  function wcPeakSet(card, book, value) { const l = [...card.querySelectorAll('#wcDist .wcBar')], i = l.findIndex(b => b.dataset.b === book); l.forEach(b => b.querySelector('.wcPeak')?.remove()); if (i >= 0) l[i].insertAdjacentHTML('beforeend', wcPeakHtml(book, value, i, l.length)); wcZahlen(card); }
+  // Zahl über jedem Balken, damit auch ein einzelner Beleg auffällt. Wo es eng wird, gehen die niedrigen Balken vor: Die hohen sieht man auch so
+  let wcZahlRO = null;
+  function wcZahlen(card) {
+    const plot = card.querySelector('#wcDist .wcPlot'); if (!plot) return; plot.querySelectorAll('.wcN').forEach(x => x.remove());
+    const bars = [...plot.querySelectorAll('.wcBar')], box = x => x.getBoundingClientRect(), voll = bars.filter(b => !b.classList.contains('zero')).map(b => [b, box(b.firstElementChild)]), weg = bars.map(b => b.querySelector('.wcPeak')).filter(Boolean).map(box);
+    for (const b of bars) if (b.dataset.n && !b.classList.contains('zero') && !b.querySelector('.wcPeak')) b.insertAdjacentHTML('beforeend', `<em class="wcN" aria-hidden="true">${host.esc(b.dataset.n)}</em>`);
+    { const P = box(plot); for (const x of plot.querySelectorAll('.wcN')) { const r = box(x); if (r.left < P.left) x.classList.add('l'); else if (r.right > P.right) x.classList.add('r'); } } // am Rand bündig
+    const trifft = (a, c) => a.left < c.right && c.left < a.right && a.top < c.bottom && c.top < a.bottom;
+    for (const [b, x, r] of voll.map(([b, h]) => [b, b.querySelector('.wcN'), h]).filter(v => v[1]).sort((a, c) => a[2].height - c[2].height).map(v => [v[0], v[1], box(v[1])])) if (weg.some(w => trifft(r, w)) || voll.some(([o, h]) => o !== b && trifft(r, h))) x.remove(); else weg.push(r);
+    if (typeof ResizeObserver !== 'undefined' && plot.dataset.ro !== '1') { plot.dataset.ro = '1'; wcZahlRO?.disconnect(); let w = plot.clientWidth; wcZahlRO = new ResizeObserver(() => { if (plot.clientWidth !== w) { w = plot.clientWidth; wcZahlen(card); } }); wcZahlRO.observe(plot); }
+  }
   function wcRender(token, cur) {
     const { D, mdl, F, greek, targum, family } = fmCur, card = host.$('#wcBody');
     const ds = F.dist(D, mdl), max = Math.max(1, ...ds.map(x => x.n)), nb = ds.filter(x => x.n).length;
@@ -703,7 +714,7 @@ window.LibraryWordCards = (() => {
     let k = 0;
     const groups = (greek || targum ? D.groups : TANAKH_PARTS).map(([name, cnt]) => { const part = ds.slice(k, k + cnt); k += cnt; return { name, part }; });
     const peak = ds.reduce((a, x) => x.n > (a ? a.n : 0) ? x : a, null);
-    const bar = x => `<button type="button" class="wcBar${x.n ? '' : ' zero'}" data-b="${host.esc(x.book)}" style="--h:${(x.n / max * 100).toFixed(1)}" aria-label="${host.esc(fmBook(x.book) + ': ' + x.n)}"><i></i>${x === peak ? wcPeakHtml(x.book, wcNum(x.n), ds.indexOf(x), ds.length) : ''}</button>`;
+    const bar = x => `<button type="button" class="wcBar${x.n ? '' : ' zero'}" data-b="${host.esc(x.book)}" data-n="${host.esc(wcNum(x.n))}" style="--h:${(x.n / max * 100).toFixed(1)}" aria-label="${host.esc(fmBook(x.book) + ': ' + x.n)}"><i></i>${x === peak ? wcPeakHtml(x.book, wcNum(x.n), ds.indexOf(x), ds.length) : ''}</button>`;
     const tf = F.topForms(mdl, 8);
     const chip = x => `<button type="button" class="fmF${x.pre ? ' pre' : ''}${cur && (!x.lemma || x.lemma === fmCur.lemma) && cur.form === x.f ? ' cur' : ''}" data-i="${x.i}"><span lang="${targum ? 'arc' : greek ? 'grc' : 'he'}" dir="${greek ? 'ltr' : 'rtl'}">${host.esc(x.f)}</span><small>${wcNum(x.n)}×</small>${x.lemma ? `<small class="wcFormLemma" dir="auto">${host.esc(wcLemmaLabel(x.lemma))}</small>` : ''}</button>`;
     card.innerHTML = `<div class="wcAct"><button type="button" class="wcAll" title="${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : targum ? 'Alle Stellen dieses Wortes' : greek ? 'Startet die Suche nach diesem Wort in der Septuaginta (Treffer „Alle Formen“)' : 'Startet die Suche nach diesem Wort im hebräischen Tanach (Treffer „Alle Formen“)'))}">${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : 'Alle Stellen dieses Wortes'))} <small>${wcNum(mdl.total)}</small></button></div>
@@ -719,6 +730,7 @@ window.LibraryWordCards = (() => {
       <section class="wcSec" id="wcQum" hidden></section>
       <section class="wcSec" id="wcTummim" hidden></section>
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
+    wcZahlen(card);
     if (!greek && !targum && isName(fmCur.lemma, family)) { // Eigenname: Plätze oben, Knöpfe zur Verteilung; nur eine Form: keine Formenliste
       card.insertAdjacentHTML('afterbegin', '<div data-slot="person"></div><div data-slot="place"></div><div data-slot="onoma"></div>');
       const dist = card.querySelector('#wcDist'); dist.querySelector('.wcChart')?.after(card.querySelector('.wcAct'));
@@ -736,7 +748,7 @@ window.LibraryWordCards = (() => {
         btn.onclick = () => {
           const on = btn.getAttribute('aria-pressed') !== 'true'; btn.setAttribute('aria-pressed', String(on)); btn.classList.toggle('on', on);
           const ds = wcDistNow(), max = Math.max(1, ...ds.map(x => x.n)), rel = relOf(ds), mx = Math.max(1e-9, ...rel);
-          card.querySelectorAll('.wcBar').forEach(b => { const i = ds.findIndex(x => x.book === b.dataset.b); if (i < 0) return; b.style.setProperty('--h', (on ? rel[i] / mx * 100 : ds[i].n / max * 100).toFixed(1)); b.setAttribute('aria-label', fmBook(ds[i].book) + ': ' + (on ? rel[i].toFixed(2) + ' ' + I18N.t('je 1000 Wörter') : ds[i].n)); });
+          card.querySelectorAll('.wcBar').forEach(b => { const i = ds.findIndex(x => x.book === b.dataset.b); if (i < 0) return; b.style.setProperty('--h', (on ? rel[i] / mx * 100 : ds[i].n / max * 100).toFixed(1)); b.dataset.n = on ? rel[i].toFixed(1).replace('.', I18N.lang === 'de' ? ',' : '.') : wcNum(ds[i].n); b.setAttribute('aria-label', fmBook(ds[i].book) + ': ' + (on ? rel[i].toFixed(2) + ' ' + I18N.t('je 1000 Wörter') : ds[i].n)); });
           const pi = on ? rel.indexOf(Math.max(...rel)) : ds.findIndex(x => x.n === max); wcPeakSet(card, ds[pi]?.n ? ds[pi].book : '', on ? mx.toFixed(1).replace('.', I18N.lang === 'de' ? ',' : '.') + ' ‰' : wcNum(max));
         };
       }, () => {});
@@ -826,7 +838,7 @@ window.LibraryWordCards = (() => {
     const peak = ds.reduce((a, x) => x.n > (a ? a.n : 0) ? x : a, null);
     const nb0 = card.querySelector('.wcNormB[aria-pressed=true]'); if (nb0) { nb0.setAttribute('aria-pressed', 'false'); nb0.classList.remove('on'); }
     card.querySelectorAll('.wcBar').forEach(b => { const x = ds.find(q => q.book === b.dataset.b); if (!x) return;
-      b.style.setProperty('--h', (x.n / max * 100).toFixed(1)); b.classList.toggle('zero', !x.n); b.setAttribute('aria-label', fmBook(x.book) + ': ' + x.n); });
+      b.style.setProperty('--h', (x.n / max * 100).toFixed(1)); b.classList.toggle('zero', !x.n); b.dataset.n = wcNum(x.n); b.setAttribute('aria-label', fmBook(x.book) + ': ' + x.n); });
     wcPeakSet(card, peak?.book || '', wcNum(max));
     const h4 = card.querySelector('#wcDist h4'), sm = h4?.querySelector(':scope > small'); if (sm) sm.textContent = total === 1 ? I18N.t('1 Beleg in 1 von 39 Büchern') : I18N.t('{} Belege in {} von 39 Büchern', wcNum(total), nb);
     h4?.querySelector('.wcPsF')?.remove();

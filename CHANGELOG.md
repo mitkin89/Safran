@@ -27,6 +27,7 @@
 - **Map:** the name Zered no longer stands in Sinai but at its stream in Jordan.
 - **Map, finds:** all finds now share one map: a picture at every findspot, a list on the left, and a click shows the picture large. They no longer fill the list of events. A place also lists its finds.
 - **Map on the phone:** the white fields on the map are gone. Layers and the list of events and maps are two small buttons beside the search field; a tap on the grey handle folds the text away.
+- **Word card, occurrences:** the number now stands above every bar, so a single occurrence in a book is no longer overlooked.
 - **Search field on the phone:** a tap on the title now opens the same all-in-one field as on the computer: besides passages it suggests word cards, people, places, maps, timeline entries, topics and searches.
 - **Timeline on the phone:** the head with periods and switches slides away while you scroll down and returns as soon as you scroll up.
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
