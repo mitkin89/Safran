@@ -758,7 +758,7 @@ window.I18N_HE = {
 "Kinder": "ילדים",
 "1 Vers": "פסוק אחד",
 "{} Verse": "{} פסוקים",
-"{} mit allen Namen": "{} בכל השמות", "{} Verse als {}": "{} פסוקים בשם {}", "1 Vers als {}": "פסוק אחד בשם {}", "in diesem Vers gemeint": "הכוונה בפסוק זה", "Person und Volk zusammen gezählt": "האדם והעם נספרו יחד", "Person, Stamm und Königreich zusammen gezählt": "האדם, השבט והממלכה נספרו יחד", "Person und Stamm zusammen gezählt": "האדם והשבט נספרו יחד", "Person und Sippe zusammen gezählt": "האדם והמשפחה נספרו יחד",
+"{} mit allen Namen": "{} בכל השמות", "Kap. {}": "פרק {}", "Übersetzung: {}": "תרגום: {}", "{} Verse als {}": "{} פסוקים בשם {}", "1 Vers als {}": "פסוק אחד בשם {}", "in diesem Vers gemeint": "הכוונה בפסוק זה", "Person und Volk zusammen gezählt": "האדם והעם נספרו יחד", "Person, Stamm und Königreich zusammen gezählt": "האדם, השבט והממלכה נספרו יחד", "Person und Stamm zusammen gezählt": "האדם והשבט נספרו יחד", "Person und Sippe zusammen gezählt": "האדם והמשפחה נספרו יחד",
 "So oft steht die Person unter diesem Namen; die übrigen Verse nennen sie anders": "מספר הפסוקים שבהם נזכר האדם בשם זה; בשאר הפסוקים הוא נקרא בשם אחר",
 "Karte dieser Person öffnen": "פתיחת הכרטיס של אדם זה",
 "Formen: verschiedene Schreibungen des Wortes im Text, mit Vokalen, Vorsilben und Endungen gezählt": "צורות: כתיבים שונים של המילה בטקסט, כולל ניקוד, תחיליות וסופיות", "Personen, Verwandte und Stellen": "אנשים, קרובים ומקומות", "Artikel bei DAHPN": "ערך ב־DAHPN",

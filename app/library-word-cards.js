@@ -731,6 +731,7 @@ window.LibraryWordCards = (() => {
     if (!greek && !targum) { // Verteilung wahlweise je 1000 Wörter des Buches (Jeremia führt sonst vor allem wegen seiner Länge)
       host.loadPassageStats().then(ix => {
         if (token !== wcToken || !ix || !ix.books) return;
+        fmCur.woerter = b => ix.books[b]?.N || 0; // Wörter je Buch, auch für das Kästchen über dem Balken
         const h4 = card.querySelector('#wcDist h4'); if (!h4) return;
         const relOf = cur => cur.map(x => { const N = ix.books[x.book] && ix.books[x.book].N; return N ? x.n / N * 1000 : 0; });
         h4.insertAdjacentHTML('beforeend', ` <button type="button" class="wcLink wcNormB" aria-pressed="false">${host.esc(I18N.t('je 1000 Wörter'))}</button>`);
@@ -778,12 +779,23 @@ window.LibraryWordCards = (() => {
   function wcRefList(rs, head, all) {
     const CAP = 300, shown = all ? rs : rs.slice(0, CAP), n = rs.reduce((s, r) => s + r.n, 0);
     const lines = []; let lb = null;
-    for (const r of shown) {
+    // ein Buch mit vielen Stellen: nach Kapiteln geordnet, je Zeile „Kap. 20 · 35 Verse“ und nur die Versnummern
+    const kapitel = rs.length > 12 && rs.every(r => r.book === rs[0].book);
+    if (kapitel) {
+      const per = new Map(); for (const r of rs) per.set(r.ch, (per.get(r.ch) || 0) + 1);
+      let lc = null; const zeilen = [];
+      for (const r of shown) {
+        if (r.ch !== lc) { lc = r.ch; const k = per.get(lc); zeilen.push(`<div class="wcKap"><span class="wcKapN"><b>${host.esc(I18N.t('Kap. {}', lc))}</b> <small>${host.esc(I18N.t(k === 1 ? '1 Vers' : '{} Verse', k))}</small></span><span class="wcKapV">`); }
+        const ref = (r.title || r.book) + ' ' + r.ch + ':' + r.v;
+        zeilen[zeilen.length - 1] += `<span class="fmR"><a data-ref="${host.esc(ref)}" aria-label="${host.esc(fmBook(r.book) + ' ' + r.ch + (I18N.lang === 'de' ? ',' : ':') + r.v)}"${r.vt ? ` data-gvt="${host.esc(r.vt)}"` : ''}${r.lemmas ? wcRefLemmaAttrs(r) : ''}>${r.v}</a>${r.n > 1 ? `<small>×${r.n}</small>` : ''}${r.lemmas ? wcRefLemmas(r) : ''}</span> `;
+      }
+      lines.push(...zeilen.map(z => z + '</span></div>'));
+    } else for (const r of shown) {
       if (r.book !== lb) { lines.push(`<b>${host.esc(fmBook(r.book))}</b> `); lb = r.book; } else lines[lines.length - 1] += ' ';
       lines[lines.length - 1] += `<span class="fmR"><a data-ref="${host.esc((r.title || r.book) + ' ' + r.ch + ':' + r.v)}"${r.vt ? ` data-gvt="${host.esc(r.vt)}"` : ''}${r.lemmas ? wcRefLemmaAttrs(r) : ''}>${r.ch}${I18N.lang === 'de' ? ',' : ':'}${r.v}</a>${r.n > 1 ? `<small>×${r.n}</small>` : ''}${r.lemmas ? wcRefLemmas(r) : ''}</span>`;
     }
     const more = rs.length > shown.length ? `<div><button type="button" class="fmAll">${host.esc(I18N.t('alle {} Verse zeigen', wcNum(rs.length)))}</button></div>` : '';
-    return `<div class="wcRefBox"><div class="fmRH">${head}<span class="muted">${host.esc(rs.length === 1 ? I18N.t('{}× in 1 Vers', wcNum(n)) : I18N.t('{}× in {} Versen', wcNum(n), wcNum(rs.length)))}</span><button type="button" class="fmRX" title="Schließen">✕</button></div><div class="fmRL">${lines.map(l => `<div>${l}</div>`).join('')}${more}</div></div>`;
+    return `<div class="wcRefBox"><div class="fmRH">${head}<span class="muted">${host.esc(rs.length === 1 ? I18N.t('{}× in 1 Vers', wcNum(n)) : I18N.t('{}× in {} Versen', wcNum(n), wcNum(rs.length)))}</span><button type="button" class="fmRX" title="Schließen">✕</button></div><div class="fmRL${kapitel ? ' wcKapL' : ''}">${kapitel ? lines.join('') : lines.map(l => `<div>${l}</div>`).join('')}${more}</div></div>`;
   }
   // Personenfilter: die Verteilung (Balken, Stellenlisten) nur für die Stellen einer Person (TIPNR)
   const wcRefKey = r => r.book + ' ' + r.ch + ':' + r.v;
@@ -1161,10 +1173,11 @@ window.LibraryWordCards = (() => {
     const box = host.$('#wcColl'); if (!box) return;
     const C = await loadColloc(); if (token !== wcToken || !C || !host.$('#wcColl')) return;
     const list = C[fmCur.lemma]; if (!list || !list.length) { box.hidden = true; return; }
-    const e = host.esc, LEM = window.OSHB_LEMMAS || {};
-    const chip = ([side, other, n, surface, ref]) => { const g = LEM[other] ? (I18N.lang === 'de' && LEM[other][2] ? LEM[other][2] : LEM[other][1]) : ''; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; };
+    const e = host.esc, quelle = I18N.lang === 'de' ? 'Zunz' : 'JPS 1985';
+    // Übersetzung der ganzen Verbindung („Kinder Jisraël“), nicht die Grundbedeutung des anderen Wortes („Sohn“)
+    const chip = ([side, other, n, surface, ref, de, en]) => { const g = I18N.lang === 'de' ? de : en; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; };
     const SHOW = 10;
-    box.innerHTML = `<h4>${e(I18N.t('Wortverbindungen (Status constructus)'))} <small>${e(I18N.t('Nomen im Constructus mit dem folgenden Nomen im Tanach, alle Formen zusammengezählt'))}</small></h4><div class="fmRL wcCoL">${list.slice(0, SHOW).map(chip).join('')}</div>${list.length > SHOW ? `<details class="wcCoMore"><summary>${e(I18N.t('+ {} weitere', list.length - SHOW))}</summary><div class="fmRL wcCoL">${list.slice(SHOW).map(chip).join('')}</div></details>` : ''}`;
+    box.innerHTML = `<h4>${e(I18N.t('Wortverbindungen (Status constructus)'))} <small>${e(I18N.t('Nomen im Constructus mit dem folgenden Nomen im Tanach, alle Formen zusammengezählt'))} · ${e(I18N.t('Übersetzung: {}', quelle))}</small></h4><div class="fmRL wcCoL">${list.slice(0, SHOW).map(chip).join('')}</div>${list.length > SHOW ? `<details class="wcCoMore"><summary>${e(I18N.t('+ {} weitere', list.length - SHOW))}</summary><div class="fmRL wcCoL">${list.slice(SHOW).map(chip).join('')}</div></details>` : ''}`;
     box.hidden = false;
   }
   // Nr. 6: Übersetzer im Vergleich – je Quelle ein gestapelter Balken der häufigsten Wiedergaben (Anteil an den Belegen)
@@ -1615,7 +1628,7 @@ window.LibraryWordCards = (() => {
     const CAP = 80;
     box.hidden = false;
     box.innerHTML = `<h4>${host.esc(I18N.t('In den Qumran-Rollen'))} <small>${host.esc(I18N.t('{} Zeilen in {} Büchern', wcNum(a.length / 3), wcNum(books.length)))}</small></h4>
-      ${books.slice(0, 12).map(([b, rs]) => `<details class="wcQ"><summary><b>${host.esc(Q.b[b])}</b> <small>${wcNum(rs.length)}</small></summary><div class="fmRL">${rs.slice(0, CAP).map(([f, l]) => `<span class="fmR"><a data-ref="${host.esc(Q.b[b] + ' ' + f + ':' + l)}">${f}:${l}</a></span>`).join(' ')}${rs.length > CAP ? ' …' : ''}</div></details>`).join('')}
+      ${books.slice(0, 12).map(([b, rs]) => `<details class="wcQbuch"><summary><b>${host.esc(Q.b[b])}</b> <small>${wcNum(rs.length)}</small></summary><div class="fmRL">${rs.slice(0, CAP).map(([f, l]) => `<span class="fmR"><a data-ref="${host.esc(Q.b[b] + ' ' + f + ':' + l)}">${f}:${l}</a></span>`).join(' ')}${rs.length > CAP ? ' …' : ''}</div></details>`).join('')}
       ${books.length > 12 ? `<p class="muted">${host.esc(I18N.t('… und {} weitere Bücher', wcNum(books.length - 12)))}</p>` : ''}
       <p class="muted wcLxN">${host.esc(I18N.t('Nichtbiblische Rollen (ETCBC DSS, CC BY-NC 4.0); gezählt nach dem Lemma in Konsonantenschrift, daher können gleich geschriebene Wörter mitgezählt sein.'))}</p>`;
   }
@@ -2102,7 +2115,9 @@ window.LibraryWordCards = (() => {
       const t = host.$('#wcBody .wcTip'); if (!t) return;
       if (!on || !fmCur) { t.hidden = true; return; }
       const x = wcDistNow().find(q => q.book === b.dataset.b); if (!x) return;
-      t.innerHTML = `<b>${host.esc(fmBook(x.book))}</b> ${x.n ? host.esc(I18N.t('{}× in {} Versen', wcNum(x.n), wcNum(x.verses))) + ` <span class="muted">· ${host.esc(I18N.t('{} je 1000 Verse', (x.verses / x.size * 1000).toLocaleString(I18N.loc, { maximumFractionDigits: 1 })))}</span>` : host.esc(I18N.t('kein Beleg'))}`;
+      const jeW = !fmCur.greek && !fmCur.targum, N = jeW ? fmCur.woerter?.(x.book) : 0, zahl = v => v.toLocaleString(I18N.loc, { maximumFractionDigits: 1 }); // dasselbe Maß wie der Umschalter „je 1000 Wörter“; Septuaginta und Targum haben nur Verse
+      const mass = jeW ? N ? zahl(x.n / N * 1000) + ' ' + I18N.t('je 1000 Wörter') : '' : I18N.t('{} je 1000 Verse', zahl(x.verses / x.size * 1000));
+      t.innerHTML = `<b>${host.esc(fmBook(x.book))}</b> ${x.n ? host.esc(I18N.t('{}× in {} Versen', wcNum(x.n), wcNum(x.verses))) + (mass ? ` <span class="muted">· ${host.esc(mass)}</span>` : '') : host.esc(I18N.t('kein Beleg'))}`;
       t.hidden = false;
       const c = t.parentElement.getBoundingClientRect(), r = b.getBoundingClientRect();
       t.style.left = Math.max(0, Math.min(c.width - t.offsetWidth, r.left - c.left + r.width / 2 - t.offsetWidth / 2)) + 'px';
