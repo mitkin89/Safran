@@ -1470,15 +1470,27 @@ html.split #formsPanel { right: var(--p2w); }
 :is(#fmBody,#fmCorpusBody) .fmRL .fmR small, #wcBody .fmRL .fmR small { margin-left: 1px; }
 :is(#fmBody,#fmCorpusBody) .fmRL a, #wcBody .fmRL a { cursor: pointer; color: var(--accent); text-decoration: none; }
 :is(#fmBody,#fmCorpusBody) .fmRL a:hover, #wcBody .fmRL a:hover { text-decoration: underline; }
-/* Stellen eines Buches nach Kapiteln */
-#wcBody .wcKapL { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0; }
-#wcBody .fmRL.wcKapL > .wcKap { display: contents; text-indent: 0; }
-#wcBody .wcKapL > :not(.wcKap) { grid-column: 1 / -1; }
-#wcBody .wcKapL :is(.wcKapN, .wcKapV) { border-top: 1px solid color-mix(in srgb, var(--line, #8884) 50%, transparent); padding: 2px 0; }
-#wcBody .wcKapL .wcKap:first-child > * { border-top: 0; }
-#wcBody .wcKapL .wcKapN { white-space: nowrap; padding-inline-end: 14px; }
-#wcBody .wcKapL .wcKapN small { color: var(--muted); }
-#wcBody .fmRL.wcKapL .wcKapV .fmR { margin-right: 9px; }
+/* Stellen: je Kapitel eine Zeile mit Balken, aufgeklappt die Verse mit Text */
+#wcBody .fmRL:is(.wcKapL, .wcStL) { max-height: 70vh; }
+#wcBody .fmRL:is(.wcKapL, .wcStL) > * { padding-left: 0; text-indent: 0; }
+#wcBody .wcKap + .wcKap, #wcBody .wcSt + .wcSt { border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+#wcBody details.wcKap { margin: 0; padding: 0; border-inline: 0; }
+#wcBody .wcKap > summary { margin: 0; display: grid; grid-template-columns: 1em 5em minmax(40px, 1fr) 5.2em; align-items: center; gap: 6px; padding: 4px 0; cursor: pointer; list-style: none; }
+#wcBody .wcKap > summary::-webkit-details-marker { display: none; }
+#wcBody .wcKap > summary::before { content: "▸"; color: var(--muted); font-size: 11px; }
+#wcBody .wcKap[open] > summary::before { content: "▾"; }
+#wcBody .wcKap > summary b { margin: 0; white-space: nowrap; }
+#wcBody .wcKapB { display: block; height: 8px; } #wcBody .wcKapB i { display: block; height: 100%; min-width: 3px; border-radius: 0 3px 3px 0; background: color-mix(in srgb, var(--accent) 70%, transparent); }
+#wcBody .wcKap > summary small { color: var(--muted); text-align: end; white-space: nowrap; }
+#wcBody .wcKapV { padding: 2px 0 8px 1.4em; }
+#wcBody .wcSt { padding: 5px 0; line-height: 1.45; }
+#wcBody .wcSt .wcStN a { font-weight: 600; }
+#wcBody .wcSt .wcCx { display: flex; flex-direction: column; gap: 1px; }
+#wcBody .wcSt .wcCxHe { font-family: "HeDict", var(--he-font); font-size: 17px; line-height: 1.45; text-align: start; }
+#wcBody .wcSt .wcCxDe { color: var(--muted); font-size: 13px; }
+#wcBody .wcSt .wcCx mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: var(--fg, inherit); border-radius: 3px; padding: 0 2px; }
+#wcBody .wcSt:has(> .wcCx) { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0 12px; }
+#wcBody .wcStL .wcStN { min-width: 2.6em; } #wcBody .wcKapV .wcStN { min-width: 1.6em; }
 :is(#fmBody,#fmCorpusBody) .fmNote, #wcBody .fmNote { margin-top: 16px; color: var(--muted); font-size: 12px; }
 
 /* Alles zu dieser Stelle: Fächer zum gewählten Vers */

@@ -779,23 +779,39 @@ window.LibraryWordCards = (() => {
   function wcRefList(rs, head, all) {
     const CAP = 300, shown = all ? rs : rs.slice(0, CAP), n = rs.reduce((s, r) => s + r.n, 0);
     const lines = []; let lb = null;
-    // ein Buch mit vielen Stellen: nach Kapiteln geordnet, je Zeile „Kap. 20 · 35 Verse“ und nur die Versnummern
-    const kapitel = rs.length > 12 && rs.every(r => r.book === rs[0].book);
-    if (kapitel) {
-      const per = new Map(); for (const r of rs) per.set(r.ch, (per.get(r.ch) || 0) + 1);
-      let lc = null; const zeilen = [];
-      for (const r of shown) {
-        if (r.ch !== lc) { lc = r.ch; const k = per.get(lc); zeilen.push(`<div class="wcKap"><span class="wcKapN"><b>${host.esc(I18N.t('Kap. {}', lc))}</b> <small>${host.esc(I18N.t(k === 1 ? '1 Vers' : '{} Verse', k))}</small></span><span class="wcKapV">`); }
-        const ref = (r.title || r.book) + ' ' + r.ch + ':' + r.v;
-        zeilen[zeilen.length - 1] += `<span class="fmR"><a data-ref="${host.esc(ref)}" aria-label="${host.esc(fmBook(r.book) + ' ' + r.ch + (I18N.lang === 'de' ? ',' : ':') + r.v)}"${r.vt ? ` data-gvt="${host.esc(r.vt)}"` : ''}${r.lemmas ? wcRefLemmaAttrs(r) : ''}>${r.v}</a>${r.n > 1 ? `<small>×${r.n}</small>` : ''}${r.lemmas ? wcRefLemmas(r) : ''}</span> `;
-      }
-      lines.push(...zeilen.map(z => z + '</span></div>'));
+    // Wenige Stellen: gleich die Verse mit Text. Ein Buch mit vielen Stellen: je Kapitel eine Zeile mit Balken, aufgeklappt die Verse.
+    // Septuaginta und Targum haben keine Textzeilen, dort stehen nur die Versnummern.
+    const text = !fmCur?.greek && !fmCur?.targum, eins = rs.every(r => r.book === rs[0].book), kapitel = rs.length > 12 && eins, kurz = text && !kapitel && rs.length > 0 && rs.length <= 12;
+    const komma = I18N.lang === 'de' ? ',' : ':', stelle = (r, label) => `<a data-ref="${host.esc((r.title || r.book) + ' ' + r.ch + ':' + r.v)}" aria-label="${host.esc(fmBook(r.book) + ' ' + r.ch + komma + r.v)}"${r.vt ? ` data-gvt="${host.esc(r.vt)}"` : ''}${r.lemmas ? wcRefLemmaAttrs(r) : ''}>${label}</a>${r.n > 1 ? `<small>×${r.n}</small>` : ''}${r.lemmas ? wcRefLemmas(r) : ''}`;
+    const zeile = (r, label) => `<div class="wcSt"><span class="wcStN">${stelle(r, label)}</span></div>`;
+    if (kurz) {
+      for (const r of rs) lines.push(zeile(r, (eins ? '' : host.esc(fmBook(r.book)) + ' ') + r.ch + komma + r.v));
+    } else if (kapitel) {
+      const per = new Map(); for (const r of rs) per.has(r.ch) ? per.get(r.ch).push(r) : per.set(r.ch, [r]);
+      const max = Math.max(...[...per.values()].map(x => x.length));
+      for (const [ch, x] of per) lines.push(`<details class="wcKap"${per.size === 1 ? ' open' : ''}><summary><b>${host.esc(I18N.t('Kap. {}', ch))}</b><span class="wcKapB"><i style="width:${(x.length / max * 100).toFixed(1)}%"></i></span><small>${host.esc(I18N.t(x.length === 1 ? '1 Vers' : '{} Verse', x.length))}</small></summary><div class="wcKapV">${x.map(r => text ? zeile(r, r.v) : `<span class="fmR">${stelle(r, r.v)}</span> `).join('')}</div></details>`);
     } else for (const r of shown) {
       if (r.book !== lb) { lines.push(`<b>${host.esc(fmBook(r.book))}</b> `); lb = r.book; } else lines[lines.length - 1] += ' ';
       lines[lines.length - 1] += `<span class="fmR"><a data-ref="${host.esc((r.title || r.book) + ' ' + r.ch + ':' + r.v)}"${r.vt ? ` data-gvt="${host.esc(r.vt)}"` : ''}${r.lemmas ? wcRefLemmaAttrs(r) : ''}>${r.ch}${I18N.lang === 'de' ? ',' : ':'}${r.v}</a>${r.n > 1 ? `<small>×${r.n}</small>` : ''}${r.lemmas ? wcRefLemmas(r) : ''}</span>`;
     }
-    const more = rs.length > shown.length ? `<div><button type="button" class="fmAll">${host.esc(I18N.t('alle {} Verse zeigen', wcNum(rs.length)))}</button></div>` : '';
-    return `<div class="wcRefBox"><div class="fmRH">${head}<span class="muted">${host.esc(rs.length === 1 ? I18N.t('{}× in 1 Vers', wcNum(n)) : I18N.t('{}× in {} Versen', wcNum(n), wcNum(rs.length)))}</span><button type="button" class="fmRX" title="Schließen">✕</button></div><div class="fmRL${kapitel ? ' wcKapL' : ''}">${kapitel ? lines.join('') : lines.map(l => `<div>${l}</div>`).join('')}${more}</div></div>`;
+    const more = !kapitel && rs.length > shown.length ? `<div><button type="button" class="fmAll">${host.esc(I18N.t('alle {} Verse zeigen', wcNum(rs.length)))}</button></div>` : '';
+    return `<div class="wcRefBox"><div class="fmRH">${head}<span class="muted">${host.esc(rs.length === 1 ? I18N.t('{}× in 1 Vers', wcNum(n)) : I18N.t('{}× in {} Versen', wcNum(n), wcNum(rs.length)))}</span><button type="button" class="fmRX" title="Schließen">✕</button></div><div class="fmRL${kapitel ? ' wcKapL' : kurz ? ' wcStL' : ''}">${kapitel || kurz ? lines.join('') : lines.map(l => `<div>${l}</div>`).join('')}${more}</div></div>`;
+  }
+  // Textzeilen einer sichtbaren Versliste nachladen: Hebräisch und Übersetzung um das Wort, das Wort hervorgehoben. formen: nur diese Formen (Schlüssel|Form) markieren
+  async function wcStellenText(box, formen) {
+    const rows = [...box.querySelectorAll('.wcSt:not([data-voll])')].filter(x => !x.closest('details:not([open])')); if (!rows.length || !fmCur) return;
+    rows.forEach(x => { x.dataset.voll = ''; });
+    const ids = new Set(fmCur.family ? fmCur.family.ids : [fmCur.lemma]), refs = rows.map(x => x.querySelector('a[data-ref]').dataset.ref), books = [...new Set(refs.map(x => x.replace(/ \d+:\d+$/, '')))];
+    const wahl = wcTrLive()?.cur, tr = I18N.lang !== 'de' ? 'JPS1985' : WC_TR_DE.has(wahl) ? wahl : 'Zunz';
+    await Promise.all([wcTrCtxLoad(refs), tr === 'JPS1985' ? Promise.all(books.map(b => window.loadScript('jps-il/' + b.replace(/ /g, '_') + '.js', () => window.JPS_INTERLINEAR?.[b]).catch(() => null))) : host.loadIL(host.ilBooksOf(refs)).catch(() => null)]);
+    if (!box.isConnected) return;
+    rows.forEach((row, k) => {
+      const ref = refs[k], m = /^(.*) (\d+:\d+)$/.exec(ref), ws = wcVerseWords.get(ref) || []; if (!m) return;
+      const is = ws.map((w, j) => ids.has(w.lem) && (!formen || formen.has(w.fk + '|' + w.fr)) ? j + 1 : 0).filter(Boolean); if (!is.length) return;
+      const segs = (tr === 'JPS1985' ? window.JPS_INTERLINEAR?.[m[1]]?.[m[2]]?.filter(x => x[0]?.length) : (window.INTERLIN?.[tr]?.[m[1]]?.[m[2]] || window.INTERLIN?.Zunz?.[m[1]]?.[m[2]])) || null;
+      const von = i => segs ? segs.map((x, j) => x[0].includes(i) ? j : -1).filter(j => j >= 0) : [];
+      row.insertAdjacentHTML('beforeend', wcTrContext(ref, { i: is[0], ks: von(is[0]), segs }, tr === 'JPS1985' ? 'en' : 'de', { i: new Set(is), ks: new Set(is.flatMap(von)) }));
+    });
   }
   // Personenfilter: die Verteilung (Balken, Stellenlisten) nur für die Stellen einer Person (TIPNR)
   const wcRefKey = r => r.book + ' ' + r.ch + ':' + r.v;
@@ -834,13 +850,16 @@ window.LibraryWordCards = (() => {
     if (!book) { box.innerHTML = ''; box.dataset.b = ''; return; }
     const rs = book === '*' && (fmCur.targum || fmCur.psFilter) ? fmCur.F.refs(D, mdl, mdl.forms.map((_, i) => i).join(',')) : fmCur.F.refsIn(D, mdl, book);
     box.dataset.b = book; box.innerHTML = wcRefList(wcPsOnly(rs), `<b>${host.esc(book === '*' ? I18N.t('Alle Stellen dieses Wortes') : fmBook(book))}</b>${fmCur.psFilter ? ` <span class="muted">· ${host.esc(fmCur.psFilter.label)}</span>` : ''}`, all);
+    wcStellenText(box);
   }
   function wcFormRefs(chip, all) {
     const { D, mdl } = fmCur, box = host.$('#wcFormRefs');
     host.$$('#wcBody .wcForms .fmF').forEach(c => c.classList.toggle('sel', c === chip));
     if (!chip) { box.innerHTML = ''; return; }
     box.innerHTML = wcRefList(fmCur.F.refs(D, mdl, chip.dataset.i), `<span dir="${fmCur.greek ? 'ltr' : 'rtl'}" lang="${fmCur.targum ? 'arc' : fmCur.greek ? 'grc' : 'he'}">${host.esc(chip.querySelector('span').textContent)}</span>`, all);
+    box._formen = wcFormSet(chip); wcStellenText(box, box._formen);
   }
+  const wcFormSet = chip => fmCur.greek || fmCur.targum ? null : new Set(String(chip.dataset.i).split(',').map(i => fmCur.mdl.forms[+i]).filter(Boolean).map(f => f.key + '|' + (f.pre ? '-' : f.waw ? '+' : '') + f.f));
   // Wörterbücher: Einträge zum Lemma aus den eingebundenen Wörterbüchern (dieselbe Suche wie „Im Wörterbuch nachschlagen“), je Wörterbuch die ersten Treffer
   function dictionaryScope(){
     return corpora.snapshot()?.scope==='Mishnah'?window.LibraryMishnahMorph.dictionaries():fmCur?.dictionaryScope;
@@ -1286,13 +1305,13 @@ window.LibraryWordCards = (() => {
     return out.sort((a, b) => a.i - b.i);
   }
   // Kontext einer Stelle: hebräisch ±4 Wörter um das Wort, Übersetzung ±7 Segmente um die Wiedergabe (in ihrer eigenen Wortfolge); das Wort hervorgehoben
-  function wcTrContext(ref, o, lang) {
+  function wcTrContext(ref, o, lang, alle) { // alle: weitere Vorkommen im Vers, die ebenfalls hervorgehoben werden
     if (!o) return '';
     const ws = wcVerseWords.get(ref) || [], i = o.i - 1, W = 4, S = 7;
-    const he = ws.length ? (i - W > 0 ? '… ' : '') + ws.slice(Math.max(0, i - W), i + W + 1).map((w, k) => { const j = Math.max(0, i - W) + k; return j === i ? `<mark>${host.esc(w.he)}</mark>` : host.esc(w.he); }).join(' ') + (i + W + 1 < ws.length ? ' …' : '') : '';
+    const he = ws.length ? (i - W > 0 ? '… ' : '') + ws.slice(Math.max(0, i - W), i + W + 1).map((w, k) => { const j = Math.max(0, i - W) + k; return j === i || alle?.i.has(j + 1) ? `<mark>${host.esc(w.he)}</mark>` : host.esc(w.he); }).join(' ') + (i + W + 1 < ws.length ? ' …' : '') : '';
     let de = '';
     if (o.segs && o.ks && o.ks.length) {
-      const a = Math.max(0, Math.min(...o.ks) - S), b = Math.min(o.segs.length, Math.max(...o.ks) + S + 1), mark = new Set(o.ks);
+      const a = Math.max(0, Math.min(...o.ks) - S), b = Math.min(o.segs.length, Math.max(...o.ks) + S + 1), mark = alle?.ks || new Set(o.ks);
       de = (a > 0 ? '… ' : '') + o.segs.slice(a, b).map(([, t], k) => mark.has(a + k) ? `<mark>${host.esc(t)}</mark>` : host.esc(t)).join(' ').replace(/\s+([,.;:!?])/g, '$1') + (b < o.segs.length ? ' …' : '');
     }
     if (!he && !de) return '';
@@ -2110,6 +2129,8 @@ window.LibraryWordCards = (() => {
     host.$('#formsPanel').addEventListener('mouseout',hide);host.$('#formsPanel').addEventListener('focusout',hide);
     host.$('#formsPanel').addEventListener('click',e=>{const bar=e.target.closest('#wcBody [data-dist]');if(!fmCur?.peshitta||!bar)return;const key=bar.classList.contains('sel')?null:bar.dataset.dist;host.$$('#wcBody [data-dist]').forEach(b=>b.classList.toggle('sel',b.dataset.dist===key));host.$$('#wcBody [data-pesh-book]').forEach(p=>p.hidden=key!==null&&p.dataset.peshBook!==key);});
   }
+  // Kapitel aufgeklappt: erst dann die Verse laden
+  host.$('#wcBody').addEventListener('toggle', e => { const d = e.target; if (d.classList?.contains('wcKap') && d.open) wcStellenText(d, d.closest('#wcFormRefs')?._formen); }, true);
   { // Balken: Buch und Zahl sofort beim Überfahren (und bei Tastaturfokus)
     const tip = (b, on) => {
       const t = host.$('#wcBody .wcTip'); if (!t) return;
