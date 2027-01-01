@@ -1,6 +1,7 @@
 // Hebräische Oberfläche: ergänzt die englische Tabelle (i18n.js); was hier fehlt, bleibt englisch.
 window.I18N_HE = {
 "exact": {
+    "meist {} genannt": "נקרא לרוב {}",
     "Alle Eigennamen auflisten": "רשימת כל השמות הפרטיים",
     "Eigennamen": "שמות פרטיים",
     "Eigennamen im Tanach": "שמות פרטיים בתנ״ך",

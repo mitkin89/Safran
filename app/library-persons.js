@@ -148,7 +148,7 @@ window.LibraryPersons = (() => {
         const k = Math.max(0, F.findIndex(g => g.f[2] === sel)), dl = labels(i)[0]?.[0], who = (I18N.lang === 'de' && eigen(F[k].f) || F[k].f[1]) + (dl ? ' (' + dl + ')' : '');
         // eigener Knopf: Verteilung nur für diese Person; andere Namensformen als Zeile „auch: …“ (Klick öffnet ihre Wortkarte)
         const own = `<button type="button" class="psForm psFilter psOn" data-ps-i="${i}" data-ps-label="${esc(who)}" aria-pressed="false" title="${esc(t('Zeigt in der Verteilung nur die Stellen dieser Person'))}">${esc(t('Nur Stellen dieser Person'))} <small>${F[k].refs.length}</small></button>`;
-        const others = F.filter((_, j) => j !== k).map(g => { const key = lemmaKey(g.f[2], g.f[0], g.f[3]), n = `<bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> <small class="muted">(${g.refs.length})</small>`;
+        const mm = meist(i, sel, kennz(i, F[k].f[0]).map(x => x[0]).join(' ') || kurz(i)), others = F.filter((g, j) => j !== k && g.f !== mm?.g.f).map(g => { const key = lemmaKey(g.f[2], g.f[0], g.f[3]), n = `<bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> <small class="muted">(${g.refs.length})</small>`;
           return key ? `<button type="button" class="psAlt wcHL" data-hl="${esc(key)}" title="${esc(g.f[1] + ' · ' + t('Wortkarte'))}">${n}</button>` : `<span class="psAlt" title="${esc(g.f[1])}">${n}</span>`; });
         const outside = (books ? F[k].refs.filter(r => !books.has(r.replace(/ \d+:\d+$/, ''))) : []);
         const extra = outside.length ? `<div class="psOut muted">${esc(t('außerdem'))} ${outside.map(r => { const m = /^(.*) (\d+):(\d+)$/.exec(r); return m ? `<a href="#" data-ps-ref="${esc(r)}">${esc(bookName(m[1]) + ' ' + m[2] + (I18N.lang === 'de' ? ',' : ':') + m[3])}</a>` : ''; }).join(' · ')}</div>` : '';
@@ -157,6 +157,13 @@ window.LibraryPersons = (() => {
       // Wege auf der Karte: Routen, deren Titel den Namen der Person trägt („Abrams Reise nach Haran“)
       const routesHtml = i => { const rs = window.__safranShowRoute ? wegeOf(i) : []; if (!rs.length) return '';
         return `<div class="psFRow"><span class="psFKey muted">${esc(t('Wege auf der Karte'))}</span><div class="psFVal">${rs.slice(0, 12).map(r => `<button type="button" class="psRoute" data-route="${esc(r.id)}" title="${esc(r.ref)}">🧭 ${esc(I18N.lang === 'de' ? r.de : r.en)}</button>`).join(' ')}</div></div>`; };
+      // Heißt die Person anderswo häufiger anders („meist Achimelech genannt“)? Nur wirkliche Namen; „Israel“ meint meist das Volk; steht der Name schon in der Beschreibung, entfällt der Hinweis
+      const meist = (i, sel, text) => {
+        const F = formsOf(i), da = F.find(g => g.f[2] === sel), m = F.slice().sort((a, b) => b.refs.length - a.refs.length)[0]; if (!da || !m || m === da || m.refs.length <= da.refs.length || m.f[2] === 3478 || !eigen(da.f) || !eigen(m.f) || eigen(da.f) === eigen(m.f)) return null;
+        const nm = I18N.lang === 'de' ? eigen(m.f) : I18N.lang === 'he' ? m.f[0] : m.f[1].split(';')[0]; return String(text || '').includes(nm) ? null : { g: m, nm, key: lemmaKey(m.f[2], m.f[0], m.f[3]) };
+      };
+      const meistHtml = (i, sel, text) => { const m = meist(i, sel, text); if (!m) return ''; const [a, b] = I18N.t('meist {} genannt', '\u0001').split('\u0001'), nm = `${esc(m.nm)}${I18N.lang === 'he' ? '' : ` <bdi lang="he" dir="rtl">${esc(m.g.f[0])}</bdi>`}`;
+        return `<span class="psMeist muted">${esc(a)}${m.key ? `<button type="button" class="psAlt wcHL" data-hl="${esc(m.key)}" data-who="${i}" title="${esc(t('Wortkarte'))}">${nm}</button>` : nm}${esc(b)} (${m.g.refs.length}×)</span>`; };
       const filterRefs = i => { const F = formsOf(i); return new Set(F.flatMap(g => g.refs)); };
       // Stammbaum, zeilenweise: Eltern (jeweils mit deren Eltern), Geschwister, die Person, dann je Partner die gemeinsamen Kinder
       // (wie in den Daten der Kinder angegeben), zuletzt Kinder ohne genannten anderen Elternteil; jeder Name öffnet seine Wortkarte
@@ -202,10 +209,10 @@ window.LibraryPersons = (() => {
         const fk = lemmaKey(f[2], f[0], f[3]), fl = fk && (window.OSHB_LEMMAS || {})[fk], fde = I18N.lang === 'de' && fl ? cleanGloss(fl[2]) : '';
         const alt = deOk(fde, f[1]) ? fde : '', nm = { ...name(i), show: I18N.lang === 'de' && eigen(f) || alt || f[1], alt: alt || f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         if (k > 0) // weitere Namensträger: eine Zeile – Kennzeichnung (oder Name), rechts die Zahl der Verse
-          return `<details class="psPerson psOther"><summary><span class="psTitle"><span>${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}${auf(i)}</span></span><span class="psN muted">${verses(refs.length)}</span></summary>`
+          return `<details class="psPerson psOther"><summary><span class="psTitle"><span>${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}${auf(i)}</span>${meistHtml(i, num(lemma), ks.map(x => x[0]).join(' '))}</span><span class="psN muted">${verses(refs.length)}</span></summary>`
             + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
-        return `<div class="psPerson psMain"><div class="psKopfZ"><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)}</span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
+        return `<div class="psPerson psMain"><div class="psKopfZ"><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)}</span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}${meistHtml(i, num(lemma), ks.map(x => x[0]).join(' '))}</span>`
           + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></div>`
           + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks, true)}</div></div>`;
       };
