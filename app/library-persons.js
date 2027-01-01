@@ -192,8 +192,8 @@ window.LibraryPersons = (() => {
       const kennz = (i, he) => labels(i, he).slice().sort((a, b) => (GEN.test(b[0]) - GEN.test(a[0])) || (/^[a-zäöü]/.test(a[0]) - /^[a-zäöü]/.test(b[0])));
       const kzAll = (i, he) => { const ks = kennz(i, he), k = ks.length ? '' : kurz(i); return k ? [[k]] : ks; };
       const kz = ([label]) => esc(label);
-      // ↗ öffnet die Karte dieser Person unter ihrem eigenen Namen; der Artikel in DAHPN steht als Link unten in der Karte
-      const auf = i => { const n = name(i); return n.key ? ` <button type="button" class="psAuf wcHL" data-hl="${esc(n.key)}" data-who="${i}" title="${esc(I18N.t('Karte dieser Person öffnen'))}" aria-label="${esc(I18N.t('Karte dieser Person öffnen'))}">↗</button>` : ''; };
+      // ↗ öffnet die Karte dieser Person unter dem Namen, von dem man kommt (wie die Suche): Awimelech ben Ewjatar bleibt bei Awimelech, sein anderer Name steht dort unter „auch“; der Artikel in DAHPN steht als Link unten in der Karte
+      const auf = i => { const key = T.p[i][0].some(f => f[2] === num(lemma)) ? lemma : name(i).key; return key ? ` <button type="button" class="psAuf wcHL" data-hl="${esc(key)}" data-who="${i}" title="${esc(I18N.t('Karte dieser Person öffnen'))}" aria-label="${esc(I18N.t('Karte dieser Person öffnen'))}">↗</button>` : ''; };
       const TIP = '<span title="' + esc(t('Personen, Verwandte und Stellen')) + '">STEPBible TIPNR</span>';
       const quelle = (ks, haupt) => { const l = ks.filter(([, id], j) => id && ks.findIndex(x => x[1] === id) === j).map(([label, id]) => `<a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(label)}">${esc(t('Artikel bei DAHPN'))}</a>`); if (haupt) l.push(TIP); return l.length ? `<div class="psQu muted">${l.join(' · ')}</div>` : ''; };
       const verses = n => esc(I18N.t(n === 1 ? '1 Vers' : '{} Verse', n));
