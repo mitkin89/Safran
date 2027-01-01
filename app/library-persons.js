@@ -204,20 +204,23 @@ window.LibraryPersons = (() => {
       const TIP = '<span title="' + esc(t('Personen, Verwandte und Stellen')) + '">STEPBible TIPNR</span>';
       const quelle = (ks, haupt) => { const l = ks.filter(([, id], j) => id && ks.findIndex(x => x[1] === id) === j).map(([label, id]) => `<a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(label)}">${esc(t('Artikel bei DAHPN'))}</a>`); if (haupt) l.push(TIP); return l.length ? `<div class="psQu muted">${l.join(' · ')}</div>` : ''; };
       const verses = n => esc(I18N.t(n === 1 ? '1 Vers' : '{} Verse', n));
-      // Trägt die Person mehrere Namen, zählt zuerst der Name dieser Karte: „1 von 5 Versen“ (Awimelech ben Ewjatar heißt viermal Achimelech)
-      const zahl = i => { const n = filterRefs(i).size, da = formsOf(i).find(g => g.f[2] === num(lemma))?.refs.length ?? n;
-        return da < n ? `<span title="${esc(t('So oft steht die Person unter diesem Namen; die übrigen Verse nennen sie anders'))}">${esc(I18N.t('{} von {} Versen', da, n))}</span>` : verses(n); };
+      // Trägt die Person mehrere Namen: wie oft unter dem Namen dieser Karte, wie oft insgesamt (Awimelech ben Ewjatar heißt viermal Achimelech)
+      const anzahl = i => { const n = filterRefs(i).size; return { n, da: formsOf(i).find(g => g.f[2] === num(lemma))?.refs.length ?? n }; };
+      const TITEL = () => esc(t('So oft steht die Person unter diesem Namen; die übrigen Verse nennen sie anders'));
+      const zahl = i => { const { n, da } = anzahl(i); return da < n ? `<span title="${TITEL()}">${verses(da)} · ${esc(I18N.t('{} mit allen Namen', n))}</span>` : verses(n); };
+      const zahlZeile = (i, nm) => { const { n, da } = anzahl(i); return da < n ? `<div class="psZahl muted" title="${TITEL()}">${esc(I18N.t(da === 1 ? '1 Vers als {}' : '{} Verse als {}', ...(da === 1 ? [nm] : [da, nm])))} · ${esc(I18N.t('{} mit allen Namen', n))}</div>` : ''; };
+      const volkZeile = i => { const v = volkArt(T.p[i], num(lemma)); return v ? `<div class="psVolk muted">${esc(t(v))}</div>` : ''; };
       const person = ({ i, here }, k) => {
         const p = T.p[i], f = p[0].find(x => x[2] === num(lemma)) || p[0][0], ks = kzAll(i, f[0]);
         const fk = lemmaKey(f[2], f[0], f[3]), fl = fk && (window.OSHB_LEMMAS || {})[fk], fde = I18N.lang === 'de' && fl ? cleanGloss(fl[2]) : '';
         const alt = deOk(fde, f[1]) ? fde : '', nm = { ...name(i), show: I18N.lang === 'de' && eigen(f) || alt || f[1], alt: alt || f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         if (k > 0) // weitere Namensträger: eine Zeile – Kennzeichnung (oder Name), rechts die Zahl der Verse
           return `<details class="psPerson psOther"><summary><span class="psTitle"><span>${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}${auf(i)}</span>${meistHtml(i, num(lemma), ks.map(x => x[0]).join(' '))}</span><span class="psN muted">${zahl(i)}</span></summary>`
-            + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
+            + `<div class="psBody">${volkZeile(i)}${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
         return `<div class="psPerson psMain"><div class="psKopfZ"><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)}</span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}${meistHtml(i, num(lemma), ks.map(x => x[0]).join(' '))}</span>`
-          + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${zahl(i)}</span></span></div>`
-          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks, true)}</div></div>`;
+          + `<span class="psN">${here ? `<b class="psHere">${esc(t('in diesem Vers gemeint'))}</b>` : ''}${zahlZeile(i, nm.show) ? '' : `<span class="muted">${here ? ' · ' : ''}${verses(anzahl(i).n)}</span>`}</span></div>`
+          + `<div class="psBody">${zahlZeile(i, nm.show)}${volkZeile(i)}${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks, true)}</div></div>`;
       };
       // kopf: die gemeinte Person, kommt kompakt in den Kopf der Wortkarte; sec: die weiteren Namensträger (null, wenn es keine gibt)
       const ps = list.slice(0, 40).map(person), kopf = document.createElement('div'); kopf.className = 'psSec psKopf'; kopf.innerHTML = ps[0];
@@ -239,6 +242,14 @@ window.LibraryPersons = (() => {
       return { kopf, sec: ps.length > 1 ? sec : null, ort: [2741, 2742, 2745].includes(list[0].i) }; // Gedor, Giwon, Schechem: in TIPNR als Person geführt, gemeint ist der Ort
     });
   }
+  // TIPNR zählt bei diesen Namen den Mann und die nach ihm benannte Gruppe zusammen (Edom, Moaw, Dan … sind dort schon getrennt); Schlüssel = Strong-Nummer + Kennbuchstabe der Person
+  const VOLK = {
+    'Person und Volk zusammen gezählt': ['3478', '3290', '6938', '2845'], // Israel, Jaakow („Haus Jaakow“), Kedar, Chet
+    'Person, Stamm und Königreich zusammen gezählt': ['3063g', '669g'], // Jehuda, Efrajim
+    'Person und Stamm zusammen gezählt': ['7205', '8095g', '3878', '5321g', '1410g', '836', '3485g', '2074', '3130g', '1144g', '4519g'],
+    'Person und Sippe zusammen gezählt': ['4353g', '1648', '6955', '4847'], // Machir, Gerschon, Kehat, Merari
+  };
+  const volkArt = (p, strong) => { const f = p[0].find(x => x[2] === strong); return f ? Object.keys(VOLK).find(k => VOLK[k].includes(f[2] + (f[3] || ''))) || '' : ''; };
   // Für die Zeitleiste: Beschreibung, Familie, Stellen je Buch und Wege einer Person als Daten; Verwandte als { i, name, he, key, ref, flag }
   const glosse = f => { const key = lemmaKey(f[2], f[0], f[3]), l = key && (window.OSHB_LEMMAS || {})[key]; return l && /^[A-ZÄÖÜ]/.test(l[2] || '') ? cleanGloss(l[2]) : ''; };
   async function facts(i) {
@@ -254,6 +265,6 @@ window.LibraryPersons = (() => {
       verse: alle.length, buecher: [...buch].map(([b, x]) => ({ b, ...x })), wege: wegeOf(i).map(r => ({ id: r.id, name: lang === 'de' ? r.de : r.en, ref: r.ref })) };
   }
   const refs = i => (window.TIPNR ? personRefs(window.TIPNR).get(i) : null) || [];
-  return { load, personsFor, lemmaKey, labels, refs, facts, kurz, wegeOf, section, cleanGloss, deOk, eigen };
+  return { load, volkArt, personsFor, lemmaKey, labels, refs, facts, kurz, wegeOf, section, cleanGloss, deOk, eigen };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryPersons;

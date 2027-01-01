@@ -645,7 +645,8 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 :is(#wcBody, #fmHead) .psSec .psMe { font-weight: 600; font-size: 15px; }
 :is(#wcBody, #fmHead) .psSec .psMe small { font-weight: normal; color: var(--muted); }
 :is(#wcBody, #fmHead) .psSec .psKz { font-size: 13px; }
-:is(#wcBody, #fmHead) .psSec .psHere { font-size: 11px; color: var(--accent); text-transform: uppercase; letter-spacing: .03em; }
+:is(#wcBody, #fmHead) .psSec .psHere { font-size: 12px; font-weight: 600; color: var(--accent); }
+:is(#wcBody, #fmHead) .psSec :is(.psZahl, .psVolk) { font-size: 12px; margin: 0 0 3px; }
 :is(#wcBody, #fmHead) .psSec .dahpnSrc { color: var(--accent); text-decoration: none; } :is(#wcBody, #fmHead) .psSec .dahpnSrc:hover { text-decoration: underline; }
 :is(#wcBody, #fmHead) .psSec .psAuf { border: 0; background: none; color: var(--accent); padding: 2px 6px; margin: -2px 0; font: inherit; cursor: pointer; border-radius: 4px; } :is(#wcBody, #fmHead) .psSec .psAuf:hover { background: color-mix(in srgb, var(--accent) 22%, transparent); } :is(#wcBody, #fmHead) .psSec .psQu { margin-top: 6px; font-size: 12px; }
 :is(#wcBody, #fmHead) .psSec .psOther > summary { padding: 3px 4px; margin: 0 -4px; border-radius: 4px; } :is(#wcBody, #fmHead) .psSec .psOther > summary:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); } :is(#wcBody, #fmHead) .psSec .psOther > summary::before { color: var(--accent); font-size: 14px; width: 12px; }

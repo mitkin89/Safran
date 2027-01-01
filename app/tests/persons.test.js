@@ -99,3 +99,11 @@ test('DAHPN-Zusatzstellen: nur Verse, die es gibt und in denen der Name steht; K
   assert.match(wer('I Chronicles', '2:18', 3612), /Sohn des Hesron/); assert.match(wer('Numbers', '13:6', 3612), /Jefunne/);
   assert.match(wer('Nehemiah', '1:1', 5166), /Mundschenk/);
 });
+
+test('Person und Volk/Stamm: Hinweis nur, wo die Quelle beides zusammen zählt', () => {
+  const art = (s, n) => T.p.filter(p => p[0].some(f => f[2] === s && f[1].startsWith(n))).map(p => P.volkArt(p, s)).filter(Boolean);
+  assert.deepEqual(art(3478, 'Israel'), ['Person und Volk zusammen gezählt']);
+  assert.deepEqual(art(3063, 'Judah'), ['Person, Stamm und Königreich zusammen gezählt']);
+  for (const [s, n] of [[7205, 'Reuben'], [8095, 'Simeon'], [3878, 'Levi'], [5321, 'Naphtali'], [1410, 'Gad'], [836, 'Asher'], [3485, 'Issachar'], [2074, 'Zebulun'], [3130, 'Joseph'], [1144, 'Benjamin'], [4519, 'Manasseh']]) assert.deepEqual(art(s, n), ['Person und Stamm zusammen gezählt'], n); // je genau einmal: nicht beim Propheten Gad oder König Menasche
+  assert.deepEqual(art(6215, 'Esau'), []); assert.deepEqual(art(1835, 'Dan'), []);
+});

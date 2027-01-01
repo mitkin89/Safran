@@ -14,7 +14,7 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor("document.querySelector('#fmHead .psKopf .psPerson')",'Person in der Wortkarte');
  const t=await js("document.querySelector('#fmHead .psKopf .psPerson').textContent");
  for(const x of [/Bethuel|Betu[eë]l/,/Rebekah|Rebekka|Riwka/,/Rachel|Rahel/,/Leah|Lea\b/])assert(x.test(t),'Verwandte '+x+': '+t.slice(0,300));
- assert(/an dieser Stelle|at this passage/.test(t),'Person der angeklickten Stelle markiert');
+ assert(/in diesem Vers gemeint|at this passage/.test(t),'Person der angeklickten Stelle markiert');
  assert(/Aramäer, Bruder der (Rebekka|Riwka)/.test(t),'Kennzeichnung aus DAHPN: '+t.slice(0,200));
  const tree=await js("document.querySelector('#fmHead .psKopf .psPerson .psFam').textContent");
  assert(/Nahor|Nachor|Milcah|Milka/.test(tree)&&/Rachel|Rahel/.test(tree),'Stammbaum Labans: '+tree.slice(0,200));
