@@ -3,10 +3,15 @@
 ### Unreleased
 
 - **New tab “Map & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.
+- **Word card, names:** the person meant now stands compactly right under the name, and “👤 Proper noun” (📍 for places) next to the title. For names the grammar filter is gone, and the Strong number no longer takes up space on any card.
+- **Topics:** every source now quotes its text; long passages are shortened and open with a click. Related topics take three lines at most: family, what it belongs to, more on this. Introductions by Sefaria appear only in the language of the interface.
+- **Map:** the passage of a route is shown large above it.
 - **Map, hover hints:** pointing at a territory outlines it and shows what the legend says about it; a place on a theme sheet shows its entry.
 - **Map, finds:** ‹ › and ▶ now step through events only. The 48 finds wait at the end of their period in the list, folded away, and the filter still finds them.
 - **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.
 - **Map, one entry instead of three:** an event, its realm and its theme sheet now share one line in the list and open together, e.g. the revolt against Rome. Reigns are marked, so that “Herod reigns” is not mistaken for a single event.
+- **Word card, bearers of the same name:** every person now has a short description (e.g. *Achish, king of Gath; called Abimelech in Psalm 34:1*), routes on the map appear only with the person meant, and the lines to open are easier to spot. In 1 Chronicles 12 each name now counts only in its own verse, not in all 38; links are readable in dark mode.
+- **Word card, bearers of the same name:** every person now has a short description (e.g. *Achish, king of Gath; called Abimelech in Psalm 34:1*), routes on the map appear only with the person meant, and the lines to open are easier to spot. In 1 Chronicles 12 each name now counts only in its own verse, not in all 38; links are readable in dark mode. The arrow ↗ next to a person, and the names of relatives, open that person’s own card; the DAHPN article is linked at the bottom of the card.
 - **Map, period switches:** they only show or hide places. A place that is shown always lists everything there is about it, from all periods.
 - **Map, ancient texts for more places:** every place of the Amarna letters now names its letters (Shunem EA 250 and 365, Arvad, Taanach, Joppa, Zaphon). Some fifty places are newly linked to the COS and TUAT texts that mention them: Shishak’s list, the Mesha stele, Sennacherib’s campaign, the Assyrian annals. Uruk, Ashur and Calah show the texts found there.
 - **Map, Amarna letters:** a place known from the letters now names them right under its title, with links to the Context of Scripture and TUAT, or says that neither translates one.

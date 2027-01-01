@@ -64,3 +64,25 @@ test('Namen wie in Urim: Riwka, Jischai, Awschalom, Schallum, auch in den Kurzbe
   assert.equal(umschrift('בֶּן־הֲדַד'), 'Ben-Hadad'); const j = T.p.findIndex(p => p[0].some(f => f[1] === 'Jacob')); assert(P.labels(j).some(x => x[0].includes('Jizchak') && x[0].includes('Riwka')));
   for (const i in window.PERSONS_DAHPN) for (const [l] of P.labels(+i)) assert(!/Isaak|Rebekka|Isai\b/.test(l), l);
 });
+
+// Gleichnamige: Beschreibung, Wege, Verszahlen
+test('jeder Namensträger hat eine Beschreibung; persons-kurz.js gehört zu den richtigen Personen', () => {
+  require('../persons-kurz.js'); require('../persons-namen.js'); require('../map/routes.js');
+  for (const [i, k] of Object.entries(window.PERSONS_KURZ)) assert.equal(T.p[i][0][0][1], k[0]);
+  assert.deepEqual(T.p.map((_, i) => i).filter(i => !P.labels(i).length && !P.kurz(i)), []);
+  assert.match(P.kurz(60), /König von Gat/);
+  assert.equal(P.labels(39)[0][0], 'Sohn des Gideon, König in Schechem');
+});
+test('Wege auf der Karte nur bei der gemeinten Person: Awimelech, Jerowam II., Schischak', () => {
+  const w = i => P.wegeOf(i).map(r => r.id), at = (b, cv, n) => T.r[b][cv].find(([s]) => s === n)[1];
+  assert.deepEqual(w(39), ['070']); assert.deepEqual(w(60), []); assert.deepEqual(w(at('Genesis', '20:2', 40)), []);
+  assert(w(1396).includes('137')); assert(!w(1395).includes('137')); assert.deepEqual(w(2421), ['110']);
+});
+test('1 Chronik 12: jeder Name nur in seinem Vers; Rachaw ohne Salmon (nur Neues Testament)', () => {
+  assert.deepEqual(P.refs(1371), ['I Chronicles 12:5']); assert.deepEqual(P.refs(1372), ['I Chronicles 12:11']);
+  assert(!T.r['I Chronicles']['12:25'].some(([, i]) => T.p[i][0][0][1] === 'David'));
+  const ra = T.p.find(p => p[0][0][1] === 'Rahab'); assert.deepEqual([ra[4], ra[5]], [[], []]);
+});
+test('Pfeil ↗: die gewählte Person steht zuerst, auch wenn eine andere häufiger ist', () => {
+  assert.equal(P.personsFor(T, '40')[0].i, 39); assert.equal(P.personsFor(T, '40', null, 60)[0].i, 60);
+});

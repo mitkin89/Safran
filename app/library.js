@@ -1783,9 +1783,8 @@
     const seen = new Set(); let k = 0;
     for (const id of ids) for (const { i } of PS.personsFor(window.TIPNR, id)) {
       if (seen.has(i) || k >= 4) continue; seen.add(i); k++;
-      const p = window.TIPNR.p[i], f = p[0].find(x => x[2] === parseInt(id, 10)) || p[0][0], who = PS.labels(i, f[0]).map(x => x[0]).join(' · '), rs = PS.refs(i);
-      const m = /^(.*) (\d+):(\d+)$/.exec(rs[0] || ''), place = m ? { book: m[1], chap: m[2], verse: +m[3] } : null;
-      out.push({ act: 'person', html: `👤 <bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}${who ? ` <small class="muted">${esc(who)}</small>` : ''}`, sub: I18N.t(rs.length === 1 ? '1 Stelle' : '{} Stellen', rs.length), run: () => wordCardsUI.openForms(PS.lemmaKey(f[2], f[0], f[3]) || id, { lemma: id, place }, 'card') });
+      const p = window.TIPNR.p[i], f = p[0].find(x => x[2] === parseInt(id, 10)) || p[0][0], who = PS.labels(i, f[0]).map(x => x[0]).join(' · ') || PS.kurz(i), rs = PS.refs(i);
+      out.push({ act: 'person', html: `👤 <bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}${who ? ` <small class="muted">${esc(who)}</small>` : ''}`, sub: I18N.t(rs.length === 1 ? '1 Stelle' : '{} Stellen', rs.length), run: () => wordCardsUI.openForms(PS.lemmaKey(f[2], f[0], f[3]) || id, { who: i, person: true }, 'card') });
     }
   }
   let jumpTp = { q: null, l: [] }; // Themen zum Eingetippten (kommen aus dem Hauptprozess, danach werden die Vorschläge neu gebaut)

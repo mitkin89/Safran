@@ -79,7 +79,7 @@ vm.runInContext(dictionaryUI.slice(dictionaryUI.indexOf('  function dictCardButt
     const lookup = ctx.dictLookup; let navigation;
     ctx.dictLookup = (...args) => (navigation = lookup(...args));
     const dictionaryButton = { dataset: { q: 'λόγος', id, name: source.name } };
-    cardClick({ target: { closest: s => s === '#wcBody,#wcDict,#wcHebrew' ? $('#wcDict') : s === '.wcDGo' ? dictionaryButton : null } });
+    cardClick({ target: { closest: s => s === '#wcBody,#wcDict,#wcHebrew,.psKopf' ? $('#wcDict') : s === '.wcDGo' ? dictionaryButton : null } });
     assert(navigation && typeof navigation.then === 'function', 'Delegierter Wörterbuchknopf startet die echte Suche');
     // Der Handler startet den echten asynchronen dictLookup.
     await navigation;
