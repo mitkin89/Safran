@@ -3864,11 +3864,9 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .onomaRich abbr, .anRich abbr { text-decoration: none; border-bottom: 1px dotted currentColor; }
 .onomaSec a.onomaRef { cursor: pointer; color: var(--accent); }
 .anRich { margin-top: 10px; }
-.dahpnSec .dahpnE { margin: 4px 0 6px; }
-.dahpnSec .dahpnRow { font-size: .9em; margin-top: 1px; }
-.dahpnSec .dahpnSrc { cursor: pointer; color: var(--accent); }
-.dahpnSec .dahpnDist { font-size: .88em; margin-top: 2px; }
-.dahpnSec .dahpnDist > summary { cursor: pointer; color: var(--muted, #888); }
+#fmHead .wcDeut { font-size: 15px; } #fmHead .wcDeut b { font-weight: 600; }
+#fmHead .wcDeut button { margin: 0; padding: 2px 7px; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; }
+#fmHead .wcDeutG { flex-basis: 100%; font-size: 13.5px; line-height: 1.55; } #fmHead .wcDeutG a { color: var(--accent); cursor: pointer; } #fmHead .wcDeutG[hidden] { display: none; }
 /* Kartenkopf: gewählte Auswahl (alle ANET- bzw. Inschriften-Fundorte, Jerusalem) hervorheben */
 #mapJerB.on { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
 /* Ortssuche im Kartenkopf */
@@ -3967,16 +3965,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #cmtBody figure.vfBild small { display: block; color: var(--muted); }
 #cmtBody figure.vfBild a.anExt { color: inherit; text-decoration: underline; cursor: pointer; }
 #apBody .abGoOv { cursor: pointer; color: var(--accent, #6aa0ff); }
-#wcBody .dahpnSec .dahpnKom { margin: 4px 0 2px; }
-#wcBody .dahpnSec .dahpnKom > summary { cursor: pointer; font-size: 13px; color: var(--muted); }
-#wcBody .dahpnSec .dahpnKomT { margin: 3px 0 0 14px; line-height: 1.55; }
-#wcBody .dahpnSec .dahpnKomT a { cursor: pointer; }
-#wcBody .dahpnSec .dahpnHead { margin: 2px 0 4px; }
-#wcBody .dahpnSec .dahpnGrid { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content minmax(0, 1fr); gap: 2px 10px; font-size: 13px; margin: 0 0 4px; }
-@media (max-width: 520px) { #wcBody .dahpnSec .dahpnGrid { grid-template-columns: max-content minmax(0, 1fr); } }
 /* Wortkarte eines Eigennamens: Deutung im Kopf, Quellen rechts in der Titelzeile, mehr Luft zwischen den Abschnitten, Grammatik zugeklappt */
-#fmHead .fmMeaning { order: 3; flex-basis: 100%; font-size: 15px; }
-#fmHead .fmMeaning small { font-size: 11px; margin-inline-start: 4px; }
 #wcBody .wcSec > h4 .wcSrc { margin-inline-start: auto; font-size: 11px; font-weight: normal; color: var(--muted); }
 #wcBody > [data-slot] > .wcSec { margin-top: 22px; }
 #wcBody > [data-slot]:empty { display: none; }

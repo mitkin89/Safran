@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Word card, meaning of a name:** one line beside the name (transcription and translation after DAHPN); the small arrow opens the reasoning. The separate section with its table is gone.
 - **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 of 5 verses”.
 - **People, passages from DAHPN:** parallel passages (“par. 1Chr …”) were read as verse numbers; about 250 wrong passages are gone, several bearers now sit with the right person (Nehemiah the cupbearer, Caleb son of Hezron).
 - **Downloads:** a late progress message no longer overwrites “Done”.

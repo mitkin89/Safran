@@ -135,28 +135,28 @@ function create(host) {
     wireRefs(el);
     return el;
   }
-  // Wortkarte: Namensdeutung nach DAHPN (biblische Analyse; gleiche Konsonanten, Schlussformen gleich)
+  // Wortkarte: Namensdeutung nach DAHPN als eine Zeile neben dem Namen (Umschrift · „Übersetzung“); der Pfeil daneben öffnet die Begründung
   const DURL = id => `https://www.dahpn.gwi.uni-muenchen.de/name/?id=${id}&type=bib&db=261`;
   // Bibelstellen im Kommentar („Gen 25,26“) verlinken; der Kommentar ist beim Bauen auf wenige Tags bereinigt
   const link = h => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '' }) : h; } catch { return h; } };
-  async function dahpn(lemmaHead, gloss) {
+  const punkt = s => String(s || '').normalize('NFD').replace(/[^\u05b0-\u05bc\u05c1\u05c2\u05c7\u05d0-\u05ea]/g, '');
+  async function dahpn(lemmaHead, gloss) { // → { zeile, grund } oder null
     if (!lemmaHead || !isPerson(gloss)) return null;
     let D, C = null; try { [D, C] = await Promise.all([loadD(), loadC().catch(() => null)]); } catch { return null; }
     const es = D?.b[dkey(cons(lemmaHead))]; if (!es || !es.length) return null;
-    const sec = document.createElement('section'); sec.className = 'wcSec dahpnSec';
-    // Kopfzeile: Form, Umschrift, Übersetzung; darunter ein zweispaltiges Raster (Bezeichnung | Wert); Belegzahl nur im Tooltip des ↗
-    const cell = (lab, v) => v ? `<span class="muted">${esc(t(lab))}</span><span>${v}</span>` : '';
-    sec.innerHTML = `<h4>${esc(t('Namensdeutung'))}<span class="wcSrc"><a class="dahpnSrc" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></span></h4>`
-      + es.map(([form, tr, ue, sem, str, bas, wur, wkl, lxx, vg, dist, sex, id]) => `<div class="dahpnE">`
-        + `<div class="dahpnHead"><span dir="rtl" lang="he">${esc(form)}</span>${tr ? ` <i>${esc(tr)}</i>` : ''}${ue ? ` · <b>„${esc(ue)}“</b>` : ''}${id ? ` <a class="dahpnSrc" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN') + (dist ? ' · ' + dist.split(':')[0] : ''))}">↗</a>` : ''}</div>`
-        + `<div class="dahpnGrid">${[cell('Bedeutungsfeld', esc(sem)), cell('Bau', esc([str, sex === 'f' ? t('weiblich') : ''].filter(Boolean).join(', '))), cell('Basis', esc(bas)), cell('Wurzel', esc([wur, wkl].filter(Boolean).join(', '))), cell('LXX', esc(lxx)), cell('Vulgata', esc(vg))].join('')}</div>`
-        + (C?.b?.[id] ? `<details class="dahpnKom"><summary>${esc(t('Begründung der Deutung'))}</summary><div class="dahpnKomT">${link(C.b[id])}</div></details>` : '')
-        + `</div>`).join('')
-      + `<p class="muted onomaNote">${esc(t('Quelle: DAHPN (LMU München), CC BY-SA 4.0'))}</p>`;
-    const ue0 = es.find(e => e[2]); if (ue0) { sec.dataset.meaning = ue0[2]; sec.dataset.he = ue0[0]; }
-    sec.querySelectorAll('.dahpnSrc').forEach(a => a.addEventListener('click', e => { e.preventDefault(); window.api?.openExternal?.(a.dataset.url); }));
-    sec.addEventListener('click', e => { const a = e.target.closest('a.aref[data-sref]'); if (!a) return; e.preventDefault(); e.stopPropagation(); host.jumpTo?.(a.dataset.sref, e.metaKey || e.ctrlKey); });
-    return sec;
+    const e = es.find(x => punkt(x[0]) === punkt(lemmaHead)) || es[0], tr = e[1], ue = e[2], id = e[12], kom = C?.b?.[id]; // gleiche Konsonanten, mehrere Namen (Schlomo, Salma): der mit denselben Vokalen
+    if (!tr && !ue) return null;
+    const zeile = document.createElement('span'); zeile.className = 'wcDeut'; zeile.title = t('Deutung nach DAHPN');
+    zeile.innerHTML = [tr ? `<i>${esc(tr)}</i>` : '', ue ? `<b>„${esc(ue)}“</b>` : ''].filter(Boolean).join(' · ') + (kom ? ` <button type="button" aria-expanded="false" title="${esc(t('Begründung der Deutung'))}" aria-label="${esc(t('Begründung der Deutung'))}">▸</button>` : '');
+    if (!kom) return { zeile, grund: null };
+    const grund = document.createElement('div'); grund.className = 'wcDeutG'; grund.hidden = true;
+    grund.innerHTML = `${link(kom)} <a class="dahpnSrc" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">${esc(t('Quelle: DAHPN (LMU München), CC BY-SA 4.0'))}</a>`;
+    const b = zeile.querySelector('button'); b.onclick = () => { grund.hidden = !grund.hidden; b.textContent = grund.hidden ? '▸' : '▾'; b.setAttribute('aria-expanded', String(!grund.hidden)); };
+    grund.addEventListener('click', ev => {
+      const q = ev.target.closest('.dahpnSrc'), a = ev.target.closest('a.aref[data-sref]'); if (!q && !a) return; ev.preventDefault(); ev.stopPropagation();
+      if (q) window.api?.openExternal?.(q.dataset.url); else host.jumpTo?.(a.dataset.sref, ev.metaKey || ev.ctrlKey);
+    });
+    return { zeile, grund };
   }
   return { section, block, richelle, richelleSearch, dahpn, lookup, load };
 }
