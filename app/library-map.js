@@ -173,7 +173,9 @@ window.LibraryMap = (() => {
   function mapLay() {
     const P = host.$('#mapPanel'); if (!P || P.hidden) return;
     const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = phone ? LAY.hzu && (!layWas() || layWas() === LAY.hat) : LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
-    b.textContent = wide ? (off ? '▸' : '◂') : (off ? '▴' : '▾'); b.title = I18N.t(off ? 'Text einblenden' : 'Text ausblenden'); b.setAttribute('aria-label', b.title); if (phone && BM) { b.textContent += ' ' + layName(); }
+    const rtl = document.documentElement.dir === 'rtl', griff = (zu, rechts) => `<i>${zu === (rechts !== rtl) ? '‹' : '›'}</i>`, W = host.$('#mapWrap'), L = host.$('#mapListe'), auf = W.classList.contains('hoch');
+    W.classList.toggle('platz', !phone && BM && zeitPlatz()); L.innerHTML = griff(!auf, false) + (auf ? '' : `<span>${host.esc(I18N.t('Zeit & Karten'))}</span>`); L.title = I18N.t(auf ? 'Liste ausblenden' : 'Zeitleiste und alle Karten, nach Zeit geordnet'); L.setAttribute('aria-label', L.title); L.setAttribute('aria-expanded', String(auf));
+    if (wide) b.innerHTML = griff(off, true) + (off ? `<span>${host.esc(I18N.t('Text'))}</span>` : ''); else b.textContent = off ? '▴' : '▾'; b.title = I18N.t(off ? 'Text einblenden' : 'Text ausblenden'); b.setAttribute('aria-label', b.title); if (phone && BM) { b.textContent += ' ' + layName(); }
     if (P.classList.contains('mapWide') === wide && P.classList.contains('mapOff') === off) return;
     const cv = host.$('#mapCv'), d = window.devicePixelRatio || 1, r0 = cv.getBoundingClientRect(), fitted = mapFitted(); P.classList.toggle('mapWide', wide); P.classList.toggle('mapOff', off);
     const r1 = cv.getBoundingClientRect(); if (MP.ok && r0.width) { MP.tx -= (r1.left - r0.left) * d; MP.ty -= (r1.top - r0.top) * d; mapClamp(); if (fitted) MP.fit = [MP.s, MP.tx, MP.ty]; } // das Gelände bleibt am Bildschirm stehen
@@ -237,7 +239,7 @@ window.LibraryMap = (() => {
     g.textAlign = 'start'; g.textBaseline = 'middle'; g.lineJoin = 'round';
     // Hindernisse für Namen: Bedienelemente auf der Karte, Maßstab, Marker
     const boxes = [], hit = a => boxes.some(q => a.x < q.x + q.w && a.x + a.w > q.x && a.y < q.y + q.h && a.y + a.h > q.y), inside = b => b.x >= 3 * r && b.y >= 2 * r && b.x + b.w <= w - 3 * r && b.y + b.h <= h - 2 * r;
-    { const cb = cv.getBoundingClientRect(); ['#mapZoomB', '#mapJer', '#mapRuler', '#mapEb', '#mapOpts', '#mapFold'].forEach(s => { const el = host.$(s); if (!el || el.hidden) return; const b = el.getBoundingClientRect(); if (b.width) boxes.push({ x: (b.left - cb.left) * d - 3 * r, y: (b.top - cb.top) * d - 3 * r, w: b.width * d + 6 * r, h: b.height * d + 6 * r, z: 1 }); }); }
+    { const cb = cv.getBoundingClientRect(); ['#mapZoomB', '#mapJer', '#mapRuler', '#mapEb', '#mapOpts', '#mapFold', '#mapListe'].forEach(s => { const el = host.$(s); if (!el || el.hidden) return; const b = el.getBoundingClientRect(); if (b.width) boxes.push({ x: (b.left - cb.left) * d - 3 * r, y: (b.top - cb.top) * d - 3 * r, w: b.width * d + 6 * r, h: b.height * d + 6 * r, z: 1 }); }); }
     const sbar = mapScale(w, h, r); boxes.push(sbar.box);
     const txt = (t, x, y, fill, lw, halo) => { g.lineWidth = (lw || 3.5) * r; g.strokeStyle = halo || 'rgba(255,255,255,.9)'; g.strokeText(t, x, y); g.fillStyle = fill; g.fillText(t, x, y); };
     // Kandidaten für einen Namen: rechts, links, oben, unten – nur wo frei und ganz im Bild
@@ -970,7 +972,7 @@ window.LibraryMap = (() => {
   const zeitPlatz = () => { const W = host.$('#mapWrap'); return W.clientWidth >= 620 && W.clientHeight >= 300; };
   function zeitForm() {
     const W = host.$('#mapWrap'), b = host.$('#mapZeit'), B = host.$('#mapZeitB'); if (!ZT.L) return; const zeit = !!MP.over?.zeit, an = ZT.offen && !document.documentElement.classList.contains('handy') && zeitPlatz(), neu = an && !W.classList.contains('hoch'), vor = `${b.hidden}${W.classList.contains('hoch')}`;
-    b.hidden = !zeit && !an; W.classList.toggle('zeit', zeit || an); W.classList.toggle('hoch', an); B.classList.toggle('on', zeit || an); B.setAttribute('aria-expanded', String(an)); if (vor !== `${b.hidden}${an}` && !host.$('#mapPanel').hidden) requestAnimationFrame(() => { if (MP.ok && mapFitted()) mapFit(); mapDrawSoon(); }); if (neu) { ZT.L.querySelector('input').value = ''; zeitFilter(); zeitRoll(); }
+    b.hidden = !zeit && !an; W.classList.toggle('zeit', zeit || an); W.classList.toggle('hoch', an); B.classList.toggle('on', zeit || an); B.setAttribute('aria-expanded', String(an)); mapLay(); if (vor !== `${b.hidden}${an}` && !host.$('#mapPanel').hidden) requestAnimationFrame(() => { if (MP.ok && mapFitted()) mapFit(); mapDrawSoon(); }); if (neu) { ZT.L.querySelector('input').value = ''; zeitFilter(); zeitRoll(); }
   }
   // Knopf „Zeit & Karten“: nur die Liste auf oder zu, die Karte bleibt, wie sie ist. Beim Öffnen steht die Liste bei der Zeit des Kapitels
   async function zeitKnopf() {
@@ -1226,7 +1228,7 @@ window.LibraryMap = (() => {
     try { host.$('#mapBord').checked = localStorage.getItem('mapBord') === '1'; } catch { /* egal */ }
     host.$('#mapBtn').onclick = () => { if (!host.$('#mapPanel').hidden) { host.$('#mapPanel').hidden = true; return; } mapHistClear(); MP.jer = false; mapJerBtn(); mapOpen(); };
     host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
-    host.$('#mapZeitB').onclick = zeitKnopf;
+    host.$('#mapZeitB').onclick = zeitKnopf; host.$('#mapListe').onclick = zeitKnopf;
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
     host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
     const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { b.setAttribute('aria-pressed', String(MPER.has(b.dataset.p))); b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
@@ -1253,7 +1255,7 @@ window.LibraryMap = (() => {
     const oben = () => !host.$('#mapOben').hidden, ebenen = on => { const o = host.$('#mapOpts'); if (oben() || o.hidden === !on) return; o.hidden = !on; host.$('#mapEbB').classList.toggle('on', on); host.$('#mapEbB').setAttribute('aria-expanded', String(on)); mapDraw(); };
     // Im Reiter „Karte & Zeit“ ist oben Platz: Ebenen und „Zeit & Karten“ stehen dort offen nebeneinander, die Karte bleibt frei
     const ebOben = () => { const R = document.documentElement, an = R.dataset.tab === 'karte' && !R.classList.contains('handy') && innerWidth >= 900, z = host.$('#mapOben'), o = host.$('#mapOpts'); if (an === oben()) return; ebenen(false);
-      if (an) z.append(o, host.$('#mapZeitB')); else { host.$('#mapZeit').after(o); host.$('#mapEb').append(host.$('#mapZeitB')); } z.hidden = !an; o.hidden = !an; host.$('#mapEb').hidden = an; if (!host.$('#mapPanel').hidden) mapDrawSoon(); };
+      if (an) z.append(o); else host.$('#mapZeit').after(o); z.hidden = !an; o.hidden = !an; host.$('#mapEb').hidden = an; if (!host.$('#mapPanel').hidden) mapDrawSoon(); };
     new MutationObserver(ebOben).observe(document.documentElement, { attributes: true, attributeFilter: ['data-tab', 'class'] }); addEventListener('resize', ebOben); ebOben();
     host.$('#mapEbB').onclick = () => ebenen(host.$('#mapOpts').hidden); host.$('#mapCv').addEventListener('mousedown', () => ebenen(false));
     host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); if (document.documentElement.classList.contains('handy')) { LAY.hat = off ? layWas() : ''; if (off || !layWas()) { LAY.hzu = off; try { localStorage.setItem('mapFoldH', off ? '1' : '0'); } catch { /* egal */ } } else LAY.hat = '-'; mapLay(); mapDraw(); return; } LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
@@ -1283,7 +1285,7 @@ window.LibraryMap = (() => {
       const wide = () => P.classList.contains('mapWide');
       const drag = (el, move, done) => el.addEventListener('mousedown', ev => { ev.preventDefault(); const rt = document.documentElement; rt.classList.add('cmt-dragging'); const mv = e2 => move(e2), up = () => { rt.classList.remove('cmt-dragging'); document.removeEventListener('mousemove', mv); document.removeEventListener('mouseup', up); done(); }; document.addEventListener('mousemove', mv); document.addEventListener('mouseup', up); });
       drag(host.$('#mapResize'), e2 => { const r = P.getBoundingClientRect(); setW(r.right - e2.clientX); mapDrawSoon(); }, () => { try { localStorage.setItem('mapW', String(parseInt(P.style.width) || 0)); } catch { /* egal */ } });
-      drag(host.$('#mapSplit'), e2 => { if (wide()) setS(e2.clientX - P.getBoundingClientRect().left); else setH(e2.clientY - W.getBoundingClientRect().top); mapDrawSoon(); }, () => { try { if (wide()) { localStorage.setItem('mapSide', String(parseInt(P.style.getPropertyValue('--map-side')) || 0)); return; } localStorage.setItem('mapH2', String(parseInt(W.style.flex.split(' ')[2]) || 0)); } catch { /* egal */ } });
+      drag(host.$('#mapSplit'), e2 => { if (wide()) setS(document.documentElement.dir === 'rtl' ? e2.clientX - P.getBoundingClientRect().left : P.getBoundingClientRect().right - e2.clientX); else setH(e2.clientY - W.getBoundingClientRect().top); mapDrawSoon(); }, () => { try { if (wide()) { localStorage.setItem('mapSide', String(parseInt(P.style.getPropertyValue('--map-side')) || 0)); return; } localStorage.setItem('mapH2', String(parseInt(W.style.flex.split(' ')[2]) || 0)); } catch { /* egal */ } });
       host.$('#mapResize').addEventListener('dblclick', () => { setW(0); try { localStorage.removeItem('mapW'); } catch { /* egal */ } mapDraw(); });
       host.$('#mapSplit').addEventListener('dblclick', () => { const k = wide() ? (setS(0), 'mapSide') : (setH(0), 'mapH2'); try { localStorage.removeItem(k); } catch { /* egal */ } mapDraw(); });
       if (window.ResizeObserver) { new ResizeObserver(() => { if (P.hidden) return; requestAnimationFrame(() => { zeitForm(); if (!P.hidden && mapFitted()) mapFit(); mapDrawSoon(); }); }).observe(W); new ResizeObserver(() => requestAnimationFrame(mapLay)).observe(P); } }
