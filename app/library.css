@@ -4194,9 +4194,9 @@ html[data-tab=karte] :is(#mapFull, #mapClose, #mapPanel .pinB, #zlDlg .zlHead .d
 .kzW { display: none; } /* Umschalter Karte/Zeitleiste: so breit wie die linke Spalte der Karte, in der Zeitleiste an derselben Stelle */
 html[data-tab=karte] .kzW { display: flex; gap: 8px; flex: none; box-sizing: border-box; width: max(270px, calc(var(--map-side, var(--map-kz, 300px)) - 20px)); margin-inline-end: auto; }
 html[data-tab=karte] #zlDlg .kzW { margin-inline-start: -6px; }
-html[data-tab=karte] .kzW button { flex: 1 1 0; min-width: 0; min-height: 46px; margin: 0; padding: 6px 8px; border: 2px solid color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 11px; background: color-mix(in srgb, var(--accent) 12%, var(--bg)); color: var(--fg); box-shadow: none; font-size: 16.5px; font-weight: 600; white-space: nowrap; cursor: pointer; }
-html[data-tab=karte] .kzW button:hover { background: color-mix(in srgb, var(--accent) 26%, var(--bg)); }
-html[data-tab=karte] .kzW button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 700; }
+html[data-tab=karte] :is(#mapPanel, #zlDlg) .kzW button { flex: 1 1 0; min-width: 0; min-height: 46px; margin: 0; padding: 6px 8px; border: 2px solid color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 11px; background: color-mix(in srgb, var(--accent) 12%, var(--bg)); color: var(--fg); box-shadow: none; font-size: 16.5px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+html[data-tab=karte] :is(#mapPanel, #zlDlg) .kzW button:hover { background: color-mix(in srgb, var(--accent) 26%, var(--bg)); }
+html[data-tab=karte] :is(#mapPanel, #zlDlg) .kzW button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 700; }
 #zlDlg.voll { position: fixed; inset: var(--vollTop, 0px) 0 0; width: 100%; height: auto; margin: 0; border: 0; border-radius: 0; box-shadow: none; z-index: 49; } html[data-tab]:not([data-tab=read], [data-tab=karte]) #zlDlg.voll { visibility: hidden; }
 
 /* Zeitleiste (library-chronologie.js): Zeit von oben nach unten */

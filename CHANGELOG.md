@@ -2,7 +2,8 @@
 
 ### Unreleased
 
-- **Space & time:** the tab has a new name, and its two buttons “Map” and “Timeline” are larger and fill the whole left column.
+- **Word card, “↗ Dictionary”:** opens the article in the dictionary of the tool bar, no longer in the large dictionary view; ← leads back to the card.
+- **Space & time:** the ▶ button of the list is gone. The tab has a new name, and its two buttons “Map” and “Timeline” are larger and fill the whole left column.
 - **Map, routes:** Abram’s way to Egypt was listed twice in the source; it is now one route, “from the Negev to Egypt” (Genesis 12:10).
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
@@ -22,7 +23,7 @@
 - **Topics:** every source now quotes its text; long passages are shortened and open with a click. Related topics take three lines at most: family, what it belongs to, more on this. Introductions by Sefaria appear only in the language of the interface.
 - **Map:** the passage of a route is shown large above it.
 - **Map, hover hints:** pointing at a territory outlines it and shows what the legend says about it; a place on a theme sheet shows its entry.
-- **Map:** ‹ › and ▶ now step through events only.
+- **Map:** ‹ › now step through events only.
 - **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.
 - **Map, one entry instead of three:** an event, its realm and its theme sheet now share one line in the list and open together, e.g. the revolt against Rome. Reigns are marked, so that “Herod reigns” is not mistaken for a single event.
 - **Word card, bearers of the same name:** every person now has a short description (e.g. *Achish, king of Gath; called Abimelech in Psalm 34:1*), routes on the map appear only with the person meant, and the lines to open are easier to spot. In 1 Chronicles 12 each name now counts only in its own verse, not in all 38; links are readable in dark mode. The arrow ↗ next to a person, and the names of relatives, open that person’s own card; the DAHPN article is linked at the bottom of the card.

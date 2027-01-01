@@ -860,7 +860,7 @@ window.LibraryWordCards = (() => {
       // BDB nennt die Strong-Nummer im Stichwort: Einträge zu anderen gleich geschriebenen Wörtern (z. B. דָּבָר „Pest“ statt „Wort“) stehen eingeklappt am Ende
       const mine = Number.isFinite(myNum) ? d.xs.filter(x => strongOf(x) === myNum) : [], oth = mine.length ? d.xs.filter(x => strongOf(x) !== null && strongOf(x) !== myNum) : [];
       if (oth.length) d = { ...d, xs: d.xs.filter(x => !oth.includes(x)), oth };
-      return `<div class="wcD" style="--dh:${hue(d.id)}"><div class="wcDH"><span>${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" data-title="${host.esc(pic.name || '')}" loading="lazy">` : ''}${host.esc(d.name)}</span><button type="button" class="wcDGo" data-q="${host.esc(d.xs[0].query||lem[0])}" data-id="${host.esc(d.id)}" data-name="${host.esc(d.name)}" title="${host.esc(I18N.t('Im Reiter „Wörterbuch“ öffnen'))}">↗ ${host.esc(I18N.t('Wörterbuch'))}</button></div>${d.xs.slice(0, 3).map(entry).join('')}${d.xs.length > 3 ? `<div class="wcDMore" hidden>${d.xs.slice(3).map(entry).join('')}</div><button type="button" class="fmAll wcDMoreB" data-n="${d.xs.length - 3}">${host.esc(I18N.t('+ {} weitere', d.xs.length - 3))}</button>` : ''}${d.oth ? `<details class="wcDOth"><summary>${host.esc(I18N.t('Andere gleich geschriebene Wörter'))} <small>${d.oth.length}</small></summary>${d.oth.map(entry).join('')}</details>` : ''}</div>`;
+      return `<div class="wcD" style="--dh:${hue(d.id)}"><div class="wcDH"><span>${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" data-title="${host.esc(pic.name || '')}" loading="lazy">` : ''}${host.esc(d.name)}</span><button type="button" class="wcDGo" data-q="${host.esc(d.xs[0].query||lem[0])}" data-id="${host.esc(d.id)}" data-name="${host.esc(d.name)}" title="${host.esc(I18N.t('Im Wörterbuch nachschlagen'))}">↗ ${host.esc(I18N.t('Wörterbuch'))}</button></div>${d.xs.slice(0, 3).map(entry).join('')}${d.xs.length > 3 ? `<div class="wcDMore" hidden>${d.xs.slice(3).map(entry).join('')}</div><button type="button" class="fmAll wcDMoreB" data-n="${d.xs.length - 3}">${host.esc(I18N.t('+ {} weitere', d.xs.length - 3))}</button>` : ''}${d.oth ? `<details class="wcDOth"><summary>${host.esc(I18N.t('Andere gleich geschriebene Wörter'))} <small>${d.oth.length}</small></summary>${d.oth.map(entry).join('')}</details>` : ''}</div>`;
     }).join(''));
   }
   async function wcSyriacMentions(token){
@@ -1988,6 +1988,8 @@ window.LibraryWordCards = (() => {
     if (!d || !(fmActive || p.contains(document.activeElement))) return;
     e.preventDefault(); e.stopImmediatePropagation(); fmHistGo(d);
   }, true);
+  // „↗ Wörterbuch“: im Wörterbuch der Werkzeugleiste; nur wer schon im großen Wörterbuch arbeitet, bleibt dort
+  function insWoerterbuch(q, only, sedraId) { if (document.documentElement.dataset.tab === 'dict') { closeForms(); host.dictLookup(q, only, false, sedraId); } else host.openDict(q, only, sedraId); }
   const closeForms = () => { fmHistSave(); wcFindClose(); fmActive = false; host.$('#formsPanel').hidden = true; host.hovApi && host.hovApi.hide(); wcToken++; };
   host.$('#fmClose').onclick = closeForms;
   host.$('#fmTabs').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (!b) return; fmStep(() => { fmShowTab(b.dataset.t); if (fmTab === 'forms') { const c = host.$('#fmBody .fmF.cur'); if (c) c.scrollIntoView({ block: 'center' }); } else host.$('#formsPanel').scrollTop = 0; }); });
@@ -1996,7 +1998,7 @@ window.LibraryWordCards = (() => {
     if (!fmCur) return;
     if(fmCur.syriac){const b=e.target.closest('[data-sid],[data-family-id]');if(b){const id=b.dataset.sid||b.dataset.familyId,query=b.dataset.familyId?window.SEDRA_DATA.lexemes[id].form:fmCur.query;openSForms(query,{id},'card');return;}if(!e.target.closest('#wcDict,#wcSyriacMentions'))return;}
 
-    const syGo=e.target.closest('.wcSyDictGo');if(syGo){const q=syGo.dataset.q,only={id:syGo.dataset.id,name:syGo.dataset.name};closeForms();host.showTab('dict');host.dictLookup(q,only);return;}
+    const syGo=e.target.closest('.wcSyDictGo');if(syGo){const q=syGo.dataset.q,only={id:syGo.dataset.id,name:syGo.dataset.name};insWoerterbuch(q,only);return;}
     const src = e.target.closest('.dbody .dsrc[data-sref]'); // Stellenangabe im aufgeklappten Wörterbuchartikel
     if (src) { e.preventDefault(); host.hovApi && host.hovApi.hide(); host.jumpTo(src.dataset.sref, host.BG(e)); return; }
     const dr = e.target.closest('.dbody .dref[data-q]'); if (dr) { const only=dictionaryScope();closeForms();host.openDict(dr.dataset.q,only);return; }
@@ -2037,7 +2039,7 @@ window.LibraryWordCards = (() => {
     if (e.target.closest('.wcPsF')) { wcPersonFilter(null); return; }
     const hl = e.target.closest('.wcHL[data-hl]'); if (hl) { openForms(hl.dataset.hl, hl.dataset.who ? { who: +hl.dataset.who, person: true } : null, 'card'); return; }
     const go = e.target.closest('.wcLink[data-go]'); if (go) { fmStep(() => { fmShowTab(go.dataset.go); host.$('#formsPanel').scrollTop = 0; }); return; }
-    const dg = e.target.closest('.wcDGo'); if (dg) { const q = dg.dataset.q||fmCur.lem[0], only = { id: dg.dataset.id, name: dg.dataset.name }; closeForms(); host.showTab('dict'); host.dictLookup(q, only, false, fmCur.syriac ? fmCur.id : undefined); return; }
+    const dg = e.target.closest('.wcDGo'); if (dg) { const q = dg.dataset.q||fmCur.lem[0], only = { id: dg.dataset.id, name: dg.dataset.name }; insWoerterbuch(q, only, fmCur.syriac ? fmCur.id : undefined); return; }
     const bar = e.target.closest('.wcBar[data-b]'); if (bar) { wcBookRefs(host.$('#wcBookRefs').dataset.b === bar.dataset.b ? null : bar.dataset.b); return; }
     const chip = e.target.closest('.wcForms .fmF'); if (chip) { wcFormRefs(chip.classList.contains('sel') ? null : chip); }
   });

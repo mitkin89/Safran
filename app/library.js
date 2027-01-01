@@ -3894,7 +3894,7 @@
   // Reiter „Raum & Zeit“: dieselbe Karte und dieselbe Zeitleiste, groß und unabhängig vom gelesenen Text. Beim Gehen steht im Lesen alles wieder wie vorher
   { const R=document.documentElement,P=$('#mapPanel'),K={art:'karte',m:null,offen:true,lese:null,run:0},vor=onTabChange;
     kzWahl=()=>{R.style.setProperty('--map-kz',P.style.getPropertyValue('--map-side')||'300px');$$('.kzW [data-kz]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.kz==='zeit')===!!chronUI.voll)));};
-    const zeigen=async(art,id)=>{if(art==='zeit')await chronUI.open(id);else chronUI.verlassen();kzWahl();};
+    const zeigen=async(art,id)=>{if(art==='zeit'){await chronUI.open(id);if($('#zlDlg .kzW')?.contains(document.activeElement))$('#zlDlg .kzW [data-kz=zeit]').focus({focusVisible:false});}else chronUI.verlassen();kzWahl();};
     kzKarte=()=>{if(R.dataset.tab==='karte')void zeigen('karte');else showTab('read');};
     onTabChange=(t,prev)=>{
       vor?.(t,prev);
