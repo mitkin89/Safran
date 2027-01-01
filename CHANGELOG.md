@@ -5,12 +5,15 @@
 - **Word card, passages:** the passages of one book are ordered by chapter (“ch. 20 · 35 verses”); the box above the bars gives occurrences per 1000 words, the same measure as the switch.
 - **Word card, word pairs (construct state):** each pair shows how Zunz (English: JPS 1985) renders the whole pair, e.g. “Kinder Jisraël”, instead of the basic meaning of the other word.
 - **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 verse · 5 under all names”; names like Israel, Judah or Gad say that person and people or tribe are counted together.
+- **Word card, meaning of a name:** one line beside the name (transcription and translation after DAHPN); the small arrow opens the reasoning. The separate section with its table is gone.
+- **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 of 5 verses”.
 - **People, passages from DAHPN:** parallel passages (“par. 1Chr …”) were read as verse numbers; about 250 wrong passages are gone, several bearers now sit with the right person (Nehemiah the cupbearer, Caleb son of Hezron).
 - **Downloads:** a late progress message no longer overwrites “Done”.
 - **Word card, choosing a version:** one button opens a list like the one of the versions, grouped by language, with the number of occurrences and “Compare” on every line. It replaces the crowd of buttons above the chart and above the form tables.
 - **Word card, “↗ Dictionary”:** opens the article in the dictionary of the tool bar, no longer in the large dictionary view; ← leads back to the card.
 - **Space & time:** the ▶ button of the list is gone. The tab has a new name, and its two buttons “Map” and “Timeline” are larger and fill the whole width of the list on the left.
 - **Map, routes:** Abram’s way to Egypt was listed twice in the source; it is now one route, “from the Negev to Egypt” (Genesis 12:10).
+- **Map, periods:** choosing Tanakh, 2nd Temple, Tannaim or Amoraim now turns on “all places” by itself and shows only the places of those sources. Without it the map shows all places of the chapter, as before.
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
 - **Word card:** the button “Look up in the dictionary” is gone; the articles stand at the bottom of the card, and ↗ opens each dictionary.
@@ -22,6 +25,8 @@
 - **Map, place:** the list of possible locations with percentages is gone, also on the map itself. If the identification is doubtful, the line under the name says “location uncertain”.
 - **Map:** the name Zered no longer stands in Sinai but at its stream in Jordan.
 - **Map, finds:** all finds now share one map: a picture at every findspot, a list on the left, and a click shows the picture large. They no longer fill the list of events. A place also lists its finds.
+- **Map on the phone:** the white fields on the map are gone. Layers and the list of events and maps are two small buttons beside the search field; a tap on the grey handle folds the text away.
+- **Timeline on the phone:** the head with periods and switches slides away while you scroll down and returns as soon as you scroll up.
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
 - **Suggestions while typing Hebrew:** word cards and persons now appear from three letters on (אבימל → אֲבִימֶלֶךְ), not only once the whole word is typed.
 - **Word card:** the line “Most frequent: …” under the chart is gone, the bars show the same.

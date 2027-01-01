@@ -365,7 +365,7 @@ window.LibraryWordCards = (() => {
     if (!el) {
       el = document.createElement('button'); el.type = 'button'; el.id = 'fmArt'; el.title = I18N.t('Alle Eigennamen auflisten');
       el.onclick = () => host.openNamen(fmCur?.lemma, /👤/.test(el.textContent) ? 'person' : /📍/.test(el.textContent) ? 'ort' : '');
-      (head.querySelector('.fmUsual') || head.querySelector('.fmGloss'))?.after(el);
+      (head.querySelector('.wcDeut') || head.querySelector('.fmUsual') || head.querySelector('.fmGloss'))?.after(el);
     }
     el.textContent = (sym ? sym + ' ' : '') + I18N.t('Eigenname');
   };
@@ -424,7 +424,7 @@ window.LibraryWordCards = (() => {
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
     wcRender(token, cur);
     // Personenname auf Fundstücken der Eisenzeit II (onomasticon.net), unter der Verteilung
-    if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.dahpn(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { wcSlot(card, 'dahpn', sec); } }); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) wcSlot(card, 'onoma', sec); }); }
+    if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.dahpn(lem[0], lem[1]).then(d => { const head = host.$('#fmHead'), g = head.querySelector('.fmUsual') || head.querySelector('.fmGloss') || head.querySelector('.fmLem'); if (!d || token !== wcToken || !g || head.querySelector('.wcDeut')) return; g.after(d.zeile); if (d.grund) (head.querySelector('#fmArt') || d.zeile).after(d.grund); }); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) wcSlot(card, 'onoma', sec); }); }
     // Ort dieses Namens (Karte, OpenBible): Ereignisse am Ort aus der Gliederung und Orte in der Nähe
     const ortZeigen = places => {
       if (places.length) {
@@ -723,7 +723,7 @@ window.LibraryWordCards = (() => {
       <section class="wcSec" id="wcTummim" hidden></section>
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
     if (!greek && !targum && isName(fmCur.lemma, family)) { // Eigenname: Plätze oben, Knöpfe zur Verteilung, Grammatik darunter; nur eine Form: keine Formenliste
-      card.insertAdjacentHTML('afterbegin', '<div data-slot="person"></div><div data-slot="place"></div><div data-slot="dahpn"></div><div data-slot="onoma"></div>');
+      card.insertAdjacentHTML('afterbegin', '<div data-slot="person"></div><div data-slot="place"></div><div data-slot="onoma"></div>');
       const dist = card.querySelector('#wcDist'); dist.querySelector('.wcChart')?.after(card.querySelector('.wcAct')); dist.insertAdjacentHTML('afterend', '<div data-slot="gram"></div>');
       if (tf.kinds <= 1) card.querySelector('#wcFormRefs')?.closest('.wcSec')?.setAttribute('hidden', '');
       const h = dist.querySelector('h4'); if (h && h.firstChild?.nodeType === 3) h.firstChild.textContent = I18N.t('Vorkommen') + ' ';
