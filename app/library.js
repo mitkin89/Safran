@@ -3906,12 +3906,15 @@
     for(const k in PINS)if(k!=='map')mo.observe($(PINS[k][0]),{attributes:true,attributeFilter:['hidden'],attributeOldValue:true});
   }
   $('#dictGross').onclick=()=>showTab(document.documentElement.dataset.tab==='dict'?'read':'dict');
+  const karteFrei=()=>!$('#formsPanel').dataset.embedded; // nicht gerade im Wörterbuch eingebettet
   dockLeave=v=>{
+    if(v===view&&document.documentElement.dataset.tab==='read'&&karteFrei())v.karte=wordCardsUI.snapshot();
     if(!v.group||v!==view||document.documentElement.dataset.tab!=='read')return;
     if(v.dockWait){v.dock=v.dockWait;return;} // schon wieder weg, bevor alles zurück war
     v.dock={};for(const [side,d]of [['right',dockTabs],['left',leftDockTabs]])v.dock[side]=dockShown(side).sort((a,b)=>(a===d.preferred)-(b===d.preferred)); // das vordere zuletzt
   };
   dockEnter=v=>{
+    if(v.karte&&karteFrei())wordCardsUI.swap(v.karte);
     const run=++dockRun,docks={right:dockTabs,left:leftDockTabs};
     if(!v.dock){for(const side in docks)if(dockShown(side).includes('map'))docks[side].close();return;}
     const want=v.dock,same=side=>dockShown(side).sort().join()===[...want[side]].sort().join(),t0=Date.now();

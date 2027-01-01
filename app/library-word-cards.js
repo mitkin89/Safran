@@ -1865,6 +1865,7 @@ window.LibraryWordCards = (() => {
     const ro = new ResizeObserver(() => { const p = host.$('#formsPanel'); if (!fmHold) return; if (fmHold.token !== wcToken || Date.now() > fmHold.until) { fmHold = null; return; } if (Math.abs(p.scrollTop - fmHold.top) > 1) p.scrollTop = fmHold.top; });
     ro.observe(host.$('#wcBody')); ro.observe(host.$('#fmBody'));
   }
+  host.$('#formsPanel').addEventListener('scroll', e => { if (fmHold && fmHold.token === wcToken && Date.now() <= fmHold.until && Math.abs(e.target.scrollTop - fmHold.top) > 1) e.target.scrollTop = fmHold.top; }, { passive: true }); // der Browser gleicht nachgeladene Abschnitte selbst aus und verschöbe die Stelle
   ['wheel', 'pointerdown', 'touchstart', 'keydown'].forEach(ev => host.$('#formsPanel').addEventListener(ev, () => { fmHold = null; }, { passive: true, capture: true }));
   document.addEventListener('pointerdown', e => { fmActive = !!(e.target.closest && e.target.closest('#formsPanel')); }, true);
   host.$('#formsPanel').addEventListener('focusin', () => { fmActive = true; });
@@ -2186,6 +2187,13 @@ window.LibraryWordCards = (() => {
         fmHist=JSON.parse(JSON.stringify(snapshot?.history||[]));fmHi=snapshot?.index??-1;fmHistUI();
         host.$('#formsPanel').hidden=fmHi<0;
         if(fmHi>=0)fmHistGo(0);
+      },
+      // Jeder Lesetab hat seine eigene Wortkarte mit eigenem Verlauf: beim Wechsel tauschen. Ist das Fenster zu, lädt reopen() die Karte erst beim Öffnen
+      swap(snapshot){
+        fmHistSave();if(JSON.stringify({history:fmHist,index:fmHi})===JSON.stringify(snapshot))return;
+        ++wcToken;wcFindClose();fmCur=null;fmTrData=null;fmHold=null;host.hovApi?.hide();
+        fmHist=JSON.parse(JSON.stringify(snapshot.history));fmHi=snapshot.index;fmHistUI();
+        if(fmHi<0)host.$('#formsPanel').hidden=true;else if(!host.$('#formsPanel').hidden)fmHistGo(0);
       },
       get title(){return fmCur?.lem?.[0]||'';},
       get canReopen(){return !!fmCur||fmHi>=0;},

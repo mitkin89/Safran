@@ -13,6 +13,11 @@ test('Zeichen am Knopf „Wortkarte“: Beschriftungen in allen Sprachen', () =>
   const en = lies('i18n.js'), he = lies('i18n-he.js');
   for (const k of ['Eigenname: Person', 'Eigenname: Ort', 'Gelehrter', 'Ding', 'Wort']) { assert.ok(en.includes(`'${k}':`), k); assert.ok(he.includes(`"${k}":`), k); }
 });
+test('jeder Lesetab behält seine eigene Wortkarte', () => {
+  const s = lies('library.js');
+  assert.match(s, /karteFrei\(\)\)v\.karte=wordCardsUI\.snapshot\(\)/);
+  assert.match(s, /if\(v\.karte&&karteFrei\(\)\)wordCardsUI\.swap\(v\.karte\)/);
+});
 test('je Wörterbuch eine Gruppe, das Stichwort steht unter der Titelleiste', () => {
   assert.match(lies('library-dictionary.js'), /'<\/div>'\}<div class="dgrp"><div class="dsec"/);
   assert.match(lies('library.css'), /\.dhead \{ position: sticky; top: calc\(var\(--dsec-h, 34px\) - 8px\)/);

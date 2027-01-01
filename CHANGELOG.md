@@ -16,6 +16,7 @@
 - **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.
 - **Map, one entry instead of three:** an event, its realm and its theme sheet now share one line in the list and open together, e.g. the revolt against Rome. Reigns are marked, so that “Herod reigns” is not mistaken for a single event.
 - **Word card, bearers of the same name:** every person now has a short description (e.g. *Achish, king of Gath; called Abimelech in Psalm 34:1*), routes on the map appear only with the person meant, and the lines to open are easier to spot. In 1 Chronicles 12 each name now counts only in its own verse, not in all 38; links are readable in dark mode. The arrow ↗ next to a person, and the names of relatives, open that person’s own card; the DAHPN article is linked at the bottom of the card.
+- **Word card, tabs:** every reading tab keeps its own word card, with its own ← → history, chosen section and scroll position. Before, all tabs showed the card opened last.
 - **Dictionary, title bars:** a dictionary name of two or three lines no longer shows through under the next bar or covers the headword.
 - **Dictionary in the side panel:** the head with the search field slides away while you scroll down and returns as soon as you scroll up.
 - **Dictionary, “Word card” button:** it carries the symbol of its category: 👤 person, 🎓 sage, 📍 place, 📦 thing, א any other word.
