@@ -350,6 +350,7 @@ const LAYERS = [
   ['blatt', () => sheet.classList.contains('auf'), shut],
   ['dialog', () => $('dialog[open]'), () => { const d = [...document.querySelectorAll('dialog[open]')].pop(); if (d.dispatchEvent(new Event('cancel', { cancelable: true })) && d.open) d.close(); }],
   ['kartevoll', () => tab() === 'read' && vis('#mapPanel.mapFull'), () => click('#mapFull')],
+  ['quellen', () => !!document.querySelector('.wcQ:popover-open'), () => document.querySelector('.wcQ:popover-open')?.hidePopover()],
   ['fassungen', wahl, () => { $('#verList').hidePopover(); $('#verBox').open = false; }],
   ['anzeige', () => vis('#dispPanel'), () => click('#dispClose')],
   ['wort', () => $('#wpop'), () => click('#wpop .wx')], ['mischna', () => $('#mishnahMorphPopup, #mishnahNotesPopup'), down],

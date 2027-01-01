@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Word card, choosing a version:** one button opens a list like the one of the versions, grouped by language, with the number of occurrences and “Compare” on every line. It replaces the crowd of buttons above the chart and above the form tables.
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
 - **Map, routes of a person:** opened from the word card, the map now shows the places the routes start and end at, not the places that were open before.

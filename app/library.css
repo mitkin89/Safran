@@ -1914,7 +1914,6 @@ body.head-stick .illeg { position: sticky; top: calc(var(--stick-top, 40px) + va
 #wcBody .wcTrCmpB { font: inherit; font-size: 12px; padding: 2px 10px; border: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 999px; background: transparent; color: var(--accent); cursor: pointer; white-space: nowrap; }
 #wcBody .wcTrCmpB:hover, #wcBody .wcTrCmpB.on { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 #wcBody .wcTrCmpB.on { border-style: solid; }
-#wcBody .wcTrPickN { margin: -4px 0 8px; font-size: 12px; }
 #wcBody .wcTrSum.cmp .cnt .muted { font-weight: 400; }
 #wcBody .wcTrCmpX { font: inherit; font-size: 11px; line-height: 1; width: 20px; height: 20px; padding: 0; border: 1px solid var(--line, #8886); border-radius: 50%; background: transparent; color: var(--muted, #888); cursor: pointer; }
 #wcBody .wcTrCmpX:hover { color: var(--accent); border-color: var(--accent); }
@@ -4384,3 +4383,14 @@ html[data-tab=karte] :is(#mapFull, #mapClose, #mapPanel .pinB, #zlDlg .zlHead .d
 #tpBody .tpRel { margin: 8px 0 10px; line-height: 1.6; } #tpBody .tpRel > div { margin: 2px 0; } #tpBody .tpRel .tpG { margin-inline-end: 16px; }
 #tpBody .tpRel a { cursor: pointer; color: var(--accent); } #tpBody .tpRel a:hover { text-decoration: underline; }
 #tpBody .tpRel button { border: 0; background: none; padding: 0; margin-inline-start: 6px; font: inherit; font-size: .9em; color: var(--muted); cursor: pointer; }
+/* Wortkarte: Fassung wählen – Knopf und Liste wie „Versionen“ */
+.wcQB { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; max-width: 100%; font: inherit; font-size: 13.5px; padding: 4px 12px 4px 5px; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-radius: 8px; background: color-mix(in srgb, var(--accent) 7%, transparent); color: inherit; cursor: pointer; text-align: start; } .wcQB:hover { background: color-mix(in srgb, var(--accent) 15%, transparent); } .wcQB .vn { font-weight: 600; } .wcQB small { color: var(--muted); font-variant-numeric: tabular-nums; } .wcQB .x, .wcQB .chev { color: var(--accent); } .wcQB .vn:first-child { padding-inline-start: 6px; }
+.wcQB .wcTrPic { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
+.wcQ { position: fixed; inset: auto; margin: 0; box-sizing: border-box; overflow: auto; overscroll-behavior: contain; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); box-shadow: 0 4px 18px rgba(0,0,0,.35); font-size: 14px; } .wcQ:not(:popover-open) { display: none; }
+.wcQ .vgrp { position: sticky; top: -10px; z-index: 1; margin: 12px -4px 3px; padding: 7px 10px; border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); border-radius: 6px; background: var(--side-bg); font-size: 12.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; } .wcQ .vgrp:first-child { margin-top: 0; }
+.wcQR { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px; padding-inline-end: 6px; border-radius: 6px; } .wcQR:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); } .wcQR.on { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+:is(#wcBody,#fmBody,#dictCardMount) .wcQ .wcTrSrc:is(.wcTrSrc, .on, .cmp, :hover) { display: grid; grid-template-columns: 16px 34px minmax(0,1fr); align-items: center; gap: 9px; width: 100%; padding: 6px 5px; border: 0; border-radius: 6px; background: none; box-shadow: none; color: inherit; font-size: 14px; font-weight: 400; text-align: start; opacity: 1; cursor: pointer; }
+.wcQ .pkt { width: 14px; height: 14px; box-sizing: border-box; border: 1.5px solid var(--muted); border-radius: 50%; } .wcQ .wcTrSrc.on .pkt { border: 4.5px solid var(--accent); }
+.wcQ .wcTrSrc .wcTrPic { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; } .wcQ .wcTrPic.leer { box-shadow: none; } .wcQ .vt { min-width: 0; } .wcQ .vn { display: block; line-height: 1.35; } .wcQ .wcTrSrc.on .vn { font-weight: 600; }
+:is(#wcBody,#fmBody,#dictCardMount) .wcQ .wcTrSrc small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 400; }
+#wcBody .wcQ .wcTrCmpB { font-size: 11.5px; padding: 2px 10px; border: 1px solid color-mix(in srgb, var(--accent) 50%, var(--line)); border-radius: 999px; color: var(--fg); } #wcBody .wcQ .wcTrCmpB.on { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; } #wcBody .wcQ .wcTrCmpB:disabled { opacity: .35; cursor: default; }

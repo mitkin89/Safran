@@ -484,7 +484,7 @@ window.LibraryWordCards = (() => {
   }
   function followText() { // andere Übersetzung im Lesetext gewählt: eine offene Karte geht mit
     const S = wcTrLive(); if (fmTrPick !== 'off') fmTrPick = null;
-    if (S) { const k = wcDefaultSource(S.keys); if (k !== S.cur) { S.cur = k; S.cmp = null; S.pick = false; S.open = null; S.same = null; S.sameLimits = {}; S.allRows = false; S.refLim = 12; wcTrRender(); } }
+    if (S) { const k = wcDefaultSource(S.keys); if (k !== S.cur) { S.cur = k; S.cmp = null; S.open = null; S.same = null; S.sameLimits = {}; S.allRows = false; S.refLim = 12; wcTrRender(); } }
     fmTrApply();
   }
   async function fmTrInit(token) {
@@ -548,11 +548,36 @@ window.LibraryWordCards = (() => {
     const [w, pn, [cin, nin], out] = col, on = n - pn;
     return `${host.esc(I18N.t('nach'))} <bdi lang="he" class="cw">${host.esc(w)}</bdi> <small>(${fmTrPct(pn, n)})</small>: <bdi>${host.esc(cin)}</bdi> <small>${fmTrPct(nin, pn)}</small> · ${host.esc(I18N.t('sonst'))}: ${out.map(([t, m]) => `<bdi>${host.esc(t)}</bdi> <small>${fmTrPct(m, on)}</small>`).join(', ')}`;
   }
+  // Auswahl der Fassung (Überblick und Formentabellen): ein Knopf mit der gewählten Fassung, dahinter eine Liste wie bei „Versionen“ – nach Sprache gruppiert, mit Bild, Belegzahl und „Vergleichen“
+  // o: cur, cmp (zweite Fassung), attr ('src' | 'fsrc'), vgl (Vergleichen anbieten), aus (Zeile „aus“)
+  const wcQGrp = k => k === 'JPS1985' ? 'en' : WC_TR_DE.has(k) ? 'de' : 'other';
+  function wcQuellen(S, o) {
+    const e = host.esc, t = I18N.t.bind(I18N), maxTot = Math.max(...S.keys.map(k => S.src[k].total)), nm = k => e(t(WC_TR_LABEL[k])), id = 'wcQ-' + o.attr;
+    const pic = k => wcTrPic(k) || '<span class="wcTrPic leer" aria-hidden="true"></span>';
+    const zeile = k => { const n = S.src[k].total, few = n < 5 || n < maxTot * 0.05;
+      return `<div class="wcQR${k === o.cur ? ' on' : ''}${k === o.cmp ? ' cmp' : ''}"><button type="button" class="wcTrSrc${k === o.cur ? ' on' : ''}${k === o.cmp ? ' cmp' : ''}" data-${o.attr}="${k}" aria-pressed="${k === o.cur}"><i class="pkt" aria-hidden="true"></i>${pic(k)}<span class="vt"><span class="vn" dir="auto">${nm(k)}</span><small>${e(t('{} Belege', wcNum(n)))}${few ? ' · ' + e(t('nur wenige Belege für dieses Wort')) : ''}</small></span></button>${o.vgl && k !== o.cur && S.keys.length > 1 ? `<button type="button" class="wcTrCmpB${k === o.cmp ? ' on' : ''}" data-cmp="${k}" aria-pressed="${k === o.cmp}" title="${e(k === o.cmp ? t('Vergleich beenden') : t('Zwei Quellen vergleichen – auch mit {}-Klick auf eine zweite Quelle', (window.platform && window.platform.mod) || 'Strg'))}"><span aria-hidden="true">⇄</span> ${e(t('Vergleichen'))}</button>` : ''}</div>`; };
+    const liste = [['en', 'Englisch'], ['de', 'Deutsch'], ['other', 'Textzeugen & weitere Sprachen']].map(([g, n]) => { const ks = S.keys.filter(k => wcQGrp(k) === g); return ks.length ? `<div class="vgrp">${e(t(n))}</div>${ks.map(zeile).join('')}` : ''; }).join('');
+    const aus = o.aus ? `<div class="wcQR${o.cur === 'off' ? ' on' : ''}"><button type="button" class="wcTrSrc${o.cur === 'off' ? ' on' : ''}" data-${o.attr}="off" aria-pressed="${o.cur === 'off'}"><i class="pkt" aria-hidden="true"></i><span class="vt"><span class="vn">${e(t('aus'))}</span></span></button></div>` : '';
+    const wahl = o.cur === 'off' ? `<span class="vn">${e(t('aus'))}</span>` : `${wcTrPic(o.cur)}<span class="vn">${nm(o.cur)}</span> <small>${wcNum(S.src[o.cur].total)}</small>`;
+    return `<button type="button" class="wcQB" popovertarget="${id}" aria-haspopup="true" title="${e(t('Fassung wählen'))}">${wahl}${o.cmp ? `<span class="x" aria-hidden="true">⇄</span>${wcTrPic(o.cmp)}<span class="vn">${nm(o.cmp)}</span> <small>${wcNum(S.src[o.cmp].total)}</small>` : ''}<span class="chev" aria-hidden="true">▾</span></button><div class="wcQ" id="${id}" popover>${aus}${liste}</div>`;
+  }
+  const wcQOffen = () => document.querySelector('.wcQ:popover-open');
+  function wcQPlatz(L) {
+    const b = L && document.querySelector(`[popovertarget="${L.id}"]`); if (!b) return; const r = b.getBoundingClientRect(), unten = innerHeight - r.bottom - 18, oben = r.top - 18, auf = unten < 260 && oben > unten, w = Math.min(520, innerWidth - 24);
+    Object.assign(L.style, { width: w + 'px', left: Math.max(12, Math.min(I18N.lang === 'he' ? r.right - w : r.left, innerWidth - w - 12)) + 'px', maxHeight: Math.max(160, auf ? oben : unten) + 'px', top: auf ? 'auto' : r.bottom + 6 + 'px', bottom: auf ? innerHeight - r.top + 6 + 'px' : 'auto' });
+  }
+  document.addEventListener('toggle', e => {
+    const L = e.target; if (!L.classList?.contains('wcQ') || e.newState !== 'open') return; wcQPlatz(L);
+    const S = L.id === 'wcQ-src' && wcTrState; // Vergleichen geht nur, wo beide Fassungen dieselben Verse belegen
+    if (S) for (const b of L.querySelectorAll('.wcTrCmpB')) { const n = wcTrCommon(S, S.cur, b.dataset.cmp); b.disabled = !n; if (b.dataset.cmp !== S.cmp) b.title = n ? I18N.t('{} gemeinsame Verse mit {}', wcNum(n), I18N.t(WC_TR_LABEL[S.cur])) : I18N.t('Keine gemeinsamen Verse mit {}', I18N.t(WC_TR_LABEL[S.cur])); }
+    L.querySelector('.wcQR.on')?.scrollIntoView({ block: 'nearest' });
+  }, true);
+  for (const ev of ['scroll', 'resize']) window.addEventListener(ev, e => { const L = wcQOffen(); if (L && !(e.target instanceof Node && L.contains(e.target))) wcQPlatz(L); }, true);
+  window.addEventListener('keydown', e => { const L = e.key === 'Escape' && wcQOffen(); if (!L) return; e.preventDefault(); e.stopImmediatePropagation(); L.hidePopover(); document.querySelector(`[popovertarget="${L.id}"]`)?.focus(); }, true); // Esc schließt nur die Liste, nicht die Wortkarte
   function fmTrApply() {
     const body = host.$('#fmBody'), S = fmTrData, bar = body.querySelector('.fmTrBar'); if (!S || !bar || !fmCur) return;
-    const cur = fmTrCur(), maxTot = Math.max(...S.keys.map(k => S.src[k].total));
-    const few = k => { const n = S.src[k].total; return n < 5 || n < maxTot * 0.05; }; // Fassung mit wenig Belegen für dieses Wort (z. B. nur ein Buch): gekennzeichnet
-    bar.innerHTML = `<span class="muted">${host.esc(I18N.t('Übersetzung unter den Formen:'))}</span>${S.keys.map(k => `<button type="button" class="wcTrSrc${k === cur ? ' on' : ''}${few(k) ? ' few' : ''}" data-fsrc="${k}"${few(k) ? ` title="${host.esc(I18N.t('nur wenige Belege für dieses Wort'))}"` : ''}>${wcTrPic(k)}${host.esc(I18N.t(WC_TR_LABEL[k]))} <small>${wcNum(S.src[k].total)}</small></button>`).join('')}<button type="button" class="wcTrSrc${cur === 'off' ? ' on' : ''}" data-fsrc="off">${host.esc(I18N.t('aus'))}</button>${cur !== 'off' && (S.src[cur].para || S.src[cur].lang === 'de') ? `<span class="fmTrN muted" dir="auto">${host.esc(I18N.t('Wort für Wort zugeordnet: Subjekt und Hilfsverb stehen oft bei einem anderen Wort. Grau: Bindewort für das ו. Klick auf eine Wiedergabe zeigt alle Wiedergaben und die Stellen.')).replace('ו', '<span lang="he">ו</span>')}</span>` : ''}`;
+    const cur = fmTrCur();
+    bar.innerHTML = `<span class="muted">${host.esc(I18N.t('Übersetzung unter den Formen:'))}</span>${wcQuellen(S, { cur, attr: 'fsrc', aus: true })}${cur !== 'off' && (S.src[cur].para || S.src[cur].lang === 'de') ? `<span class="fmTrN muted" dir="auto">${host.esc(I18N.t('Wort für Wort zugeordnet: Subjekt und Hilfsverb stehen oft bei einem anderen Wort. Grau: Bindewort für das ו. Klick auf eine Wiedergabe zeigt alle Wiedergaben und die Stellen.')).replace('ו', '<span lang="he">ו</span>')}</span>` : ''}`;
     host.hovApi && host.hovApi.hide(); // die Vers-Vorschau richtet sich nach der gewählten Fassung
     body.querySelectorAll('.fmTrL').forEach(x => x.remove());
     body.querySelectorAll('.fmTrRow').forEach(x => x.remove()); body.querySelectorAll('.fmF.trsel').forEach(x => x.classList.remove('sel', 'trsel'));
@@ -615,7 +640,7 @@ window.LibraryWordCards = (() => {
     tr.innerHTML = `<td colspan="99"><div class="fmRH"><span dir="rtl" lang="he">${host.esc(chip.querySelector('span').textContent)}</span><span class="muted">${host.esc(I18N.t(WC_TR_LABEL[cur]))} · ${host.esc(I18N.t('{} Stellen mit eigener Wiedergabe · {} verschiedene', wcNum(E.n), wcNum(E.k)))}</span><button type="button" class="fmRX" title="${host.esc(I18N.t('Schließen'))}">✕</button></div><div class="fmTrD">${rows}${more}</div>${grp}${col}<div class="fmRL wcTrCx">${lines}${moreB}</div></td>`;
     chip.closest('tr').after(tr);
   }
-  host.$('#fmBody').addEventListener('click', e => { const b = e.target.closest('.fmTrBar [data-fsrc]'); if (!b) return; e.stopPropagation(); const k=b.dataset.fsrc,S=wcTrLive(); if(k!=='off'&&S&&S.src[k])fmStep(()=>{S.pick=false;wcTrShow(k,false);});else fmTrSelect(k); }, true);
+  host.$('#fmBody').addEventListener('click', e => { const b = e.target.closest('.fmTrBar [data-fsrc]'); if (!b) return; e.stopPropagation(); const k=b.dataset.fsrc,S=wcTrLive(); if(k!=='off'&&S&&S.src[k])fmStep(()=>{wcTrShow(k,false);});else fmTrSelect(k); }, true);
   // Griechisch (Septuaginta): dieselbe Karte aus dem Index lxx-morph.js; info = { form, key } der angeklickten Form
   async function openGForms(lemma, info, tab, rest) {
     fmHistOpen(true, lemma, info, tab, rest);corpora.reset();
@@ -1180,18 +1205,16 @@ window.LibraryWordCards = (() => {
     for (const [key, ref] of A) if (B.has(key)) verses.add(ref);
     return verses.size;
   }
-  // Fassung wählen; second (Strg/Cmd-Klick oder nach „Vergleichen mit …“): als zweite Fassung daneben (Vergleich) – ein Klick auf die zweite Fassung tauscht die beiden
+  // Fassung wählen; second (Strg/Cmd-Klick oder „Vergleichen“ in der Liste): als zweite Fassung daneben (Vergleich) – ein Klick auf die zweite Fassung tauscht die beiden
   function wcTrShow(k, second) {
     const S = wcTrState; if (!S || !S.src[k]) return; host.hovApi && host.hovApi.hide();
-    if (second || S.pick) {
-      if (k === S.cur) { if (!S.pick) return; S.pick = false; wcTrRender(); return; }
-      if (k === S.cmp && second) S.cmp = null; else if (!wcTrCommon(S, S.cur, k)) return; else S.cmp = k;
-      S.pick = false;
+    if (second) {
+      if (k === S.cur) return;
+      if (k === S.cmp) S.cmp = null; else if (!wcTrCommon(S, S.cur, k)) return; else S.cmp = k;
     } else if (k === S.cmp) { S.cmp = S.cur; S.cur = k; } else S.cur = k;
     S.same=null;S.sameLimits={};S.open = null; S.allRows = false; S.refLim = 12; fmTrSelect(S.cur); wcTrRender();
   }
-  function wcTrCmpPick() { const S = wcTrState; if (!S) return; S.pick = !S.pick; wcTrRender(); }
-  function wcTrCmpOff() { const S = wcTrState; if (!S) return; S.cmp = null; S.pick = false; S.open = null; S.allRows = false; S.refLim = 12; wcTrRender(); }
+  function wcTrCmpOff() { const S = wcTrState; if (!S) return; S.cmp = null; S.open = null; S.allRows = false; S.refLim = 12; wcTrRender(); }
   function wcTrRefs(key) { const S = wcTrState; if (!S) return; S.open = S.open === key ? null : key; S.refLim = 12; wcTrRender(); }
   function wcTrFilt(dim, val) { const S = wcTrState; if (!S) return; if (dim === '*') S.f = {}; else if (S.f[dim] === val || val == null) delete S.f[dim]; else S.f[dim] = val; S.open = null; S.refLim = 12; wcTrRender(); }
   // A homonym is a different lexical entry: rebuild the entire card and save
@@ -1427,8 +1450,7 @@ window.LibraryWordCards = (() => {
     }
     // ----- Kopf: Homonyme, Fassungen, Zählung + Filter -----
     const lem=LEM[S.lemma],hom='';
-    const maxTot = Math.max(...S.keys.map(k => S.src[k].total)), cmpOn = !!(S.cmp || S.pick);
-    const tabs = `<div class="wcTrTabs" role="tablist">${S.keys.map(k => { const n = S.src[k].total; const cv = cmpOn && k !== S.cur ? wcTrCommon(S, S.cur, k) : -1; return `<button type="button" role="tab" class="wcTrSrc${k === S.cur ? ' on' : ''}${k === S.cmp ? ' cmp' : ''}${cv === 0 ? ' none' : ''}${n < 5 || n < maxTot * 0.05 ? ' few' : ''}" aria-selected="${k === S.cur || k === S.cmp}" data-src="${k}"${cv >= 0 ? ` title="${host.esc(cv ? I18N.t('{} gemeinsame Verse mit {}', wcNum(cv), srcName(S.cur)) : I18N.t('Keine gemeinsamen Verse mit {}', srcName(S.cur)))}"` : ''}>${wcTrPic(k)}${k === S.cmp ? '<span class="x" aria-hidden="true">⇄</span>' : ''}${host.esc(I18N.t(WC_TR_LABEL[k]))} <small>${wcNum(n)}</small></button>`; }).join('')}${S.keys.length > 1 && !S.cmp ? `<button type="button" class="wcTrCmpB${S.pick ? ' on' : ''}" aria-pressed="${!!S.pick}" title="${host.esc(I18N.t('Zwei Quellen vergleichen – auch mit {}-Klick auf eine zweite Quelle', (window.platform && window.platform.mod) || 'Strg'))}"><span aria-hidden="true">⇄</span> <bdi>${host.esc(I18N.t('Vergleichen mit …'))}</bdi></button>` : ''}</div>${S.pick ? `<p class="wcTrPickN muted" dir="auto">${host.esc(I18N.t('Zweite Quelle wählen – ausgegraut: keine gemeinsamen Verse.'))}</p>` : ''}`;
+    const tabs = `<div class="wcTrTabs">${wcQuellen(S, { cur: S.cur, cmp: S.cmp && S.cmp !== S.cur && S.src[S.cmp] ? S.cmp : null, attr: 'src', vgl: true })}</div>`;
     const dimRow = d => `<div class="wcTrFR"><span class="muted">${host.esc(I18N.t(d.name))}</span>${d.vals.map(([v, n]) => `<button type="button" class="wcTrFV${S.f[d.k] === v ? ' on' : ''}" data-dim="${d.k}" data-val="${host.esc(v)}" aria-pressed="${S.f[d.k] === v}">${host.esc(I18N.t(v))} <small>${wcNum(n)}</small></button>`).join('')}${S.f[d.k] && !d.vals.some(([v]) => v === S.f[d.k]) ? `<button type="button" class="wcTrFV on" data-dim="${d.k}" data-val="${host.esc(S.f[d.k])}" aria-pressed="true">${host.esc(I18N.t(S.f[d.k]))} <small>0</small></button>` : ''}</div>`;
     const mainDims = dims.filter(d => WC_TR_MAIN.has(d.k)), restDims = dims.filter(d => !WC_TR_MAIN.has(d.k));
     const X = S.cmp && S.cmp !== S.cur && S.src[S.cmp] ? cmpView() : null;
@@ -1796,7 +1818,7 @@ window.LibraryWordCards = (() => {
   function fmRestTr(h) { // Übersetzungsstatistik: Homonym, Fassung, Filter, aufgeklappte Zeile eines Eintrags einsetzen
     const S = wcTrState, t = h.tr; if (!S || !t) return;
     if (t.lemma !== S.lemma) { const x = S.sis.find(s => s.id === t.lemma); if (x) { S.lemma = x.id; S.src = x.src; S.keys = x.keys; S.IR = x.IR; } }
-    S.cur = S.keys.includes(t.cur) ? t.cur : S.keys[0]; S.cmp = t.cmp && t.cmp !== S.cur && S.keys.includes(t.cmp) ? t.cmp : null; S.pick = false; S.f = { ...t.f }; S.open = t.open; S.allRows = !!t.allRows; S.refLim = t.refLim || 12;S.same=t.same??null;S.sameLimits={...t.sameLimits};
+    S.cur = S.keys.includes(t.cur) ? t.cur : S.keys[0]; S.cmp = t.cmp && t.cmp !== S.cur && S.keys.includes(t.cmp) ? t.cmp : null; S.f = { ...t.f }; S.open = t.open; S.allRows = !!t.allRows; S.refLim = t.refLim || 12;S.same=t.same??null;S.sameLimits={...t.sameLimits};
     if (fmTrPick !== 'off') fmTrPick = S.cur; // nur für diese Karte
     fmTrApply();
   }
@@ -2019,7 +2041,7 @@ window.LibraryWordCards = (() => {
     if(e.target.closest('.wcSameClose')){if(wcTrState){wcTrState.same=null;wcTrRender();}return;}
     const moreSame=e.target.closest('.wcSameMore');if(moreSame){const S=wcTrLive();if(S){S.sameLimits={...S.sameLimits,[moreSame.dataset.lemma]:+moreSame.dataset.limit};const opened=[...host.$$('#wcTr .wcSameEntry[open]')].map(x=>x.dataset.lemma);wcTrRender();host.$$('#wcTr .wcSameEntry').forEach(x=>x.open=opened.includes(x.dataset.lemma));}return;}
     const ts = e.target.closest('.wcTrSrc[data-src]'); if (ts) { fmStep(() => wcTrShow(ts.dataset.src, e.ctrlKey || e.metaKey)); return; }
-    if (e.target.closest('.wcTrCmpB')) { wcTrCmpPick(); return; }
+    const cb = e.target.closest('.wcTrCmpB[data-cmp]'); if (cb) { fmStep(() => wcTrShow(cb.dataset.cmp, true)); return; }
     if (e.target.closest('.wcTrCmpX')) { fmStep(wcTrCmpOff); return; }
     const tf = e.target.closest('.wcTrFV[data-dim]'); if (tf) { fmStep(() => wcTrFilt(tf.dataset.dim, tf.dataset.val)); return; }
     const th = e.target.closest('.wcTrHm[data-lem]'); if (th) { wcTrLemma(th.dataset.lem); return; }
