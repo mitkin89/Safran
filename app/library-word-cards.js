@@ -350,7 +350,6 @@ window.LibraryWordCards = (() => {
   }
   // Wortkarte eines Eigennamens: feste Plätze in der Reihenfolge der Leserfragen (Wer? – Ort – Bedeutung – Fundstücke – Vorkommen – Grammatik),
   // damit die nachgeladenen Abschnitte nicht nach Ladezeit durcheinander stehen
-  const wcIsName = (lem, family) => !family && !!lem && /^[A-ZÄÖÜ]/.test(lem[1] || '');
   function wcSlot(card, name, sec) {
     const slot = card.querySelector(`[data-slot="${name}"]`);
     if (slot) { slot.replaceChildren(sec); return; }
@@ -358,14 +357,14 @@ window.LibraryWordCards = (() => {
   }
   const wcGloss = g => String(g || '').replace(/\.\s+(Vergleiche|Siehe auch|Compare|See also)\b.*$/, '').trim();
   const WC_POS = { V: 'Verb', N: 'Substantiv', A: 'Adjektiv', Np: 'Eigenname', D: 'Adverb', P: 'Pronomen', R: 'Präposition', C: 'Konjunktion', T: 'Partikel' };
-  // Eigenname: ohne Grammatikfilter; „Eigenname“ mit 👤 (Person) oder 📍 (Ort) steht neben dem Namen und führt zur Namensdeutung (sonst zu Ort oder Personen)
-  const isName = (id, family) => { const p = (window.OSHB_LEMMA_POS || {})[id], l = (window.OSHB_LEMMAS || {})[id]; return !family && !!l && (p ? p[0] === 'Np' : /^[A-Z]/.test(l[1] || '')); };
+  // Eigenname: ohne Grammatikfilter; „Eigenname“ mit 👤 (Person) oder 📍 (Ort) steht neben dem Namen und öffnet die Liste aller Eigennamen (library-namen.js)
+  const isName = (id, family) => !family && window.LibraryNamen.istName(id);
   const wcArt = sym => {
     const head = host.$('#fmHead'); if (sym == null) { head.querySelector('#fmArt')?.remove(); return; }
     let el = head.querySelector('#fmArt');
     if (!el) {
-      el = document.createElement('button'); el.type = 'button'; el.id = 'fmArt'; el.title = I18N.t('Zur Namensdeutung und den Trägern des Namens');
-      el.onclick = () => { fmShowTab('card'); const c = host.$('#wcBody'); (['dahpn', 'place', 'person'].map(n => c.querySelector(`[data-slot="${n}"] > *`)).find(Boolean) || c).scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+      el = document.createElement('button'); el.type = 'button'; el.id = 'fmArt'; el.title = I18N.t('Alle Eigennamen auflisten');
+      el.onclick = () => host.openNamen(fmCur?.lemma, /👤/.test(el.textContent) ? 'person' : /📍/.test(el.textContent) ? 'ort' : '');
       (head.querySelector('.fmUsual') || head.querySelector('.fmGloss'))?.after(el);
     }
     el.textContent = (sym ? sym + ' ' : '') + I18N.t('Eigenname');
@@ -693,7 +692,7 @@ window.LibraryWordCards = (() => {
       <section class="wcSec" id="wcQum" hidden></section>
       <section class="wcSec" id="wcTummim" hidden></section>
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
-    if (!greek && !targum && wcIsName(fmCur.lem, family)) { // Eigenname: Plätze oben, Knöpfe zur Verteilung, Grammatik darunter; nur eine Form: keine Formenliste
+    if (!greek && !targum && isName(fmCur.lemma, family)) { // Eigenname: Plätze oben, Knöpfe zur Verteilung, Grammatik darunter; nur eine Form: keine Formenliste
       card.insertAdjacentHTML('afterbegin', '<div data-slot="person"></div><div data-slot="place"></div><div data-slot="dahpn"></div><div data-slot="onoma"></div>');
       const dist = card.querySelector('#wcDist'); dist.querySelector('.wcTop')?.after(card.querySelector('.wcAct')); dist.insertAdjacentHTML('afterend', '<div data-slot="gram"></div>');
       if (tf.kinds <= 1) card.querySelector('#wcFormRefs')?.closest('.wcSec')?.setAttribute('hidden', '');

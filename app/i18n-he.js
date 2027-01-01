@@ -1,7 +1,12 @@
 // Hebräische Oberfläche: ergänzt die englische Tabelle (i18n.js); was hier fehlt, bleibt englisch.
 window.I18N_HE = {
 "exact": {
-    "Zur Namensdeutung und den Trägern des Namens": "לפירוש השם ולנושאיו",
+    "Alle Eigennamen auflisten": "רשימת כל השמות הפרטיים",
+    "Eigennamen": "שמות פרטיים",
+    "Eigennamen im Tanach": "שמות פרטיים בתנ״ך",
+    "👤 Personen": "👤 אנשים",
+    "📍 Orte": "📍 מקומות",
+    "Völker und andere": "עמים ואחרים",
     "Anfang und Ende der Wege": "תחילת הדרכים וסופן",
     "Verteilung in der Mischna": "התפלגות במשנה",
     "Beleg": "מופע",

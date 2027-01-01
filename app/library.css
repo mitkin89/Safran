@@ -4345,7 +4345,9 @@ html[data-tab=karte] :is(#mapFull, #mapClose, #mapPanel .pinB, #zlDlg .zlHead .d
 #fmHead:has(#fmArt):has(.psJahr) .rgZeit { display: none; }
 #fmHead:has(#fmArt) .fmBtns { order: 2; margin: 0; gap: 5px; } #fmHead:has(#fmArt) .fmBtns button { margin: 0; padding: 1px 8px; border: 1px solid var(--line); border-radius: 10px; background: none; color: var(--accent); font: inherit; font-size: 12.5px; } #fmHead:has(#fmArt) .fmBtns button:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 #fmHead:has(#fmArt) .psKopf { order: 4; } #fmHead:has(#fmArt) .wcScope { order: 5; }
-#wcBody > [data-slot] > * { scroll-margin-top: 60px; }
+/* Liste aller Eigennamen */
+#apBody .nmKopf + .apThTools { position: sticky; top: 46px; z-index: 2; margin: 0; padding: 8px 0; background: var(--panel, var(--bg)); }
+#apBody .nmB { margin: 12px 0 2px; font-size: 14px; color: var(--muted); } #apBody .nmListe .apThWords { margin: 2px 0; }
 #fmHead .psKopf .psJahr { padding: 1px 9px; border-radius: 999px; font-size: 12.5px; }
 #fmHead .psKopf { flex-basis: 100%; min-width: 0; }
 #fmHead .psKopf .psMain { margin: 0; padding: 5px 10px 6px; }

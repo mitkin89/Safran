@@ -1236,6 +1236,7 @@
 
   // reader-module:word-cards
   const wordCardsUI = window.LibraryWordCards.create({
+    openNamen: (lemma, art) => apNamenOpen(lemma, art),
     openThings: (code, corpus) => corpus ? apRcOpen(code, corpus) : apThingsOpen(code), // Kategorie aus der Wortkarte: Kategoriesuche im Korpus der Karte (Tanach, Mischna, Tosefta)
     concordanceCoverageHtml,
     searchTanakh: q => { // „In der Bibliothek suchen“: Reiter „Suche“ mit diesem Wort, ohne Einschränkung auf Bücher
@@ -4207,7 +4208,8 @@
     return m ? m[1] : null;
   };
   const apRefLabel = ref => { const bk = linksUI.splitOther(ref), de = I18N.lang === 'de' ? window.Refs.deWork(bk) : ''; return (de || bk) + String(ref).slice(bk.length).replace(/-/g, '–'); };
-  function apSoon() { if (!AP || !AP.open) return; clearTimeout(AP.t); AP.t = setTimeout(apRender, 40); }
+  const apOrt = () => view?.group ? view.group.key + '|' + view.idx + '|' + cmtRow : '';
+  function apSoon() { if (!AP || !AP.open || AP.liste && AP.liste === apOrt()) return; /* Namens- oder Kategorienliste bleibt stehen, solange die Stelle dieselbe ist */ clearTimeout(AP.t); AP.t = setTimeout(apRender, 40); }
   function apPickRow() { // gewählter Vers, sonst der markierte, sonst der gerade gelesene
     const rows = $$('#rOut .row[data-l]'); if (!rows.length) return null;
     const onScreen = r => { const b = r.getBoundingClientRect(); return b.bottom > 0 && b.top < window.innerHeight; };
@@ -4578,11 +4580,17 @@
   }
   const apThPick = TH => `<div class="apThPick"><select class="apThSel" aria-label="${esc(I18N.t('Kategorie im ganzen Tanach suchen'))}"><option value="">${esc(I18N.t('Feinere Kategorie im Tanach suchen …'))}</option>${TH.codes().filter(c => !c.startsWith('003')).map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('')}</select> ${apIdxBtn()}</div>`;
   function apThingsOpen(code, pre) {
-    apToggle(true); ++AP.token; AP.key = ''; // laufendes Rendern der Seitenleiste abbrechen; „Zurück“ zeigt wieder die Stelle
+    apToggle(true); ++AP.token; AP.key = ''; AP.liste = apOrt(); // laufendes Rendern der Seitenleiste abbrechen; „Zurück“ zeigt wieder die Stelle
     $('#apTitle').textContent = I18N.t('Kategorie im Tanach'); $('#apNav').innerHTML = '';
     const box = document.createElement('div'); box.className = 'apC'; $('#apBody').replaceChildren(box); $('#allPanel').scrollTop = 0;
     { const TH = window.LibraryThings; if (TH) { box.insertAdjacentHTML('beforebegin', apThPick(TH)); const sel = $('#apBody .apThSel'); if (sel) sel.value = code; } }
     apThingsSearch(box, code, pre);
+  }
+  async function apNamenOpen(lemma, art) { // alle Eigennamen, aus der Wortkarte eines Namens (library-namen.js)
+    apToggle(true); const token = ++AP.token; AP.key = ''; AP.liste = apOrt(); $('#apTitle').textContent = I18N.t('Eigennamen'); $('#apNav').innerHTML = '';
+    const box = document.createElement('div'); box.className = 'apC'; $('#apBody').replaceChildren(box); $('#allPanel').scrollTop = 0;
+    const D = await wordCardsUI.loadForms().catch(() => null); if (token !== AP.token) return;
+    await window.LibraryNamen.zeigen(box, { D, lemma, art, esc, oeffnen: id => { apRemember(); wordCardsUI.openForms(id, { lemma: id }, 'card'); } });
   }
   async function apThingsSearch(box, code, pre) {
     const TH = window.LibraryThings, nm = TH.name(code);
@@ -4692,7 +4700,7 @@
   }
   function apRender() {
     if (!AP.open) return;
-    apRemember(); AP.stay = apPinTake() && !!$('#apBody .apBox'); // war schon offen: Ansicht beibehalten
+    AP.liste = ''; apRemember(); AP.stay = apPinTake() && !!$('#apBody .apBox'); // war schon offen: Ansicht beibehalten
     const P = window.Passage, token = ++AP.token, body = $('#apBody'), nav = $('#apNav');
     const blank = msg => { $('#apTitle').textContent = I18N.t('Alles zu dieser Stelle'); nav.innerHTML = ''; body.innerHTML = `<p class="muted">${esc(I18N.t(msg))}</p>`; AP.key = ''; };
     if (!view || !view.group || view.sres || !view.sections) return blank('Öffne ein Buch und klicke links auf eine Versnummer.');
