@@ -1047,12 +1047,6 @@ html.split #mapPanel { right: var(--p2w); }
 #mapInfo .he { font-family: "SBL Hebrew", "Times New Roman", serif; font-size: 1.15em; color: var(--accent); margin-inline-start: 4px; }
 #mapInfo .chip .he { color: inherit; font-size: 1.05em; }
 #mapInfo .alts { margin: 2px 0 8px; }
-#mapInfo .alt { display: grid; grid-template-columns: minmax(0, 1fr) 90px 44px; gap: 8px; align-items: center; padding: 1px 4px; border-radius: 4px; cursor: pointer; font-size: 12.5px; }
-#mapInfo .alt:hover, #mapInfo .alt.on { background: color-mix(in srgb, var(--accent) 16%, transparent); }
-#mapInfo .alt .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-#mapInfo .alt .bar { height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--fg, #888) 15%, transparent); overflow: hidden; }
-#mapInfo .alt .bar i { display: block; height: 100%; background: var(--accent); }
-#mapInfo .alt .pc { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 #olBody .olp .olmap { margin-inline-start: auto; font-size: 11px; padding: 0 6px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); white-space: nowrap; }
 /* große Schrift (A+): Text über die ganze Breite, Karten- und Fundzeichen darunter */
 #olBody.gross .olp { flex-wrap: wrap; row-gap: 2px; } #olBody.gross .olp > .ref { flex: none; white-space: nowrap; } #olBody.gross .olp > :not(.ref, .oltg, .olmap, .olm) { flex: 1 1 50%; min-width: 0; overflow-wrap: break-word; hyphens: auto; }

@@ -1,6 +1,7 @@
 // Hebräische Oberfläche: ergänzt die englische Tabelle (i18n.js); was hier fehlt, bleibt englisch.
 window.I18N_HE = {
 "exact": {
+    "Lage unsicher": "המיקום אינו ודאי",
     "meist {} genannt": "נקרא לרוב {}",
     "im Süden Ägyptens": "בדרום מצרים",
     "im Süden Irans": "בדרום איראן",
