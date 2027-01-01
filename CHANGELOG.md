@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Space & time:** the tab has a new name, and its two buttons “Map” and “Timeline” are larger and fill the whole left column.
 - **Map, routes:** Abram’s way to Egypt was listed twice in the source; it is now one route, “from the Negev to Egypt” (Genesis 12:10).
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
@@ -16,7 +17,7 @@
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
 - **Suggestions while typing Hebrew:** word cards and persons now appear from three letters on (אבימל → אֲבִימֶלֶךְ), not only once the whole word is typed.
 - **Word card:** the line “Most frequent: …” under the chart is gone, the bars show the same.
-- **New tab “Map & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.
+- **New tab “Space & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.
 - **Word card, names:** the person meant now stands compactly right under the name, and “👤 Proper noun” (📍 for places) next to the title. For names the grammar filter is gone, and the Strong number no longer takes up space on any card.
 - **Topics:** every source now quotes its text; long passages are shortened and open with a click. Related topics take three lines at most: family, what it belongs to, more on this. Introductions by Sefaria appear only in the language of the interface.
 - **Map:** the passage of a route is shown large above it.

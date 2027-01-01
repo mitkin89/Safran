@@ -1,5 +1,5 @@
 'use strict';
-// Reiter „Karte & Zeit“: ersetzt oben das Wörterbuch; Karte und Zeitleiste haben denselben Umschalter, das Wörterbuch geht aus seinem Fenster groß auf
+// Reiter „Raum & Zeit“: ersetzt oben das Wörterbuch; Karte und Zeitleiste haben denselben Umschalter, das Wörterbuch geht aus seinem Fenster groß auf
 const test = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), lies = f => fs.readFileSync(path.join(__dirname, '..', f), 'utf8');
 test('Reiter, Umschalter und großes Wörterbuch', () => {
   const h = lies('library.html'), c = lies('library.css'), z = lies('library-chronologie.js'), l = lies('library.js');

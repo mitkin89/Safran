@@ -791,7 +791,7 @@ window.I18N_HE = {
 "alle Funde": "כל הממצאים",
 "Vom selben Ort": "מאותו מקום",
 "Mehr zu diesem Ort": "עוד על המקום הזה",
-"Karte & Zeit": "מפה וזמן",
+"Raum & Zeit": "מרחב וזמן",
 "Karte und Zeitleiste: Orte, Ereignisse, Reiche und Themenkarten": "מפה וציר זמן: מקומות, אירועים, ממלכות ומפות נושא",
 "Wörterbuch groß zeigen": "הצגת המילון בגודל מלא",
 "🗺 Karte": "🗺 מפה",

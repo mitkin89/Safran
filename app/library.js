@@ -3294,7 +3294,7 @@
       { icon: '⏳', label: 'Zeitleiste', run: () => chronUI.open() },
       { icon: '🔎', label: 'Suche', run: () => document.querySelector('nav button[data-tab=search]')?.click() },
       { icon: 'א', label: 'Suche nach Wortmerkmalen', run: () => { document.querySelector('nav button[data-tab=search]')?.click(); $$('#sModes [role="tab"]').find(b => b.dataset.mode === 'syntax')?.click(); } },
-      { icon: '🗺', label: 'Karte & Zeit', run: () => document.querySelector('nav button[data-tab=karte]')?.click() },
+      { icon: '🗺', label: 'Raum & Zeit', run: () => document.querySelector('nav button[data-tab=karte]')?.click() },
       { icon: '📕', label: 'Wörterbuch', run: () => document.querySelector('nav button[data-tab=dict]')?.click() },
       { icon: '📝', label: 'Notizen', run: () => document.querySelector('nav button[data-tab=notes]')?.click() },
       { icon: '📖', label: 'Lesen', run: () => document.querySelector('nav button[data-tab=read]')?.click() },
@@ -3891,9 +3891,9 @@
     if(!view||document.documentElement.dataset.tab==='karte')return;if(document.documentElement.dataset.tab!=='read'){const m=chronUI.verlassen();if(m)view.voll={art:'zeit',m};}else if(view.voll?.art==='zeit')vollEnter(view);
   }).observe(document.documentElement,{attributes:true,attributeFilter:['data-tab']});
   { const hd=$('header'),hoehe=()=>document.documentElement.style.setProperty('--vollTop',hd.offsetHeight+'px');new ResizeObserver(hoehe).observe(hd);hoehe(); }
-  // Reiter „Karte & Zeit“: dieselbe Karte und dieselbe Zeitleiste, groß und unabhängig vom gelesenen Text. Beim Gehen steht im Lesen alles wieder wie vorher
+  // Reiter „Raum & Zeit“: dieselbe Karte und dieselbe Zeitleiste, groß und unabhängig vom gelesenen Text. Beim Gehen steht im Lesen alles wieder wie vorher
   { const R=document.documentElement,P=$('#mapPanel'),K={art:'karte',m:null,offen:true,lese:null,run:0},vor=onTabChange;
-    kzWahl=()=>$$('.kzW [data-kz]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.kz==='zeit')===!!chronUI.voll)));
+    kzWahl=()=>{R.style.setProperty('--map-kz',P.style.getPropertyValue('--map-side')||'300px');$$('.kzW [data-kz]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.kz==='zeit')===!!chronUI.voll)));};
     const zeigen=async(art,id)=>{if(art==='zeit')await chronUI.open(id);else chronUI.verlassen();kzWahl();};
     kzKarte=()=>{if(R.dataset.tab==='karte')void zeigen('karte');else showTab('read');};
     onTabChange=(t,prev)=>{
