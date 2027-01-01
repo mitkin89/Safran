@@ -81,7 +81,7 @@ window.LibraryRegister = (() => {
     for (const T of ths.slice(0, 3)) out.push({ art: true, topic: T[0], label: (ths.length > 1 ? t('Thema') + ': ' + lab(T) : t('Thema')) + (avail.get(T[0]) ? ` (${avail.get(T[0])})` : ''), title: topicName(T) + (avail.get(T[0]) ? ' · ' + t('{} Quellen', avail.get(T[0])) : ''), run: () => host.openTopic(T[0]) });
     const zl = window.__zeitleiste ? window.CHRONOLOGIE_VERWEISE?.rg[n[0]] || [] : []; // derselbe Name in der Zeitleiste (tools/zeitleiste/verweise.cjs)
     for (const z of zl) { const name = z[I18N.lang === 'de' ? 1 : I18N.lang === 'he' ? 3 : 2]; out.push({ art: true, zeit: true, label: '⏳ ' + (zl.length > 1 ? name : t('Zeitleiste')), title: t('Zeitleiste') + ': ' + name, run: () => window.__zeitleiste(z[0]) }); }
-    if (card && o.l != null) out.push({ label: t('Wortkarte'), title: t('Wortkarte öffnen'), run: () => host.openForms(o.l, { lemma: o.l }, 'card') });
+    if (card && o.l != null) out.push({ label: ({ p: o.r != null || o.b != null ? '🎓 ' : '👤 ', o: '📍 ', d: '📦 ' }[n[0][0]] || '') + t('Wortkarte'), title: t('Wortkarte öffnen'), run: () => host.openForms(o.l, { lemma: o.l }, 'card') });
     const pl = placeOf(n); if (map && pl != null) out.push({ label: t('Karte'), title: t('Auf der Karte zeigen'), run: () => host.showPlace(pl) });
     if (o.t) out.push({ label: t('Sachkategorie'), title: t('Alle Dinge dieser Kategorie'), run: () => host.openThings(o.t[0]) });
     return out.filter((l, i) => out.findIndex(m => m.label === l.label) === i); // gleich betitelte Artikel stehen im Wörterbuch ohnehin untereinander

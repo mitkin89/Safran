@@ -62,7 +62,7 @@ Object.assign(ctx, { $, $$: () => [], esc: s => String(s).replace(/&/g, '&amp;')
   lemByCons: null, heFix: s => s, portraitOf: () => null, fmCur: null, wcToken: 0, fmRest: null, fmShowTab() {}, fmRestBase() {},
   fmHistOpen: (...args) => calls.push(['history', ...args]), lazyScript: async () => D,
   dictSel: null, dictOnly: null, dictSrc: null, dictHist: [], dictPos: -1, dictShown: [], dtabs: [{}], dcur: 0,
-  renderDtabs() {}, dictNavButtons() {}, document: { documentElement: { dataset: { tab: 'dict' } } },
+  renderDtabs() {}, dictNavButtons() {}, innen: 0, shownEntry: null, dictMerke() {}, document: { documentElement: { dataset: { tab: 'dict' } } },
   fmBook: s => s, closeForms() {}, openForms() { throw new Error('Keine hebräische Karte für Levy-Targum!'); },
 });
 vm.runInContext(part('  let targumFormsP =', '  // Belegstellen als Zeilen'), ctx);

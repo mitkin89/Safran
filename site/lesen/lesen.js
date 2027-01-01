@@ -14,7 +14,6 @@
     lxx: ['In der Septuaginta', 'In the Septuagint', 'בתרגום השבעים'], forms: ['Häufige Formen', 'Frequent forms', 'צורות נפוצות'], where: ['Wo das Wort vorkommt', 'Where the word occurs', 'היכן המילה מופיעה'],
     count: ['{}-mal im Tanach', '{} times in the Tanakh', '{} פעמים בתנ״ך'], places: ['Verse in der Tora', 'Verses in the Torah', 'פסוקים בתורה'], more: ['alle {} zeigen', 'show all {}', 'הצגת כל {}'],
     dict: ['Gesenius (1915, deutsch)', 'Gesenius (1915, in German)', 'גזניוס (1915, בגרמנית)'], usual: ['meist übersetzt mit „{}“', 'in German usually “{}”', 'בגרמנית לרוב: {}'], person: ['Person', 'Person', 'אדם'], place: ['Ort', 'Place', 'מקום'], thing: ['Sache', 'Subject', 'עניין'],
-    open: ['Für diesen Artikel ist die Schutzfrist noch ungeklärt. Der Text steht deshalb nicht im Netz.', 'The copyright term of this article has not been settled yet, so its text is not online.', 'זכויות היוצרים של ערך זה טרם הובררו, ולכן הטקסט אינו מוצג ברשת.'],
     nread: ['Lesen', 'Read', 'קריאה'], nfind: ['Suche', 'Search', 'חיפוש'], nmap: ['Karte', 'Map', 'מפה'], nmark: ['Gemerkt', 'Saved', 'שמורים'],
     week: ['Diese Woche: {}', 'This week: {}', 'השבוע: {}'], portions: ['Wochenabschnitte', 'Weekly portions', 'פרשות השבוע'], books: ['Buch', 'Book', 'ספר'],
     verse: ['Zum Vers', 'On this verse', 'על הפסוק'], mark: ['Merken', 'Save', 'שמירה'], marked: ['Gemerkt', 'Saved', 'נשמר'], sharev: ['Teilen', 'Share', 'שיתוף'], note: ['Notiz zu diesem Vers', 'Note on this verse', 'הערה לפסוק זה'],
@@ -206,7 +205,7 @@
       else { const A = await getArt(a); show(A.t, /[א-ת]/.test(A.t) ? 'he' : '', article(A), true); }
     } catch { if (my === token) { head(refName(b, c, v), '', !!a && a !== 'v'); failed(box, () => route()); } }
   }
-  const article = A => `<p class="mu" style="margin:0 0 10px;font-size:14px">${A.s}</p><div class="art" lang="de" dir="ltr">${A.u ? `<p dir="auto">${esc(t('open'))}</p>` : A.h}</div>`;
+  const article = A => `<p class="mu" style="margin:0 0 10px;font-size:14px">${A.s}</p><div class="art" lang="de" dir="ltr">${A.h}</div>`;
   let shownCard = null;
   function card(C, mo) {
     const L = li(), gl = L === 0 ? 0 : 1, morph = mo ? `<p class="mo mu" dir="auto">${mo.map(esc).join(' + ')}</p>` : '';

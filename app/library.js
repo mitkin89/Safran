@@ -2536,7 +2536,7 @@
       if (!(sc.scrollHeight > sc.clientHeight + 2 && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) continue;
       const sr = sc.getBoundingClientRect();
       let head = 0; // feste Kopfzeilen (Wörterbuch-Titel, Stichwort) verdecken den oberen Rand
-      sc.querySelectorAll('.dsec, .dhead, .lhead').forEach(h => { if (getComputedStyle(h).position === 'sticky') { const hb = h.getBoundingClientRect(); if (hb.top < sr.top + 120) head = Math.max(head, Math.min(hb.bottom, sr.bottom) - sr.top); } });
+      sc.querySelectorAll('.dsec, .dhead, .lhead').forEach(h => { if (getComputedStyle(h).position === 'sticky') { const hb = h.getBoundingClientRect(); if (hb.top < sr.top + 120 + (parseFloat(getComputedStyle(sc).paddingTop) || 0)) head = Math.max(head, Math.min(hb.bottom, sr.bottom) - sr.top); } });
       head = Math.min(Math.max(0, head), sc.clientHeight / 2);
       sc.scrollTop += b.top - sr.top - head - (sc.clientHeight - head - b.height) / 2;
       b = rc();
@@ -3092,7 +3092,9 @@
   // Eigene Wörterbuchinstanz je Lesefenster, mit schmalen Anschlüssen zum Leser.
   const lsGet = k => { try { const a = JSON.parse(localStorage.getItem(k) || '[]'); return Array.isArray(a) ? a : []; } catch { return []; } };
   const lsSet = (k, a) => { try { localStorage.setItem(k, JSON.stringify(a)); } catch { /* egal */ } };
+  let dictNav = null; // Werkzeugleiste: Zurück-Knopf nach jedem Schritt im Wörterbuch auffrischen
   const dictionaryUI = window.LibraryDictionary.create({
+    onNav: () => dictNav?.(),
     $, esc, heFix, lemIdsFor, portraitOf, loadGM, loadTForms: wordCardsUI.loadTForms, loadForms: wordCardsUI.loadForms,
     openTForms: wordCardsUI.openTForms, openGForms: wordCardsUI.openGForms, openSForms: wordCardsUI.openSForms, openForms: wordCardsUI.openForms, panelScrollTo, lsGet, lsSet,
     getSelection: () => dictSel, setSelection: ids => { dictSel = ids; },
@@ -3841,6 +3843,7 @@
   let pinBusy = false;
   const pinVis = { cmt: false, dict: false }; // zuletzt gesehene Sichtbarkeit von Kommentaren/Wörterbuch
   const dockOptions = {
+    inner:{dict:()=>dictionaryUI.inner},
     sideOf:panelSide,assignSide,onFocus:focusStudySide,focusSide:()=>document.body.dataset.studyActive||'right',
     $,panels:PINS,pins,automatic:()=>pinBusy,afterOpen:key=>pinSync(undefined,key),
     activePair: visible => visible.includes('cmt')&&visible.includes('dict')?stackActive:null,
@@ -3854,6 +3857,7 @@
       outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();},anet:()=>anetUI.open(),inscr:()=>inscrUI.open(),abarb:()=>abarbUI.open(),vfv:()=>vfvUI.open()}
   };
   const dockTabs=window.LibraryDockTabs.create({...dockOptions,peerVisible:()=>!!leftDockTabs?.visible,onOther:()=>leftDockTabs.toggle()});
+  dictNav=()=>{dockTabs.sync?.();leftDockTabs?.sync?.();};
   leftDockTabs=window.LibraryDockTabs.create({...dockOptions,side:'left',activePair:()=>null,paired:()=>false,peerVisible:()=>dockTabs.visible});
   // Jeder Lesetab merkt sich, welche Werkzeuge links und rechts offen waren; beim Zurückkommen steht genau das wieder da.
   // Ein Tab, in dem noch nichts gewählt wurde, übernimmt das Offene (z. B. die Kommentare), aber nicht die Karte.

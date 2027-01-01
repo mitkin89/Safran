@@ -4,12 +4,20 @@ window.LibraryDictionary = (() => {
   'use strict';
   function create({ $, esc, heFix, lemIdsFor, portraitOf, loadGM, loadTForms, loadForms,
     openTForms, openGForms, openSForms, openForms, panelScrollTo, lsGet, lsSet,
-    getSelection, setSelection, getSource, setDictSrc, cardSearch, beforeLookup, beforeCard }) {
+    getSelection, setSelection, getSource, setDictSrc, cardSearch, beforeLookup, beforeCard, onNav }) {
     const O = window.offline;
     let dictSedraId=null;
     let dictOnly = null; // { id, name }: Suche nur in diesem Wörterbuch (wird nicht mehr über das Menü gesetzt)
     let dictHist = [], dictPos = -1, dictShown = [];
-    function dictNavButtons() { $('#dictBack').disabled = dictPos <= 0; $('#dictFwd').disabled = dictPos >= dictHist.length - 1; }
+    function dictNavButtons() { $('#dictBack').disabled = dictPos <= 0; $('#dictFwd').disabled = dictPos >= dictHist.length - 1; onNav?.(); }
+    // Zurück zeigt wieder genau die Trefferliste, von der man kam, an derselben Stelle (Bild der letzten Ansichten am Verlaufseintrag)
+    let shownEntry = null, innen = 0; // innen: Zeitpunkt des letzten Klicks in der Trefferliste
+    $('#dictOut').addEventListener('click', () => { innen = Date.now(); }, true);
+    function dictMerke() {
+      const e = dictHist[dictPos]; if (!e || shownEntry !== e) return;
+      e.bild = { html: $('#dictOut').innerHTML, shown: dictShown, scroll: $('#dictOut').scrollTop };
+      const l = dictHist.filter(x => x.bild && x !== e); for (const x of l.slice(0, Math.max(0, l.length - 8))) delete x.bild;
+    }
     function dictCardButtons(head, greekIndex, targumIndex, dictId, html) {
       if(/[\u0710-\u072f]/.test(head)){
         const id=dictId==='7fab63c14df2'?String(html||'').match(/data-sedra-id="(\d+)"/)?.[1]:'';
@@ -32,12 +40,14 @@ window.LibraryDictionary = (() => {
       const token = ++dictLookupToken;
       dictSedraId=/^[1-9][0-9]*$/.test(String(sedraId))?String(sedraId):null;
       const preferredId=dictSedraId;
-      const dictSel = getSelection();
+      const dictSel = getSelection(), vonInnen = Date.now() - innen < 2000; innen = 0;
+      dictMerke(); shownEntry = null;
       dictOnly = only;
       dtabs[dcur].title = q;
       renderDtabs();
       if (!fromHist) {
-        if (!(dictPos >= 0 && dictHist[dictPos].q === q && (dictHist[dictPos].sedraId||null) === preferredId)) { dictHist = dictHist.slice(0, dictPos + 1); dictHist.push({ q, only, sedraId:preferredId }); dictPos = dictHist.length - 1; }
+        const da = dictHist[dictPos]; // dasselbe Stichwort in einem anderen Wörterbuch (Knopf „Encyclopaedia Judaica“) ist ein eigener Schritt
+        if (!(da && da.q === q && (da.sedraId||null) === preferredId && (da.only?.id||null) === (only?.id||null))) { dictHist = dictHist.slice(0, dictPos + 1); dictHist.push({ q, only, sedraId:preferredId, innen: vonInnen && !!da }); dictPos = dictHist.length - 1; }
       }
       dictNavButtons();
       $('#dictQ').value = q;
@@ -52,6 +62,7 @@ window.LibraryDictionary = (() => {
         if(chosen)r.results.sort((a,b)=>Number(b===chosen)-Number(a===chosen)||Number(b.dictId===chosen.dictId)-Number(a.dictId===chosen.dictId));
       }
       dictShown = r.results;
+      shownEntry = dictHist[dictPos] || null;
       if (!r.results.length) {
         const n = (await O.dictList()).list.length;
         if (token !== dictLookupToken) return;
@@ -83,7 +94,8 @@ window.LibraryDictionary = (() => {
       }).join('');
       // Encyclopaedia Judaica: feste Hinweise zur Schutzfrist stehen im Artikel auf Deutsch und werden hier übersetzt
       for (const el of $('#dictOut').querySelectorAll('[data-ej]')) el.textContent = I18N.t(el.textContent);
-      $('#dictOut').scrollTop = 0;
+      $('#dictOut').scrollTop = 0; kopf.zeigen();
+      kartenZeichen(token);
       window.LibraryRegister?.decorate(r.results, $('#dictOut'), () => token === dictLookupToken);
       judaicaOnline(token);
     }
@@ -132,18 +144,61 @@ window.LibraryDictionary = (() => {
       }
       openForms(ids[0], null, 'card');
     });
-    const dictGoHist = d => { const k = dictPos + d; if (k < 0 || k >= dictHist.length) return; dictPos = k; dictLookup(dictHist[k].q, dictHist[k].only, true, dictHist[k].sedraId); };
+    // Zeichen am Knopf „Wortkarte“ wie auf der Karte selbst: 👤 Person, 🎓 Gelehrter, 📍 Ort, 📦 Ding, א anderes Wort
+    const ZEICHEN = { p: ['👤', 'Eigenname: Person'], s: ['🎓', 'Gelehrter'], o: ['📍', 'Eigenname: Ort'], d: ['📦', 'Ding'], w: ['א', 'Wort'] };
+    async function kartenArt(id) {
+      const lem = (window.OSHB_LEMMAS || {})[id]; if (!lem) return '';
+      const im = (window.LibraryRegister?.byLemma?.(id) || []).map(n => n[0][0]);
+      if (/^[A-ZÄÖÜ]/.test(lem[1] || '')) return im.includes('p') ? 'p' : im.includes('o') ? 'o' : window.__mapPlacesForHe?.(lem[0]).length ? 'o' : 'p';
+      const TH = window.LibraryThings, c = (await TH?.categoriesOf?.(id).catch(() => []))?.[0]?.code;
+      return c && TH.GROUPS.some(g => g[2](c)) ? 'd' : 'w';
+    }
+    async function kartenZeichen(token) {
+      const B = [...$('#dictOut').querySelectorAll('.dwk')]; if (!B.length) return;
+      if (B.some(b => b.dataset.ids)) await window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null);
+      const lexika = !!$('#dictOut').querySelector(['0a08d56b8c91', '4c0e72b934f4', '400f4b85d271', '81da38b78f57', 'f8c81259efeb'].map(i => `.dentry[data-art^="${i}:"] .dwk`).join(','));
+      if (lexika) await window.LibraryRegister?.load?.().catch(() => null); // sonst reicht das Lemma; das Register ist über 1 MB groß
+      for (const b of B) {
+        const [w, nr] = String(b.closest('.dentry')?.dataset.art).split(':'), n = window.LibraryRegister?.byArticle?.(w, nr), art = n && (n[0][0] === 'p' && (n[3].r != null || n[3].b != null) ? 's' : n[0][0]), k = ZEICHEN[art] ? art : (b.dataset.ids ? await kartenArt(b.dataset.ids.split(',')[0]) : '');
+        if (token !== dictLookupToken) return;
+        if (!ZEICHEN[k] || b.querySelector('.dwkZ')) continue;
+        b.insertAdjacentHTML('afterbegin', `<span class="dwkZ" aria-hidden="true">${ZEICHEN[k][0]}</span> `);
+        b.title = I18N.t(ZEICHEN[k][1]) + (b.title ? ' · ' + b.title : '');
+      }
+    }
+    // Kopf (Eingabe, Auswahl, Favoriten) in der Seitenleiste beim Lesen nach unten verbergen, beim Zurückscrollen wieder zeigen
+    const kopf = (() => {
+      const P = $('#dictPanel'), O = $('#dictOut'), H = $('#dictHead'); let y = 0, sum = 0, halt = 0;
+      const show = v => { if (v) sum = 0; P.classList.toggle('kopfWeg', !v); };
+      const frei = () => getComputedStyle(H).marginBottom.startsWith('-'); // nur wo der Kopf über der Liste liegt (library.css)
+      if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => P.style.setProperty('--dict-head-h', H.offsetHeight + 'px')).observe(H);
+      H.addEventListener('pointerdown', () => { halt = Date.now() + 1500; }); H.addEventListener('focusin', () => show(true)); H.addEventListener('input', () => show(true));
+      O.addEventListener('scroll', () => {
+        const n = Math.max(0, O.scrollTop), d = n - y; y = n; if (n < 40 || !frei()) return show(true);
+        if (Date.now() < halt || n + O.clientHeight > O.scrollHeight - 4) { sum = 0; return; }
+        if (Math.abs(d) > innerHeight * .8) { sum = 0; return; } // Sprung zu einem Artikel
+        sum = Math.sign(d) === Math.sign(sum) ? sum + d : d; if (sum > 24) show(false); else if (sum < -24) show(true);
+      }, { passive: true });
+      return { zeigen: () => { halt = Date.now() + 400; show(true); } }; // kurz halten: das Setzen der Leseposition ist kein Lesen
+    })();
+    const dictGoHist = d => { const k = dictPos + d; if (k < 0 || k >= dictHist.length) return; dictMerke(); dictPos = k;
+      const e = dictHist[k]; if (e.bild) return dictBild(e); dictLookup(dictHist[k].q, dictHist[k].only, true, dictHist[k].sedraId); };
+    function dictBild(e) {
+      beforeLookup?.(); ++dictLookupToken; dictOnly = e.only || null; dictSedraId = e.sedraId || null; dictShown = e.bild.shown;
+      $('#dictQ').value = e.q; dtabs[dcur].title = e.q; $('#dictOut').innerHTML = e.bild.html; kopf.zeigen(); $('#dictOut').scrollTop = e.bild.scroll; shownEntry = e;
+      renderDtabs(); dictNavButtons(); renderSaved();
+    }
     // Mehrere Wörterbuch-Tabs – nur im Reiter „Wörterbuch“ sichtbar (die Seitenleiste beim Lesen hat immer nur eine Suche)
     const dtabs = [{ title: 'Neu' }];
     let dcur = 0;
     const dtabSave = () => {
       const t = dtabs[dcur];
-      Object.assign(t, { q: $('#dictQ').value, sedraId:dictSedraId, only: dictOnly, hist: dictHist, pos: dictPos, shown: dictShown, html: $('#dictOut').innerHTML, scroll: $('#dictOut').scrollTop });
+      Object.assign(t, { q: $('#dictQ').value, sedraId:dictSedraId, only: dictOnly, hist: dictHist, pos: dictPos, shown: dictShown, html: $('#dictOut').innerHTML, scroll: $('#dictOut').scrollTop, entry: shownEntry });
     };
     const dtabLoad = () => {
       ++dictLookupToken;
       const t = dtabs[dcur];
-      dictOnly = t.only || null;dictSedraId=t.sedraId||null; dictHist = t.hist || []; dictPos = t.pos == null ? -1 : t.pos; dictShown = t.shown || [];
+      dictOnly = t.only || null;dictSedraId=t.sedraId||null; dictHist = t.hist || []; dictPos = t.pos == null ? -1 : t.pos; dictShown = t.shown || []; shownEntry = t.entry || null;
       $('#dictQ').value = t.q || '';
       $('#dictOut').innerHTML = t.html || '<p class="muted">Gib ein Wort ein.</p>';
       $('#dictOut').scrollTop = t.scroll || 0;
@@ -351,6 +406,8 @@ window.LibraryDictionary = (() => {
       addTab: dtabAdd,
       jump: dictJump,
       getShown: () => dictShown,
+      // Zurück-Knopf der Werkzeugleiste: erst die Schritte innerhalb des Wörterbuchs zurück
+      inner: { can: () => dictPos > 0 && !!dictHist[dictPos]?.innen, go: () => dictGoHist(-1), label: () => { const e = dictHist[dictPos - 1]; return e ? e.q : ''; } },
     };
   }
   return { create };

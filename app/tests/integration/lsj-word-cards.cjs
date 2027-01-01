@@ -16,12 +16,12 @@ const part = (from, to) => {
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const nodes = new Map(), handlers = new Map(), calls = [];
 const $ = sel => {
-  if (!nodes.has(sel)) nodes.set(sel, { innerHTML: '', value: '', hidden: true, querySelectorAll: () => [], querySelector: () => null, addEventListener: (event, fn) => handlers.set(sel + ':' + event, fn) });
+  if (!nodes.has(sel)) nodes.set(sel, { innerHTML: '', value: '', hidden: true, classList: { toggle() {} }, querySelectorAll: () => [], querySelector: () => null, addEventListener: (event, fn) => handlers.set(sel + ':' + event, fn) });
   return nodes.get(sel);
 };
 Object.assign(ctx, { $, esc, I18N: { t: s => s }, portraitOf: () => null, heFix: s => s,
   loadGM: async () => D, dictSel: null, dictOnly: null, dictSrc: null, dictHist: [], dictPos: -1, dictShown: [], dtabs: [{}], dcur: 0,
-  renderDtabs() {}, dictNavButtons() {}, document: { documentElement: { dataset: { tab: 'dict' } } },
+  renderDtabs() {}, dictNavButtons() {}, innen: 0, shownEntry: null, dictMerke() {}, document: { documentElement: { dataset: { tab: 'dict' } } },
   openGForms: (...args) => calls.push(['greek', ...args]), openForms: (...args) => calls.push(['hebrew', ...args]),
 });
 vm.runInContext(part('  let lemByCons = null;', '  // Eigene Wörterbuchinstanz'), ctx);

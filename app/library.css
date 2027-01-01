@@ -1233,6 +1233,17 @@ body.dock-open #stick .bar.compact { flex-wrap: wrap; row-gap: 4px; }
 #dictOut .dsec { position: sticky; top: -8px; z-index: 3; }
 #dictOut .dentry .dhead { position: sticky; top: 26px; z-index: 2; margin: -8px -10px 4px; padding: 8px 10px 4px; border-radius: 6px 6px 0 0; background: color-mix(in srgb, hsl(var(--dh, 210) 55% 55%) 6%, var(--bg)); }
 #dictOut .dsec .dsr small { white-space: nowrap; }
+.dwkZ { font-size: 1.1em; }
+/* Seitenleiste: der Kopf liegt über der Trefferliste und weicht beim Herunterscrollen (library-dictionary.js); der Text darunter bleibt stehen */
+html:is(.handy, :not([data-tab=dict])) #dictPanel:not(.word-card-mode) { --dkopf: var(--dict-head-h, 120px); }
+html:is(.handy, :not([data-tab=dict])) #dictPanel:not(.word-card-mode) #dictHead { position: relative; z-index: 6; margin-bottom: calc(-1 * var(--dict-head-h, 120px)); background: var(--bg); transition: transform .2s; }
+html:is(.handy, :not([data-tab=dict])) #dictPanel.docked:not(.word-card-mode) #dictHead { background: var(--side-bg); }
+html:is(.handy, :not([data-tab=dict])) #dictPanel:not(.word-card-mode) #dictOut { padding-top: calc(var(--dict-head-h, 120px) + 8px); scroll-padding-top: calc(var(--dkopf) + 10px); }
+html:is(.handy, :not([data-tab=dict])) #dictPanel:not(.word-card-mode) #dictOut :is(.dsec, .dentry .dhead) { transition: top .2s; }
+html:is(.handy, :not([data-tab=dict])) #dictPanel.kopfWeg:not(.word-card-mode) { --dkopf: 0px; }
+html:is(.handy, :not([data-tab=dict])) #dictPanel.kopfWeg:not(.word-card-mode) #dictHead { transform: translateY(calc(-100% - 60px)); pointer-events: none; }
+html:is(.handy, :not([data-tab=dict])) #dictPanel.kopfWeg:not(.word-card-mode) #dictOut .dsec { top: calc(-8px - var(--dict-head-h, 120px)); }
+html:is(.handy, :not([data-tab=dict])) #dictPanel.kopfWeg:not(.word-card-mode) #dictOut .dentry .dhead { top: calc(26px - var(--dict-head-h, 120px)); }
 /* Herkunft des nachgeschlagenen Worts */
 #dictOut div.dsrc { margin: 2px 0 6px; font-size: 12.5px; }
 #dictOut div.dsrc a { color: var(--accent); cursor: pointer; font-weight: 600; }
@@ -4346,7 +4357,7 @@ html[data-tab=karte] :is(#mapFull, #mapClose, #mapPanel .pinB, #zlDlg .zlHead .d
 #fmHead:has(#fmArt) .fmBtns { order: 2; margin: 0; gap: 5px; } #fmHead:has(#fmArt) .fmBtns button { margin: 0; padding: 1px 8px; border: 1px solid var(--line); border-radius: 10px; background: none; color: var(--accent); font: inherit; font-size: 12.5px; } #fmHead:has(#fmArt) .fmBtns button:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 #fmHead:has(#fmArt) .psKopf { order: 4; } #fmHead:has(#fmArt) .wcScope { order: 5; }
 /* Liste aller Eigennamen */
-#apBody .nmKopf + .apThTools { position: sticky; top: 46px; z-index: 2; margin: 0; padding: 8px 0; background: var(--panel, var(--bg)); }
+#apBody .nmKopf + .apThTools { position: sticky; top: 46px; z-index: 2; margin: 0; padding: 8px 0; background: var(--bg); } #allPanel.docked .nmKopf + .apThTools { background: var(--side-bg); }
 #apBody .nmB { margin: 12px 0 2px; font-size: 14px; color: var(--muted); } #apBody .nmListe .apThWords { margin: 2px 0; }
 #fmHead .psKopf .psJahr { padding: 1px 9px; border-radius: 999px; font-size: 12.5px; }
 #fmHead .psKopf { flex-basis: 100%; min-width: 0; }
