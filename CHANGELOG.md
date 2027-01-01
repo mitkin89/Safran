@@ -9,7 +9,7 @@
 - **Map, routes of a person:** opened from the word card, the map now shows the places the routes start and end at, not the places that were open before.
 - **Tab “Map & time”:** places, periods, borders, roads and rain stand open in the bar at the top; the menu on the map is no longer needed there.
 - **Map:** the list “Time & maps” now stands on the left and the text on the right. Two slim handles at the edges of the map open and close them.
-- **Map, texts and inscriptions:** the two buttons 🏛 and 🪨 are gone. Ancient Near Eastern texts (COS, TUAT) and inscriptions with papyri are now maps of their own at the top of “Time & maps”: the number of texts at every findspot, the places on the left, and the texts on a click. The ? and ⌂ buttons are gone too.
+- **Map, texts and inscriptions:** the two buttons 🏛 and 🪨 are gone. Ancient Near Eastern texts (COS, TUAT) and inscriptions with papyri are now maps of their own at the top of “Time & maps”: every findspot with its name and, if it is a single one, the name of the find; a number appears only where several fall together. The places stand on the left, and a click shows the texts. The ? and ⌂ buttons are gone too.
 - **Map:** the name Zered no longer stands in Sinai but at its stream in Jordan.
 - **Map, finds:** all finds now share one map: a picture at every findspot, a list on the left, and a click shows the picture large. They no longer fill the list of events. A place also lists its finds.
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.

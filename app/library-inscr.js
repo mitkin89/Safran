@@ -314,7 +314,7 @@ function create(host) {
     // Fundorte von Einträgen auf der Karte; all = alle Inschriften (Knopf 🪨 in der Karte)
     const mapIds = (ids, label, all = false) => {
       const by = new Map();
-      for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1], texts: [] }); const o = desc(id); by.get(k).texts.push({ id, sig: o.b, title: x.intro ? o.d : o.d, note: kw(x) }); }
+      for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1], texts: [] }); const o = desc(id); by.get(k).texts.push({ id, sig: o.b, title: o.d, note: kw(x), kurz: kw(x) || o.d }); }
       if (!by.size) { $('#inMap').title = t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); return; }
       window.__mapOpenSites(label, [...by.values()], id => { pushNav(); if (all) catalog = true; qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); }, all ? 'i' : '');
     };
