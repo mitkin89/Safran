@@ -86,3 +86,16 @@ test('1 Chronik 12: jeder Name nur in seinem Vers; Rachaw ohne Salmon (nur Neues
 test('Pfeil ↗: die gewählte Person steht zuerst, auch wenn eine andere häufiger ist', () => {
   assert.equal(P.personsFor(T, '40')[0].i, 39); assert.equal(P.personsFor(T, '40', null, 60)[0].i, 60);
 });
+
+test('DAHPN-Zusatzstellen: nur Verse, die es gibt und in denen der Name steht; Kaleb ben Hezron ist nicht Kaleb ben Jefunne', () => {
+  if (!window.OSHB_FORMS) require('../oshb-forms.js');
+  const O = window.OSHB_FORMS, books = new Map(O.books), pos = [], at = new Map();
+  for (const [b, l] of O.books) l.forEach((n, k) => { for (let v = 1; v <= n; v++) pos.push(b + ' ' + (k + 1) + ':' + v); });
+  for (const [l, t] of Object.entries(O.lem)) for (const z of t.split(';')) { const q = z.slice(z.lastIndexOf(':') + 1); for (let i = 0; i + 3 <= q.length; i += 3) { const r = pos[parseInt(q.slice(i, i + 3), 36)]; if (!at.has(r)) at.set(r, new Set()); at.get(r).add(parseInt(l)); } }
+  let n = 0;
+  for (const [i, list] of Object.entries(window.PERSONS_DAHPN)) for (const x of list) for (const r of x[4]) { if (!books.has(r.replace(/ \d+:\d+$/, ''))) continue; n++; assert(T.p[i][0].some(f => at.get(r)?.has(f[2])), x[0] + ': ' + r); }
+  assert(n > 100, 'Zusatzstellen: ' + n);
+  const wer = (b, cv, s) => (T.r[b][cv] || []).filter(([x]) => x === s).map(([, i]) => (window.PERSONS_DAHPN[i] || []).map(x => x[0]).join(' / ')).join();
+  assert.match(wer('I Chronicles', '2:18', 3612), /Sohn des Hesron/); assert.match(wer('Numbers', '13:6', 3612), /Jefunne/);
+  assert.match(wer('Nehemiah', '1:1', 5166), /Mundschenk/);
+});

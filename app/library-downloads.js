@@ -169,6 +169,7 @@ window.LibraryDownloads = (() => {
     }
 
     O.onProgress(p => {
+      if (!downloading && $('#uProg').hidden) return; // verspätete Meldung nach dem Ende: „Fertig“ bleibt stehen
       if ($('#uProg') && !$('#uProg').hidden) { $('#uProg').max = p.total || 1; $('#uProg').value = p.done || 0; if (p.current) $('#uInfo').textContent = p.current; }
       const bar = $('#dProg');
       if (p.check) { bar.hidden = false; bar.max = p.total || 1; bar.value = p.done || 0; $('#dInfo').textContent = `Prüfe Dateien … ${p.done || 0} von ${p.total || 0}`; return; } // Update-Prüfung hat keine Byte-Angaben

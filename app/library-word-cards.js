@@ -460,6 +460,7 @@ window.LibraryWordCards = (() => {
     if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label), who: info?.who }).then(r => {
       if (!r || token !== wcToken) return;
       if (isName(lemma)) wcArt(r.ort ? '📍' : '👤'); host.$('#fmHead').append(r.kopf); // die gemeinte Person gleich unter dem Namen
+      if (info?.who != null && !fmCur.psFilter) r.kopf.querySelector('.psFilter')?.click(); // ausdrücklich diese Person gewählt (↗, Verwandte, Suche): Verteilung und Stellen nur für sie, ✕ zeigt wieder alle
       if (r.sec) wcSlot(card, 'person', r.sec);
     });
     // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
@@ -782,7 +783,7 @@ window.LibraryWordCards = (() => {
       lines[lines.length - 1] += `<span class="fmR"><a data-ref="${host.esc((r.title || r.book) + ' ' + r.ch + ':' + r.v)}"${r.vt ? ` data-gvt="${host.esc(r.vt)}"` : ''}${r.lemmas ? wcRefLemmaAttrs(r) : ''}>${r.ch}${I18N.lang === 'de' ? ',' : ':'}${r.v}</a>${r.n > 1 ? `<small>×${r.n}</small>` : ''}${r.lemmas ? wcRefLemmas(r) : ''}</span>`;
     }
     const more = rs.length > shown.length ? `<div><button type="button" class="fmAll">${host.esc(I18N.t('alle {} Verse zeigen', wcNum(rs.length)))}</button></div>` : '';
-    return `<div class="wcRefBox"><div class="fmRH">${head}<span class="muted">${host.esc(I18N.t('{}× in {} Versen', wcNum(n), wcNum(rs.length)))}</span><button type="button" class="fmRX" title="Schließen">✕</button></div><div class="fmRL">${lines.map(l => `<div>${l}</div>`).join('')}${more}</div></div>`;
+    return `<div class="wcRefBox"><div class="fmRH">${head}<span class="muted">${host.esc(rs.length === 1 ? I18N.t('{}× in 1 Vers', wcNum(n)) : I18N.t('{}× in {} Versen', wcNum(n), wcNum(rs.length)))}</span><button type="button" class="fmRX" title="Schließen">✕</button></div><div class="fmRL">${lines.map(l => `<div>${l}</div>`).join('')}${more}</div></div>`;
   }
   // Personenfilter: die Verteilung (Balken, Stellenlisten) nur für die Stellen einer Person (TIPNR)
   const wcRefKey = r => r.book + ' ' + r.ch + ':' + r.v;
@@ -802,7 +803,7 @@ window.LibraryWordCards = (() => {
     card.querySelectorAll('.wcBar').forEach(b => { const x = ds.find(q => q.book === b.dataset.b); if (!x) return;
       b.style.setProperty('--h', (x.n / max * 100).toFixed(1)); b.classList.toggle('zero', !x.n); b.setAttribute('aria-label', fmBook(x.book) + ': ' + x.n); });
     wcPeakSet(card, peak?.book || '', wcNum(max));
-    const h4 = card.querySelector('#wcDist h4'), sm = h4?.querySelector(':scope > small'); if (sm) sm.textContent = I18N.t('{} Belege in {} von 39 Büchern', wcNum(total), nb);
+    const h4 = card.querySelector('#wcDist h4'), sm = h4?.querySelector(':scope > small'); if (sm) sm.textContent = total === 1 ? I18N.t('1 Beleg in 1 von 39 Büchern') : I18N.t('{} Belege in {} von 39 Büchern', wcNum(total), nb);
     h4?.querySelector('.wcPsF')?.remove();
     if (set) sm?.insertAdjacentHTML('afterend', ` <button type="button" class="wcPsF" title="${host.esc(I18N.t('Filter aufheben'))}">${host.esc(I18N.t('nur {}', label))} ✕</button>`);
     const all = card.querySelector('.wcAll small'); if (all) all.textContent = wcNum(total);

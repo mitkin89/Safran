@@ -2,6 +2,9 @@
 
 ### Unreleased
 
+- **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 of 5 verses”.
+- **People, passages from DAHPN:** parallel passages (“par. 1Chr …”) were read as verse numbers; about 250 wrong passages are gone, several bearers now sit with the right person (Nehemiah the cupbearer, Caleb son of Hezron).
+- **Downloads:** a late progress message no longer overwrites “Done”.
 - **Word card, choosing a version:** one button opens a list like the one of the versions, grouped by language, with the number of occurrences and “Compare” on every line. It replaces the crowd of buttons above the chart and above the form tables.
 - **Word card, “↗ Dictionary”:** opens the article in the dictionary of the tool bar, no longer in the large dictionary view; ← leads back to the card.
 - **Space & time:** the ▶ button of the list is gone. The tab has a new name, and its two buttons “Map” and “Timeline” are larger and fill the whole width of the list on the left.

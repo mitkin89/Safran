@@ -177,13 +177,14 @@ module.exports=async function setup({profile,docs,handlers}){
     await waitFor("document.querySelector('#dInfo').textContent.startsWith('Abgebrochen') && !document.querySelector('#dGo').disabled && document.querySelector('#dCancel').disabled",'Downloadabbruch');
     assert.equal(lib.list().length,0);await assert.rejects(fs.access(path.join(dir,OFF.relPathOf(entries[0]))));
     holdDownload=false;await js("document.querySelector('#oEditions').click();document.querySelector('#pickAll').click()");
-    await waitFor("document.querySelector('#planInfo').textContent.includes('2 Dateien')",'Zwei Dateien ausgewählt');
+    await waitFor("document.querySelector('#planInfo').textContent.includes('2 Dateien')&&!document.querySelector('#dGo').disabled",'Zwei Dateien ausgewählt');
     await js("document.querySelector('#dGo').click()");
     await waitFor("document.querySelector('#dInfo').textContent.startsWith('Fertig') && document.querySelector('#dWarn .err')",'Ungültige Downloadantwort angezeigt');
     assert.equal(lib.list().length,1);
     await assert.rejects(fs.access(path.join(dir,OFF.relPathOf(entries[1]))));
     assert((await js("document.querySelector('#dWarn').textContent")).includes(entries[1].title));
     const previous=await fs.readFile(path.join(dir,OFF.relPathOf(entries[0]))),timesA=fetched.filter(t=>t===entries[0].title).length;
+    await waitFor("!document.querySelector('#dGo').disabled",'Herunterladen wieder frei');
     badDownload=false;await js("document.querySelector('#dGo').click()");
     await waitFor("document.querySelector('#dInfo').textContent.startsWith('Fertig') && !document.querySelector('#dGo').disabled && document.querySelector('#dWarn').textContent===''",'Fehlenden Download erneut laden');
     assert.equal(lib.list().length,2);assert.equal(fetched.filter(t=>t===entries[0].title).length,timesA);
