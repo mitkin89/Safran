@@ -22,7 +22,7 @@ window.LibraryWordCards = (() => {
     if(greek){const D=await host.loadGM(),id=window.GMorph.findLemma(D,head);if(id&&window.GMorph.model(D,id)?.total)return openGForms(id,null,tab,rest);}
     const lemma=(mishnah?.academy?'academy:'+mishnah.academy.code+':':mishnah?.corpus?mishnah.corpus+':':mishnah?'mishnah:':'corpus:')+head,info={corpus:true,head,greek,mishnah};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
     const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true,dictionaryScope:mishnah?.dictionaries};host.$('#formsPanel').hidden=false;
-    host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
+    host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);glossCase(token);
     if(mishnah?.reading){
       const line=document.createElement('div');
@@ -402,7 +402,7 @@ window.LibraryWordCards = (() => {
     host.$('#fmHead .fmGloss')?.insertAdjacentHTML('afterend',fmHomonyms(D,lemma,mdl.members));
     const name = isName(lemma, family); if (name) wcArt('');
     const cur = info && info.m ? window.Forms.analyze(info.word, info.m, info.l) : null;
-    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Formen: verschiedene Schreibungen des Wortes im Text, mit Vokalen, Vorsilben und Endungen gezählt'))}"`}>${!family && !name && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : name ? '' /* steht schon bei „Vorkommen“ */ : (window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds)) : I18N.t('{} Belege im Tanach', wcNum(mdl.total))))}</span>`);
+    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Formen: verschiedene Schreibungen des Wortes im Text, mit Vokalen, Vorsilben und Endungen gezählt'))}"`}>${!family && !name && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : name ? '' /* steht schon bei „Vorkommen“ */ : (window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds)) : I18N.t('{} Belege im Tanach', wcNum(mdl.total))))}</span>`);
     if (!family) registerRow({ lemma }, token);
     if (!family && window.LibraryThings) window.LibraryThings.categoriesOf(lemma).then(cats => { // SDBH-Kategorie neben der Wortart
       const cnt = host.$('#fmHead .fmCnt'); if (token !== wcToken || !cats.length || !cnt || cnt.querySelector('.fmCat')) return;
@@ -641,7 +641,7 @@ window.LibraryWordCards = (() => {
     fmShowTab();
     const cur = info && info.form ? { form: info.form, key: info.key } : null;
     const kinds = GM.topForms(mdl, 1).kinds, pos = [...new Set(mdl.forms.filter(f => f.n).map(f => GM.describe(f.key, t).pos))].join(', ');
-    host.$('#fmHead').innerHTML = `<span class="fmLem fmGr" lang="grc">${host.esc(lemma)}</span><span class="fmGloss">${host.esc(li.gloss)}</span><button class="wdict" type="button" data-q="${host.esc(lemma)}" hidden>Im Wörterbuch nachschlagen</button><span class="fmCnt">${host.esc(I18N.t('{} Belege in der Septuaginta · {} verschiedene Formen · {}', mdl.total.toLocaleString(I18N.loc), kinds.toLocaleString(I18N.loc), pos))}</span>`;
+    host.$('#fmHead').innerHTML = `<span class="fmLem fmGr" lang="grc">${host.esc(lemma)}</span><span class="fmGloss">${host.esc(li.gloss)}</span><span class="fmCnt">${host.esc(I18N.t('{} Belege in der Septuaginta · {} verschiedene Formen · {}', mdl.total.toLocaleString(I18N.loc), kinds.toLocaleString(I18N.loc), pos))}</span>`;
     body.innerHTML = GM.render(mdl, { esc: host.esc, t, current: cur });
     wcRender(token, cur);
     p.scrollTop = 0;
@@ -663,7 +663,7 @@ window.LibraryWordCards = (() => {
     const lex = D.L[id][0], gloss = I18N.lang === 'de' && lex[3] || lex[2];
     fmCur = { D, mdl, lemma, lem: [lex[0], gloss], F, targum: id };
     fmShowTab();
-    host.$('#fmHead').innerHTML = `<span class="fmLem" lang="arc" dir="rtl">${host.esc(lex[0])}</span><span class="fmGloss">${host.esc(gloss)}</span><button type="button" class="wdict" data-q="${host.esc(lex[0])}">Im Wörterbuch nachschlagen</button><span class="fmCnt">${host.esc(I18N.t('{} Belege in den Targumim · {} verschiedene Formen', wcNum(mdl.total), wcNum(F.topForms(mdl).kinds)))}</span>`;
+    host.$('#fmHead').innerHTML = `<span class="fmLem" lang="arc" dir="rtl">${host.esc(lex[0])}</span><span class="fmGloss">${host.esc(gloss)}</span><span class="fmCnt">${host.esc(I18N.t('{} Belege in den Targumim · {} verschiedene Formen', wcNum(mdl.total), wcNum(F.topForms(mdl).kinds)))}</span>`;
     body.innerHTML = F.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: info });
     wcRender(token, info); p.scrollTop = 0;
     if (rest) fmRestBase(rest);
@@ -849,7 +849,6 @@ window.LibraryWordCards = (() => {
       if (exact.length) res = exact;
     }
     if (!res.length) return done(`<p class="muted">${host.esc(I18N.t('Kein Eintrag in den Wörterbüchern.'))}</p>`);
-    if (greek) { const b = host.$('#fmHead .wdict'); if (b) b.hidden = false; } // „Im Wörterbuch nachschlagen“ nur, wenn ein eingebundenes Wörterbuch das griechische Wort kennt
     const by = new Map(); for (const x of res) { if (!by.has(x.dictId)) by.set(x.dictId, { id: x.dictId, name: x.dict, xs: [] }); by.get(x.dictId).xs.push(x); }
     const hue = id => { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
     const snip = h => { const t = String(h).replace(/<sup class="dfn">.*?<\/sup>|<span class="dnote">.*?<\/span>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); return t.length > 190 ? t.slice(0, 190).replace(/\s+\S*$/, '') + ' …' : t; };
