@@ -170,14 +170,17 @@ window.LibraryMap = (() => {
   // Am Handy ist der Text anfangs eingeklappt: Die Karte hat den Platz, bis man einen Ort, Weg, ein Themenblatt oder ⏳ wählt. layWas: das gerade Gewählte ('' = nichts)
   const layWas = () => MP.sel >= 0 ? 'o' + MP.sel : MP.grp ? 'g' + MP.grp : MP.over?.blatt ? 'b' + MP.over.blatt.id : MP.over?.reich ? 'r' + MP.over.reich.id : MP.route && !MP.over?.zeit ? 'w' + MP.route.id : MP.over?.zeit ? 'z' : MP.over?.funde || MP.over?.texte ? 'f' + (MP.over.fund || '') + MP.over.fort : '';
   const layName = () => MP.sel >= 0 ? MP.over?.names?.[MP.sel] || mapLoc(BM.places[MP.sel][0]) : MP.over?.reich && !MP.over.mit ? '▦ ' + gebSpr(MP.over.reich.name) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.over?.funde ? '🏺 ' + (ZT.F.find(x => x.id === MP.over.fund)?.name || MP.over.label) : MP.over?.texte ? vzBild(MP.over.art || 'c') + ' ' + (MP.over.fort >= 0 ? mapLabel(MP.over.fort) : MP.over.label) : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
+  // Neben dem Text ist für Liste, Karte und Text zugleich oft kein Platz: dann steht immer nur eine der beiden Spalten offen
+  const mapEng = () => { const P = host.$('#mapPanel'), T = host.$('#mapScroll'); return P.clientWidth - (T.offsetWidth || parseInt(P.style.getPropertyValue('--map-side')) || 300) - 7 < 620; };
+  const textHer = () => { if (ZT.offen && host.$('#mapPanel').classList.contains('mapWide') && mapEng()) { ZT.offen = false; zeitForm(); } };
   function mapLay() {
     const P = host.$('#mapPanel'); if (!P || P.hidden) return;
-    const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = phone ? LAY.hzu && (!layWas() || layWas() === LAY.hat) : LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
+    const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = phone ? LAY.hzu && (!layWas() || layWas() === LAY.hat) : LAY.fold && (MP.sel < 0 || MP.sel === LAY.at) || wide && mapEng() && host.$('#mapWrap').classList.contains('hoch'), b = host.$('#mapFold');
     const rtl = document.documentElement.dir === 'rtl', griff = (zu, rechts) => `<i>${zu === (rechts !== rtl) ? '‹' : '›'}</i>`, W = host.$('#mapWrap'), L = host.$('#mapListe'), auf = W.classList.contains('hoch');
     W.classList.toggle('platz', !phone && BM && zeitPlatz()); L.innerHTML = griff(!auf, false); L.title = I18N.t(auf ? 'Liste ausblenden' : 'Zeitleiste und alle Karten, nach Zeit geordnet'); L.setAttribute('aria-label', L.title); L.setAttribute('aria-expanded', String(auf));
     if (wide) b.innerHTML = griff(off, true); else b.textContent = off ? '▴' : '▾'; b.title = I18N.t(off ? 'Text einblenden' : 'Text ausblenden'); b.setAttribute('aria-label', b.title); if (phone && BM) { b.textContent += ' ' + layName(); }
     if (P.classList.contains('mapWide') === wide && P.classList.contains('mapOff') === off) return;
-    const cv = host.$('#mapCv'), d = window.devicePixelRatio || 1, r0 = cv.getBoundingClientRect(), fitted = mapFitted(); P.classList.toggle('mapWide', wide); P.classList.toggle('mapOff', off);
+    const cv = host.$('#mapCv'), d = window.devicePixelRatio || 1, r0 = cv.getBoundingClientRect(), fitted = mapFitted(); P.classList.toggle('mapWide', wide); P.classList.toggle('mapOff', off); LAY.oben?.();
     const r1 = cv.getBoundingClientRect(); if (MP.ok && r0.width) { MP.tx -= (r1.left - r0.left) * d; MP.ty -= (r1.top - r0.top) * d; mapClamp(); if (fitted) MP.fit = [MP.s, MP.tx, MP.ty]; } // das Gelände bleibt am Bildschirm stehen
   }
   function mapFull(on) { if (!on && document.documentElement.dataset.tab === 'karte') return; // im Reiter „Karte & Zeit“ ist sie immer groß
@@ -200,16 +203,16 @@ window.LibraryMap = (() => {
     const pts = mapCur().map(c => { const p = BM.places[c.i], [x, y] = mapPx(p), o = { i: c.i, x: x * MP.s + MP.tx, y: y * MP.s + MP.ty, chap: true, n: p[4].length };
       if (x < 0 || y < 0 || x > BM.w || y > BM.h) { o.off = Math.atan2(o.y - h / 2, o.x - w / 2); o.x = Math.min(w - e, Math.max(e, o.x)); o.y = Math.min(h - 36 * d, Math.max(MP.over?.zeit ? 66 * d : e, o.y)); } // außerhalb des Reliefs: Pfeil am Bildrand
       return o; }).filter(o => !MP.over?.texte || o.off == null);
-    const vis = pts.filter(o => o.x > 0 && o.y > 0 && o.x < w && o.y < h).length, dense = vis > 40, zahl = !!MP.over?.texte, near = (zahl ? 21 : dense ? 8 : 13) * d, used = new Array(pts.length).fill(false);
+    if (MP.over?.texte) return texteLage(pts, d);
+    const vis = pts.filter(o => o.x > 0 && o.y > 0 && o.x < w && o.y < h).length, dense = vis > 40, near = (dense ? 8 : 13) * d, used = new Array(pts.length).fill(false);
     MP.dense = dense;
-    const ord = pts.map((_, k) => k).sort((a, b) => (pts[b].i === MP.sel) - (pts[a].i === MP.sel) || (zahl ? texteBei(pts[b].i).length - texteBei(pts[a].i).length : 0) || pts[b].n - pts[a].n);
+    const ord = pts.map((_, k) => k).sort((a, b) => (pts[b].i === MP.sel) - (pts[a].i === MP.sel) || pts[b].n - pts[a].n);
     ord.forEach(ai => {
-      if (used[ai]) return; used[ai] = true; const a = pts[ai]; if (a.i === MP.sel || zahl && a.i === MP.over.fort) { lay.push(a); return; } // der gewählte Ort steht immer für sich
+      if (used[ai]) return; used[ai] = true; const a = pts[ai]; if (a.i === MP.sel) { lay.push(a); return; } // der gewählte Ort steht immer für sich
       const grp = [ai]; let ext = 0;
-      ord.forEach(bi => { if (used[bi] || pts[bi].i === MP.sel || zahl && pts[bi].i === MP.over.fort) return; const dd = Math.hypot(a.x - pts[bi].x, a.y - pts[bi].y); if (dd < near) { used[bi] = true; grp.push(bi); if (dd > ext) ext = dd; } });
+      ord.forEach(bi => { if (used[bi] || pts[bi].i === MP.sel) return; const dd = Math.hypot(a.x - pts[bi].x, a.y - pts[bi].y); if (dd < near) { used[bi] = true; grp.push(bi); if (dd > ext) ext = dd; } });
       if (grp.length === 1) { lay.push(a); return; }
       const same = ext < 4 * d, cx = grp.reduce((t, k) => t + pts[k].x, 0) / grp.length, cy = grp.reduce((t, k) => t + pts[k].y, 0) / grp.length;
-      if (zahl) { lay.push({ i: a.i, x: cx, y: cy, chap: true, n: a.n, bub: grp.map(k => pts[k].i) }); return; }
       if (grp.length <= 8 && (same || !dense)) { const R = (dense ? (grp.length === 2 ? 7 : 6 + grp.length * 1.4) : (grp.length === 2 ? 11 : 9 + grp.length * 2)) * d;
         grp.sort((p, q) => BM.places[pts[p].i][0].localeCompare(BM.places[pts[q].i][0])).forEach((k, n) => { const an = -Math.PI / 2 + n * 2 * Math.PI / grp.length + (grp.length === 2 ? Math.PI / 2 : 0); lay.push({ i: pts[k].i, x: cx + R * Math.cos(an), y: cy + R * Math.sin(an), chap: true, n: pts[k].n, spread: true, cx, cy, off: pts[k].off }); });
       } else if (grp.length > 8 || same) lay.push({ i: a.i, x: cx, y: cy, chap: true, n: a.n, bub: grp.map(k => pts[k].i) });
@@ -259,7 +262,7 @@ window.LibraryMap = (() => {
     const areaFont = `italic 600 ${13.5 * r}px ${FONT}`; g.font = areaFont;
     chap.filter(isArea).sort((a, b) => b.n - a.n).forEach(o => { const name = mapLabel(o.i), tw = mapTextWidth(g, name), bb = { x: o.x - tw / 2 - 3 * r, y: o.y - 8 * r, w: tw + 6 * r, h: 16 * r };
       if (inside(bb) && !hit(bb)) { o.area = true; o.lb = bb; o.name = name; boxes.push(bb); } else boxes.push({ x: o.x - R0 - 2 * r, y: o.y - R0 - 2 * r, w: 2 * R0 + 4 * r, h: 2 * R0 + 4 * r }); });
-    blattZahlen(g, r, { boxes, inside }); gebNamen(g, r, { boxes, hit, inside, txt }); g.lineJoin = 'round';
+    chap.forEach(o => { for (const q of [o.tb, o.zb]) if (q) boxes.push(q); }); blattZahlen(g, r, { boxes, inside }); gebNamen(g, r, { boxes, hit, inside, txt }); g.lineJoin = 'round';
     // Grundbeschriftung (Gewässer, Landschaften), dezent und nur wo nichts anderes liegt
     g.font = `italic ${12 * r}px ${FONT}`;
     const shown = new Set(MP.lay.map(o => BM.places[o.i][0]));
@@ -272,7 +275,7 @@ window.LibraryMap = (() => {
     chap.filter(o => o.spread).forEach(o => { g.strokeStyle = 'rgba(255,255,255,.8)'; g.lineWidth = 1.5 * r; g.beginPath(); g.moveTo(o.cx, o.cy); g.lineTo(o.x, o.y); g.stroke(); });
     // Marker: Kreis (Ort), Dreieck (Berg), Pfeil (außerhalb der Karte); unsichere Zuordnung als hohler Ring; mehrere Epochen als mehrfarbiger Ring
     const marker = (o, on) => {
-      if (MP.over?.texte && !on) { zahlDraw(g, r, o, texteBei(o.i).length, o.i === MP.over.fort); return; }
+      if (MP.over?.texte && !on) { zahlDraw(g, r, o, texteBei(o.i).length, false); return; }
       const p = BM.places[o.i], cols = on ? ['#ffcc00'] : mapCols(o.i), col = cols[0] || MPCOL.B, unc = !on && mapConf(p) < 500, R = on ? 8 * r : R0;
       const shape = () => { g.beginPath();
         if (o.off != null) { const a = o.off, q = k => [o.x + Math.cos(a + k) * R * 1.5, o.y + Math.sin(a + k) * R * 1.5]; g.moveTo(...q(0)); g.lineTo(...q(2.5)); g.lineTo(...q(-2.5)); g.closePath(); }
@@ -289,6 +292,7 @@ window.LibraryMap = (() => {
     chap.forEach(o => { if (!o.bub) return; if (MP.over?.texte) { zahlDraw(g, r, o, o.bub.reduce((n, i) => n + texteBei(i).length, 0), false, true); o.R = 13 * r; return; } const R = (10 + Math.min(5, o.bub.length / 8)) * r, t = String(o.bub.length); o.R = R; g.beginPath(); g.arc(o.x, o.y, R, 0, 7); g.fillStyle = 'rgba(255,255,255,.94)'; g.fill(); g.lineWidth = 2.4 * r; g.strokeStyle = col1(o.i); g.stroke();
       g.font = `700 ${11 * r}px ${FONT}`; g.fillStyle = '#222'; g.fillText(t, o.x - mapTextWidth(g, t) / 2, o.y + 0.5 * r); });
     if (MP.over?.texte && MP.over.fort >= 0) { const o = chap.find(q => q.i === MP.over.fort && !q.bub); if (o) zahlDraw(g, r, o, texteBei(o.i).length, true); } // der gewählte Ort liegt obenauf
+    if (MP.over?.texte) texteNamen(g, r, chap, txt, FONT);
     if (MP.sel >= 0) { // andere mögliche Lagen des gewählten Ortes (unter 5 % nur in der Liste)
       const me = so, al = BM.places[MP.sel][6] || []; g.font = `${11 * r}px ${FONT}`;
       al.forEach((a, k) => { if (k === 0 || (a[3] < 50 && k !== MP.alt)) return; const [x0, y0] = mapXY(a[1], a[2]), X = x0 * MP.s + MP.tx, Y = y0 * MP.s + MP.ty, on = k === MP.alt, R = (5 + a[3] / 1000 * 5) * r;
@@ -299,7 +303,7 @@ window.LibraryMap = (() => {
     }
     // Namen der Kapitelorte, die wichtigsten (meiste Stellen) zuerst; was nirgends Platz findet, bleibt ohne Namen (Hover/Klick zeigt ihn)
     g.font = `600 ${13.5 * r}px ${FONT}`;
-    chap.filter(o => !o.bub && !o.area && o.i !== MP.sel).sort((a, b) => fade(a) - fade(b) || (MP.over?.texte ? (b.i === MP.over.fort) - (a.i === MP.over.fort) || texteBei(b.i).length - texteBei(a.i).length : 0) || b.n - a.n).forEach(o => {
+    chap.filter(o => !o.bub && !o.area && o.i !== MP.sel && !MP.over?.texte).sort((a, b) => fade(a) - fade(b) || b.n - a.n).forEach(o => {
       const name = mapLabel(o.i), bb = spot(o, mapTextWidth(g, name), 16 * r, MP.over?.texte ? 12 * r : R0 + 4 * r); if (!bb) return; boxes.push(bb); g.globalAlpha = fade(o) ? 0.45 : 1; txt(name, bb.x + 2 * r, bb.y + 8 * r, '#000', 4.5, '#fff'); g.globalAlpha = 1; });
     g.font = areaFont; chap.forEach(o => { if (!o.area) return; g.globalAlpha = fade(o) ? 0.35 : mapConf(BM.places[o.i]) < 500 ? 0.7 : 1; txt(o.name, o.lb.x + 3 * r, o.y, col1(o.i), 3.5); g.globalAlpha = 1; });
     // übrige Orte: die meistgenannten beschriften, soweit Platz ist
@@ -597,7 +601,7 @@ window.LibraryMap = (() => {
   function mapSelect(i, center, ort) {
     if (MP.over?.texte && i >= 0 && !ort && texteBei(i).length) { MP.grp = null; fundWahl('', i); return; }
     if (MP.over?.funde && i >= 0 && !ort && fundBei(i).length) { const l = fundBei(i); fundWahl(l.length > 1 ? '' : l[0].id, i); return; }
-    MP.sel = i; MP.alt = -1; mapLay();
+    if (i >= 0) textHer(); MP.sel = i; MP.alt = -1; mapLay();
     if (i >= 0 && !center) { const x = mapPx(BM.places[i])[0] * MP.s + MP.tx, m = 40 * (window.devicePixelRatio || 1); if (x < m) MP.tx += m - x; } // der eben erschienene Text soll den Ort nicht verdecken
     if (i >= 0 && center && mapInMap(BM.places[i])) { // auf den Ort und seine möglichen Lagen einpassen
       const pl = BM.places[i], { w, h } = mapSize(), pts = [mapPx(pl), ...(MP.over?.blatt ? [] : pl[6] || []).slice(1).map(a => mapXY(a[1], a[2]))];
@@ -969,7 +973,7 @@ window.LibraryMap = (() => {
     zeitFilter(); zeitLauf(false); zeitForm();
   }
   // Liste neben der Karte, wenn genug Platz ist, sonst als Fenster; nach der Wahl eines Ereignisses steht unter der Karte die Leiste
-  const zeitPlatz = () => { const W = host.$('#mapWrap'); return W.clientWidth >= 620 && W.clientHeight >= 300; };
+  const zeitPlatz = () => { const W = host.$('#mapWrap'); return (W.clientWidth >= 620 || host.$('#mapPanel').clientWidth >= 720) && W.clientHeight >= 300; };
   function zeitForm() {
     const W = host.$('#mapWrap'), b = host.$('#mapZeit'), B = host.$('#mapZeitB'); if (!ZT.L) return; const zeit = !!MP.over?.zeit, an = ZT.offen && !document.documentElement.classList.contains('handy') && zeitPlatz(), neu = an && !W.classList.contains('hoch'), vor = `${b.hidden}${W.classList.contains('hoch')}`;
     b.hidden = !zeit && !an; W.classList.toggle('zeit', zeit || an); W.classList.toggle('hoch', an); B.classList.toggle('on', zeit || an); B.setAttribute('aria-expanded', String(an)); mapLay(); if (vor !== `${b.hidden}${an}` && !host.$('#mapPanel').hidden) requestAnimationFrame(() => { if (MP.ok && mapFitted()) mapFit(); mapDrawSoon(); }); if (neu) { ZT.L.querySelector('input').value = ''; zeitFilter(); zeitRoll(); }
@@ -1004,7 +1008,7 @@ window.LibraryMap = (() => {
   }
   // Hinweis zu einem Ort: auf einem Themenblatt der Eintrag aus der Legende, sonst Art und Stellen; bei blassen Orten das Ereignis, zu dem ein Klick führt
   function ortHinweis(i) {
-    if (MP.over?.texte) { const n = texteBei(i).length; return `<b>${host.esc(mapLabel(i))}</b><span>${host.esc(n === 1 ? I18N.t('1 Text') : I18N.t('{} Texte', n))}</span>`; }
+    if (MP.over?.texte) { const n = texteBei(i).length; return `<b>${host.esc(mapLabel(i))}</b><span>${host.esc(n === 1 ? fundName(i) || I18N.t('1 Text') : I18N.t('{} Texte', n))}</span>`; }
     const fb = MP.over?.funde ? fundBei(i) : []; if (fb.length) return `<b>${host.esc(BM.places[i][0])}</b>${fb.map(x => `<span>🏺 ${host.esc(x.wann)} · ${host.esc(x.name)}</span>`).join('')}`;
     const e = host.esc, t = I18N.t.bind(I18N), p = BM.places[i], B = blattAn(), L = B ? B.g.map((x, k) => [x, k]).filter(([, k]) => B.i[k].includes(i)) : [], z = zeitVon(i), s = z != null && ZT.list[z];
     return `<b>${e((B || MP.over?.zeit) && MP.over.names?.[i] ? MP.over.names[i].replace(/^\d+ /, '') : p[0])}${mapHe(p) ? ' ' + e(mapHe(p)) : ''}</b>${L.map(([x, k]) => `<span><i style="background:${blFarbe(x, k)}"></i>${x.z ? e(x.z) + ' ' : ''}${e(gebSpr(x.n))}</span>`).join('')}${s ? `<span>⏳ ${e(s.wann)} · ${e(s.name)}</span>` : ''}<small>${[mapTypeT(p[1]), p[4].length ? p[4].length + ' ' + t(p[4].length === 1 ? 'Stelle' : 'Stellen') : ''].filter(Boolean).map(e).join(' · ')}</small>`;
@@ -1146,7 +1150,7 @@ window.LibraryMap = (() => {
   function fundHin(i) { // liegt der Ort nicht im Bild, die Karte dorthin schieben
     if (i < 0 || !mapInMap(BM.places[i])) return; const { w, h, d } = mapSize(), [X, Y] = mapPx(BM.places[i]), x = X * MP.s + MP.tx, y = Y * MP.s + MP.ty, m = 40 * d; if (x > m && y > m && x < w - m && y < h - m) return; MP.tx += w / 2 - x; MP.ty += h / 2 - y; MP.over.fern = true;
   }
-  function fundWahl(id, i = -1) { Object.assign(MP.over, { fund: id, fort: i }); MP.sel = -1; if (!id && i < 0 && MP.over.fern) { MP.over.fern = false; mapFit(); } fundHin(i); mapDraw(); mapInfo(); host.$('#mapScroll').scrollTop = 0; }
+  function fundWahl(id, i = -1) { if (id || i >= 0) textHer(); Object.assign(MP.over, { fund: id, fort: i }); MP.sel = -1; if (!id && i < 0 && MP.over.fern) { MP.over.fern = false; mapFit(); } fundHin(i); mapDraw(); mapInfo(); host.$('#mapScroll').scrollTop = 0; }
   function fundeInfo() {
     const e = host.esc, t = I18N.t.bind(I18N), O = MP.over, x = ZT.F.find(y => y.id === O.fund), zeile = y => `<button type="button" class="fuZ" data-fund="${y.id}"><i style="${fundPos(y)}"></i><span><b>${e(y.name)}</b><small>${e([y.wann, y.ort].filter(Boolean).join(' · '))}</small></span></button>`;
     const alle = `<div class="sub"><span class="chip" data-fund="">← ${e(t('alle Funde'))}</span></div>`;
@@ -1173,7 +1177,31 @@ window.LibraryMap = (() => {
   }
   // Karten der altorientalischen Texte und der Inschriften: am Fundort die Zahl der Texte, links die Orte, der mit den meisten zuerst
   const texteBei = i => MP.over?.siteTexts?.[i] || [];
+  // Lage der Fundorte: Jeder Ort steht mit Namen, bei einem einzigen Text auch mit dem Namen des Fundes. Erst wo kein Platz für den Namen ist, geht ein Ort in den nächsten beschrifteten auf, und die Zahl sagt, wie viele Texte dort stehen
+  const ortKurz = i => mapLabel(i).replace(/\s*[(\[;].*$/, '').split(' / ')[0].trim() || mapLabel(i), fundName = i => { const x = texteBei(i)[0]; return x?.kurz || x?.title || ''; };
+  const TXF = ['600', 13], FUF = ['500', 11.5], TXS = '-apple-system, system-ui, sans-serif', kuerzen = (g, t, max) => { if (mapTextWidth(g, t) <= max) return t; let n = t.length; while (n > 6 && mapTextWidth(g, t.slice(0, n) + '…') > max) n--; return t.slice(0, n).replace(/[\s,:·–-]+$/, '') + '…'; };
+  function texteLage(pts, d) {
+    const g = host.$('#mapCv').getContext('2d'), lay = [], boxes = [], hit = (b, ohne = []) => boxes.some(q => !ohne.includes(q) && b.x < q.x + q.w && b.x + b.w > q.x && b.y < q.y + q.h && b.y + b.h > q.y), n = o => texteBei(o.i).length, R = 12 * d, kreis = o => ({ x: o.x - R, y: o.y - R, w: 2 * R, h: 2 * R }); MP.dense = false;
+    const fest = o => o.i === MP.over.fort || o.i === MP.sel, naechster = (o, max) => lay.filter(q => !fest(q)).map(q => [Math.hypot(q.x - o.x, q.y - o.y), q]).filter(q => q[0] < max).sort((a, b) => a[0] - b[0])[0]?.[1];
+    g.save(); g.font = `${TXF[0]} ${TXF[1] * d}px ${TXS}`;
+    for (const o of pts.slice().sort((a, b) => fest(b) - fest(a) || n(b) - n(a) || a.y - b.y)) {
+      const t = kuerzen(g, ortKurz(o.i), 170 * d), w = mapTextWidth(g, t) + 4 * d, h = 16 * d, K = kreis(o), nur = n(o) === 1 ? 8 * d : 14 * d, L = [[o.x + nur, o.y - h / 2], [o.x - nur - w, o.y - h / 2], [o.x - w / 2, o.y - nur - h], [o.x - w / 2, o.y + nur]].map(([x, y]) => ({ x, y, w, h }));
+      const tb = !hit(K) && L.find(b => !hit(b)); if (tb || fest(o)) { const b = tb || L[0]; boxes.push(K, b); lay.push({ ...o, tb: b, t, K }); continue; }
+      const q = naechster(o, 70 * d); if (q) { if (!q.bub && n(q) === 1 && q.tb) { if (q.tb.x >= q.x) q.tb.x += 6 * d; else if (q.tb.x + q.tb.w <= q.x) q.tb.x -= 6 * d; else q.tb.y += (q.tb.y > q.y ? 6 : -6) * d; } (q.bub ||= [q.i]).push(o.i); continue; } // aus dem Punkt wird eine Zahl: der Name rückt etwas ab
+      boxes.push(K); lay.push(o);
+    }
+    g.font = `${FUF[0]} ${FUF[1] * d}px ${TXS}`; // darunter der Name des Fundes, wo noch Platz ist
+    for (const o of lay) { if (o.bub || !o.tb || n(o) !== 1) continue; const l = o.tb.x + o.tb.w <= o.x;
+      for (const max of [220, 150, 100]) { const t = kuerzen(g, fundName(o.i), max * d); if (!t) break; const w = mapTextWidth(g, t) + 4 * d, b = { x: l ? o.tb.x + o.tb.w - w : o.tb.x, y: o.tb.y + o.tb.h, w, h: 14 * d }; if (hit(b, [o.K, o.tb]) || b.x < 0 && o.x > 0 || b.x + b.w > g.canvas.width && o.x < g.canvas.width) continue; boxes.push(b); o.zb = b; o.z = t; break; } }
+    g.restore(); return lay;
+  }
+  function texteNamen(g, r, chap, txt, F) {
+    g.save(); g.textAlign = 'start'; g.textBaseline = 'middle'; for (const o of chap) { if (o.zb && o.zb.x > 0 && o.zb.x + o.zb.w < g.canvas.width) { // am Rand keine halben Zeilen
+      g.font = `${FUF[0]} ${FUF[1] * r}px ${F}`; txt(o.z, o.zb.x + 2 * r, o.zb.y + 7 * r, '#1e3a8a', 3.5, 'rgba(255,255,255,.92)'); } }
+    g.font = `${TXF[0]} ${TXF[1] * r}px ${F}`; for (const o of chap) if (o.tb) txt(o.t, o.tb.x + 2 * r, o.tb.y + 8 * r, '#000', 4.5, '#fff'); g.restore();
+  }
   function zahlDraw(g, r, o, n, an, mehr) {
+    if (n === 1 && !mehr) { g.beginPath(); g.arc(o.x, o.y, (an ? 7 : 5) * r, 0, 7); g.fillStyle = an ? '#ffc83d' : '#1d4ed8'; g.fill(); g.lineWidth = 1.6 * r; g.strokeStyle = an ? '#222' : '#fff'; g.stroke(); return; }
     const R = 11 * r; if (mehr) { g.beginPath(); g.arc(o.x, o.y, R + 2.6 * r, 0, 7); g.fillStyle = 'rgba(255,255,255,.95)'; g.fill(); g.lineWidth = 1.2 * r; g.strokeStyle = '#1d4ed8'; g.stroke(); } // doppelter Rand: mehrere Orte, ein Klick zoomt hinein
     g.beginPath(); g.arc(o.x, o.y, R, 0, 7); g.fillStyle = an ? '#ffc83d' : '#1d4ed8'; g.fill(); g.lineWidth = 1.6 * r; g.strokeStyle = an ? '#222' : '#fff'; g.stroke();
     g.save(); g.font = `700 ${(n > 99 ? 9.5 : 11) * r}px -apple-system, system-ui, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = an ? '#222' : '#fff'; g.fillText(String(n), o.x, o.y + 0.5 * r); g.restore();
@@ -1253,12 +1281,12 @@ window.LibraryMap = (() => {
     host.$('#mapZout').onclick = () => { const { w, h } = mapSize(); mapZoom(1 / 1.8, w / 2, h / 2); };
     host.$('#mapRulB').onclick = () => mapRulToggle();
     const oben = () => !host.$('#mapOben').hidden, ebenen = on => { const o = host.$('#mapOpts'); if (oben() || o.hidden === !on) return; o.hidden = !on; host.$('#mapEbB').classList.toggle('on', on); host.$('#mapEbB').setAttribute('aria-expanded', String(on)); mapDraw(); };
-    // Im Reiter „Karte & Zeit“ ist oben Platz: Ebenen und „Zeit & Karten“ stehen dort offen nebeneinander, die Karte bleibt frei
-    const ebOben = () => { const R = document.documentElement, an = R.dataset.tab === 'karte' && !R.classList.contains('handy') && innerWidth >= 900, z = host.$('#mapOben'), o = host.$('#mapOpts'); if (an === oben()) return; ebenen(false);
+    // Ist die Karte breit genug, ist oben Platz: Ebenen und „Zeit & Karten“ stehen dort offen nebeneinander, die Karte bleibt frei
+    const ebOben = () => { const R = document.documentElement, an = host.$('#mapPanel').classList.contains('mapWide') && !R.classList.contains('handy'), z = host.$('#mapOben'), o = host.$('#mapOpts'); if (an === oben()) return; ebenen(false);
       if (an) z.append(o); else host.$('#mapZeit').after(o); z.hidden = !an; o.hidden = !an; host.$('#mapEb').hidden = an; if (!host.$('#mapPanel').hidden) mapDrawSoon(); };
-    new MutationObserver(ebOben).observe(document.documentElement, { attributes: true, attributeFilter: ['data-tab', 'class'] }); addEventListener('resize', ebOben); ebOben();
+    new MutationObserver(ebOben).observe(document.documentElement, { attributes: true, attributeFilter: ['data-tab', 'class'] }); addEventListener('resize', ebOben); LAY.oben = ebOben; ebOben();
     host.$('#mapEbB').onclick = () => ebenen(host.$('#mapOpts').hidden); host.$('#mapCv').addEventListener('mousedown', () => ebenen(false));
-    host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); if (document.documentElement.classList.contains('handy')) { LAY.hat = off ? layWas() : ''; if (off || !layWas()) { LAY.hzu = off; try { localStorage.setItem('mapFoldH', off ? '1' : '0'); } catch { /* egal */ } } else LAY.hat = '-'; mapLay(); mapDraw(); return; } LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
+    host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); if (document.documentElement.classList.contains('handy')) { LAY.hat = off ? layWas() : ''; if (off || !layWas()) { LAY.hzu = off; try { localStorage.setItem('mapFoldH', off ? '1' : '0'); } catch { /* egal */ } } else LAY.hat = '-'; mapLay(); mapDraw(); return; } if (!off) textHer(); LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
     host.$('#mapFull').onclick = () => mapFull(!host.$('#mapPanel').classList.contains('mapFull'));
     host.$('#mapInfo').addEventListener('click', e => { if (e.target.closest('a[data-ref], .olr[data-ref], .evall, .plsearch, .mapText[data-text]') && !host.BG(e)) mapFull(false); }); // Stelle öffnen: der Text soll zu sehen sein
     new MutationObserver(() => { if (host.$('#mapPanel').hidden) { mapFull(false); zeitLauf(false); } }).observe(host.$('#mapPanel'), { attributes: true, attributeFilter: ['hidden'] });
