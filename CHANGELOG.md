@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, routes of an event:** choosing an event (e.g. the years in the desert) draws its first route by itself; clicking that route no longer makes it disappear, only a second click hides it.
 - **Word card, passages:** the passages of one book are ordered by chapter, with a bar per chapter; opening a chapter shows its verses in Hebrew and in translation with the word marked; words with up to 12 passages show the verses at once; the box above the bars gives occurrences per 1000 words, the same measure as the switch.
 - **Word card, word pairs (construct state):** each pair shows how Zunz (English: JPS 1985) renders the whole pair, e.g. “Kinder Jisraël”, instead of the basic meaning of the other word.
 - **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 verse · 5 under all names”; names like Israel, Judah or Gad say that person and people or tribe are counted together.
