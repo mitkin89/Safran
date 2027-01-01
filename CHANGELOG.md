@@ -20,6 +20,8 @@
 - **Map, place:** the list of possible locations with percentages is gone, also on the map itself. If the identification is doubtful, the line under the name says “location uncertain”.
 - **Map:** the name Zered no longer stands in Sinai but at its stream in Jordan.
 - **Map, finds:** all finds now share one map: a picture at every findspot, a list on the left, and a click shows the picture large. They no longer fill the list of events. A place also lists its finds.
+- **Map on the phone:** the white fields on the map are gone. Layers and the list of events and maps are two small buttons beside the search field; a tap on the grey handle folds the text away.
+- **Timeline on the phone:** the head with periods and switches slides away while you scroll down and returns as soon as you scroll up.
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
 - **Suggestions while typing Hebrew:** word cards and persons now appear from three letters on (אבימל → אֲבִימֶלֶךְ), not only once the whole word is typed.
 - **Word card:** the line “Most frequent: …” under the chart is gone, the bars show the same.

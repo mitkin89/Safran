@@ -299,8 +299,8 @@ if (location.hash.length > 1) { const u = Date.now(), i = setInterval(() => { if
   setT(alt()); sp.addEventListener('mousedown', e => { if (on()) e.stopImmediatePropagation(); }, true);
   sp.addEventListener('pointerdown', e => { if (!on()) return; y0 = e.clientY; h0 = S.offsetHeight; jetzt = 0; zieht = true; sp.classList.add('zieht'); sp.setPointerCapture(e.pointerId); });
   sp.addEventListener('pointermove', e => { if (!zieht || (!jetzt && Math.abs(e.clientY - y0) < 4)) return; const raum = S.offsetHeight + $('#mapWrap').offsetHeight - parseFloat(getComputedStyle($('#mapWrap')).minHeight || 0); jetzt = Math.max(1, Math.min(raum, h0 + y0 - e.clientY) / P.clientHeight * 100); setT(jetzt); });
-  const end = () => { if (!zieht) return; zieht = false; sp.classList.remove('zieht'); if (!jetzt) return; if (jetzt < 10) { setT(alt()); click('#mapFold'); } else try { localStorage.setItem('hKarteText', String(Math.round(jetzt))); } catch { /* egal */ } };
-  sp.addEventListener('pointerup', end); sp.addEventListener('pointercancel', end);
+  const end = () => { if (!zieht) return; zieht = false; sp.classList.remove('zieht'); if (!jetzt) return click('#mapFold'); /* nur angetippt: Text einklappen */ if (jetzt < 10) { setT(alt()); click('#mapFold'); } else try { localStorage.setItem('hKarteText', String(Math.round(jetzt))); } catch { /* egal */ } };
+  sp.addEventListener('pointerup', end); sp.addEventListener('pointercancel', () => { if (jetzt) end(); else { zieht = false; sp.classList.remove('zieht'); } });
 } }
 
 function follow() { if (dock()?.id !== 'cmtPanel') return; const v = /[:,](\d+)$/.exec($('#cmtTitle').textContent)?.[1]; if (!v || v === vers) return; const r = $(`#rOut .row[data-l="${v}"]`); if (!r) return; for (const x of document.querySelectorAll('#rOut .row.hVers')) x.classList.remove('hVers'); vers = v; r.classList.add('hVers'); bars(); reveal(); }

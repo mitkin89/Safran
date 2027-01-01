@@ -4285,11 +4285,20 @@ html[data-tab=karte] :is(#mapPanel, #zlDlg) .kzW button[aria-pressed=true] { bac
 #zlDlg.quer .zlE:hover { background: color-mix(in srgb, var(--accent) 9%, var(--bg)); } #zlDlg.quer .zlE.on { background: color-mix(in srgb, var(--accent) 22%, var(--bg)); }
 #zlDlg.quer .zqL { position: absolute; top: 0; width: 1px; background: var(--line); } #zlDlg.quer .zqEnd { flex: none; width: 300px; padding: 34px 0 0; } #zlDlg.quer .zlEnd { margin: 0 0 10px; }
 #zlDlg.quer .zlGen { right: auto; top: 0; bottom: 0; width: 0; height: auto; border-top: 0; border-inline-start: 2px solid var(--accent); text-align: start; white-space: nowrap; }
+#zlDlg .zlKopf { flex: none; }
+@media (max-width: 720px), (max-height: 500px) { /* Handy: Kopf über der Liste, weicht beim Scrollen aus (library-chronologie.js) */
+  #zlDlg:not(.quer) .zlKopf { position: absolute; top: 0; left: 0; right: 0; z-index: 5; background: var(--bg); transition: transform .2s, visibility .2s; }
+  #zlDlg:not(.quer) .zlScroll::before { content: ""; display: block; height: var(--zlk, 180px); }
+  #zlDlg:not(.quer) .zlCols { top: calc(var(--zlk, 180px) - 1px); transition: top .2s; }
+  #zlDlg.kopfWeg:not(.quer) .zlKopf { transform: translateY(-100%); visibility: hidden; } #zlDlg.kopfWeg:not(.quer) .zlCols { top: -1px; }
+  #zlDlg .zlFind output:empty { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { #zlDlg .zlKopf, #zlDlg .zlCols { transition: none !important; } }
 @media (max-width: 720px) {
   #zlDlg { --zlA: 32px; --zlB: 78px; width: 100% !important; max-width: 100% !important; height: 100dvh; max-height: 100dvh !important; inset: 0; margin: 0; padding: 0 !important; border: 0; border-radius: 0; }
   #zlDlg .zlHead { padding: 10px 124px 4px 12px; } #zlDlg .zlFind { padding: 2px 12px 6px; } #zlDlg .zlFind input { font-size: 16px; } #zlDlg .zlHead .zlSrc, #zlDlg .zlZeig > .muted { display: none; } #zlDlg .zlSrcH { display: block; } #zlDlg .zlLeiste { flex-wrap: nowrap; flex-direction: column; align-items: stretch; gap: 4px; padding: 4px 0 4px; } #zlDlg .zlNav { flex-wrap: nowrap; overflow-x: auto; padding: 0 12px; scrollbar-width: none; } #zlDlg .zlZeig { padding: 0 12px; } #zlDlg .zlTog { padding: 9px 0; } #zlDlg .zlNav button { flex: none; padding: 7px 12px; }
-  #zlDlg .zlZeig { gap: 2px 8px; } #zlDlg .zlTog { gap: 4px; font-size: 12px; }
-  #zlDlg .zlScroll { padding: 0 10px 45vh; } #zlDlg .zlCols, #zlDlg .zlGrid { column-gap: 5px; } #zlDlg .zlBar { padding-inline: 4px 2px; font-size: 12px; } #zlDlg .zlBar.kurz { font-size: 11px; } #zlDlg .zlCols { top: -1px; } #zlDlg .zlCols span { font-size: 10.5px; hyphens: auto; overflow-wrap: anywhere; } #zlDlg .zlBar small { font-size: 9.5px; }
+  html[data-tab=karte] :is(#mapPanel, #zlDlg) .kzW button { padding-inline: 3px; font-size: 15px; } #zlDlg .zlZeig { gap: 2px 8px; } #zlDlg .zlTog { gap: 4px; font-size: 12px; }
+  #zlDlg .zlScroll { padding: 0 10px 45vh; } #zlDlg .zlCols, #zlDlg .zlGrid { column-gap: 5px; } #zlDlg .zlBar { padding-inline: 4px 2px; font-size: 12px; } #zlDlg .zlBar.kurz { font-size: 11px; } #zlDlg .zlCols span { font-size: 10.5px; hyphens: auto; overflow-wrap: anywhere; } #zlDlg .zlBar small { font-size: 9.5px; }
   #zlDlg .zlPic img { max-height: 170px; } #zlDlg .zlInfo button.zlLink { padding: 3px 0; font-size: 14px; }   #zlDlg .zlInfo { position: absolute; z-index: 4; inset: auto 0 0; max-height: 52%; border-inline-start: 0; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; box-shadow: 0 -6px 24px #0003; } #zlDlg .zlInfo p button { padding: 7px 12px; }
 }
 

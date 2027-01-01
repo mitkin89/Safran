@@ -128,7 +128,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   const querGeht = () => innerWidth >= 900, quer = () => querAn && querGeht();
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.lang = L(); dlg.setAttribute('aria-labelledby', 'zlTitle');
-    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="kzW" role="group" aria-label="${t('Ansicht')}"><button type="button" data-kz="karte">🗺 ${t('Karte')}</button><button type="button" data-kz="zeit">⏳ ${t('Zeitleiste')}</button></span><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlVollB" data-voll="1"></button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    dlg.innerHTML = `<div class="zlKopf"><div class="zlHead"><b id="zlTitle"></b><span class="kzW" role="group" aria-label="${t('Ansicht')}"><button type="button" data-kz="karte">🗺 ${t('Karte')}</button><button type="button" data-kz="zeit">⏳ ${t('Zeitleiste')}</button></span><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlVollB" data-voll="1"></button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
     const f = dlg.querySelector('.zlFind input'); f.addEventListener('input', () => { suche(f.value); if (treffer.length) zuTreffer(0); });
@@ -138,6 +138,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
       dlg.addEventListener('mouseover', e => { const f = e.target.closest('.zlFund'); if (f) { clearTimeout(lupeT); lupeT = setTimeout(() => lupe(f), 90); } else lupe(null); });
       dlg.addEventListener('mouseleave', () => lupe(null)); dlg.addEventListener('scroll', () => lupe(null), true);
     }
+    { const K = dlg.querySelector('.zlKopf'), b = box(); let y = 0, sum = 0;
+      if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => dlg.style.setProperty('--zlk', K.offsetHeight + 'px')).observe(K);
+      K.addEventListener('pointerdown', () => { kopfHalt = Date.now() + 600; }); K.addEventListener('focusin', () => kopfZeigen(true));
+      b.addEventListener('scroll', () => { const n = Math.max(0, b.scrollTop), d = n - y; y = n; if (!kopfFrei() || n < 40) { sum = 0; return kopfZeigen(true); }
+        if (Date.now() < kopfHalt) { sum = 0; return; }
+        sum = Math.sign(d) === Math.sign(sum) ? sum + d : d; if (sum > 24) kopfZeigen(false); else if (sum < -24) kopfZeigen(true); }, { passive: true }); }
     box().addEventListener('wheel', e => { const b = box(); if (!quer() || e.ctrlKey || e.shiftKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return; if (e.deltaY > 0 ? b.scrollTop + b.clientHeight < b.scrollHeight - 2 : b.scrollTop > 2) return; // passt nicht alles in die Höhe, rollt das Rad erst dorthin
       e.preventDefault(); b.scrollLeft += e.deltaY * (e.deltaMode === 1 ? 30 : 1); }, { passive: false }); // Mausrad rollt durch die Zeit
     dlg.addEventListener('cancel', () => merken(false)); // Esc
@@ -162,9 +168,13 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     dlg.append(g); at(); const img = g.firstChild; img.onload = () => { at(); g.classList.add('da'); }; img.onerror = () => g.remove(); if (img.complete && img.naturalWidth) img.onload();
   }
   const box = () => dlg.querySelector('.zlScroll');
+  // Auf dem Handy liegt der Kopf über der Liste: beim Herunterrollen weicht er aus, beim Hochrollen kommt er wieder (library.css, .kopfWeg)
+  let kopfHalt = 0;
+  const kopfFrei = () => getComputedStyle(dlg.querySelector('.zlKopf')).position === 'absolute', kopfZeigen = v => dlg.classList.toggle('kopfWeg', !v);
   // nur die Liste rollen; scrollIntoView würde auch den Rahmen des Fensters verschieben
   function scrollTo(el, off, smooth) { if (!el) return; const b = box();
     if (quer()) { const e = el.getBoundingClientRect(), r = b.getBoundingClientRect(), oben = e.top < r.top + 30 || e.bottom > r.bottom - 10; b.scrollTo({ left: b.scrollLeft + e.left - r.left - (off ? b.clientWidth * 0.3 : 0), top: oben && !el.matches('.zlSec') ? b.scrollTop + e.top - r.top - b.clientHeight / 2 : b.scrollTop, behavior: smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' }); return; }
+    if (kopfFrei()) { kopfHalt = Date.now() + 900; dlg.style.setProperty('--zlk', dlg.querySelector('.zlKopf').offsetHeight + 'px'); if (!smooth || !dlg.querySelector('.zlFind').hidden) kopfZeigen(true); if (!dlg.classList.contains('kopfWeg')) off = Math.max(off, dlg.querySelector('.zlKopf').offsetHeight + (el.matches('.zlSec') ? 0 : 60)); } // Sprung: das Ziel steht unter dem Kopf, nicht dahinter
     b.scrollTo({ top: b.scrollTop + el.getBoundingClientRect().top - b.getBoundingClientRect().top - off, behavior: smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' }); }
   // Stelle, die gerade zu sehen ist, als [Abschnitt, Anteil] – für den Wechsel zwischen senkrecht und waagerecht
   function wo() { const b = box().getBoundingClientRect(), q = dlg.classList.contains('quer'), l = [...box().querySelectorAll('.zlSec')], at = q ? b.left + b.width * 0.3 : b.top + b.height * 0.3; const s = l.filter(x => { const r = x.getBoundingClientRect(); return (q ? r.left : r.top) <= at; }).pop() || l[0]; if (!s) return null; const r = s.getBoundingClientRect(); return [s.id, q ? (at - r.left) / r.width : (at - r.top) / r.height]; }
@@ -268,7 +278,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     dlg.querySelector('.zlFind output').textContent = `${ti + 1}/${treffer.length}`; if (auf) info(id); else mark(id); malTreffer();
     scrollTo(dlg.querySelector(`.zlScroll [data-id="${id}"]`), box().clientHeight * (auf && innerWidth < 720 ? 0.15 : 0.3));
   }
-  function find() { const f = dlg.querySelector('.zlFind'), i = f.querySelector('input'); f.hidden = false; i.focus(); i.select(); if (i.value) suche(i.value); }
+  function find() { kopfZeigen(true); const f = dlg.querySelector('.zlFind'), i = f.querySelector('input'); f.hidden = false; i.focus(); i.select(); if (i.value) suche(i.value); }
   function findZu() { const f = dlg.querySelector('.zlFind'); f.hidden = true; treffer = []; ti = -1; malTreffer(); box().focus({ preventScroll: true }); }
   document.addEventListener('keydown', e => { if (dlg?.open && dlg.checkVisibility() && (e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f') { e.preventDefault(); e.stopImmediatePropagation(); find(); } }, true);
   function mark(id) { sel = id; for (const x of dlg.querySelectorAll('[data-id]')) x.classList.toggle('on', x.dataset.id === id); }
