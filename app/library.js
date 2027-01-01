@@ -1862,7 +1862,7 @@
   }
   function attachSuggest(input, opts = {}) {
     if (!suggEl) { suggEl = document.createElement('div'); suggEl.id = 'suggest'; suggEl.hidden = true; document.body.appendChild(suggEl); document.addEventListener('mousedown', e => { if (!e.target.closest('#suggest')) suggEl.hidden = true; }); }
-    let list = [], sel = -1; const full = input.id === 'jump' || input.id === 'ntIn'; // Sprungfeld und Feld im neuen Tab zeigen dasselbe
+    let list = [], sel = -1; const full = ['jump', 'ntIn', 'hRef'].includes(input.id), da = () => input.dispatchEvent(new Event('gewaehlt')); // Sprungfeld, Feld im neuen Tab und Feld am Handy zeigen dasselbe; da: das Blatt am Handy geht zu
     const hide = () => { suggEl.hidden = true; sel = -1; };
     const split = v => { const ld = v.match(/^\s*([1-5]|i{1,3})\.?\s*(?=\p{L})/iu); if (ld) { const r = split0(v.slice(ld[0].length)); return { book: (ld[1] + ' ' + r.book).trim(), rest: r.rest }; } return split0(v); };
     const split0 = v => { const m = v.match(/^(.*?)(\s*(?:\b(?:daf|kapitel|chapter|kap)\s*)?\d.*)?$/i); return { book: (m[1] || '').trim(), rest: m[2] || '' }; };
@@ -1913,8 +1913,8 @@
         if (e.jump) jumpSearch(g.recent.q, e.titles || null); else { showTab('search'); searchUI.runEntry(e); }
         return;
       }
-      if (g.act) { hide(); input.classList.remove('bad'); input.blur(); g.run(); return; }
-      if (g.search) { hide(); const ok = jumpSearch(g.search); input.classList.toggle('bad', !ok); if (ok && input.id === 'jump') input.dispatchEvent(new Event('blur')); return; }
+      if (g.act) { hide(); input.classList.remove('bad'); input.blur(); da(); g.run(); return; }
+      if (g.search) { hide(); da(); const ok = jumpSearch(g.search); input.classList.toggle('bad', !ok); if (ok && input.id === 'jump') input.dispatchEvent(new Event('blur')); return; }
       if (g.parasha) { input.value = g.parasha.name; hide(); input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true })); return; }
       input.value = (g.x || g.title) + ' '; hide(); input.focus();
       input.dispatchEvent(new Event('input', { bubbles: true }));

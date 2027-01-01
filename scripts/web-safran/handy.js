@@ -5,7 +5,7 @@ const root = document.documentElement; if (window.parent !== window) return;
 const $ = s => document.querySelector(s), on = () => root.classList.contains('handy'), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const TXT = {
   read: ['Lesen', 'Read', 'קריאה'], books: ['Bücher', 'Books', 'ספרים'], search: ['Suche', 'Search', 'חיפוש'], dict: ['Wörterbuch', 'Dictionary', 'מילון'], more: ['Mehr', 'More', 'עוד'],
-  open: ['Stelle öffnen', 'Open a passage', 'פתיחת מקום'], ph: ['z. B. Jes 7,14', 'e.g. Isaiah 7:14', 'למשל ישעיהו ז, יד'], go: ['Öffnen', 'Open', 'פתיחה'], chap: ['Kapitel und Abschnitte', 'Chapters and sections', 'פרקים וקטעים'], pick: ['Buch wählen', 'Choose a book', 'בחירת ספר'], outline: ['Gliederung', 'Outline', 'מבנה'], recentBack: ['Zurück zur vorigen Stelle', 'Back to previous passage', 'חזרה למקום הקודם'],
+  open: ['Stelle öffnen', 'Open a passage', 'פתיחת מקום'], ph: ['Stelle, Wort, Name …', 'Passage, word, name …', 'מקור, מילה, שם …'], go: ['Öffnen', 'Open', 'פתיחה'], chap: ['Kapitel und Abschnitte', 'Chapters and sections', 'פרקים וקטעים'], pick: ['Buch wählen', 'Choose a book', 'בחירת ספר'], outline: ['Gliederung', 'Outline', 'מבנה'], recentBack: ['Zurück zur vorigen Stelle', 'Back to previous passage', 'חזרה למקום הקודם'],
   last: ['Zuletzt gelesen', 'Recently read', 'נקרא לאחרונה'], backS: ['‹ Zurück', '‹ Back', '‹ חזרה'], tora: ['Tora', 'Torah', 'תורה'], neviim: ['Propheten', 'Prophets', 'נביאים'], ketuvim: ['Schriften', 'Writings', 'כתובים'],
   tanach: ['Tanach', 'Tanakh', 'תנ״ך'], mischna: ['Mischna', 'Mishnah', 'משנה'], bavli: ['Bavli', 'Bavli', 'בבלי'], jeruschalmi: ['Jeruschalmi', 'Yerushalmi', 'ירושלמי'], seraim: ['Seraim', 'Zeraim', 'זרעים'], moed: ['Moed', 'Moed', 'מועד'], naschim: ['Naschim', 'Nashim', 'נשים'], nesikin: ['Nesikin', 'Nezikin', 'נזיקין'], kodaschim: ['Kodaschim', 'Kodashim', 'קדשים'], toharot: ['Toharot', 'Tahorot', 'טהרות'],
   view: ['Ansicht', 'View', 'תצוגה'], size: ['Schriftgröße', 'Text size', 'גודל הכתב'], vers: ['Übersetzungen und Fassungen', 'Translations and editions', 'תרגומים ומהדורות'], disp: ['Weitere Anzeige', 'More display settings', 'הגדרות תצוגה'], theme: ['Hell oder dunkel', 'Light or dark', 'בהיר או כהה'], lang: ['Sprache', 'Language', 'שפה'],
@@ -133,7 +133,7 @@ function sheetPlace() {
     mid(gl);
   };
   books();
-  { const f = $('#hRef'); window.__vorschlaege?.(f); f.addEventListener('keydown', e => { if (e.key === 'Escape') f.blur(); }); }
+  { const f = $('#hRef'); window.__vorschlaege?.(f); f.addEventListener('gewaehlt', () => shut()); f.addEventListener('keydown', e => { if (e.key === 'Escape') f.blur(); else if (e.key === 'Enter' && !e.isTrusted) f.form.requestSubmit(); /* Wochenabschnitt aus der Liste */ }); }
   sheet.querySelector('form').onsubmit = e => { e.preventDefault(); const v = $('#hRef').value.trim(); if (!v) return; const sg = $('#suggest'); if (sg) sg.hidden = true; $('#hRef').blur(); shut(); jump(v); };
   const box = $('#hListe'), filter = $('#hFilter'), here = many ? short(s.selectedOptions[0] || opts[0]) : ''; let items = [], mode = 'num', known = false; const ol0 = reading && shown2('#olBtn');
   const draw = () => {
