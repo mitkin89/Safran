@@ -675,13 +675,11 @@ window.LibraryWordCards = (() => {
     const groups = (greek || targum ? D.groups : TANAKH_PARTS).map(([name, cnt]) => { const part = ds.slice(k, k + cnt); k += cnt; return { name, part }; });
     const peak = ds.reduce((a, x) => x.n > (a ? a.n : 0) ? x : a, null);
     const bar = x => `<button type="button" class="wcBar${x.n ? '' : ' zero'}" data-b="${host.esc(x.book)}" style="--h:${(x.n / max * 100).toFixed(1)}" aria-label="${host.esc(fmBook(x.book) + ': ' + x.n)}"><i></i>${x === peak ? wcPeakHtml(x.book, wcNum(x.n), ds.indexOf(x), ds.length) : ''}</button>`;
-    const top = ds.filter(x => x.n).sort((a, b) => b.n - a.n).slice(0, 4);
     const tf = F.topForms(mdl, 8);
     const chip = x => `<button type="button" class="fmF${x.pre ? ' pre' : ''}${cur && (!x.lemma || x.lemma === fmCur.lemma) && cur.form === x.f ? ' cur' : ''}" data-i="${x.i}"><span lang="${targum ? 'arc' : greek ? 'grc' : 'he'}" dir="${greek ? 'ltr' : 'rtl'}">${host.esc(x.f)}</span><small>${wcNum(x.n)}×</small>${x.lemma ? `<small class="wcFormLemma" dir="auto">${host.esc(wcLemmaLabel(x.lemma))}</small>` : ''}</button>`;
     card.innerHTML = `<div class="wcAct"><button type="button" class="wcAll" title="${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : targum ? 'Alle Stellen dieses Wortes' : greek ? 'Startet die Suche nach diesem Wort in der Septuaginta (Treffer „Alle Formen“)' : 'Startet die Suche nach diesem Wort im hebräischen Tanach (Treffer „Alle Formen“)'))}">${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : 'Alle Stellen dieses Wortes'))} <small>${wcNum(mdl.total)}</small></button>${greek || targum ? '' : `<button type="button" class="wcCopy" title="${host.esc(I18N.t('Kopiert Kopf, Verteilung, Formen und Übersetzungen als Text, z. B. für ein Arbeitsblatt'))}">${host.esc(I18N.t('Als Text kopieren'))}</button>`}</div>
       <section class="wcSec" id="wcDist"><h4>${host.esc(I18N.t(targum ? 'Verteilung in den Targumim' : greek ? 'Verteilung in der Septuaginta' : 'Verteilung im Tanach'))} <small>${host.esc(greek || targum ? I18N.t('{} Belege in {} von {} Büchern', wcNum(mdl.total), nb, ds.length) : I18N.t('{} Belege in {} von 39 Büchern', wcNum(mdl.total), nb))}</small></h4>
         <div class="wcChart">${window.WordCardChart.controls()}<div class="wcChartViewport"><div class="wcPlot">${groups.map(g => `<div class="wcGrp" style="flex:${g.part.length}"><div class="wcBars">${g.part.map(bar).join('')}</div><div class="wcAx">${host.esc(I18N.t(g.name))}</div></div>`).join('')}</div></div><div class="wcTip" hidden></div></div>
-        <div class="wcTop"><span class="muted">${host.esc(I18N.t('Am häufigsten:'))}</span> ${top.map(x => `<a data-b="${host.esc(x.book)}">${host.esc(fmBook(x.book))}</a> <small>${wcNum(x.n)}</small>`).join(' · ')} <span class="muted wcHint">· ${host.esc(I18N.t('Klick auf einen Balken zeigt die Stellen des Buches'))}</span></div>
         <div class="wcRefs" id="wcBookRefs"></div></section>
       <section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
         <div class="wcForms" dir="ltr">${tf.list.map(chip).join('')}</div><div class="wcRefs" id="wcFormRefs"></div></section>
@@ -694,7 +692,7 @@ window.LibraryWordCards = (() => {
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
     if (!greek && !targum && isName(fmCur.lemma, family)) { // Eigenname: Plätze oben, Knöpfe zur Verteilung, Grammatik darunter; nur eine Form: keine Formenliste
       card.insertAdjacentHTML('afterbegin', '<div data-slot="person"></div><div data-slot="place"></div><div data-slot="dahpn"></div><div data-slot="onoma"></div>');
-      const dist = card.querySelector('#wcDist'); dist.querySelector('.wcTop')?.after(card.querySelector('.wcAct')); dist.insertAdjacentHTML('afterend', '<div data-slot="gram"></div>');
+      const dist = card.querySelector('#wcDist'); dist.querySelector('.wcChart')?.after(card.querySelector('.wcAct')); dist.insertAdjacentHTML('afterend', '<div data-slot="gram"></div>');
       if (tf.kinds <= 1) card.querySelector('#wcFormRefs')?.closest('.wcSec')?.setAttribute('hidden', '');
       const h = dist.querySelector('h4'); if (h && h.firstChild?.nodeType === 3) h.firstChild.textContent = I18N.t('Vorkommen') + ' ';
     }
@@ -755,7 +753,7 @@ window.LibraryWordCards = (() => {
     const more = rs.length > shown.length ? `<div><button type="button" class="fmAll">${host.esc(I18N.t('alle {} Verse zeigen', wcNum(rs.length)))}</button></div>` : '';
     return `<div class="wcRefBox"><div class="fmRH">${head}<span class="muted">${host.esc(I18N.t('{}× in {} Versen', wcNum(n), wcNum(rs.length)))}</span><button type="button" class="fmRX" title="Schließen">✕</button></div><div class="fmRL">${lines.map(l => `<div>${l}</div>`).join('')}${more}</div></div>`;
   }
-  // Personenfilter: die Verteilung (Balken, „Am häufigsten“, Stellenlisten) nur für die Stellen einer Person (TIPNR)
+  // Personenfilter: die Verteilung (Balken, Stellenlisten) nur für die Stellen einer Person (TIPNR)
   const wcRefKey = r => r.book + ' ' + r.ch + ':' + r.v;
   const wcPsOnly = rs => fmCur?.psFilter ? rs.filter(r => fmCur.psFilter.set.has(wcRefKey(r))) : rs;
   function wcDistNow() {
@@ -773,8 +771,6 @@ window.LibraryWordCards = (() => {
     card.querySelectorAll('.wcBar').forEach(b => { const x = ds.find(q => q.book === b.dataset.b); if (!x) return;
       b.style.setProperty('--h', (x.n / max * 100).toFixed(1)); b.classList.toggle('zero', !x.n); b.setAttribute('aria-label', fmBook(x.book) + ': ' + x.n); });
     wcPeakSet(card, peak?.book || '', wcNum(max));
-    const top = ds.filter(x => x.n).sort((a, b) => b.n - a.n).slice(0, 4), tp = card.querySelector('.wcTop');
-    if (tp) tp.innerHTML = `<span class="muted">${host.esc(I18N.t('Am häufigsten:'))}</span> ${top.map(x => `<a data-b="${host.esc(x.book)}">${host.esc(fmBook(x.book))}</a> <small>${wcNum(x.n)}</small>`).join(' · ')} <span class="muted wcHint">· ${host.esc(I18N.t('Klick auf einen Balken zeigt die Stellen des Buches'))}</span>`;
     const h4 = card.querySelector('#wcDist h4'), sm = h4?.querySelector(':scope > small'); if (sm) sm.textContent = I18N.t('{} Belege in {} von 39 Büchern', wcNum(total), nb);
     h4?.querySelector('.wcPsF')?.remove();
     if (set) sm?.insertAdjacentHTML('afterend', ` <button type="button" class="wcPsF" title="${host.esc(I18N.t('Filter aufheben'))}">${host.esc(I18N.t('nur {}', label))} ✕</button>`);
@@ -2037,7 +2033,7 @@ window.LibraryWordCards = (() => {
     const hl = e.target.closest('.wcHL[data-hl]'); if (hl) { openForms(hl.dataset.hl, hl.dataset.who ? { who: +hl.dataset.who, person: true } : null, 'card'); return; }
     const go = e.target.closest('.wcLink[data-go]'); if (go) { fmStep(() => { fmShowTab(go.dataset.go); host.$('#formsPanel').scrollTop = 0; }); return; }
     const dg = e.target.closest('.wcDGo'); if (dg) { const q = dg.dataset.q||fmCur.lem[0], only = { id: dg.dataset.id, name: dg.dataset.name }; closeForms(); host.showTab('dict'); host.dictLookup(q, only, false, fmCur.syriac ? fmCur.id : undefined); return; }
-    const bar = e.target.closest('.wcBar[data-b], .wcTop a[data-b]'); if (bar) { wcBookRefs(host.$('#wcBookRefs').dataset.b === bar.dataset.b ? null : bar.dataset.b); return; }
+    const bar = e.target.closest('.wcBar[data-b]'); if (bar) { wcBookRefs(host.$('#wcBookRefs').dataset.b === bar.dataset.b ? null : bar.dataset.b); return; }
     const chip = e.target.closest('.wcForms .fmF'); if (chip) { wcFormRefs(chip.classList.contains('sel') ? null : chip); }
   });
   host.$('#wcBody').addEventListener('keydown', e => { if (e.key !== 'Enter' && e.key !== ' ') return; const tr = e.target.closest && e.target.closest('.wcTrR.can[data-g]'); if (!tr || e.target !== tr) return; e.preventDefault(); wcTrRefs(tr.dataset.g); });

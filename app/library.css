@@ -1605,9 +1605,6 @@ html.split #formsPanel { right: var(--p2w); }
 #formsPanel .wcAx { text-align: center; font-size: 11px; color: var(--muted); padding-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #formsPanel .wcTip { position: absolute; top: 0; white-space: nowrap; font-size: 12px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); box-shadow: 0 2px 8px rgba(0,0,0,.18); pointer-events: none; z-index: 1; }
 #formsPanel .wcTip[hidden] { display: none; }
-#wcBody .wcTop { margin-top: 6px; font-size: 12.5px; }
-#wcBody .wcTop a { cursor: pointer; color: var(--accent); }
-#wcBody .wcTop a:hover { text-decoration: underline; }
 #wcBody .wcRefBox { margin-top: 6px; padding: 6px 8px; border: 1px solid var(--accent); border-radius: 6px; background: color-mix(in srgb, var(--accent) 8%, var(--bg)); }
 #wcBody .wcForms { display: flex; flex-wrap: wrap; gap: 2px 4px; }
 :is(#wcBody,#wcDict) .wcD { margin: 0 0 8px; border-inline-start: 3px solid hsl(var(--dh, 210) 45% 55%); padding-inline-start: 8px; }

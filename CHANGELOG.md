@@ -7,6 +7,8 @@
 - **Map, routes of a person:** opened from the word card, the map now shows the places the routes start and end at, not the places that were open before.
 - **Map, finds:** a find now shows its picture large, and the map shows only where it was found, without the places of other events. If that lies outside the map (Abu Simbel, Pasargadae), the map stays as it is.
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
+- **Suggestions while typing Hebrew:** word cards and persons now appear from three letters on (אבימל → אֲבִימֶלֶךְ), not only once the whole word is typed.
+- **Word card:** the line “Most frequent: …” under the chart is gone, the bars show the same.
 - **New tab “Map & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.
 - **Word card, names:** the person meant now stands compactly right under the name, and “👤 Proper noun” (📍 for places) next to the title. For names the grammar filter is gone, and the Strong number no longer takes up space on any card.
 - **Topics:** every source now quotes its text; long passages are shortened and open with a click. Related topics take three lines at most: family, what it belongs to, more on this. Introductions by Sefaria appear only in the language of the interface.
