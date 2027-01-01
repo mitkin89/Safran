@@ -32,8 +32,8 @@ window.LibraryShare = (() => {
     let q, x; try { x = decodeURIComponent(m[2]).replace(/_/g, ' '); q = Object.fromEntries(m[3].split('&').filter(Boolean).map(z => [z[0], decodeURIComponent(z.slice(2))])); } catch { return null; }
     if (/[<>"&]/.test(x) || x.length > 80) return null; let h;
     if (m[1] === 'c') { let k = null; try { k = q.m ? rein(JSON.parse(q.m)) : null; } catch { /* ohne Angaben */ } const greek = x.startsWith('gr:'); h = { greek, info: { corpus: true, head: greek ? x.slice(3) : x, greek, mishnah: k || undefined } }; } else h = VON[m[1]]?.(x);
-    if (!h) return null; const wort = s => /^[\w ()+.-]{1,60}$/.test(s || '') ? s.replace(/_/g, ' ') : '';
-    return { ...h, family: q.w === '1', tab: ['forms', 'concordance'].includes(q.t) ? q.t : 'card', corpus: wort(q.c) ? { scope: wort(q.c), filters: {} } : null, tr: wort(q.v) ? { lemma: h.lemma, cur: wort(q.v), cmp: wort(q.x) || null, f: {}, open: null, sameLimits: {} } : null, book: '', chip: null, fchip: null, scroll: 0 };
+    if (!h) return null; const wort = (s, max = 60) => /^[\w ()+.-]+$/.test(s || '') && s.length <= max ? s.replace(/_/g, ' ') : '';
+    return { ...h, family: q.w === '1', tab: ['forms', 'concordance'].includes(q.t) ? q.t : 'card', corpus: wort(q.c) ? { scope: wort(q.c), filters: {} } : null, tr: wort(q.v) ? { lemma: h.lemma, cur: wort(q.v), cmp: wort(q.x, 120) || null, f: {}, open: null, sameLimits: {} } : null, book: '', chip: null, fchip: null, scroll: 0 };
   }
   // Kürzel der Absätze eines Kommentars: [[Anfang, voller Text], …]; gleiche Anfänge bekommen eine Nummer
   function ids(list) {

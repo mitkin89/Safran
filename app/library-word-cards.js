@@ -554,16 +554,18 @@ window.LibraryWordCards = (() => {
   }
   // Auswahl der Fassung (Überblick und Formentabellen): ein Knopf mit der gewählten Fassung, dahinter eine Liste wie bei „Versionen“ – nach Sprache gruppiert, mit Bild, Belegzahl und „Vergleichen“
   // o: cur, cmp (zweite Fassung), attr ('src' | 'fsrc'), vgl (Vergleichen anbieten), aus (Zeile „aus“)
+  // S.cmp: die Fassungen neben der ersten, mit „+“ verbunden (so steht es auch im Verlauf und im geteilten Link); höchstens fünf zusammen
+  const WC_CMP_MAX = 5, wcCmpL = (S, cmp = S.cmp) => [...new Set(String(cmp || '').split('+'))].filter(k => k && k !== S.cur && S.src[k]).slice(0, WC_CMP_MAX - 1);
   const wcQGrp = k => k === 'JPS1985' ? 'en' : WC_TR_DE.has(k) ? 'de' : 'other';
   function wcQuellen(S, o) {
-    const e = host.esc, t = I18N.t.bind(I18N), maxTot = Math.max(...S.keys.map(k => S.src[k].total)), nm = k => e(t(WC_TR_LABEL[k])), id = 'wcQ-' + o.attr;
+    const cmps = o.cmps || [], e = host.esc, t = I18N.t.bind(I18N), maxTot = Math.max(...S.keys.map(k => S.src[k].total)), nm = k => e(t(WC_TR_LABEL[k])), id = 'wcQ-' + o.attr;
     const pic = k => wcTrPic(k) || '<span class="wcTrPic leer" aria-hidden="true"></span>';
     const zeile = k => { const n = S.src[k].total, few = n < 5 || n < maxTot * 0.05;
-      return `<div class="wcQR${k === o.cur ? ' on' : ''}${k === o.cmp ? ' cmp' : ''}"><button type="button" class="wcTrSrc${k === o.cur ? ' on' : ''}${k === o.cmp ? ' cmp' : ''}" data-${o.attr}="${k}" aria-pressed="${k === o.cur}"><i class="pkt" aria-hidden="true"></i>${pic(k)}<span class="vt"><span class="vn" dir="auto">${nm(k)}</span><small>${e(t('{} Belege', wcNum(n)))}${few ? ' · ' + e(t('nur wenige Belege für dieses Wort')) : ''}</small></span></button>${o.vgl && k !== o.cur && S.keys.length > 1 ? `<button type="button" class="wcTrCmpB${k === o.cmp ? ' on' : ''}" data-cmp="${k}" aria-pressed="${k === o.cmp}" title="${e(k === o.cmp ? t('Vergleich beenden') : t('Zwei Quellen vergleichen – auch mit {}-Klick auf eine zweite Quelle', (window.platform && window.platform.mod) || 'Strg'))}"><span aria-hidden="true">⇄</span> ${e(t('Vergleichen'))}</button>` : ''}</div>`; };
+      return `<div class="wcQR${k === o.cur ? ' on' : ''}${cmps.includes(k) ? ' cmp' : ''}"><button type="button" class="wcTrSrc${k === o.cur ? ' on' : ''}${cmps.includes(k) ? ' cmp' : ''}" data-${o.attr}="${k}" aria-pressed="${k === o.cur}"><i class="pkt" aria-hidden="true"></i>${pic(k)}<span class="vt"><span class="vn" dir="auto">${nm(k)}</span><small>${e(t('{} Belege', wcNum(n)))}${few ? ' · ' + e(t('nur wenige Belege für dieses Wort')) : ''}</small></span></button>${o.vgl && k !== o.cur && S.keys.length > 1 ? `<button type="button" class="wcTrCmpB${cmps.includes(k) ? ' on' : ''}" data-cmp="${k}" aria-pressed="${cmps.includes(k)}" title="${e(cmps.includes(k) ? t('Aus dem Vergleich nehmen') : t('Bis zu fünf Quellen vergleichen – auch mit {}-Klick auf weitere Quellen', (window.platform && window.platform.mod) || 'Strg'))}"><span aria-hidden="true">⇄</span> ${e(t('Vergleichen'))}</button>` : ''}</div>`; };
     const liste = [['en', 'Englisch'], ['de', 'Deutsch'], ['other', 'Textzeugen & weitere Sprachen']].map(([g, n]) => { const ks = S.keys.filter(k => wcQGrp(k) === g); return ks.length ? `<div class="vgrp">${e(t(n))}</div>${ks.map(zeile).join('')}` : ''; }).join('');
     const aus = o.aus ? `<div class="wcQR${o.cur === 'off' ? ' on' : ''}"><button type="button" class="wcTrSrc${o.cur === 'off' ? ' on' : ''}" data-${o.attr}="off" aria-pressed="${o.cur === 'off'}"><i class="pkt" aria-hidden="true"></i><span class="vt"><span class="vn">${e(t('aus'))}</span></span></button></div>` : '';
     const wahl = o.cur === 'off' ? `<span class="vn">${e(t('aus'))}</span>` : `${wcTrPic(o.cur)}<span class="vn">${nm(o.cur)}</span> <small>${wcNum(S.src[o.cur].total)}</small>`;
-    return `<button type="button" class="wcQB" popovertarget="${id}" aria-haspopup="true" title="${e(t('Fassung wählen'))}">${wahl}${o.cmp ? `<span class="x" aria-hidden="true">⇄</span>${wcTrPic(o.cmp)}<span class="vn">${nm(o.cmp)}</span> <small>${wcNum(S.src[o.cmp].total)}</small>` : ''}<span class="chev" aria-hidden="true">▾</span></button><div class="wcQ" id="${id}" popover>${aus}${liste}</div>`;
+    return `<button type="button" class="wcQB" popovertarget="${id}" aria-haspopup="true" title="${e(t('Fassung wählen'))}">${wahl}${cmps.map(k => `<span class="x" aria-hidden="true">⇄</span>${wcTrPic(k)}<span class="vn">${nm(k)}</span> <small>${wcNum(S.src[k].total)}</small>`).join('')}<span class="chev" aria-hidden="true">▾</span></button><div class="wcQ" id="${id}" popover>${aus}${liste}</div>`;
   }
   const wcQOffen = () => document.querySelector('.wcQ:popover-open');
   function wcQPlatz(L) {
@@ -572,8 +574,8 @@ window.LibraryWordCards = (() => {
   }
   document.addEventListener('toggle', e => {
     const L = e.target; if (!L.classList?.contains('wcQ') || e.newState !== 'open') return; wcQPlatz(L);
-    const S = L.id === 'wcQ-src' && wcTrState; // Vergleichen geht nur, wo beide Fassungen dieselben Verse belegen
-    if (S) for (const b of L.querySelectorAll('.wcTrCmpB')) { const n = wcTrCommon(S, S.cur, b.dataset.cmp); b.disabled = !n; if (b.dataset.cmp !== S.cmp) b.title = n ? I18N.t('{} gemeinsame Verse mit {}', wcNum(n), I18N.t(WC_TR_LABEL[S.cur])) : I18N.t('Keine gemeinsamen Verse mit {}', I18N.t(WC_TR_LABEL[S.cur])); }
+    const S = L.id === 'wcQ-src' && wcTrState; // Vergleichen geht nur, wo alle gewählten Fassungen dieselben Verse belegen
+    if (S) { const da = wcCmpL(S), mit = [S.cur, ...da].map(k => I18N.t(WC_TR_LABEL[k])).join(', '); for (const b of L.querySelectorAll('.wcTrCmpB')) { if (da.includes(b.dataset.cmp)) continue; const voll = da.length >= WC_CMP_MAX - 1, n = voll ? 0 : wcTrCommon(S, [S.cur, ...da, b.dataset.cmp]); b.disabled = !n; b.title = voll ? I18N.t('Höchstens fünf Quellen') : n ? I18N.t('{} gemeinsame Verse mit {}', wcNum(n), mit) : I18N.t('Keine gemeinsamen Verse mit {}', mit); } }
     L.querySelector('.wcQR.on')?.scrollIntoView({ block: 'nearest' });
   }, true);
   for (const ev of ['scroll', 'resize']) window.addEventListener(ev, e => { const L = wcQOffen(); if (L && !(e.target instanceof Node && L.contains(e.target))) wcQPlatz(L); }, true);
@@ -1239,18 +1241,18 @@ window.LibraryWordCards = (() => {
     }
     return cache[key];
   }
-  function wcTrCommon(S, a, b) {
-    const A = wcTrVerses(S, a), B = wcTrVerses(S, b), verses = new Set();
-    for (const [key, ref] of A) if (B.has(key)) verses.add(ref);
+  function wcTrCommon(S, ks) {
+    const [A, ...B] = ks.map(k => wcTrVerses(S, k)), verses = new Set();
+    for (const [key, ref] of A) if (B.every(b => b.has(key))) verses.add(ref);
     return verses.size;
   }
-  // Fassung wählen; second (Strg/Cmd-Klick oder „Vergleichen“ in der Liste): als zweite Fassung daneben (Vergleich) – ein Klick auf die zweite Fassung tauscht die beiden
+  // Fassung wählen; second (Strg/Cmd-Klick oder „Vergleichen“ in der Liste): als weitere Fassung daneben (Vergleich) – ein Klick auf eine verglichene Fassung stellt sie nach vorn
   function wcTrShow(k, second) {
     const S = wcTrState; if (!S || !S.src[k]) return; host.hovApi && host.hovApi.hide();
     if (second) {
-      if (k === S.cur) return;
-      if (k === S.cmp) S.cmp = null; else if (!wcTrCommon(S, S.cur, k)) return; else S.cmp = k;
-    } else if (k === S.cmp) { S.cmp = S.cur; S.cur = k; } else S.cur = k;
+      if (k === S.cur) return; const da = wcCmpL(S);
+      if (da.includes(k)) S.cmp = da.filter(x => x !== k).join('+') || null; else if (da.length >= WC_CMP_MAX - 1 || !wcTrCommon(S, [S.cur, ...da, k])) return; else S.cmp = [...da, k].join('+');
+    } else { const da = wcCmpL(S); if (da.includes(k)) { S.cmp = da.map(x => x === k ? S.cur : x).join('+'); S.cur = k; } else { S.cur = k; if (da.length && !wcTrCommon(S, [k, ...da])) S.cmp = null; } }
     S.same=null;S.sameLimits={};S.open = null; S.allRows = false; S.refLim = 12; fmTrSelect(S.cur); wcTrRender();
   }
   function wcTrCmpOff() { const S = wcTrState; if (!S) return; S.cmp = null; S.open = null; S.allRows = false; S.refLim = 12; wcTrRender(); }
@@ -1434,9 +1436,21 @@ window.LibraryWordCards = (() => {
     }).join('') || `<p class="muted">${host.esc(I18N.t('Keine Belege für diese Auswahl.'))}</p>`) : gs.length ? normal.map(row).join('') + (main.length > shown.length ? `<div class="mr"><button type="button" class="wcTrAllRows" dir="auto">${host.esc(I18N.t('alle {} Wiedergaben zeigen', wcNum(main.length)))}</button></div>` : '') + (fold ? onesRow() : '') + others.map(row).join('')
       : `<p class="muted">${host.esc(I18N.t('Keine Belege für diese Auswahl.'))}</p>`;
     // ----- Vergleich zweier Fassungen: an denselben Stellen gibt A das Wort mit X wieder, B mit Y (Paare nach A gruppiert); Klick auf ein Paar zeigt die Stellen mit beiden Wiedergaben -----
-    function cmpView() {
-      const kB = S.cmp, B = S.src[kB], deB = B.lang === 'de';
+    function cmpView(ks) {
+      const kB = ks[0], B = S.src[kB], deB = B.lang === 'de';
       const per = Dx => { const m = new Map(); let n = 0; Dx.cells.forEach(c => { if (!match(c)) return; n += c.n; unB36(c.refs).forEach((num,j) => (m.get(num) || m.set(num, []).get(num)).push({ g: c.g, code: c.code, lemma: c.lemma, form:c.targets?.[j]?.[1] || c.form, position:c.targets?.[j]?.[0], fieldIds:c.fieldIds })); }); return { m, n }; };
+      const picker = (k, Dx) => { // das Vorkommen im Vers, das zu dieser Zeile gehört (wie in der einfachen Stellenliste)
+        const sets = new Map(Dx.labels.map((L, i) => [i, new Set(L.forms.slice(1).map(f => String(f[0]).toLowerCase()))])), any = cl => { for (const s of sets.values()) if (s.has(cl)) return true; return false; };
+        const occs = new Map(), used = new Map();
+        return (r, g, code, lemma = S.lemma) => {
+          const occurrenceKey = r + '|' + lemma;
+          if (!occs.has(occurrenceKey)) { occs.set(occurrenceKey, wcTrOcc(k, r, lemma)); used.set(occurrenceKey, new Set()); }
+          const u = used.get(occurrenceKey), mine = sets.get(g) || new Set(); let o = null, bs = -1;
+          occs.get(occurrenceKey).forEach(x => { if (u.has(x.i)) return; const s = (x.code === code ? 4 : 0) + (mine.has(x.cl) ? 2 : any(x.cl) ? 0 : 1); if (s > bs) { bs = s; o = x; } });
+          if (o) u.add(o.i); return o;
+        };
+      };
+      if (ks.length > 1) return mehrView([S.cur, ...ks], per, picker);
       const PA = per(D), PB = per(B), pairs = new Map(); let np = 0;
       PA.m.forEach((as, num) => { // mehrere Vorkommen im Vers: erst die mit gleicher Bestimmung zusammen, dann der Reihe nach
         const bs = PB.m.get(num); if (!bs) return; const free = bs.slice(), pr = [], left = [];
@@ -1456,17 +1470,6 @@ window.LibraryWordCards = (() => {
         if (refs.some(r => !wcVerseWords.has(r)) || ((de || deB) && !host.ilHas(refs) && !S.ilFail)) {
           if (!S.loading) { S.loading = true; Promise.all([de || deB ? host.loadIL(host.ilBooksOf(refs)) : true, wcTrCtxLoad(refs)]).then(([IL]) => { S.loading = false; if (!IL) S.ilFail = true; if (wcTrState === S && S.open === p.key) wcTrRender(); }, () => { S.loading = false; S.ilFail = true; }); }
         }
-        const picker = (k, Dx) => { // das Vorkommen im Vers, das zu dieser Zeile gehört (wie in der einfachen Stellenliste)
-          const sets = new Map(Dx.labels.map((L, i) => [i, new Set(L.forms.slice(1).map(f => String(f[0]).toLowerCase()))])), any = cl => { for (const s of sets.values()) if (s.has(cl)) return true; return false; };
-          const occs = new Map(), used = new Map();
-          return (r, g, code, lemma = S.lemma) => {
-            const occurrenceKey = r + '|' + lemma;
-            if (!occs.has(occurrenceKey)) { occs.set(occurrenceKey, wcTrOcc(k, r, lemma)); used.set(occurrenceKey, new Set()); }
-            const u = used.get(occurrenceKey), mine = sets.get(g) || new Set(); let o = null, bs = -1;
-            occs.get(occurrenceKey).forEach(x => { if (u.has(x.i)) return; const s = (x.code === code ? 4 : 0) + (mine.has(x.cl) ? 2 : any(x.cl) ? 0 : 1); if (s > bs) { bs = s; o = x; } });
-            if (o) u.add(o.i); return o;
-          };
-        };
         const pa = picker(S.cur, D), pb = picker(kB, B);
         const cell = (Dx, o, t, form) => `<span class="de" lang="${Dx.lang}" dir="${RTL(Dx.lang) ? 'rtl' : 'ltr'}">${o && o.de ? host.esc(o.de) : `<span class="muted">${host.esc(form || t)}</span>`}</span>`;
         let lb = null, html = `<div class="ln ln2 hd" aria-hidden="true"><span></span><span></span><span>${host.esc(srcName(S.cur))}</span><span>${host.esc(srcName(kB))}</span></div>`;
@@ -1487,17 +1490,59 @@ window.LibraryWordCards = (() => {
       const head = `<span class="cnt${fk.length ? ' filt' : ''}" dir="auto"><bdi>${host.esc(srcName(S.cur))}</bdi> ↔ <bdi>${host.esc(srcName(kB))}</bdi> <span class="muted">· ${host.esc(I18N.t('{} gemeinsame Belege (von {} / {})', wcNum(np), wcNum(PA.n), wcNum(PB.n)))}</span></span><button type="button" class="wcTrCmpX" title="${host.esc(I18N.t('Vergleich beenden'))}" aria-label="${host.esc(I18N.t('Vergleich beenden'))}">✕</button>${sameLang && np ? `<span class="wcTrAgree" dir="auto">${host.esc(I18N.t('stimmen überein: {} ({} von {})', pc(nSame), wcNum(nSame), wcNum(np)))}</span>` : ''}`;
       return { head, list, hidden: rowsAll.slice(rows.length).map(p => lA(p.a) + ' \n ' + lB(p.b)).join(' \n ') };
     }
+    // ----- Vergleich von drei bis fünf Fassungen: je Zeile eine Verbindung von Wiedergaben, je Spalte eine Fassung; gezählt sind nur Stellen, die alle einzeln wiedergeben -----
+    function mehrView(ks, per, picker) {
+      const Q = ks.map(k => S.src[k]), P = Q.map(per), combos = new Map(); let np = 0;
+      P[0].m.forEach((as, num) => {
+        const reihen = P.slice(1).map(p => { // mehrere Vorkommen im Vers: wie beim Paar erst gleiche Bestimmung, dann der Reihe nach
+          const free = (p.m.get(num) || []).slice(), out = as.map(a => { const j = free.findIndex(b => b.lemma === a.lemma && b.code === a.code); return j >= 0 ? free.splice(j, 1)[0] : null; });
+          return out.map((b, i) => { if (b) return b; const j = free.findIndex(x => x.lemma === as[i].lemma); return j >= 0 ? free.splice(j, 1)[0] : null; }); });
+        as.forEach((a, i) => { const xs = [a, ...reihen.map(r => r[i])]; if (xs.some(x => !x)) return; const key = 'm' + xs.map(x => x.g).join('-'), c = combos.get(key) || combos.set(key, { key, gs: xs.map(x => x.g), n: 0, refs: [] }).get(key); c.n++; c.refs.push({ num, xs }); np++; });
+      });
+      const L = (q, g) => Q[q].labels[g].other ? I18N.t('Andere') : Q[q].labels[g].forms[0], klein = (q, g) => String(L(q, g)).toLowerCase();
+      const gleich = (c, q) => q > 0 && Q[q].lang === Q[0].lang && !Q[0].labels[c.gs[0]].other && !Q[q].labels[c.gs[q]].other && klein(q, c.gs[q]) === klein(0, c.gs[0]);
+      const pc = n => { const q = n / np * 100; return (q > 0 && q < 1 ? '< 1' : String(Math.round(q))) + ' %'; };
+      const ga = new Map(); combos.forEach(c => { c.refs.sort((x, y) => x.num - y.num); ga.set(c.gs[0], (ga.get(c.gs[0]) || 0) + c.n); });
+      const order = [...ga].sort((x, y) => (!!Q[0].labels[x[0]].other - !!Q[0].labels[y[0]].other) || y[1] - x[1]).map(x => x[0]), rank = new Map(order.map((g, i) => [g, i]));
+      const rowsAll = [...combos.values()].sort((x, y) => rank.get(x.gs[0]) - rank.get(y.gs[0]) || y.n - x.n), rows = S.allRows ? rowsAll : rowsAll.slice(0, 20);
+      const sameLang = Q.every(q => q.lang === Q[0].lang), nSame = rowsAll.reduce((a, c) => a + (ks.every((k, q) => !q || gleich(c, q)) ? c.n : 0), 0);
+      const kopf = ks.map(k => `<span>${host.esc(srcName(k))}</span>`).join('');
+      const stellen = c => {
+        const lim = Math.min(c.refs.length, S.refLim), part = c.refs.slice(0, lim), refs = part.map(it => refOf(it.num)), deX = Q.some(q => q.lang === 'de');
+        if (!S.loading && (refs.some(r => !wcVerseWords.has(r)) || (deX && !host.ilHas(refs) && !S.ilFail))) {
+          S.loading = true; Promise.all([deX ? host.loadIL(host.ilBooksOf(refs)) : true, wcTrCtxLoad(refs)]).then(([IL]) => { S.loading = false; if (!IL) S.ilFail = true; if (wcTrState === S && S.open === c.key) wcTrRender(); }, () => { S.loading = false; S.ilFail = true; });
+        }
+        const pick = ks.map((k, q) => picker(k, Q[q])); let lb = null, html = `<div class="ln lnM hd" aria-hidden="true"><span></span><span></span>${kopf}</div>`;
+        part.forEach((it, j) => {
+          const r = refs[j], bk = Math.floor(it.num / 1e6), os = it.xs.map((x, q) => pick[q](r, x.g, x.code, x.lemma)), a = it.xs[0], he = os.find(o => o?.he)?.he || '';
+          if (bk !== lb) { html += `<div class="bk">${host.esc(fmBook(BOOKS[bk]))}</div>`; lb = bk; }
+          const cv = (Math.floor(it.num / 1000) % 1000) + (I18N.lang === 'de' ? ',' : ':') + (it.num % 1000);
+          html += `<div class="ln lnM"><a data-ref="${host.esc(r)}"${a.form ? ` data-target-form="${host.esc(a.form)}"` : ''}${a.position ? ` data-target-position="${a.position}"` : ''}${a.lemma ? ` data-same-lemma="${host.esc(a.lemma)}"` : ''}>${cv}</a><span class="he" lang="he" dir="rtl">${host.esc(he)}${wcTrLemmaCaption(a.lemma)}</span>${os.map((o, q) => `<span class="de" data-q="${host.esc(srcName(ks[q]))}" lang="${Q[q].lang}" dir="${RTL(Q[q].lang) ? 'rtl' : 'ltr'}">${o && o.de ? host.esc(o.de) : `<span class="muted">${host.esc(it.xs[q].form || L(q, it.xs[q].g))}</span>`}</span>`).join('')}</div>`;
+        });
+        const rest = c.refs.length - lim, STEP = 300;
+        return `<div class="wcTrX"><div class="fmRL wcTrCx">${html}${rest > 0 ? `<div class="mr"><button type="button" class="wcTrMoreRefs" dir="auto" data-to="${lim + Math.min(rest, STEP)}">${host.esc(rest <= STEP ? I18N.t('alle {} Stellen zeigen', wcNum(c.refs.length)) : I18N.t('weitere {} Stellen zeigen', wcNum(STEP)))}</button></div>` : ''}</div></div>`;
+      };
+      let prev = null;
+      const zeilen = rows.map(c => {
+        const open = S.open === c.key, first = c.gs[0] !== prev, i = rank.get(c.gs[0]), farbe = Q[0].labels[c.gs[0]].other || i >= 7 ? 0 : i + 1; prev = c.gs[0];
+        const zelle = (g, q) => `<span class="f m${q}${gleich(c, q) ? ' gl' : ''}" data-q="${host.esc(srcName(ks[q]))}"><span lang="${Q[q].labels[g].other ? '' : Q[q].lang}"${RTL(Q[q].lang) && !Q[q].labels[g].other ? ' dir="rtl"' : ''}>${host.esc(L(q, g))}</span>${q && Q[q].labels[g].gl ? ` <small class="muted">${host.esc(Q[q].labels[g].gl)}</small>` : ''}</span>`;
+        return `<div class="wcTrR wcTrM can c${farbe}${first ? ' first' : ''}${open ? ' open' : ''}" data-g="${c.key}" role="button" tabindex="0" aria-expanded="${open}"${open ? '' : ` title="${host.esc(I18N.t('Stellen zeigen'))}"`}><span class="chev" aria-hidden="true">›</span><i class="sw" aria-hidden="true"></i>${c.gs.map(zelle).join('')}<small class="n">${wcNum(c.n)}</small><small class="p">${pc(c.n)}</small></div>${open ? stellen(c) : ''}`;
+      }).join('');
+      const list = !np ? `<p class="muted" dir="auto">${host.esc(I18N.t('Keine gemeinsamen Belege für diese Auswahl.'))}</p>` : `<div class="wcTrMs" style="--k:${ks.length}"><div class="wcTrR wcTrM hd" aria-hidden="true"><span></span><span></span>${kopf}</div>${zeilen}${rowsAll.length > rows.length ? `<div class="mr"><button type="button" class="wcTrAllRows" dir="auto">${host.esc(I18N.t('alle {} Zeilen zeigen', wcNum(rowsAll.length)))}</button></div>` : ''}</div>`;
+      const ende = host.esc(I18N.t('Vergleich beenden')), head = `<span class="cnt${fk.length ? ' filt' : ''}" dir="auto">${host.esc(I18N.t('{} Quellen', ks.length))} <span class="muted">· ${host.esc(I18N.t('{} gemeinsame Belege', wcNum(np)))}</span></span><button type="button" class="wcTrCmpX" title="${ende}" aria-label="${ende}">✕</button>${sameLang && np ? `<span class="wcTrAgree" dir="auto">${host.esc(I18N.t('alle gleich: {} ({} von {})', pc(nSame), wcNum(nSame), wcNum(np)))}</span>` : ''}`;
+      return { head, list, hidden: rowsAll.slice(rows.length).map(c => c.gs.map((g, q) => L(q, g)).join(' \n ')).join(' \n ') };
+    }
     // ----- Kopf: Homonyme, Fassungen, Zählung + Filter -----
     const lem=LEM[S.lemma],hom='';
-    const tabs = `<div class="wcTrTabs">${wcQuellen(S, { cur: S.cur, cmp: S.cmp && S.cmp !== S.cur && S.src[S.cmp] ? S.cmp : null, attr: 'src', vgl: true })}</div>`;
+    const tabs = `<div class="wcTrTabs">${wcQuellen(S, { cur: S.cur, cmps: wcCmpL(S), attr: 'src', vgl: true })}</div>`;
     const dimRow = d => `<div class="wcTrFR"><span class="muted">${host.esc(I18N.t(d.name))}</span>${d.vals.map(([v, n]) => `<button type="button" class="wcTrFV${S.f[d.k] === v ? ' on' : ''}" data-dim="${d.k}" data-val="${host.esc(v)}" aria-pressed="${S.f[d.k] === v}">${host.esc(I18N.t(v))} <small>${wcNum(n)}</small></button>`).join('')}${S.f[d.k] && !d.vals.some(([v]) => v === S.f[d.k]) ? `<button type="button" class="wcTrFV on" data-dim="${d.k}" data-val="${host.esc(S.f[d.k])}" aria-pressed="true">${host.esc(I18N.t(S.f[d.k]))} <small>0</small></button>` : ''}</div>`;
     const mainDims = dims.filter(d => WC_TR_MAIN.has(d.k)), restDims = dims.filter(d => !WC_TR_MAIN.has(d.k));
-    const X = S.cmp && S.cmp !== S.cur && S.src[S.cmp] ? cmpView() : null;
+    const vgl = wcCmpL(S), X = vgl.length ? cmpView(vgl) : null;
     const groupSummary = D.grouped ? [I18N.t('{} Belege',wcNum(tot)), ...[
       ['lemma','{} Lemma','{} Lemmata'], ['form','{} Wortform ohne Lemma','{} Wortformen ohne Lemma'], ['phrase','{} Wortgruppe','{} Wortgruppen']
     ].flatMap(([type,singular,plural])=>{const n=gs.filter(g=>g.type===type).length;return n?[I18N.t(n===1?singular:plural,wcNum(n))]:[];})].join(' · ') : I18N.t('{} Belege · {} Wiedergaben', wcNum(tot), wcNum(gs.length));
     const sum = `<div class="wcTrSum${X ? ' cmp' : ''}">${X ? X.head : `<span class="cnt${fk.length ? ' filt' : ''}" dir="auto">${host.esc(fk.length ? I18N.t('{} von {} Belegen', wcNum(tot), wcNum(all)) : groupSummary)}</span>`}${fk.map(k => `<button type="button" class="wcTrFV on rm" data-dim="${k}" data-val="${host.esc(S.f[k])}" title="${host.esc(I18N.t('Filter entfernen'))}">${host.esc(I18N.t(S.f[k]))} <span aria-hidden="true">✕</span></button>`).join('')}${fk.length > 1 ? `<button type="button" class="wcTrFV wcTrAll" data-dim="*">↺ ${host.esc(I18N.t('Alle Formen'))}</button>` : ''}${restDims.length ? `<button type="button" class="wcTrMoreB" aria-expanded="${wcTrMore}"><bdi>${host.esc(I18N.t('Weitere Merkmale'))}</bdi> <span aria-hidden="true">${wcTrMore ? '▴' : '▾'}</span></button>` : ''}</div>`;
-    const note = X ? 'Verglichen sind die Stellen, an denen beide Quellen dieses Wort einzeln wiedergeben: jede Zeile zeigt, welche Wiedergabe der einen auf welche der anderen trifft. Klick auf eine Zeile zeigt die Stellen; Klick auf die zweite Quelle tauscht die Seiten.' : WC_TR_HEX.has(S.cur) ? 'Field Hexapla (1875): nur erhaltene Lesarten mit eindeutiger Zuordnung zu einem einzelnen hebräischen Wort. Mehrdeutige Wortgruppen und bloße Verweise sind nicht gezählt; alternative Lesarten können dasselbe Wort mehrfach belegen. Quellen und Fußnoten stehen bei den Belegen.' : de ? 'Gezählt sind die Stellen, an denen die Übersetzung diesem Wort allein (ohne weiteres Inhaltswort) zugeordnet ist; die Formen sind nach ihrer deutschen Grundform zusammengefasst, „und“ und Artikel am Anfang weggelassen. Klick auf eine Zeile zeigt die Formen und die Stellen.' : S.cur === 'LXX' ? 'Septuaginta nach der Wort-für-Wort-Zuordnung von CATSS, griechische Wörter als Lemma (lxx-morph).' : S.cur === 'TJ' ? 'Targum Jonathan zu den Propheten: Wortzuordnung Vers für Vers durchgesehen; die Grundformen sind nach den bestimmten Wörtern des ETCBC Targum Corpus erschlossen, unsichere Wörter stehen in ihrer Wortform.' : S.cur === 'Q' ? 'Qumran-Rollen: was die biblischen Rollen dort haben, wo der masoretische Text dieses Wort hat – je erhaltene Rolle gezählt (maschinell zugeordnet, ETCBC DSS, CC BY-NC 4.0); von den Herausgebern ergänzte Wörter zählen nicht.' : S.cur === 'Samaritan' ? 'Samaritanus: nach belegten Lexemen der eigenen Wortanalysen gruppiert. Originalformen und Fundstellen bleiben erhalten; Wörter ohne sichere Zuordnung und Wortgruppen stehen separat.' : S.cur === 'Peshitta' ? 'Peschitta: nach belegten Lexemen der eigenen Wortanalysen gruppiert. Originalformen und Fundstellen bleiben erhalten; Wörter ohne sichere Zuordnung und Wortgruppen stehen separat.' : 'Targum nach der maschinellen Wortzuordnung zum Westminster-Text (ETCBC Targum Corpus, CC BY-NC 4.0).';
+    const note = vgl.length > 1 ? 'Verglichen sind die Stellen, an denen alle gewählten Quellen dieses Wort einzeln wiedergeben; jede Zeile ist eine Verbindung von Wiedergaben. Grün: gleich wie in der ersten Spalte. Klick auf eine Zeile zeigt die Stellen; Klick auf eine Quelle in der Liste stellt sie nach vorn.' : X ? 'Verglichen sind die Stellen, an denen beide Quellen dieses Wort einzeln wiedergeben: jede Zeile zeigt, welche Wiedergabe der einen auf welche der anderen trifft. Klick auf eine Zeile zeigt die Stellen; Klick auf die zweite Quelle tauscht die Seiten.' : WC_TR_HEX.has(S.cur) ? 'Field Hexapla (1875): nur erhaltene Lesarten mit eindeutiger Zuordnung zu einem einzelnen hebräischen Wort. Mehrdeutige Wortgruppen und bloße Verweise sind nicht gezählt; alternative Lesarten können dasselbe Wort mehrfach belegen. Quellen und Fußnoten stehen bei den Belegen.' : de ? 'Gezählt sind die Stellen, an denen die Übersetzung diesem Wort allein (ohne weiteres Inhaltswort) zugeordnet ist; die Formen sind nach ihrer deutschen Grundform zusammengefasst, „und“ und Artikel am Anfang weggelassen. Klick auf eine Zeile zeigt die Formen und die Stellen.' : S.cur === 'LXX' ? 'Septuaginta nach der Wort-für-Wort-Zuordnung von CATSS, griechische Wörter als Lemma (lxx-morph).' : S.cur === 'TJ' ? 'Targum Jonathan zu den Propheten: Wortzuordnung Vers für Vers durchgesehen; die Grundformen sind nach den bestimmten Wörtern des ETCBC Targum Corpus erschlossen, unsichere Wörter stehen in ihrer Wortform.' : S.cur === 'Q' ? 'Qumran-Rollen: was die biblischen Rollen dort haben, wo der masoretische Text dieses Wort hat – je erhaltene Rolle gezählt (maschinell zugeordnet, ETCBC DSS, CC BY-NC 4.0); von den Herausgebern ergänzte Wörter zählen nicht.' : S.cur === 'Samaritan' ? 'Samaritanus: nach belegten Lexemen der eigenen Wortanalysen gruppiert. Originalformen und Fundstellen bleiben erhalten; Wörter ohne sichere Zuordnung und Wortgruppen stehen separat.' : S.cur === 'Peshitta' ? 'Peschitta: nach belegten Lexemen der eigenen Wortanalysen gruppiert. Originalformen und Fundstellen bleiben erhalten; Wörter ohne sichere Zuordnung und Wortgruppen stehen separat.' : 'Targum nach der maschinellen Wortzuordnung zum Westminster-Text (ETCBC Targum Corpus, CC BY-NC 4.0).';
     { // was gerade eingeklappt ist (Formen einer Zeile, Einzelbelege, weitere Wiedergaben, weitere Merkmale) – die Suche im Fenster (wcFind) findet es und klappt es beim Springen auf
       const hid = [], gtxt = g => lab(g) + (g.gl ? ' ' + g.gl : '');
       if (X) { if (X.hidden) hid.push({ act: 'rows', sel: '.wcTrAllRows', text: X.hidden }); }
@@ -1811,7 +1856,7 @@ window.LibraryWordCards = (() => {
     if (h.tab === 'forms') s += ' – ' + I18N.t('Alle Formen (Tabelle)');
     else if (h.tr) {
       s += ' – ' + I18N.t(WC_TR_LABEL[h.tr.cur] || h.tr.cur);
-      if (h.tr.cmp) s += ' ↔ ' + I18N.t(WC_TR_LABEL[h.tr.cmp] || h.tr.cmp);
+      if (h.tr.cmp) for (const k of h.tr.cmp.split('+')) s += ' ↔ ' + I18N.t(WC_TR_LABEL[k] || k);
       if (h.tr.lemma !== h.lemma && fmLemGloss(h.tr.lemma)) s += ' · ' + fmLemGloss(h.tr.lemma);
       const fv = Object.values(h.tr.f || {}); if (fv.length) s += ' · ' + fv.map(v => I18N.t(v)).join(', ');
     }
@@ -1857,7 +1902,7 @@ window.LibraryWordCards = (() => {
   function fmRestTr(h) { // Übersetzungsstatistik: Homonym, Fassung, Filter, aufgeklappte Zeile eines Eintrags einsetzen
     const S = wcTrState, t = h.tr; if (!S || !t) return;
     if (t.lemma !== S.lemma) { const x = S.sis.find(s => s.id === t.lemma); if (x) { S.lemma = x.id; S.src = x.src; S.keys = x.keys; S.IR = x.IR; } }
-    S.cur = S.keys.includes(t.cur) ? t.cur : S.keys[0]; S.cmp = t.cmp && t.cmp !== S.cur && S.keys.includes(t.cmp) ? t.cmp : null; S.f = { ...t.f }; S.open = t.open; S.allRows = !!t.allRows; S.refLim = t.refLim || 12;S.same=t.same??null;S.sameLimits={...t.sameLimits};
+    S.cur = S.keys.includes(t.cur) ? t.cur : S.keys[0]; S.cmp = wcCmpL(S, t.cmp).join('+') || null; S.f = { ...t.f }; S.open = t.open; S.allRows = !!t.allRows; S.refLim = t.refLim || 12;S.same=t.same??null;S.sameLimits={...t.sameLimits};
     if (fmTrPick !== 'off') fmTrPick = S.cur; // nur für diese Karte
     fmTrApply();
   }
@@ -2082,7 +2127,7 @@ window.LibraryWordCards = (() => {
     if(e.target.closest('.wcSameClose')){if(wcTrState){wcTrState.same=null;wcTrRender();}return;}
     const moreSame=e.target.closest('.wcSameMore');if(moreSame){const S=wcTrLive();if(S){S.sameLimits={...S.sameLimits,[moreSame.dataset.lemma]:+moreSame.dataset.limit};const opened=[...host.$$('#wcTr .wcSameEntry[open]')].map(x=>x.dataset.lemma);wcTrRender();host.$$('#wcTr .wcSameEntry').forEach(x=>x.open=opened.includes(x.dataset.lemma));}return;}
     const ts = e.target.closest('.wcTrSrc[data-src]'); if (ts) { fmStep(() => wcTrShow(ts.dataset.src, e.ctrlKey || e.metaKey)); return; }
-    const cb = e.target.closest('.wcTrCmpB[data-cmp]'); if (cb) { fmStep(() => wcTrShow(cb.dataset.cmp, true)); return; }
+    const cb = e.target.closest('.wcTrCmpB[data-cmp]'); if (cb) { const top = cb.closest('.wcQ')?.scrollTop || 0; fmStep(() => wcTrShow(cb.dataset.cmp, true)); const L = host.$('#wcQ-src'); if (L?.showPopover) { L.addEventListener('toggle', () => { L.scrollTop = top; }, { once: true }); L.showPopover(); } return; } // Liste bleibt offen: so lassen sich gleich mehrere wählen
     if (e.target.closest('.wcTrCmpX')) { fmStep(wcTrCmpOff); return; }
     const tf = e.target.closest('.wcTrFV[data-dim]'); if (tf) { fmStep(() => wcTrFilt(tf.dataset.dim, tf.dataset.val)); return; }
     const th = e.target.closest('.wcTrHm[data-lem]'); if (th) { wcTrLemma(th.dataset.lem); return; }
