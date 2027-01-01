@@ -363,7 +363,7 @@ window.I18N_HE = {
 "Af‘el": "אפעל",
 "Itpe‘el": "אתפעל",
 "Pe‘il": "פעיל",
-"Eigenname: Person": "שם פרטי: אדם",
+"Zeigt die Stellen dieser Person": "הצגת המקומות של אדם זה", "in anderer Schreibung des Namens": "בכתיב אחר של השם", "Eigenname: Person": "שם פרטי: אדם",
     "Eigenname: Ort": "שם פרטי: מקום",
     "Gelehrter": "חכם",
     "Ding": "חפץ",

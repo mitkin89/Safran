@@ -651,6 +651,7 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 :is(#wcBody, #fmHead) .psSec .psAuf { border: 0; background: none; color: var(--accent); padding: 2px 6px; margin: -2px 0; font: inherit; cursor: pointer; border-radius: 4px; } :is(#wcBody, #fmHead) .psSec .psAuf:hover { background: color-mix(in srgb, var(--accent) 22%, transparent); } :is(#wcBody, #fmHead) .psSec .psQu { margin-top: 6px; font-size: 12px; }
 :is(#wcBody, #fmHead) .psSec .psOther > summary { padding: 3px 4px; margin: 0 -4px; border-radius: 4px; } :is(#wcBody, #fmHead) .psSec .psOther > summary:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); } :is(#wcBody, #fmHead) .psSec .psOther > summary::before { color: var(--accent); font-size: 14px; width: 12px; }
 :is(#wcBody, #fmHead) .psSec .psBody { margin: 4px 0 0 18px; }
+#wcBody .psSec .psStellen .wcRefBox { margin: 6px 0 10px; }
 :is(#wcBody, #fmHead) .psSec .psAlso { font-size: 12px; margin: 0 0 4px; }
 :is(#wcBody, #fmHead) .psSec .psOthersH { font-size: 12px; margin: 10px 0 2px; text-transform: uppercase; letter-spacing: .03em; }
 :is(#wcBody, #fmHead) .psSec .psOther { margin: 0; padding: 3px 0; border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); font-size: 13px; }
@@ -667,8 +668,7 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 :is(#wcBody, #fmHead) .psSec .psMore { font-size: 12px; color: var(--muted); }
 :is(#wcBody, #fmHead) .psSec .psRefs { margin: 6px 0 2px; font-size: 12px; line-height: 1.7; }
 :is(#wcBody, #fmHead) .psSec .psForms { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
-:is(#wcBody, #fmHead) .psSec .psForm { font: inherit; font-size: 12px; padding: 1px 9px; border-radius: 999px; }
-:is(#wcBody, #fmHead) .psSec .psForm[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+:is(#wcBody, #fmHead) .psSec .psFilter { border: 0; background: none; margin: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; } :is(#wcBody, #fmHead) .psSec .psFilter:is(:hover, [aria-pressed=true]) { text-decoration: underline; }
 :is(#wcBody, #fmHead) .psSec .psOut { margin: 4px 0 0; font-size: 12px; }
 :is(#wcBody, #fmHead) .psSec .psRefs a { margin-inline-end: 6px; }
 #wcBody .wcPsF { margin-inline-start: 6px; padding: 1px 8px; font-size: 12px; border: 1px solid var(--accent); border-radius: 10px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: inherit; cursor: pointer; }

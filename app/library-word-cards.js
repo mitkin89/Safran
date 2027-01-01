@@ -457,11 +457,14 @@ window.LibraryWordCards = (() => {
       }).catch(() => {});
     }
     // Person(en) dieses Namens mit Verwandten und Stellen (STEPBible TIPNR); die der angeklickten Stelle zuerst
-    if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label), who: info?.who }).then(r => {
+    if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label, platz, who) => wcPersonFilter(set, label, platz, who), who: info?.who }).then(r => {
       if (!r || token !== wcToken) return;
       if (isName(lemma)) wcArt(r.ort ? '📍' : '👤'); host.$('#fmHead').append(r.kopf); // die gemeinte Person gleich unter dem Namen
-      if (info?.who != null && !fmCur.psFilter) r.kopf.querySelector('.psFilter')?.click(); // ausdrücklich diese Person gewählt (↗, Verwandte, Suche): Verteilung und Stellen nur für sie, ✕ zeigt wieder alle
       if (r.sec) wcSlot(card, 'person', r.sec);
+      // ausdrücklich diese Person gewählt (↗, Verwandte, Suche): Verteilung und Stellen nur für sie, ✕ zeigt wieder alle; mit ← → wie verlassen
+      const wen = rest && 'ps' in rest ? rest.ps : info?.who; if (wen == null || fmCur.psFilter) return;
+      (r.kopf.querySelector(`.psFilter[data-ps-i="${+wen}"]`) || r.sec?.querySelector(`.psOther[data-ps-i="${+wen}"] > summary`))?.click();
+      if (rest && rest.book !== '*') wcBookRefs(rest.book || null);
     });
     // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
     info?.syntax?.then(context => {
@@ -812,7 +815,7 @@ window.LibraryWordCards = (() => {
   async function wcStellenText(box, formen) {
     const rows = [...box.querySelectorAll('.wcSt:not([data-voll])')].filter(x => !x.closest('details:not([open])')); if (!rows.length || !fmCur) return;
     rows.forEach(x => { x.dataset.voll = ''; });
-    const ids = new Set(fmCur.family ? fmCur.family.ids : [fmCur.lemma]), refs = rows.map(x => x.querySelector('a[data-ref]').dataset.ref), books = [...new Set(refs.map(x => x.replace(/ \d+:\d+$/, '')))];
+    const ids = new Set(fmCur.family ? fmCur.family.ids : fmCur.psFilter ? wcPsLemmas() : [fmCur.lemma]), refs = rows.map(x => x.querySelector('a[data-ref]').dataset.ref), books = [...new Set(refs.map(x => x.replace(/ \d+:\d+$/, '')))];
     const wahl = wcTrLive()?.cur, tr = I18N.lang !== 'de' ? 'JPS1985' : WC_TR_DE.has(wahl) ? wahl : 'Zunz';
     await Promise.all([wcTrCtxLoad(refs), tr === 'JPS1985' ? Promise.all(books.map(b => window.loadScript('jps-il/' + b.replace(/ /g, '_') + '.js', () => window.JPS_INTERLINEAR?.[b]).catch(() => null))) : host.loadIL(host.ilBooksOf(refs)).catch(() => null)]);
     if (!box.isConnected) return;
@@ -833,9 +836,14 @@ window.LibraryWordCards = (() => {
     for (const r of wcPsOnly(F.refs(D, mdl, mdl.forms.map((_, i) => i).join(',')))) { const o = out[at.get(r.book)]; if (o) { o.n += r.n; o.verses++; } }
     return out;
   }
-  function wcPersonFilter(set, label) {
+  // Die Stellen stehen gleich offen: beim aufgeklappten Namensträger in seiner Zeile (platz), sonst unter der Verteilung
+  const wcPsLemmas = () => { // alle Namen der gewählten Person (Secharja, Secharjahu, Secher), damit auch dort der Vers mit dem Namen steht
+    const n = new Set([String(fmCur.lemma).split(' ')[0], ...(window.TIPNR?.p[fmCur.psFilter.who]?.[0] || []).map(f => String(f[2]))]);
+    return Object.keys(window.OSHB_LEMMAS || {}).filter(k => n.has(k.split(' ')[0])).concat(fmCur.lemma);
+  };
+  function wcPersonFilter(set, label, platz, who) {
     if (!fmCur) return;
-    fmCur.psFilter = set ? { set, label } : null;
+    fmCur.psFilter = set ? { set, label, who } : null;
     const card = host.$('#wcBody'), ds = wcDistNow(), max = Math.max(1, ...ds.map(x => x.n)), total = ds.reduce((a, x) => a + x.n, 0), nb = ds.filter(x => x.n).length;
     const peak = ds.reduce((a, x) => x.n > (a ? a.n : 0) ? x : a, null);
     const nb0 = card.querySelector('.wcNormB[aria-pressed=true]'); if (nb0) { nb0.setAttribute('aria-pressed', 'false'); nb0.classList.remove('on'); }
@@ -846,8 +854,10 @@ window.LibraryWordCards = (() => {
     h4?.querySelector('.wcPsF')?.remove();
     if (set) sm?.insertAdjacentHTML('afterend', ` <button type="button" class="wcPsF" title="${host.esc(I18N.t('Filter aufheben'))}">${host.esc(I18N.t('nur {}', label))} ✕</button>`);
     const all = card.querySelector('.wcAll small'); if (all) all.textContent = wcNum(total);
-    const open = host.$('#wcBookRefs')?.dataset.b; wcBookRefs(open || null);
-    if (!set) host.$$('#formsPanel .psFilter').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    const box = host.$('#wcBookRefs'), open = box?.dataset.b; wcRefsHeim();
+    if (set && platz && box) platz.append(box);
+    wcBookRefs(set ? '*' : open && open !== '*' ? open : null);
+    if (!set) { host.$$('#formsPanel .psFilter').forEach(b => b.setAttribute('aria-pressed', 'false')); host.$$('#formsPanel .psOther[open]').forEach(d => { d.open = false; }); }
   }
   // Stellen eines Kartenorts nach Quelle: „42 Stellen im Tanach · 26 in der rabbinischen Literatur · 3 bei Josephus“
   function wcPlaceCounts(P) {
@@ -855,12 +865,18 @@ window.LibraryWordCards = (() => {
     if (parts.length < 2) return [I18N.t(P.n === 1 ? '1 Stelle' : '{} Stellen', P.n)];
     return parts.map(([n, where], k) => k ? I18N.t('{} ' + where, n) : I18N.t((n === 1 ? '1 Stelle ' : '{} Stellen ') + where, n));
   }
+  const wcRefsHeim = () => { const box = host.$('#wcBookRefs'); if (box?.closest('.psStellen')) host.$('#wcDist').append(box); };
   function wcBookRefs(book, all) {
-    const { D, mdl } = fmCur, box = host.$('#wcBookRefs');
+    const { D, mdl } = fmCur, box = host.$('#wcBookRefs'); if (book && book !== '*') wcRefsHeim();
     host.$$('#wcBody .wcBar').forEach(b => b.classList.toggle('sel', b.dataset.b === book));
     if (!book) { box.innerHTML = ''; box.dataset.b = ''; return; }
     const rs = book === '*' && (fmCur.targum || fmCur.psFilter) ? fmCur.F.refs(D, mdl, mdl.forms.map((_, i) => i).join(',')) : fmCur.F.refsIn(D, mdl, book);
-    box.dataset.b = book; box.innerHTML = wcRefList(wcPsOnly(rs), `<b>${host.esc(book === '*' ? I18N.t('Alle Stellen dieses Wortes') : fmBook(book))}</b>${fmCur.psFilter ? ` <span class="muted">· ${host.esc(fmCur.psFilter.label)}</span>` : ''}`, all);
+    let nur = wcPsOnly(rs), anders = '';
+    if (book === '*' && fmCur.psFilter && !nur.length) { // an seinen Stellen steht der Name in anderer Schreibung (Secharja / Secharjahu): dann diese Verse
+      nur = [...fmCur.psFilter.set].map(r => /^(.*) (\d+):(\d+)$/.exec(r)).filter(Boolean).map(([, b, ch, v]) => ({ book: b, ch: +ch, v: +v, n: 1 })); anders = ` <span class="muted">${host.esc(I18N.t('in anderer Schreibung des Namens'))} ·</span> `;
+    }
+    if (book === '*' && nur.length && nur.every(r => r.book === nur[0].book)) anders = ` <span class="muted">${host.esc(fmBook(nur[0].book))} ·</span> ` + anders; // die Liste nennt bei nur einem Buch nur Kapitel und Vers
+    box.dataset.b = book; box.innerHTML = wcRefList(nur, `<b>${host.esc(book === '*' ? fmCur.psFilter?.label || I18N.t('Alle Stellen dieses Wortes') : fmBook(book))}</b>${fmCur.psFilter && book !== '*' ? ` <span class="muted">· ${host.esc(fmCur.psFilter.label)}</span>` : ''}${anders}`, all);
     wcStellenText(box);
   }
   function wcFormRefs(chip, all) {
@@ -1877,7 +1893,7 @@ window.LibraryWordCards = (() => {
     if(fmCur.peshitta)h.peshFilters={...fmCur.filters};
     const S = wcTrLive(); if (S) h.tr = { lemma: S.lemma, cur: S.cur, cmp: S.cmp || null, f: { ...S.f }, open: S.open, allRows: S.allRows, refLim: S.refLim, same:S.same??null,sameLimits:{...S.sameLimits} };
     const bx = host.$('#wcBookRefs'), c = host.$('#wcBody .wcForms .fmF.sel'), fc = host.$('#fmBody .fmF.sel');
-    h.book = (bx && bx.dataset.b) || ''; h.chip = c ? c.dataset.i : null; h.fchip = fc ? fc.dataset.i : null;
+    h.book = (bx && bx.dataset.b) || ''; h.ps = fmCur.psFilter?.who ?? null; h.chip = c ? c.dataset.i : null; h.fchip = fc ? fc.dataset.i : null;
   }
   function fmHistPush(e) {
     fmHist.length = fmHi + 1; fmHist.push(e); // Vorwärts-Teil abschneiden
@@ -1913,7 +1929,7 @@ window.LibraryWordCards = (() => {
     corpora.restore(h.corpus); // Reiter, gewählte Stellenlisten und Scrollposition eines Eintrags
     fmShowTab(h.tab);
     if (fmCur) {
-      if (host.$('#wcBookRefs')) wcBookRefs(h.book || null);
+      if (host.$('#wcBookRefs')) wcBookRefs(h.ps != null && h.book === '*' ? null : h.book || null); // Stellen einer Person: sobald ihre Zeile da ist
       if (host.$('#wcFormRefs')) wcFormRefs((h.chip != null && host.$$('#wcBody .wcForms .fmF').find(x => x.dataset.i === h.chip)) || null);
       host.$$('#fmBody .fmRefRow').forEach(x => x.remove()); host.$$('#fmBody .fmF.sel').forEach(x => x.classList.remove('sel'));
       const fc = h.fchip != null && host.$$('#fmBody .fmF').find(x => x.dataset.i === h.fchip);

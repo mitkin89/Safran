@@ -15,3 +15,9 @@ test('gleiche Konsonanten: die Deutung des Namens mit denselben Vokalen', () => 
   const head = g => L.find(l => l[1] === g)[0];
   assert.equal(wahl(head('Solomon'))[2], 'Friede ist X'); assert.equal(wahl(head('Israel'))[2], 'Es beschützte Il'); assert.equal(wahl(head('Elijah'))[2], 'Gott ist Yah');
 });
+test('Namensträger: Klick auf die Zeile zeigt die Stellen; ohne eigenen Knopf und ohne „Artikel bei DAHPN“', () => {
+  const p = lies('library-persons.js'), w = lies('library-word-cards.js');
+  assert.doesNotMatch(p, /Nur Stellen dieser Person|Artikel bei DAHPN/);
+  assert.match(p, /filter\(on \? filterRefs\(i\) : null, wer\(i\), el\.querySelector\('\.psStellen'\), i\)/);
+  assert.match(w, /if \(set && platz && box\) platz\.append\(box\);/); assert.match(w, /if \(book && book !== '\*'\) wcRefsHeim\(\);/);
+});

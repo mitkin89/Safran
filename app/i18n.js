@@ -1626,7 +1626,7 @@
     'Nur Verse, in denen alle markierten Einträge vorkommen': 'Only verses in which all marked entries occur',
     'nur {}': 'only {}',
     'außerdem': 'also',
-    'Zeigt in der Verteilung nur die Stellen dieser Person': 'Shows only this person’s passages in the distribution',
+    'Zeigt die Stellen dieser Person': 'Show the passages of this person', 'in anderer Schreibung des Namens': 'in another spelling of the name',
     'Kontext zeigen': 'Show context',
     'Auf der Karte zeigen': 'Show on the map',
     'In der Nähe': 'Nearby',
