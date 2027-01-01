@@ -478,8 +478,8 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   const kartenOrt = (it, K = window.CHRONOLOGIE_KARTE || {}) => K[it[0]] || (it[1] === 'e' && it[11].p ? { o: [[it[11].p, '', '']] } : null);
   async function stationen() {
     await Promise.all([load(), window.loadScript('chronologie-karte.js', () => window.CHRONOLOGIE_KARTE)]);
-    return [...D.it, ...D.fu].filter(it => kartenOrt(it)).sort((a, b) => b[2] - a[2] || (b[1] === 'e') - (a[1] === 'e')).map(it => { const k = kartenOrt(it), s = D.sec.find(x => inSec(x, it)) || D.sec[0];
-      return { id: it[0], jahr: it[2], fund: it[1] === 'f', wann: era(it[4]), name: pick(it, 5), sec: s[0], secName: pick(s, 1), orte: k.o.map(o => ({ key: o[0], n: (L() === 'he' && o[3]) || o[de() ? 1 : 2], f: o[4] === 'f' })), wege: k.r || [], mehr: (window.CHRONOLOGIE_WEGE || {})[it[0]] || [] }; });
+    return [...D.it, ...D.fu].filter(it => it[1] === 'f' || kartenOrt(it)).sort((a, b) => b[2] - a[2] || (b[1] === 'e') - (a[1] === 'e')).map(it => { const k = kartenOrt(it) || { o: [] }, s = D.sec.find(x => inSec(x, it)) || D.sec[0], n = D.fu.indexOf(it);
+      return { id: it[0], jahr: it[2], fund: it[1] === 'f', bild: n, von: D.fu.length, wann: era(it[4]), name: pick(it, 5), sec: s[0], secName: pick(s, 1), orte: k.o.map(o => ({ key: o[0], n: (L() === 'he' && o[3]) || o[de() ? 1 : 2], f: o[4] === 'f' })), wege: k.r || [], mehr: (window.CHRONOLOGIE_WEGE || {})[it[0]] || [] }; });
   }
   // Station, die zum offenen Kapitel passt
   function stationZu(book, ch) { return forChapter(D.it.filter(it => kartenOrt(it)), book, ch)?.[0]; }
