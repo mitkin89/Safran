@@ -1535,6 +1535,7 @@
     "Altorientalische Texte": "Ancient Near Eastern texts",
     "alle Fundorte": "all findspots",
     "außerhalb der Karte": "outside the map",
+    "als Teil eines Namens": "as part of a name",
     "Liste ausblenden": "Hide list",
     "Funde mit Bild": "Finds with pictures",
     "alle Funde": "all finds",

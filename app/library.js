@@ -4653,7 +4653,7 @@
         const G = groups.get(st.strong); if (!G || !G.key) return '';
         const w = word(st.strong), de = w.de.split(/[,;(]/)[0].trim(), btn = (cls, data, label, title) => `<button type="button" class="apChip ${cls}" ${data} title="${esc(title)}">${esc(label)}</button>`;
         const acts = [btn('apThCard', `data-key="${esc(G.key)}"`, I18N.t('Wortkarte'), I18N.t('Wortkarte öffnen'))];
-        for (const src of ['Hamburger', 'Encyclopaedia']) { const d = de && linksUI.localDictFor(src); if (d) acts.push(btn('apThDict', `data-did="${esc(d.id)}" data-dn="${esc(d.name)}" data-q="${esc(de)}"`, d.name.split(/[,(]/)[0].trim(), I18N.t('„{}“ in {}', de, d.name))); }
+        for (const src of ORT_WERKE) { const d = de && linksUI.localDictFor(src); if (!d) continue; const nm = artNamen(de), q = artikelUnter(d, nm); if (q === undefined) artikelSuchen(d, nm).then(() => { if (box.isConnected && box._thState) box._thState.render(); }); else if (q) acts.push(btn('apThDict', `data-did="${esc(d.id)}" data-dn="${esc(d.name)}" data-q="${esc(q)}"`, d.name.split(/[,(]/)[0].trim(), I18N.t('„{}“ in {}', q, d.name))); }
         acts.push(btn('apThDict', `data-q="${esc(w.he)}"`, I18N.t('Wörterbuch'), I18N.t('Im Wörterbuch nachschlagen')));
         // auch in Mischna und Tosefta (Register aller Traktate; Punktierung geprüft) – Klick öffnet dieselbe Kategorie dort mit dem Wort
         const cc = apCorpCount(w.he); if (!cc) apCorpIdx().then(() => { if (box.isConnected && box._thState) box._thState.render(); }).catch(() => {});
@@ -4960,6 +4960,16 @@
   // Gemeinsame Aktionen zu einem Kartenort (Karte, Wortkarte, Kategorieliste): Wortkarte des Namens, Hamburger und
   // Encyclopaedia Judaica nach dem deutschen Namen, Wörterbuch; „Hier gefunden“ zeigt die Karte bzw. Liste selbst
   let apPlLem = null;
+  // Gibt es in einem Nachschlagewerk einen Artikel unter diesem Namen? undefined = wird noch nachgesehen, '' = nein, sonst das Stichwort, unter dem er steht
+  const artDa = new Map(), artKey = (d, namen) => d.id + '|' + namen.join('|');
+  const artNamen = (...n) => [...new Set(n.filter(Boolean).flatMap(x => [x, x.replace(/-/g, ' '), x.replace(/-/g, '')]).map(x => x.trim()).filter(Boolean))];
+  const artikelUnter = (d, namen) => artDa.get(artKey(d, namen));
+  async function artikelSuchen(d, namen) {
+    const k = artKey(d, namen); let q = ''; for (const n of namen) { const r = await window.offline.dictLookup(n, d.id, false).catch(() => null); if (r?.results?.length) { q = n; break; } }
+    artDa.set(k, q);
+  }
+  const ORT_WERKE = ['Hamburger', 'Encyclopaedia', 'Jüdisches'], ortOffen = new Map(); // Ort → [Nachschlagewerk, Namen], die noch nachzusehen sind
+  window.__placeActsBereit = (i, nochmal = true) => { if (!linksUI.dictsDa) return nochmal ? linksUI.dictsBereit().then(() => window.__placeActsBereit(i, false)).then(() => true) : null; window.__placeActs(i); const l = ortOffen.get(i); return l?.length ? Promise.all(l.map(x => artikelSuchen(...x))).then(() => true) : null; };
   window.__placeActs = (i, { card = true } = {}) => {
     const p = window.BMAP?.places?.[i]; if (!p) return [];
     if (!apPlLem) { apPlLem = new Map(); for (const [k, l] of Object.entries(window.OSHB_LEMMAS || {})) if (/^[A-ZÄÖÜ]/.test(l[1] || '')) { const c = apCons(l[0]); if (c && !apPlLem.has(c)) apPlLem.set(c, k); } }
@@ -4967,10 +4977,12 @@
     const de = ((key && TH ? TH.lemmaName(key, true, 'de')[1] : '') || p[0]).split(/[,;(]/)[0].trim(), acts = [];
     if (card && key) acts.push({ label: I18N.t('Wortkarte'), title: I18N.t('Wortkarte öffnen'), run: () => wordCardsUI.openForms(key, { lemma: key }, 'card') });
     const RG = window.LibraryRegister, rn = RG && RG.byPlace(i); if (RG && !rn) RG.load().catch(() => {});
-    for (const src of ['Hamburger', 'Encyclopaedia']) {
+    const offen = []; ortOffen.set(i, offen);
+    for (const src of ORT_WERKE) {
       const own = rn && RG.links(rn).find(l => l.label.startsWith(src)); // eindeutig zugeordnet: genau diesen Artikel öffnen, sonst nach dem deutschen Namen
       if (own) { acts.push(own); continue; }
-      const d = de && linksUI.localDictFor(src); if (d) acts.push({ label: d.name.split(/[,(]/)[0].trim(), title: I18N.t('„{}“ in {}', de, d.name), run: () => openDict(de, { id: d.id, name: d.name }) });
+      const d = de && linksUI.localDictFor(src); if (!d) continue; const nm = artNamen(de, p[0].split(/[,;(]/)[0]), q = artikelUnter(d, nm); if (q === undefined) offen.push([d, nm]); // ein Knopf nur, wo es den Artikel gibt
+      if (q) acts.push({ label: d.name.split(/[,(]/)[0].trim(), title: I18N.t('„{}“ in {}', q, d.name), run: () => openDict(q, { id: d.id, name: d.name }) });
     }
     if (he) acts.push({ label: I18N.t('Wörterbuch'), title: I18N.t('Im Wörterbuch nachschlagen'), run: () => openDict(he) });
     return acts;

@@ -346,7 +346,7 @@ window.LibraryWordCards = (() => {
     const entries=homonymEntries(D,ids);
     if(entries.length<2)return '';
     const gl=e=>I18N.lang==='de'&&e.lem[2]?e.lem[2]:e.lem[1],dup=new Set(entries.map(gl).filter((g,i,a)=>a.indexOf(g)!==i));
-    return `<span class="fmHomonyms" role="group" aria-label="${host.esc(I18N.t(members ? 'Wurzel' : 'Einträge mit denselben Konsonanten:'))}">${members?'':`<span class="fmHmLbl">${host.esc(I18N.t('Gleich geschrieben:'))}</span>`}${entries.map(e=>`<button type="button" class="wcTrHm${e.id===lemma&&!members?' on':''}" data-lem="${host.esc(e.id)}" aria-pressed="${e.id===lemma&&!members}" title="${host.esc(I18N.t('Lexikoneintrag wechseln: {} Belege im Tanach, Strong {}.',e.total,e.id))}"><bdi class="fmLemma" lang="he" dir="rtl">${host.esc(e.lem[0])}</bdi> ${host.esc(gl(e))}${dup.has(gl(e))?` <small class="fmHmId">${host.esc(e.id)}</small>`:''} <small>${e.total}</small></button>`).join('')}</span>`;
+    return `<span class="fmHomonyms" role="group" aria-label="${host.esc(I18N.t(members ? 'Wurzel' : 'Einträge mit denselben Konsonanten:'))}">${members?'':`<span class="fmHmLbl">${host.esc(I18N.t('Gleich geschrieben:'))}</span>`}${entries.map(e=>`<button type="button" class="wcTrHm${e.id===lemma&&!members?' on':''}" data-lem="${host.esc(e.id)}" aria-pressed="${e.id===lemma&&!members}" title="${host.esc(I18N.t('Lexikoneintrag wechseln: {} Belege im Tanach, Strong {}.',e.total,e.id))}"><bdi class="fmLemma" lang="he" dir="rtl">${host.esc(e.lem[0])}</bdi> ${host.esc(gl(e))}${dup.has(gl(e))?` <small class="fmHmId">${host.esc(/\+$/.test(e.id)?I18N.t('als Teil eines Namens'):entries.filter(x=>gl(x)===gl(e)&&!/\+$/.test(x.id)).length>1?e.id:'')}</small>`:''} <small>${e.total}</small></button>`).join('')}</span>`;
   }
   // Wortkarte eines Eigennamens: feste Plätze in der Reihenfolge der Leserfragen (Wer? – Ort – Bedeutung – Fundstücke – Vorkommen – Grammatik),
   // damit die nachgeladenen Abschnitte nicht nach Ladezeit durcheinander stehen
@@ -426,8 +426,7 @@ window.LibraryWordCards = (() => {
     // Personenname auf Fundstücken der Eisenzeit II (onomasticon.net), unter der Verteilung
     if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.dahpn(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { wcSlot(card, 'dahpn', sec); } }); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) wcSlot(card, 'onoma', sec); }); }
     // Ort dieses Namens (Karte, OpenBible): Ereignisse am Ort aus der Gliederung und Orte in der Nähe
-    if (!family && lem && window.__mapPlacesForHe && /^[A-ZÄÖÜ]/.test(lem[1] || '')) {
-      const places = window.__mapPlacesForHe(lem[0]).slice(0, 2);
+    const ortZeigen = places => {
       if (places.length) {
         if (isName(lemma) && !/👤/.test(host.$('#fmArt')?.textContent || '')) wcArt('📍');
         const sec = document.createElement('section'); sec.className = 'wcSec plSec';
@@ -440,7 +439,7 @@ window.LibraryWordCards = (() => {
               + (near.length ? `<div class="sub"><b>${host.esc(I18N.t('In der Nähe'))}</b></div><div class="plNear">${near.map(q => `<button type="button" class="plNb" data-pl="${q.i}" title="${host.esc([q.type, I18N.t(q.n === 1 ? '1 Stelle' : '{} Stellen', q.n)].filter(Boolean).join(' · '))}">${host.esc(q.name)}${q.he ? ` <bdi lang="he" dir="rtl">${host.esc(q.he.split(/[,;(]/)[0])}</bdi>` : ''} <small class="muted">${Math.round(q.km)} km</small></button>`).join('')}</div>` : '');
           }).join('');
         };
-        render();
+        render(); for (const i of places) window.__placeActsBereit?.(i)?.then(() => { if (sec.isConnected) render(); });
         sec.addEventListener('click', e => {
           const pa = e.target.closest('[data-pa]'); if (pa) { const [pi, n] = pa.dataset.pa.split(':').map(Number); window.__placeActs(pi, { card: false })[n]?.run(); return; }
           const m = e.target.closest('[data-pl]'); if (m) { (window.__mapShowPlace || window.__mapQGo)(+m.dataset.pl); return; }
@@ -449,6 +448,13 @@ window.LibraryWordCards = (() => {
         });
         wcSlot(card, 'place', sec);
       }
+    };
+    if (!family && lem && window.__mapPlacesForHe && /^[A-ZÄÖÜ]/.test(lem[1] || '')) {
+      const places = window.__mapPlacesForHe(lem[0]).slice(0, 2);
+      if (places.length) ortZeigen(places);
+      else window.LibraryThings?.categoriesOf(String(lemma).replace(/\+$/, '')).then(cats => { // nur als Teil eines Ortsnamens belegt (Paddan in Paddan Aram): der eine Ort, der damit beginnt
+        const teil = token === wcToken && cats.some(c => /^003001(008|010|015)/.test(c.code)) ? window.__mapPlacesForHe(lem[0], true) : []; if (teil.length === 1) ortZeigen(teil);
+      }).catch(() => {});
     }
     // Person(en) dieses Namens mit Verwandten und Stellen (STEPBible TIPNR); die der angeklickten Stelle zuerst
     if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label), who: info?.who }).then(r => {

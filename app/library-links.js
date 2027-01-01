@@ -298,7 +298,8 @@ window.LibraryLinks = (() => {
     return head ? { src: m[1].trim(), head } : null;
   }
   let lkDicts = null; // eingebundene Wörterbücher [{ id, name }]
-  const lkDictsLoad = () => { if (lkDicts === null) { lkDicts = []; host.O.dictList().then(r => { lkDicts = (r && r.list) || []; if (!host.$('#linkPanel').hidden) renderLinkPanel(); host.apSoon(); }).catch(() => {}); } return lkDicts; };
+  let lkDictsP = null; // erfüllt, sobald die Liste da ist
+  const lkDictsLoad = () => { if (lkDicts === null) { lkDicts = []; lkDictsP = host.O.dictList().then(r => { lkDicts = (r && r.list) || []; if (!host.$('#linkPanel').hidden) renderLinkPanel(); host.apSoon(); }).catch(() => {}); } return lkDicts; };
   const localDictFor = src => { const k = String(src).toLowerCase().split(/[\s,–-]+/)[0]; return k ? (lkDicts || []).find(d => String(d.name).toLowerCase().split(/[\s,–-]+/)[0] === k) || null : null; };
   const lkCites = new Map(); // „Buch|Kapitel|Vers“ -> Liste aus dictCites (null = wird geladen)
   const secNode = s => (s && s.path && s.path.length === 2 && typeof s.path[0] === 'string' && s.path[0] && typeof s.path[1] === 'number') ? s.path[0] : ''; // Knoten komplexer Texte (z. B. „Tractate Pischa“ der Mechiltha)
@@ -740,6 +741,7 @@ window.LibraryLinks = (() => {
       get linksReady() { return linksReady; }, set linksReady(value) { linksReady = value; },
       get LK() { return LK; },
       get lkDictsLoad() { return lkDictsLoad; },
+      get dictsDa() { return !!lkDicts?.length; }, dictsBereit: () => { lkDictsLoad(); return lkDictsP; },
       get lkVerse() { return lkVerse; }, set lkVerse(value) { lkVerse = value; },
       get loadLinks() { return loadLinks; },
       get localDictFor() { return localDictFor; },

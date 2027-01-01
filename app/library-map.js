@@ -500,7 +500,7 @@ window.LibraryMap = (() => {
     const p = BM.places[MP.sel], n = p[4].length; // immer alle Stellen: die Epochenschalter blenden nur Orte ein und aus
     const me = MP.lay.find(o => o.i === MP.sel), nb = me ? MP.lay.filter(o => !o.bub && o.i !== MP.sel && Math.hypot(o.x - me.x, o.y - me.y) < 26 * (window.devicePixelRatio || 1)).slice(0, 8) : [];
     const picked = !!MP.over?.siteTexts?.[MP.sel]?.length; // aus dem ANET-/Inschriften-Reiter geöffnet: dort sind die Funde der Grund des Besuchs und bleiben oben
-    MP.pacts = window.__placeActs ? window.__placeActs(MP.sel) : [];
+    MP.pacts = window.__placeActs ? window.__placeActs(MP.sel) : []; { const i = MP.sel; window.__placeActsBereit?.(i)?.then(() => { if (MP.sel === i && !host.$('#mapPanel').hidden) { const y = host.$('#mapScroll').scrollTop; mapInfo(); host.$('#mapScroll').scrollTop = y; } }); }
     el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
       ((window.KARTEN_AMARNA || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In den Briefen von Amarna'))}: ${host.esc(window.KARTEN_AMARNA[`${p[0]}|${p[2]}`])}${amarnaBriefe(MP.sel)}</div>` : '') +
       ((window.KARTEN_ASSYR || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In assyrischen Inschriften'))}: ${host.esc(window.KARTEN_ASSYR[`${p[0]}|${p[2]}`])}</div>` : '') +
@@ -911,8 +911,8 @@ window.LibraryMap = (() => {
   window.__mapQGo = mapQGo;
   // Für die Wortkarte: Orte mit diesem hebräischen Namen (Konsonanten), Ereignisse am Ort (aus der Gliederung) und Orte in der Nähe
   const mqCons = s => mapPlain(s).replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => ({ 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' })[c]);
-  window.__mapPlacesForHe = he => { const k = mqCons(he); if (k.length < 2) return [];
-    return BM.places.map((p, i) => [p, i]).filter(([p]) => p[5] && p[4].length && String(p[5]).split(/[,;/(]/).some(x => mqCons(x) === k)).sort((a, b) => b[0][4].length - a[0][4].length).map(([, i]) => i); };
+  window.__mapPlacesForHe = (he, anfang) => { /* anfang: Orte, deren Name mit diesem Wort beginnt */ const k = mqCons(he); if (k.length < 2) return [];
+    return BM.places.map((p, i) => [p, i]).filter(([p]) => p[5] && p[4].length && String(p[5]).split(/[,;/(]/).some(x => anfang ? /[\s\u05be-]/.test(x.trim()) && mqCons(x.trim().split(/[\s\u05be-]+/)[0]) === k : mqCons(x) === k)).sort((a, b) => b[0][4].length - a[0][4].length).map(([, i]) => i); };
   window.__mapEvents = (i, onReady) => mapEvents(i, onReady);
   window.__mapNearby = (i, n = 8, maxKm = 30) => { const p = BM.places[i], d = (a, b) => Math.hypot((a[2] - b[2]) * 95, (a[3] - b[3]) * 111);
     const seen = new Set([p[0]]); // gleichnamige Orte nur einmal (die Karte führt z. B. zwei Gilgal nahe beieinander)
