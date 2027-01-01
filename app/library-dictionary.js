@@ -89,9 +89,9 @@ window.LibraryDictionary = (() => {
       let last = null;
       $('#dictOut').innerHTML = onlyBar + r.results.map((x, i) => {
         let sec = '';
-        if (x.dictId !== last) { last = x.dictId; sec = `<div class="dsec" style="--dh:${hue(x.dictId)}"><span>${(p => p ? `<img class="vpic" src="portraits/${encodeURIComponent(p.img)}" alt="" data-title="${esc(p.name || '')}" loading="lazy">` : '')(portraitOf(x.dict))}${esc(x.dict)}</span><span class="dsr"><button type="button" class="dlist" data-id="${esc(x.dictId)}" data-name="${esc(x.dict)}" title="Alle Stichwörter dieses Wörterbuchs als Liste">☰ Stichwörter</button><small>${cnt[x.dictId]} Treffer</small></span></div>`; }
+        if (x.dictId !== last) { sec = `${last === null ? '' : '</div>'}<div class="dgrp"><div class="dsec" style="--dh:${hue(x.dictId)}"><span>${(p => p ? `<img class="vpic" src="portraits/${encodeURIComponent(p.img)}" alt="" data-title="${esc(p.name || '')}" loading="lazy">` : '')(portraitOf(x.dict))}${esc(x.dict)}</span><span class="dsr"><button type="button" class="dlist" data-id="${esc(x.dictId)}" data-name="${esc(x.dict)}" title="Alle Stichwörter dieses Wörterbuchs als Liste">☰ Stichwörter</button><small>${cnt[x.dictId]} Treffer</small></span></div>`; last = x.dictId; }
         return `${sec}<div class="dentry" id="dentry${i}" data-art="${esc(x.dictId+':'+x.k)}" style="--dh:${hue(x.dictId)}"><div class="dhead"><b dir="auto"${/[\u0710-\u072f]/.test(x.head)?' lang="syr"':''}>${esc(x.head)}</b>${dictCardButtons(x.head, greekIndex, targumIndex, x.dictId, x.html)}${x.note ? ` <span class="muted">${esc(x.note)}</span>` : ''}</div><div class="dbody" dir="ltr">${heFix(/Gesenius/.test(x.dict || '') && window.GAbk ? window.GAbk.mark(x.html) : window.GreekAbbreviations?window.GreekAbbreviations.mark(x.html,x.dict):x.html)}</div></div>`;
-      }).join('');
+      }).join('') + '</div>';
       // Encyclopaedia Judaica: feste Hinweise zur Schutzfrist stehen im Artikel auf Deutsch und werden hier übersetzt
       for (const el of $('#dictOut').querySelectorAll('[data-ej]')) el.textContent = I18N.t(el.textContent);
       $('#dictOut').scrollTop = 0; kopf.zeigen();
@@ -167,6 +167,13 @@ window.LibraryDictionary = (() => {
       }
     }
     // Kopf (Eingabe, Auswahl, Favoriten) in der Seitenleiste beim Lesen nach unten verbergen, beim Zurückscrollen wieder zeigen
+    { // Höhe jeder Titelleiste (ein- bis dreizeilig): das Stichwort bleibt genau darunter stehen (library.css)
+      const O = $('#dictOut');
+      if (typeof ResizeObserver !== 'undefined') {
+        const ro = new ResizeObserver(l => { for (const { target: t } of l) if (t.offsetHeight) t.parentElement?.style.setProperty('--dsec-h', t.offsetHeight + 'px'); });
+        new MutationObserver(() => { ro.disconnect(); O.querySelectorAll('.dgrp > .dsec').forEach(s => ro.observe(s)); }).observe(O, { childList: true });
+      }
+    }
     const kopf = (() => {
       const P = $('#dictPanel'), O = $('#dictOut'), H = $('#dictHead'); let y = 0, sum = 0, halt = 0;
       const show = v => { if (v) sum = 0; P.classList.toggle('kopfWeg', !v); };

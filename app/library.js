@@ -1770,8 +1770,9 @@
   // Sprungfeld: weitere Ziele für ein eingetipptes Wort. Wortkarte (hebräisches Wort oder biblischer Name), Orte auf der Karte, ANET-Stichwörter.
   // Fehlende Daten (OSHB-Lemmata, ANET-Stichwörter) werden einmal nachgeladen; danach baut again() die Vorschläge neu, wenn die Eingabe noch dieselbe ist.
   const jumpFold = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05C7]/g, '').toLowerCase().replace(/ß/g, 'ss');
+  const jumpKons = x => jumpFold(x).replace(/[^א-ת]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]); // nur Konsonanten, Endbuchstaben wie im Wortinneren
   const jumpHtml = (key, q, ...rest) => esc(I18N.t(key, '\u0000', ...rest)).replace('\u0000', `<span dir="auto">${esc(q)}</span>`);
-  let jumpLemLoading = null, jumpCtxLoading = null, jumpPsLoading = null;
+  let jumpLemLoading = null, jumpPosLoading = null, jumpCtxLoading = null, jumpPsLoading = null;
   function jumpLater(promise, again, input) { if (promise.__jumpDone) return; const v = input.value; promise.then(() => { if (promise.__jumpDone || document.activeElement !== input || input.value !== v) return; promise.__jumpDone = true; again(); }); } // nur einmal neu zeichnen: schlägt das Nachladen fehl, entstünde sonst eine Endlosschleife
   async function openCardFor(ids) {
     if (ids.length > 1) { try { const D = await wordCardsUI.loadForms(); let best = -1, pick = ids[0]; for (const id of ids) { const m = window.Forms.model(D, id), n = m ? m.total : 0; if (n > best) { best = n; pick = id; } } ids = [pick]; } catch { ids = [ids[0]]; } }
@@ -1808,6 +1809,13 @@
     if (LEM && he) { // hebräisches Wort: Wortkarte des Lexikoneintrags mit gleichen Konsonanten
       const ids = lemIdsFor(q);
       if (ids) { const l = LEM[ids[0]], gs = [...new Set(ids.map(id => gl(LEM[id])).filter(Boolean))].slice(0, 3); out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: <span lang="he" dir="rtl">${esc(l[0])}</span> ${esc(gs.join(' · '))}`, run: () => openCardFor(ids) }); }
+      { // noch kein ganzes Wort (אבימל…): Einträge mit diesem Anfang ab drei Buchstaben, die häufigsten zuerst; gibt es das Wort schon (אברה „Schwinge“), nur häufigere längere (Abraham)
+        if (!window.OSHB_LEMMA_POS) { jumpPosLoading ||= window.loadScript('oshb-lemma-pos.js', () => window.OSHB_LEMMA_POS).catch(() => null); jumpLater(jumpPosLoading, again, input); }
+        const k = jumpKons(q), P = new Map((window.TIPNR?.p || []).flatMap(p => p[0].map(f => [String(f[2]), p[6]])).sort((a, b) => a[1] - b[1])), n = id => Math.max((window.OSHB_LEMMA_POS || {})[id]?.[1] || 0, P.get(id.split(' ')[0]) || 0);
+        const name = l => /^[A-ZÄÖÜ]/.test(l[1] || ''), seen = new Set((ids || []).map(id => LEM[id][0])), min = ids ? Math.max(...ids.map(n)) : -1, hits = k.length < 3 ? [] : Object.entries(LEM).filter(([, l]) => jumpKons(l[0]).startsWith(k)).map(([id, l]) => [name(l) ? 0 : 1, n(id), id, l]).filter(h => h[1] > min).sort((a, b) => b[1] - a[1]).filter(h => !seen.has(h[3][0]) && seen.add(h[3][0]));
+        for (const [, , id, l] of hits.slice(0, ids ? 1 : 3)) out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: <span lang="he" dir="rtl">${esc(l[0])}</span> ${esc(gl(l).replace(/\.? *(Vergleiche|Siehe auch|Compare|See also)\b.*$/, ''))}`, run: () => openCardFor([id]) });
+        jumpPersons(hits.filter(h => !h[0]).slice(0, ids ? 1 : 2).map(h => h[2]), out, again, input);
+      }
       // Eigennamen unter diesen Konsonanten (z. B. משה → Mose): Personen wie bei lateinischer Eingabe
       if (ids) jumpPersons(ids.filter(id => /^[A-ZÄÖÜ]/.test(LEM[id][1] || '')).slice(0, 2), out, again, input);
     } else if (LEM && f.length >= 3) { // biblischer Name (Person, Ort, Volk): Wortkarte mit Onomastikon
@@ -3906,12 +3914,15 @@
     for(const k in PINS)if(k!=='map')mo.observe($(PINS[k][0]),{attributes:true,attributeFilter:['hidden'],attributeOldValue:true});
   }
   $('#dictGross').onclick=()=>showTab(document.documentElement.dataset.tab==='dict'?'read':'dict');
+  const karteFrei=()=>!$('#formsPanel').dataset.embedded; // nicht gerade im Wörterbuch eingebettet
   dockLeave=v=>{
+    if(v===view&&document.documentElement.dataset.tab==='read'&&karteFrei())v.karte=wordCardsUI.snapshot();
     if(!v.group||v!==view||document.documentElement.dataset.tab!=='read')return;
     if(v.dockWait){v.dock=v.dockWait;return;} // schon wieder weg, bevor alles zurück war
     v.dock={};for(const [side,d]of [['right',dockTabs],['left',leftDockTabs]])v.dock[side]=dockShown(side).sort((a,b)=>(a===d.preferred)-(b===d.preferred)); // das vordere zuletzt
   };
   dockEnter=v=>{
+    if(v.karte&&karteFrei())wordCardsUI.swap(v.karte);
     const run=++dockRun,docks={right:dockTabs,left:leftDockTabs};
     if(!v.dock){for(const side in docks)if(dockShown(side).includes('map'))docks[side].close();return;}
     const want=v.dock,same=side=>dockShown(side).sort().join()===[...want[side]].sort().join(),t0=Date.now();

@@ -17,6 +17,8 @@ module.exports=async({js,waitFor,book})=>{
  assert(!(await js(`${rows}.some(t=>t.includes('in allen Werken')||t.includes('in all works'))`)),'keine Konkordanzsuche');
  assert(await js(`${rows}.some(t=>t.includes('Wörterbuch')||t.includes('dictionary'))`),'Wörterbuch angeboten');
  assert(await js(`${rows}.some(t=>/in Genesis/.test(t))`),'Suche im offenen Buch angeboten');
+ await type('אבימל'); // Wortanfang genügt
+ await waitFor(`${rows}.some(t=>t.includes('📇')&&t.includes('Abimelech'))&&${rows}.filter(t=>t.startsWith('👤')).length>=3`,'Abimelech schon beim Tippen');
  await type('Henoch');
  await waitFor(`${rows}.filter(t=>t.startsWith('👤')).length>=2`,'mehrere Personen Henoch');
  await js(`{const i=${rows}.findIndex(t=>t.startsWith('👤')&&/7 Stellen|7 places/.test(t));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);

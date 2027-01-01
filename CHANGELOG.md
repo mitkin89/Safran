@@ -10,6 +10,8 @@
 - **Map:** the name Zered no longer stands in Sinai but at its stream in Jordan.
 - **Map, finds:** all finds now share one map: a picture at every findspot, a list on the left, and a click shows the picture large. They no longer fill the list of events. A place also lists its finds.
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
+- **Suggestions while typing Hebrew:** word cards and persons now appear from three letters on (אבימל → אֲבִימֶלֶךְ), not only once the whole word is typed.
+- **Word card:** the line “Most frequent: …” under the chart is gone, the bars show the same.
 - **New tab “Map & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.
 - **Word card, names:** the person meant now stands compactly right under the name, and “👤 Proper noun” (📍 for places) next to the title. For names the grammar filter is gone, and the Strong number no longer takes up space on any card.
 - **Topics:** every source now quotes its text; long passages are shortened and open with a click. Related topics take three lines at most: family, what it belongs to, more on this. Introductions by Sefaria appear only in the language of the interface.
@@ -19,6 +21,8 @@
 - **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.
 - **Map, one entry instead of three:** an event, its realm and its theme sheet now share one line in the list and open together, e.g. the revolt against Rome. Reigns are marked, so that “Herod reigns” is not mistaken for a single event.
 - **Word card, bearers of the same name:** every person now has a short description (e.g. *Achish, king of Gath; called Abimelech in Psalm 34:1*), routes on the map appear only with the person meant, and the lines to open are easier to spot. In 1 Chronicles 12 each name now counts only in its own verse, not in all 38; links are readable in dark mode. The arrow ↗ next to a person, and the names of relatives, open that person’s own card; the DAHPN article is linked at the bottom of the card.
+- **Word card, tabs:** every reading tab keeps its own word card, with its own ← → history, chosen section and scroll position. Before, all tabs showed the card opened last.
+- **Dictionary, title bars:** a dictionary name of two or three lines no longer shows through under the next bar or covers the headword.
 - **Dictionary in the side panel:** the head with the search field slides away while you scroll down and returns as soon as you scroll up.
 - **Dictionary, “Word card” button:** it carries the symbol of its category: 👤 person, 🎓 sage, 📍 place, 📦 thing, א any other word.
 - **Dictionary, back:** opening an article through “also in” (for example the *Encyclopaedia Judaica*) is now a step of its own; ◀ and the ← of the tool bar return to the previous list at the same scroll position.
