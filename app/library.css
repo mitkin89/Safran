@@ -3649,7 +3649,6 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 #wcOv .wcOvB { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--line); }
 #wcOv .wcOvB i { min-width: 2px; }
 #wcOv .wcOvT { grid-column: 2; font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 8px; }
-#wcBody .wcCopy { font-size: 12px; }
 /* Keine Animationen und Übergänge in der ganzen App (Ruckeln auf großen Karten); Dauer 0 statt "none", damit animationend/transitionend weiter feuern */
 *, *::before, *::after { animation-duration: .001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
 
@@ -3992,11 +3991,6 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #wcBody > [data-slot] > .wcSec { margin-top: 22px; }
 #wcBody > [data-slot]:empty { display: none; }
 #wcBody > #wcDist .wcAct { margin: 8px 0 0; }
-#wcBody .wcGram > summary { cursor: pointer; list-style: none; }
-#wcBody .wcGram > summary::-webkit-details-marker { display: none; }
-#wcBody .wcGram > summary h4::before { content: "▸ "; color: var(--muted); }
-#wcBody .wcGram[open] > summary h4::before { content: "▾ "; }
-#wcBody .wcGram > summary h4 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 6px; padding-bottom: 3px; font-size: 14px; border-bottom: 1px solid var(--line); }
 /* Überblick: Personen/Orte/Dinge als einheitliche Chips „Hebräisch Deutsch ×n“; Dinge in Obergruppen, Etikett links */
 #apBody .apChips { display: flex; flex-wrap: wrap; gap: 4px; }
 #apBody .apThGrid { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 10px; align-items: baseline; margin: 6px 0 2px; }

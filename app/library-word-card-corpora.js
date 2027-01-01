@@ -226,11 +226,6 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,trLines,tr
  if(action&&(state?.scope==='Mishnah'||state?.academy)){
   const d=action.dataset;
   if(d.mTab){$('#fmTabs [data-t="'+d.mTab+'"]').click();return;}
-  if('mCopy' in d){
-   try{await navigator.clipboard.writeText(window.MishnahWordCard.copyText(state,t));action.textContent=t('Kopiert');}
-   catch{action.textContent=t('Kopieren fehlgeschlagen');}
-   return;
-  }
   if('mDensity' in d){state.density=!state.density;render();return;}
   if('mEdition' in d){state.translationFilters={};state.reverse=null;state.edition=Number(d.mEdition);state.rendering=null;state.allRenderings=false;render();return;}
   if('mFeature' in d){

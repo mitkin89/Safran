@@ -5,6 +5,8 @@
 - **Word card, passages:** the passages of one book are ordered by chapter, with a bar per chapter; opening a chapter shows its verses in Hebrew and in translation with the word marked; words with up to 12 passages show the verses at once; the box above the bars gives occurrences per 1000 words, the same measure as the switch.
 - **Word card, word pairs (construct state):** each pair shows how Zunz (English: JPS 1985) renders the whole pair, e.g. “Kinder Jisraël”, instead of the basic meaning of the other word.
 - **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 verse · 5 under all names”; names like Israel, Judah or Gad say that person and people or tribe are counted together.
+- **Word card, names:** the section “Grammar at this passage” is gone; the word window still shows it under “More grammar”.
+- **Word card:** the button “Copy as text” is gone.
 - **Word card, meaning of a name:** one line beside the name (transcription and translation after DAHPN); the small arrow opens the reasoning. The separate section with its table is gone.
 - **People, passages from DAHPN:** parallel passages (“par. 1Chr …”) were read as verse numbers; about 250 wrong passages are gone, several bearers now sit with the right person (Nehemiah the cupbearer, Caleb son of Hezron).
 - **Downloads:** a late progress message no longer overwrites “Done”.
