@@ -73,6 +73,7 @@ vm.runInContext(dictionaryUI.slice(dictionaryUI.indexOf('  function dictCardButt
     ctx.closeForms = () => calls.push(['close-card']); ctx.showTab = tab => calls.push(['tab', tab]);
     // Der delegierte Klickhandler sitzt inzwischen auf formsPanel: Auch der
     // ausgelagerte Wörterbuchabschnitt wcDict muss von dort aus erreichbar sein.
+    vm.runInContext(part('  function insWoerterbuch(', '  const closeForms ='), ctx);
     vm.runInContext(part("  host.$('#formsPanel').addEventListener('click', e => {", "  host.$('#wcBody').addEventListener('keydown'"), ctx);
     const cardClick = handlers.get('#formsPanel:click');
     assert.strictEqual(typeof cardClick, 'function', 'Wortkarten-Delegation registriert');
@@ -84,7 +85,7 @@ vm.runInContext(dictionaryUI.slice(dictionaryUI.indexOf('  function dictCardButt
     // Der Handler startet den echten asynchronen dictLookup.
     await navigation;
     assert(calls.some(x => x[0] === 'close-card'), 'Navigation schließt die Wortkarte');
-    assert(calls.some(x => x[0] === 'tab' && x[1] === 'dict'));
+    assert(!calls.some(x => x[0] === 'tab'), 'kein Wechsel in einen anderen Reiter');
     assert.strictEqual(ctx.dictOnly.id, id, 'Navigation behält das gewählte Wörterbuch');
     assert.strictEqual($('#dictQ').value, 'λόγος', 'Navigation behält die Knopfsuche');
     const callsBeforeOutsideClick = calls.length; navigation = null;

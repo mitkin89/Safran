@@ -1541,7 +1541,7 @@
     "alle Funde": "all finds",
     "Vom selben Ort": "From the same place",
     "Mehr zu diesem Ort": "More about this place",
-    "Karte & Zeit": "Map & time",
+    "Raum & Zeit": "Space & time",
     "Karte und Zeitleiste: Orte, Ereignisse, Reiche und Themenkarten": "Map and timeline: places, events, realms and theme sheets",
     "Wörterbuch groß zeigen": "Show the dictionary full size",
     "🗺 Karte": "🗺 Map",

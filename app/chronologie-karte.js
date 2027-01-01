@@ -104,7 +104,7 @@ return {
 // Die übrigen Wege aus map/routes.js, nach ihrer Bibelstelle dem passenden Eintrag zugeordnet (r oben: Weg, der gleich gezeichnet wird).
 // Ohne eigene Datierung: Dan und Binjamin stehen bei Otniel, weil Ri 18,30 und 20,28 Enkel Mosches und Aharons nennen; Rut bei David, dessen Urgroßmutter sie ist (Rut 4,17–22).
 window.CHRONOLOGIE_WEGE = {
-  awraham: ['002', '004', '007', '008', '009', '012', '013', '015', '016', '017', '018', '020', '021'], jizchak: ['023', '024'], josef: ['033'], 'jaakow-aegypten': ['036', '037'],
+  awraham: ['002', '007', '008', '009', '012', '013', '015', '016', '017', '018', '020', '021'], jizchak: ['023', '024'], josef: ['033'], 'jaakow-aegypten': ['036', '037'],
   unterdrueckung: ['041'], wueste: ['046', '047', '048', '049', '050'], einzug: ['053', '057', '059', '060', '062', '063'], otniel: ['073', '074'], schmuel: ['076'], schaul: ['084'],
   david: ['075', '085', '086', '094', '095', '096', '097'], 'jerusalem-david': ['092'], tempelbau: ['099', '101'], schlomo: ['105', '106'],
   teilung: ['107b', '108'], bascha: ['112'], karkar: ['118'], elijahu: ['117', '119', '121'], elischa: ['127', '128', '129', '130'], 'jehu-e': ['131'], 'hasael-norden': ['133'], 'joasch-e': ['134', '135'],
