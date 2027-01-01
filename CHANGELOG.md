@@ -20,7 +20,7 @@
 - **Word card, “↗ Dictionary”:** opens the article in the dictionary of the tool bar, no longer in the large dictionary view; ← leads back to the card.
 - **Space & time:** the ▶ button of the list is gone. The tab has a new name, and its two buttons “Map” and “Timeline” are larger and fill the whole width of the list on the left.
 - **Map, routes:** Abram’s way to Egypt was listed twice in the source; it is now one route, “from the Negev to Egypt” (Genesis 12:10).
-- **Map, periods:** choosing Tanakh, 2nd Temple, Tannaim or Amoraim now turns on “all places” by itself and shows only the places of those sources. Without it the map shows all places of the chapter, as before.
+- **Map, periods:** choosing Tanakh, 2nd Temple, Tannaim or Amoraim shows all places of those sources; the separate box “all places” is gone. With none chosen the map shows the places of the chapter, as before.
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
 - **Word card:** the button “Look up in the dictionary” is gone; the articles stand at the bottom of the card, and ↗ opens each dictionary.
