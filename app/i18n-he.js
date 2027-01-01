@@ -1405,7 +1405,7 @@ window.I18N_HE = {
 "2. Tempel": "בית שני",
 "Tannaiten": "תנאים",
 "Amoräer": "אמוראים",
-"Orte nach Epoche ein- und ausblenden. Zu jedem Ort stehen immer alle Stellen. Die Farben gelten auch für die Markierungen; die Zahl nennt die Orte der aktuellen Ansicht.": "הצגה והסתרה של מקומות לפי תקופה. לכל מקום מופיעים תמיד כל האזכורים. הצבעים חלים גם על הסימונים; המספר מציין את המקומות בתצוגה הנוכחית.",
+"Orte, die in Quellen dieser Zeit vorkommen: Ein Klick schaltet „alle Orte“ ein und zeigt nur sie, weitere Klicks nehmen Quellen dazu. Zu jedem Ort stehen immer alle Stellen. Die Farben gelten auch für die Markierungen.": "מקומות הנזכרים במקורות מתקופה זו: לחיצה אחת מפעילה „כל המקומות” ומציגה רק אותם, לחיצות נוספות מוסיפות מקורות. לכל מקום מוצגים תמיד כל המקורות. הצבעים הם צבעי הסימונים.",
 "Legende": "מקרא",
 "Farbe: früheste Epoche, in der der Ort genannt wird; ein mehrfarbiger Ring zeigt weitere Epochen": "צבע: התקופה הקדומה ביותר שבה נזכר המקום; טבעת רב־צבעית מציינת תקופות נוספות",
 "gewählter Ort": "המקום הנבחר",
