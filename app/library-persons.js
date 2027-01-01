@@ -207,7 +207,7 @@ window.LibraryPersons = (() => {
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
         return `<div class="psPerson psMain"><div class="psKopfZ"><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)}</span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
           + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></div>`
-          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${list.length > 1 || p[0].length > 1 ? refsHtml(i, num(lemma)) : ''}${quelle(ks, true)}</div></div>`;
+          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks, true)}</div></div>`;
       };
       // kopf: die gemeinte Person, kommt kompakt in den Kopf der Wortkarte; sec: die weiteren Namensträger (null, wenn es keine gibt)
       const ps = list.slice(0, 40).map(person), kopf = document.createElement('div'); kopf.className = 'psSec psKopf'; kopf.innerHTML = ps[0];
