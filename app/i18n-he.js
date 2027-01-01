@@ -785,6 +785,7 @@ window.I18N_HE = {
 "Inschriften und Papyri": "כתובות ופפירוסים",
 "alle Fundorte": "כל מקומות הממצא",
 "außerhalb der Karte": "מחוץ למפה",
+"als Teil eines Namens": "כחלק משם",
 "Liste ausblenden": "הסתרת הרשימה",
 "Funde mit Bild": "ממצאים עם תמונה",
 "alle Funde": "כל הממצאים",

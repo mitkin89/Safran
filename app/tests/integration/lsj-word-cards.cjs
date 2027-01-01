@@ -69,7 +69,7 @@ vm.runInContext(dictionaryUI.slice(dictionaryUI.indexOf('  function dictCardButt
     vm.runInContext(part('  async function wcDicts(token)', '  // Septuaginta: häufigste griechische Lemmata'), ctx);
     await ctx.wcDicts(1);
     assert($('#wcDict').innerHTML.includes('Liddell&amp;Scott') && $('#wcDict').innerHTML.includes('reckoning'));
-    assert($('#wcDict').innerHTML.includes('class="wcDGo"') && !$('#fmHead .wdict').hidden);
+    assert($('#wcDict').innerHTML.includes('class="wcDGo"'));
     ctx.closeForms = () => calls.push(['close-card']); ctx.showTab = tab => calls.push(['tab', tab]);
     // Der delegierte Klickhandler sitzt inzwischen auf formsPanel: Auch der
     // ausgelagerte Wörterbuchabschnitt wcDict muss von dort aus erreichbar sein.

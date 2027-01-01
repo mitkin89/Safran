@@ -5,9 +5,11 @@
 - **Word card, choosing a version:** one button opens a list like the one of the versions, grouped by language, with the number of occurrences and “Compare” on every line. It replaces the crowd of buttons above the chart and above the form tables.
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
+- **Word card:** the button “Look up in the dictionary” is gone; the articles stand at the bottom of the card, and ↗ opens each dictionary.
+- **Places, reference works:** a button for Hamburger, the Encyclopaedia Judaica or the Jüdisches Lexikon appears only if there is an article, also under a slightly different spelling (Paddan-aram / Paddan Aram).
 - **Map, routes of a person:** opened from the word card, the map now shows the places the routes start and end at, not the places that were open before.
 - **Tab “Map & time”:** places, periods, borders, roads and rain stand open in the bar at the top; the menu on the map is no longer needed there.
-- **Map:** the list “Time & maps” now stands on the left and the text on the right. Two large blue handles at the edges of the map open and close them.
+- **Map:** the list “Time & maps” now stands on the left and the text on the right. Two slim handles at the edges of the map open and close them.
 - **Map, texts and inscriptions:** the two buttons 🏛 and 🪨 are gone. Ancient Near Eastern texts (COS, TUAT) and inscriptions with papyri are now maps of their own at the top of “Time & maps”: the number of texts at every findspot, the places on the left, and the texts on a click. The ? and ⌂ buttons are gone too.
 - **Map:** the name Zered no longer stands in Sinai but at its stream in Jordan.
 - **Map, finds:** all finds now share one map: a picture at every findspot, a list on the left, and a click shows the picture large. They no longer fill the list of events. A place also lists its finds.
