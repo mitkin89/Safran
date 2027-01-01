@@ -82,3 +82,7 @@ test('Zusammengelegte Einträge der Zeitliste: Ereignis, Reich und Themenblatt g
   for (const [s, g, b] of E) { const B = b && window.KARTEN_BLAETTER.find(x => x.id === b); assert.ok(g || b); if (s) assert.ok(window.CHRONOLOGIE_KARTE[s], s); if (g) assert.ok(window.GEBIETE.some(x => x.id === g), g); if (b) { assert.ok(B, b); if (s) assert.ok(B.st.includes(s), `${b} ${s}`); } }
   for (const n of [0, 1, 2]) { const l = E.map(x => x[n]).filter(Boolean); assert.equal(new Set(l).size, l.length); }
 });
+
+test('Themenblätter hängen nur an Ereignissen der Liste, nicht an Funden', () => {
+  for (const b of window.KARTEN_BLAETTER) { assert.ok(b.st.length, b.id); assert.ok(!b.st.some(s => /^f-/.test(s)), b.id); }
+});
