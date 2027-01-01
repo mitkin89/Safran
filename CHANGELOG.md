@@ -6,7 +6,6 @@
 - **Word card, word pairs (construct state):** each pair shows how Zunz (English: JPS 1985) renders the whole pair, e.g. “Kinder Jisraël”, instead of the basic meaning of the other word.
 - **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 verse · 5 under all names”; names like Israel, Judah or Gad say that person and people or tribe are counted together.
 - **Word card, meaning of a name:** one line beside the name (transcription and translation after DAHPN); the small arrow opens the reasoning. The separate section with its table is gone.
-- **Word card, people of the same name:** the ↗ of a person opens the card with the distribution and the passages of this person only (“only Abimelech (son of Abiathar)”, ✕ shows all again); where someone also has another name, the line says “1 of 5 verses”.
 - **People, passages from DAHPN:** parallel passages (“par. 1Chr …”) were read as verse numbers; about 250 wrong passages are gone, several bearers now sit with the right person (Nehemiah the cupbearer, Caleb son of Hezron).
 - **Downloads:** a late progress message no longer overwrites “Done”.
 - **Word card, choosing a version:** one button opens a list like the one of the versions, grouped by language, with the number of occurrences and “Compare” on every line. It replaces the crowd of buttons above the chart and above the form tables.
