@@ -5,6 +5,9 @@
 - **Word card, names:** the free space at the top is used: reference works and search stand in one line beside the name, and “👤 Proper noun” is now a button that lists every proper name in the Tanakh: people, places, peoples and others, with search and sorting; a click opens the word card. A few ordinary words (e.g. *woe*, *I*) are no longer labelled as names. The count and the meaning no longer appear twice.
 - **Word card, bearers of the same name:** ↗ keeps the name you came from, e.g. Abimelech son of Abiathar no longer opens the card of Ahimelech. If someone is mostly called by another name, the card now says so: *mostly called Ahimelech (4×)*.
 - **Map, routes of a person:** opened from the word card, the map now shows the places the routes start and end at, not the places that were open before.
+- **Tab “Map & time”:** places, periods, borders, roads and rain stand open in the bar at the top; the menu on the map is no longer needed there.
+- **Map, texts and inscriptions:** the two buttons 🏛 and 🪨 are gone. Ancient Near Eastern texts (COS, TUAT) and inscriptions with papyri are now maps of their own at the top of “Time & maps”: the number of texts at every findspot, the places on the left, and the texts on a click. The ? and ⌂ buttons are gone too.
+- **Map:** the name Zered no longer stands in Sinai but at its stream in Jordan.
 - **Map, finds:** all finds now share one map: a picture at every findspot, a list on the left, and a click shows the picture large. They no longer fill the list of events. A place also lists its finds.
 - **Timeline:** the chosen entry is marked in yellow, so that even a reign of three years stands out.
 - **New tab “Map & time”:** the map and the timeline have their own place at the top, full size and independent of the text being read; one switch goes from one to the other. It takes the place of the dictionary tab. The dictionary opens as before from any word or 📖, and ⛶ shows it full size.

@@ -1399,23 +1399,6 @@ body.hd-anim #stick, body.hd-anim.head-stick .row.head { transition: top .18s ea
 #mapPanel .mapopts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 12.5px; margin-top: -2px; }
 #mapPanel .mapopts #mapPer { margin: 0; } #mapGebWL[hidden], #mapGebL[hidden] { display: none; } #mapGebW { width: auto; max-width: 190px; min-height: 28px; padding: 2px 6px; font-size: 12.5px; }
 /* Karte: Legende, Ortsliste (Sortierung, Filter), gegliederte Stellenliste */
-#mapLegend { position: absolute; right: 44px; top: 8px; z-index: 3; max-width: min(300px, calc(100% - 60px)); background: rgba(255,255,255,.95); color: #222; border: 1px solid rgba(0,0,0,.25); border-radius: 8px; padding: 6px 10px; font-size: 11.5px; line-height: 1.45; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
-#mapLegend[hidden] { display: none; }
-#mapLegend b { display: block; font-size: 12px; }
-#mapLegend > div { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; margin-top: 3px; }
-#mapLegend .li { display: inline-flex; align-items: center; gap: 5px; }
-#mapLegend .lh { color: #555; font-size: 10.5px; display: block; }
-#mapLegend em { font-weight: 600; color: #d6382f; white-space: nowrap; }
-#mapLegend .ld { --c: #d6382f; display: inline-block; flex: none; width: 11px; height: 11px; border-radius: 50%; background: var(--c); border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); font-style: normal; }
-#mapLegend .ld[data-p="B"] { --c: #d6382f; } #mapLegend .ld[data-p="S"] { --c: #8e44ad; } #mapLegend .ld[data-p="T"] { --c: #1f6fd8; } #mapLegend .ld[data-p="A"] { --c: #2e8b57; }
-#mapLegend .ld.sel { --c: #ffcc00; box-shadow: 0 0 0 1px #222; }
-#mapLegend .ld.unc { background: #fff; border: 2px solid var(--c); box-shadow: none; }
-#mapLegend .ld.sm { width: 6px; height: 6px; border: 0; box-shadow: none; opacity: .75; margin: 0 3px; }
-#mapLegend .ld.bub { width: 20px; height: 20px; background: #fff; border: 2px solid var(--c); box-shadow: none; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; }
-#mapLegend .ld.tri, #mapLegend .ld.arr { width: 0; height: 0; border-radius: 0; background: none; box-shadow: none; border: 6px solid transparent; border-top-width: 0; border-bottom: 11px solid var(--c); }
-#mapLegend .ld.arr { transform: rotate(-90deg); }
-#mapLegend .ld.road { width: 20px; height: 0; border: 0; border-top: 2px dashed #7a4a22; border-radius: 0; background: none; box-shadow: none; }
-#mapLegend .ld.town { width: 7px; height: 7px; border-radius: 0; background: rgba(255,255,255,.6); border: 1px solid #5a5a5a; box-shadow: none; margin: 0 2px; }
 #mapJer b { cursor: pointer; } #mapJer b::after { content: ' ▾'; opacity: .6; }
 #mapJer.min > :not(b) { display: none; } #mapJer.min b::after { content: ' ▸'; }
 #mapInfo .chip sup { font-size: .7em; opacity: .8; }
@@ -3895,7 +3878,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .dahpnSec .dahpnDist { font-size: .88em; margin-top: 2px; }
 .dahpnSec .dahpnDist > summary { cursor: pointer; color: var(--muted, #888); }
 /* Kartenkopf: gewählte Auswahl (alle ANET- bzw. Inschriften-Fundorte, Jerusalem) hervorheben */
-#mapAnetAll.on, #mapInscrAll.on, #mapJerB.on { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
+#mapJerB.on { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
 /* Ortssuche im Kartenkopf */
 #mapQBox { position: relative; margin-left: 10px; }
 #mapQ { width: 160px; font-size: 12px; }
@@ -4178,6 +4161,12 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #mapEb { position: absolute; left: 8px; top: 8px; z-index: 3; display: flex; align-items: center; gap: 2px; background: rgba(255,255,255,.92); border: 1px solid rgba(0,0,0,.25); border-radius: 7px; padding: 0 5px 0 0; }
 #mapEb button { min-height: 0; margin: 0; border: 0; background: none; box-shadow: none; color: #222; cursor: pointer; padding: 0; } #mapEbB { height: 26px; padding: 0 8px !important; font-size: 12.5px; white-space: nowrap; } #mapEbB.on { font-weight: 700; }
 #mapEb button[data-p] { width: 20px; height: 26px; display: grid; place-items: center; } #mapEb button[data-p]::before { content: ''; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--pc); } #mapEb button[data-p].on::before { background: var(--pc); }
+#mapEb[hidden], #mapOben[hidden] { display: none; }
+#mapOben { flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-inline: 14px; }
+#mapPanel #mapOben #mapOpts { display: contents; color-scheme: inherit; }
+#mapPanel #mapOben #mapOpts .mapAllL { color: var(--fg); font-size: 13px; gap: 5px; white-space: nowrap; } #mapPanel #mapOben #mapOpts input { accent-color: var(--accent); } #mapPanel #mapOben #mapOpts select { min-height: 0; margin: 0; padding: 3px 6px; font-size: 13px; max-width: 150px; }
+#mapPanel #mapOben #mapOpts #mapPer { flex-direction: row; gap: 4px; } #mapPanel #mapOben #mapPer button { display: inline-flex; align-items: center; gap: 5px; min-height: 0; margin: 0; padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--muted); font-size: 13px; } #mapPanel #mapOben #mapPer button.on { color: var(--fg); background: color-mix(in srgb, var(--pc) 22%, transparent); border-color: var(--pc); } #mapPanel #mapOben #mapPer .n { float: none; color: var(--muted); font-size: 11px; }
+#mapOben #mapZeitB { min-height: 0; margin: 0; padding: 4px 11px; border: 1px solid var(--line); border-radius: 8px; font-size: 13px; white-space: nowrap; } #mapOben #mapZeitB.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
 #mapEb button:focus-visible, #mapFold:focus-visible { outline: 2px solid #1f4fd8; outline-offset: -2px; }
 #mapPanel #mapOpts { position: absolute; left: 8px; top: 40px; z-index: 4; margin: 0; display: flex; flex-direction: column; align-items: stretch; flex-wrap: nowrap; gap: 6px; max-height: calc(100% - 50px); overflow: auto; background: rgba(255,255,255,.96); color: #222; border: 1px solid rgba(0,0,0,.25); border-radius: 8px; padding: 8px 10px; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
 #mapOpts { color-scheme: light; } #mapPanel #mapOpts .mapAllL { justify-content: flex-start; gap: 7px; } #mapPanel #mapOpts input { flex: none; width: 15px; height: 15px; min-height: 0; margin: 0; accent-color: #1f4fd8; }
@@ -4313,10 +4302,11 @@ html[data-tab=karte] :is(#mapFull, #mapClose, #mapPanel .pinB, #zlDlg .zlHead .d
 #mapInfo .mzText { display: flex; gap: 10px; align-items: flex-start; } #mapInfo .mzText > div { min-width: 0; } #mapInfo .mzText h4 { margin: 2px 0; font-size: 15px; } #mapInfo .mzText h4 small { color: var(--muted); font-weight: 400; } #mapInfo .mzText p { margin: 3px 0; line-height: 1.45; } #mapInfo p.sub { line-height: 1.6; }
 #mapInfo .mzGross { margin: 0 0 8px; } #mapInfo .mzGross img { display: block; width: 100%; max-height: 320px; object-fit: contain; border-radius: 6px; background: color-mix(in srgb, var(--fg) 6%, transparent); } #mapInfo .mzGross small { font-size: 11px; color: var(--muted); } #mapInfo .mzGross a { color: inherit; text-decoration: underline; cursor: pointer; }
 #mapInfo .fuZ { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 0; height: auto; margin: 0; padding: 5px 4px; border: 0; border-radius: 6px; background: none; box-shadow: none; color: var(--fg); font: inherit; text-align: start; cursor: pointer; } #mapInfo .fuZ:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); } #mapInfo .fuZ i { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: url(vfv-bilder/funde-zeitleiste.jpg) 0 0 / 800% auto; } #mapInfo .fuZ b { display: block; font-weight: 600; line-height: 1.3; } #mapInfo .fuZ small { color: var(--muted); }
+#mapInfo .fuZ .fuN { flex: none; min-width: 42px; text-align: center; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; } #mapInfo #mapTxF { width: 100%; box-sizing: border-box; margin: 4px 0 6px; }
 #mapInfo .mzBild { flex: none; width: 64px; height: 64px; min-width: 0; min-height: 0; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: url(vfv-bilder/funde-zeitleiste.jpg) 0 0 / 800% auto; cursor: pointer; }
 #mapInfo .mzLink { width: auto; min-height: 0; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; color: var(--accent); font: inherit; cursor: pointer; } #mapInfo .mzLink:hover { text-decoration: underline; }
 
-#mapWrap.zeit.hoch { flex-direction: row; } [dir="rtl"] #mapWrap.zeit.hoch { flex-direction: row-reverse; } #mapWrap.hoch #mapCv { height: 100%; width: auto; min-width: 0; } #mapWrap.hoch #mapZoomB { right: 258px; } #mapWrap.hoch #mapLegend { right: 294px; max-width: min(300px, calc(100% - 310px)); }
+#mapWrap.zeit.hoch { flex-direction: row; } [dir="rtl"] #mapWrap.zeit.hoch { flex-direction: row-reverse; } #mapWrap.hoch #mapCv { height: 100%; width: auto; min-width: 0; } #mapWrap.hoch #mapZoomB { right: 258px; }
 #mapWrap.hoch #mapZeit { width: 250px; box-sizing: border-box; display: flex; flex-direction: column; border-top: 0; border-inline-start: 1px solid var(--line); } #mapZeit .mzUnten strong { display: none; flex: 1 1 0; font-size: 14px; } #mapWrap.hoch #mapZeit .mzUnten strong { display: block; } #mapWrap.hoch #mapZeit :is(.mzOben, .mzSpur, .mzUnten [data-z="-1"], .mzUnten [data-z="1"]) { display: none; }
 #mapWrap.hoch #mapZeit .mzUnten { margin: 0; }
 .mzListe { flex: 1 1 0; min-height: 0; overflow-y: auto; margin: 2px 0; position: relative; } :is(#mapZeit, #mapVz) .mzListe h5 { position: sticky; top: 0; z-index: 1; margin: 0; padding: 5px 4px 3px; background: var(--bg); color: var(--muted); font-size: 11.5px; }
@@ -4358,6 +4348,7 @@ html[data-tab=karte] :is(#mapFull, #mapClose, #mapPanel .pinB, #zlDlg .zlHead .d
 #fmHead:has(#fmArt):has(.psJahr) .rgZeit { display: none; }
 #fmHead:has(#fmArt) .fmBtns { order: 2; margin: 0; gap: 5px; } #fmHead:has(#fmArt) .fmBtns button { margin: 0; padding: 1px 8px; border: 1px solid var(--line); border-radius: 10px; background: none; color: var(--accent); font: inherit; font-size: 12.5px; } #fmHead:has(#fmArt) .fmBtns button:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 #fmHead:has(#fmArt) .psKopf { order: 4; } #fmHead:has(#fmArt) .wcScope { order: 5; }
+#mapInfo .fuZ[hidden] { display: none; }
 /* Liste aller Eigennamen */
 #apBody .nmKopf + .apThTools { position: sticky; top: 46px; z-index: 2; margin: 0; padding: 8px 0; background: var(--bg); } #allPanel.docked .nmKopf + .apThTools { background: var(--side-bg); }
 #apBody .nmB { margin: 12px 0 2px; font-size: 14px; color: var(--muted); } #apBody .nmListe .apThWords { margin: 2px 0; }

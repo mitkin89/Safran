@@ -316,14 +316,13 @@ function create(host) {
       const by = new Map();
       for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1], texts: [] }); const o = desc(id); by.get(k).texts.push({ id, sig: o.b, title: x.intro ? o.d : o.d, note: kw(x) }); }
       if (!by.size) { $('#inMap').title = t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); return; }
-      for (const v of by.values()) v.n += ' · ' + (v.texts.length === 1 ? t('1 Eintrag') : t('{} Einträge', v.texts.length));
-      window.__mapOpenSites(label, [...by.values()], id => { pushNav(); if (all) catalog = true; qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); });
+      window.__mapOpenSites(label, [...by.values()], id => { pushNav(); if (all) catalog = true; qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); }, all ? 'i' : '');
     };
     $('#inMap').onclick = () => { if (!data() || !window.__mapOpenSites) return; mapIds([...new Set(host.$$('#inBody .inE[data-id]').map(e => e.dataset.id))], $('#inTitle').textContent); };
     if (window.Xref) window.Xref.register('inscr', { schemes: ['inscr'], has: title => !!data() && index().has(normBook(title)), query: xrefs, reverse: xrefsBack,
       show: (_, id) => load().then(() => { pushNav(); catalog = true; qSec = id; qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); }).catch(() => {}),
       label: (_, id) => { if (!data() || !data().ins[id]) return ''; const o = desc(id); return o.b + ' · ' + o.d; } });
-    window.__inscrMapAll = async () => { await load(); return mapIds(Object.keys(data().ins), t('Inschriften · alle Fundorte'), true); };
+    window.__inscrMapAll = async () => { await load(); return mapIds(Object.keys(data().ins), t('Inschriften und Papyri'), true); };
     $('#inFilter').addEventListener('input', () => { const v = $('#inFilter').value; if (catalog) qCat = v; else qSec = v; render(); });
     let fs = 1; try { fs = +localStorage.getItem('inFontSize') || 1; } catch { /* ohne Speicher */ }
     const setFs = v => { fs = Math.min(1.8, Math.max(0.7, Math.round(v * 10) / 10)); try { localStorage.setItem('inFontSize', String(fs)); } catch { /* ohne Speicher */ } $('#inBody').style.fontSize = fs === 1 ? '' : fs + 'em'; };

@@ -516,8 +516,8 @@ function create(host) {
       button.title=I18N.t('Fundorte der angezeigten Texte auf der Karte zeigen');
       // je Fundort die Texte (COS-Sigle und Titel bzw. TUAT-Fundstelle) für die Ortsinfo der Karte
       const textOf=k=>{const [kind,id]=k.split(' ');if(kind==='COS'){const d=docOf(id);return {id:k,sig:k,title:d[0],note:d[1]?langName(d[1]):''};}const t=tuText(id);return {id:k,sig:t?t[0]+', '+I18N.t('S. {}',t[1]):k,title:t?tuTitle(t):''};};
-      const sites=by.map(p=>({n:p.name+' · '+(p.ids.size===1?I18N.t('1 Text'):I18N.t('{} Texte',p.ids.size))+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat,texts:[...p.ids].map(textOf)}));
-      window.__mapOpenSites(label,sites,k=>{const x=textOf(k),f=$('#anFilter');if(all&&!catalog){catalog=true;cosView='';render();}f.value=catalog||!k.startsWith('COS ')?x.title:k.slice(4);f.dispatchEvent(new Event('input'));$('#anetPanel').hidden=false;});
+      const sites=by.map(p=>({n:p.name,uns:!!p.uncertain,lon:p.lon,lat:p.lat,texts:[...p.ids].map(textOf)}));
+      window.__mapOpenSites(label,sites,k=>{const x=textOf(k),f=$('#anFilter');if(all&&!catalog){catalog=true;cosView='';render();}f.value=catalog||!k.startsWith('COS ')?x.title:k.slice(4);f.dispatchEvent(new Event('input'));$('#anetPanel').hidden=false;},all?'c':'');
     }catch{button.title=I18N.t('Die Daten konnten nicht geladen werden.');}
   }
   $('#anMap').onclick=()=>{
@@ -530,7 +530,7 @@ function create(host) {
     }
     return mapTexts(ids,tuIds,$('#anTitle').textContent);
   };
-  window.__anetMapAll=async()=>{await load();return mapTexts(Object.keys(data().docs),Object.keys(tuat().t).filter(id=>!tuat().t[id][5]),I18N.t('ANET · alle Fundorte (COS, TUAT)'),true);};
+  window.__anetMapAll=async()=>{await load();return mapTexts(Object.keys(data().docs),Object.keys(tuat().t).filter(id=>!tuat().t[id][5]),I18N.t('Altorientalische Texte'),true);};
   $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; nav.length = 0; render(); };
   $('#anHelp').onclick = () => { legend = !legend; $('#anHelp').classList.toggle('on', legend); if (catalog) { catalog = false; cosView = ''; } render(); };
   $('#anFilter').addEventListener('input', () => { const v = $('#anFilter').value.trim(); if (catalog) { qCat = v; cosView = ''; } else qChap = v; render(); });

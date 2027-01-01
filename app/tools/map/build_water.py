@@ -61,6 +61,7 @@ for f in files:
         c = [(q[0], q[1]) for q in g['coordinates']]
         if len(c) < 2 or not any(W <= a <= E and S <= b <= N for a, b in c): continue
         seen.add(p['id']); en = (p.get('name_en') or '').strip(); loc = (p.get('name') or '').strip(); key = en or loc
+        if re.search(r'Wadi al[- ]Hasa', key) and c[0][0] < 35: key = ''   # gleichnamiger Bach im Sinai, nicht der Sered
         if key: named[key].append((c, loc, p['waterway']))
         else: unnamed.append((c, p['waterway']))
 def pieces(lines):

@@ -33,7 +33,7 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("!document.querySelector('#mapPanel').hidden",'Karte offen');
  await js("{const P=document.querySelector('#mapPanel');if(P.classList.contains('docked'))P.querySelector('.pinB')?.click()}");await new Promise(r=>setTimeout(r,500));
  await js("{const P=document.querySelector('#mapPanel');P.style.width='820px';P.style.height='860px';document.querySelector('#mapWrap').style.flex='0 0 420px';window.dispatchEvent(new Event('resize'))}");await new Promise(r=>setTimeout(r,500));
- await js("document.querySelector('#mapAnetAll')?.click()");
+ await js("window.__anetMapAll?.()");
  await new Promise(r=>setTimeout(r,1200));
  await js("window.dispatchEvent(new Event('resize'))");await new Promise(r=>setTimeout(r,800));
  await js("document.querySelector('#mapZin').click()");await new Promise(r=>setTimeout(r,900));
