@@ -1110,10 +1110,10 @@ window.LibraryMap = (() => {
     return P.length ? BM.places.map((p, i) => i).filter(i => (BM.places[i][4] || []).some(v => v[0] === b && (v[1] === c || v[1] === c + 1)) && mapInMap(BM.places[i]) && nah(mapPx(BM.places[i])) < 3) : [];
   }
   function zeitOrte(s) {
-    const names = {}, set = new Set();
+    const names = {}, set = new Set(); if (!s.fund) /* ein Fund steht für sich: ohne die Orte der Ereignisse seiner Zeit */
     ZT.list.forEach(x => { if (x.sec === s.sec && x !== s) x.i.forEach((i, n) => { if (i >= 0) names[i] ||= x.orte[n].n; }); }); s.i.forEach((i, n) => { if (i >= 0) { names[i] = s.orte[n].n; set.add(i); } });
     if (MP.route) for (const i of wegOrte(MP.route)) { names[i] ||= zeitName(i); set.add(i); }
-    const list = Object.keys(names).map(i => ({ i: +i, vs: [] })); MP.over = { label: `${s.wann} · ${s.name}`, list, names, zeit: true }; MP.cur = list; MP.vsel = set; zeitWegStand();
+    const list = Object.keys(names).filter(i => !s.fund || mapInMap(BM.places[i])).map(i => ({ i: +i, vs: [] })); MP.over = { label: `${s.wann} · ${s.name}`, list, names, zeit: true }; MP.cur = list; MP.vsel = set; zeitWegStand();
   }
   function zeitGo(k, sanft, weg, ohne) { // ohne: nur das Ereignis, ohne die Karte, die sonst dazugehört
     k = Math.max(0, Math.min(ZT.list.length - 1, k)); const s = ZT.list[k]; ZT.k = k; MP.jer = false; mapJerBtn();
@@ -1121,7 +1121,8 @@ window.LibraryMap = (() => {
     zeitStand(); mapInfo(); host.$('#mapScroll').scrollTop = 0; cancelAnimationFrame(ZT.raf);
     const E1 = !weg && !ohne && eins(0, s.id); if (E1?.[2]) { blattZeigen(E1[2], true); return; }
     if (E1) { MP.over.reich = window.GEBIETE.find(x => x.id === E1[1]); MP.over.mit = true; zeitStand(); mapInfo(); if (MP.ok) gebGanz(); return; }
-    if (!MP.ok) return; const a = [MP.s, MP.tx, MP.ty]; zeitFit(); const z = [MP.s, MP.tx, MP.ty], fertig = () => { [MP.s, MP.tx, MP.ty] = z; MP.fit = z.slice(); mapDraw(); };
+    if (!MP.ok) return; if (s.fund && !MP.cur.length) { mapDraw(); return; } // Fundort außerhalb der Karte: sie bleibt, wo sie ist
+    const a = [MP.s, MP.tx, MP.ty]; zeitFit(); const z = [MP.s, MP.tx, MP.ty], fertig = () => { [MP.s, MP.tx, MP.ty] = z; MP.fit = z.slice(); mapDraw(); };
     if (!sanft || matchMedia('(prefers-reduced-motion: reduce)').matches) { fertig(); return; }
     const { w, h } = mapSize(), mx = [w / 2, h / 2], c = v => [(mx[0] - v[1]) / v[0], (mx[1] - v[2]) / v[0]], ca = c(a), cz = c(z); let t0 = 0; [MP.s, MP.tx, MP.ty] = a; MP.fit = null; // Kartenmitte und Zoom gleitend zum Ziel
     const schritt = ts => { t0 ||= ts; const q = Math.min(1, (ts - t0) / 450), e = q < .5 ? 2 * q * q : 1 - (2 - 2 * q) ** 2 / 2; if (q >= 1 || !MP.over?.zeit) { if (MP.over?.zeit) fertig(); return; } const sc = a[0] * (z[0] / a[0]) ** e; MP.s = sc; MP.tx = mx[0] - (ca[0] + (cz[0] - ca[0]) * e) * sc; MP.ty = mx[1] - (ca[1] + (cz[1] - ca[1]) * e) * sc; mapDraw(); ZT.raf = requestAnimationFrame(schritt); };
@@ -1129,10 +1130,11 @@ window.LibraryMap = (() => {
   }
   // blasser Ort eines anderen Ereignisses derselben Zeit: dorthin springen (das nächstgelegene Ereignis an diesem Ort)
   function zeitVon(i) { if (!MP.over?.zeit || MP.sel >= 0 || !MP.vsel || MP.vsel.has(i)) return null; const sec = ZT.list[ZT.k].sec; let best = null; ZT.list.forEach((s, k) => { if (s.sec === sec && s.i.includes(i) && (best == null || Math.abs(k - ZT.k) < Math.abs(best - ZT.k))) best = k; }); return best; }
+  const FERN = { '31.63,22.34': 'im Süden Ägyptens', '53.167,30.194': 'im Süden Irans' }; // Fundorte außerhalb der Karte
   function zeitInfo() {
-    const s = ZT.list[ZT.k], t = I18N.t.bind(I18N), fo = s.orte.filter(o => o.f).map(o => o.n), W = s.alle, unten = !host.$('#mapWrap').classList.contains('hoch'); // steht die Liste daneben, sind die Wege dort
+    const s = ZT.list[ZT.k], t = I18N.t.bind(I18N), fern = n => s.fund && s.i[n] >= 0 && !mapInMap(BM.places[s.i[n]]), fo = s.orte.map((o, n) => o.f ? o.n + (fern(n) && FERN[String(o.key)] ? `, ${t(FERN[String(o.key)])}` : '') : '').filter(Boolean), W = s.alle, unten = !host.$('#mapWrap').classList.contains('hoch'); // steht die Liste daneben, sind die Wege dort
     if (MP.over.reich && !MP.over.mit) return gebInfo();
-    return window.__zeitStationen.text(s.id) + blattInfo(s) + `<div class="sub">${fo.length ? `${host.esc(t('Gefunden in'))} ${host.esc(fo.join(', '))} · ` : ''}${s.i.map((i, n) => i < 0 ? '' : `<span class="chip" data-i="${i}">${host.esc(s.orte[n].n)}</span>`).join(' ')}</div>` +
+    return window.__zeitStationen.text(s.id) + blattInfo(s) + `<div class="sub">${fo.length ? `${host.esc(t('Gefunden in'))} ${host.esc(fo.join(', '))} ${s.i.some((i, n) => i >= 0 && !fern(n)) ? '· ' : ''}` : ''}${s.i.map((i, n) => i < 0 || fern(n) ? '' : `<span class="chip" data-i="${i}">${host.esc(s.orte[n].n)}</span>`).join(' ')}</div>` +
       (W.length ? `${unten ? `<div class="sub">${host.esc(t('Wege'))}: ${W.map(r => `<span class="chip${MP.route === r ? ' on' : ''}" data-rt="${MP.route === r ? '' : host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>` : ''}${MP.route ? `<div class="rt"><div class="sub"><b>${host.esc(mapRouteTitle(MP.route))}</b> · ${mapRefLinkTxt(MP.route.ref)}</div>${wegListe(MP.route)}${wegQuelle(MP.route)}</div>` : ''}` : '') + gebInfo();
   }
   function zeitWegStand() { // Wege unter dem gewählten Ereignis aufklappen, den gezeichneten hervorheben
@@ -1260,6 +1262,7 @@ window.LibraryMap = (() => {
       const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
       const gb = e.target.closest('[data-geb]'); if (gb) { if (gb.dataset.geb === 'ganz') gebGanz(); else if (!MP.over?.zeit) gebSetz(null); else if (MP.over.reich) zeitGo(ZT.k, true, null, true); else { host.$('#mapGeb').click(); mapInfo(); } return; }
       const wr = e.target.closest('[data-wer]'); if (wr) { mapFull(false); window.__zeitStationen.wer(wr.dataset.wer, wr.dataset.wo); return; }
+      const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); window.api?.openExternal?.(ax.dataset.url); return; }
       const zt = e.target.closest('[data-zeit]'); if (zt) { window.__zeitleiste(zt.dataset.zeit); return; }
       const pa = e.target.closest('[data-pa]'); if (pa) { MP.pacts?.[+pa.dataset.pa]?.run(); return; }
       const rt = e.target.closest('[data-rt]'); if (rt) { if (rt.dataset.rt && MP.over?.weg) mapWeg(rt.dataset.rt); else mapRouteSet(rt.dataset.rt); return; }

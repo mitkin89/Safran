@@ -1692,7 +1692,7 @@
     '{} Belege in {} von 39 Büchern': '{} occurrences in {} of 39 books',
     'Am häufigsten:': 'Most frequent:',
     'Klick auf einen Balken zeigt die Stellen des Buches': 'click a bar to list the verses of that book',
-    'Gleich geschrieben:': 'Same spelling:', 'meist {} genannt': 'mostly called {}', 'Alle Eigennamen auflisten': 'List all proper names', 'Eigennamen': 'Proper names', 'Eigennamen im Tanach': 'Proper names in the Tanakh', '👤 Personen': '👤 People', '📍 Orte': '📍 Places', 'Völker und andere': 'Peoples and others', 'Anfang und Ende der Wege': 'Start and end of the routes',
+    'Gleich geschrieben:': 'Same spelling:', 'meist {} genannt': 'mostly called {}', 'im Süden Ägyptens': 'in southern Egypt', 'im Süden Irans': 'in southern Iran', 'Alle Eigennamen auflisten': 'List all proper names', 'Eigennamen': 'Proper names', 'Eigennamen im Tanach': 'Proper names in the Tanakh', '👤 Personen': '👤 People', '📍 Orte': '📍 Places', 'Völker und andere': 'Peoples and others', 'Anfang und Ende der Wege': 'Start and end of the routes',
     'Belegte Formen der ausgewählten Quellen, nach Lemma, Wortart, Stamm und Zeitform geordnet; die Zahl nennt die Häufigkeit. Mehrdeutig bestimmte Formen stehen unter ihrer ersten Bestimmung.': 'Attested forms of the selected sources, ordered by lemma, part of speech, stem and tense; the number gives the frequency. Ambiguously analysed forms appear under their first analysis.',
     'Dieses Wort': 'This word',
     '{} · {} Wörter': '{} · {} words',

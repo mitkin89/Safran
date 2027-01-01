@@ -2,6 +2,8 @@
 window.I18N_HE = {
 "exact": {
     "meist {} genannt": "נקרא לרוב {}",
+    "im Süden Ägyptens": "בדרום מצרים",
+    "im Süden Irans": "בדרום איראן",
     "Alle Eigennamen auflisten": "רשימת כל השמות הפרטיים",
     "Eigennamen": "שמות פרטיים",
     "Eigennamen im Tanach": "שמות פרטיים בתנ״ך",
