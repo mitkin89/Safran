@@ -3288,7 +3288,7 @@
       { icon: '📝', label: 'Notizen', run: () => document.querySelector('nav button[data-tab=notes]')?.click() },
       { icon: '📖', label: 'Lesen', run: () => document.querySelector('nav button[data-tab=read]')?.click() },
     ] });
-  window.__safranShowRoute = id => { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapRouteSet(id))); }; // Person in der Wortkarte → Weg auf der Karte
+  window.__safranShowRoute = id => { mapUI.mapWeg(id); }; // Person in der Wortkarte → Weg auf der Karte
   // Apparat → Wortkarte: das MT-Wort des Eintrags über seine Bestimmung im Lesetext öffnen (eindeutig), sonst über die Schreibung
   document.addEventListener('click', e => { const b = e.target.closest('.tcLemma'); if (!b) return; e.stopPropagation();
     const bare = x => String(x).replace(/[^\u05d0-\u05ea]/g, ''), words = b.textContent.trim().split(/\s+/), want = bare(words[0]);

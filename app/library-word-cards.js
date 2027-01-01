@@ -348,11 +348,6 @@ window.LibraryWordCards = (() => {
     const gl=e=>I18N.lang==='de'&&e.lem[2]?e.lem[2]:e.lem[1],dup=new Set(entries.map(gl).filter((g,i,a)=>a.indexOf(g)!==i));
     return `<span class="fmHomonyms" role="group" aria-label="${host.esc(I18N.t(members ? 'Wurzel' : 'Einträge mit denselben Konsonanten:'))}">${members?'':`<span class="fmHmLbl">${host.esc(I18N.t('Gleich geschrieben:'))}</span>`}${entries.map(e=>`<button type="button" class="wcTrHm${e.id===lemma&&!members?' on':''}" data-lem="${host.esc(e.id)}" aria-pressed="${e.id===lemma&&!members}" title="${host.esc(I18N.t('Lexikoneintrag wechseln: {} Belege im Tanach, Strong {}.',e.total,e.id))}"><bdi class="fmLemma" lang="he" dir="rtl">${host.esc(e.lem[0])}</bdi> ${host.esc(gl(e))}${dup.has(gl(e))?` <small class="fmHmId">${host.esc(e.id)}</small>`:''} <small>${e.total}</small></button>`).join('')}</span>`;
   }
-  // Bedeutung des Namens (DAHPN) als Zeile im Kopf der Wortkarte
-  function wcMeaning(sec) {
-    const m = sec.dataset.meaning, head = host.$('#fmHead'); if (!m || !head || head.querySelector('.fmMeaning')) return;
-    head.querySelector('.fmCnt')?.insertAdjacentHTML('afterend', `<span class="fmMeaning" title="${host.esc(I18N.t('Namensdeutung nach DAHPN'))}">„${host.esc(m)}“ <small class="muted">DAHPN</small></span>`);
-  }
   // Wortkarte eines Eigennamens: feste Plätze in der Reihenfolge der Leserfragen (Wer? – Ort – Bedeutung – Fundstücke – Vorkommen – Grammatik),
   // damit die nachgeladenen Abschnitte nicht nach Ladezeit durcheinander stehen
   const wcIsName = (lem, family) => !family && !!lem && /^[A-ZÄÖÜ]/.test(lem[1] || '');
@@ -363,9 +358,18 @@ window.LibraryWordCards = (() => {
   }
   const wcGloss = g => String(g || '').replace(/\.\s+(Vergleiche|Siehe auch|Compare|See also)\b.*$/, '').trim();
   const WC_POS = { V: 'Verb', N: 'Substantiv', A: 'Adjektiv', Np: 'Eigenname', D: 'Adverb', P: 'Pronomen', R: 'Präposition', C: 'Konjunktion', T: 'Partikel' };
-  // Eigenname: ohne Grammatikfilter; „Eigenname“ mit 👤 (Person) oder 📍 (Ort) steht oben neben „Wortkarte“
+  // Eigenname: ohne Grammatikfilter; „Eigenname“ mit 👤 (Person) oder 📍 (Ort) steht neben dem Namen und führt zur Namensdeutung (sonst zu Ort oder Personen)
   const isName = (id, family) => { const p = (window.OSHB_LEMMA_POS || {})[id], l = (window.OSHB_LEMMAS || {})[id]; return !family && !!l && (p ? p[0] === 'Np' : /^[A-Z]/.test(l[1] || '')); };
-  const wcArt = sym => { const el = host.$('#fmArt'); if (el) { el.hidden = sym == null; el.textContent = sym == null ? '' : (sym ? sym + ' ' : '') + I18N.t('Eigenname'); } };
+  const wcArt = sym => {
+    const head = host.$('#fmHead'); if (sym == null) { head.querySelector('#fmArt')?.remove(); return; }
+    let el = head.querySelector('#fmArt');
+    if (!el) {
+      el = document.createElement('button'); el.type = 'button'; el.id = 'fmArt'; el.title = I18N.t('Zur Namensdeutung und den Trägern des Namens');
+      el.onclick = () => { fmShowTab('card'); const c = host.$('#wcBody'); (['dahpn', 'place', 'person'].map(n => c.querySelector(`[data-slot="${n}"] > *`)).find(Boolean) || c).scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+      (head.querySelector('.fmUsual') || head.querySelector('.fmGloss'))?.after(el);
+    }
+    el.textContent = (sym ? sym + ' ' : '') + I18N.t('Eigenname');
+  };
   const wcPos = id => { const p = (window.OSHB_LEMMA_POS || {})[id]; return p && WC_POS[p[0]] ? I18N.t(WC_POS[p[0]]) : ''; };
   async function openForms(lemma, info, tab, rest) { // rest: Verlaufseintrag, dessen Zustand wiederhergestellt wird (Zurück/Vor)
     fmHistOpen(false, lemma, info, tab, rest);corpora.reset();
@@ -399,12 +403,12 @@ window.LibraryWordCards = (() => {
     host.$('#fmHead .fmGloss')?.insertAdjacentHTML('afterend',fmHomonyms(D,lemma,mdl.members));
     const name = isName(lemma, family); if (name) wcArt('');
     const cur = info && info.m ? window.Forms.analyze(info.word, info.m, info.l) : null;
-    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Formen: verschiedene Schreibungen des Wortes im Text, mit Vokalen, Vorsilben und Endungen gezählt'))}"`}>${!family && !name && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : (!name && window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds)) : I18N.t('{} Belege im Tanach', wcNum(mdl.total))))}</span>`);
+    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Formen: verschiedene Schreibungen des Wortes im Text, mit Vokalen, Vorsilben und Endungen gezählt'))}"`}>${!family && !name && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : name ? '' /* steht schon bei „Vorkommen“ */ : (window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds)) : I18N.t('{} Belege im Tanach', wcNum(mdl.total))))}</span>`);
     if (!family) registerRow({ lemma }, token);
     if (!family && window.LibraryThings) window.LibraryThings.categoriesOf(lemma).then(cats => { // SDBH-Kategorie neben der Wortart
       const cnt = host.$('#fmHead .fmCnt'); if (token !== wcToken || !cats.length || !cnt || cnt.querySelector('.fmCat')) return;
       const html = cats.map(c => `<button type="button" class="fmCat" data-code="${host.esc(c.code)}" title="${host.esc(I18N.t('Alle Wörter dieser Kategorie im Tanach') + ' · SDBH: ' + c.en + ' · ' + I18N.t('{} von {} Belegen', wcNum(c.n), wcNum(c.total)))}">${host.esc(c.top)}${c.fine ? ' › ' + host.esc(c.fine) : ''}</button>`).join(' / ');
-      const pos = cnt.querySelector('.fmPos'); if (pos) pos.insertAdjacentHTML('afterend', ' · ' + html); else cnt.insertAdjacentHTML('afterbegin', html + ' · ');
+      const pos = cnt.querySelector('.fmPos'); if (pos) pos.insertAdjacentHTML('afterend', ' · ' + html); else cnt.insertAdjacentHTML('afterbegin', html + (name ? '' : ' · '));
       for (const b of cnt.querySelectorAll('.fmCat')) b.addEventListener('click', () => host.openThings?.(b.dataset.code));
     }).catch(() => {});
     // Löw (nur bei Pflanzen) und Krauss auch an der Tanach-Wortkarte, nach den Registern zur Mischna (gleiche Punktierung)
@@ -421,7 +425,7 @@ window.LibraryWordCards = (() => {
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
     wcRender(token, cur);
     // Personenname auf Fundstücken der Eisenzeit II (onomasticon.net), unter der Verteilung
-    if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.dahpn(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { wcSlot(card, 'dahpn', sec); wcMeaning(sec); } }); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) wcSlot(card, 'onoma', sec); }); }
+    if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.dahpn(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { wcSlot(card, 'dahpn', sec); } }); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) wcSlot(card, 'onoma', sec); }); }
     // Ort dieses Namens (Karte, OpenBible): Ereignisse am Ort aus der Gliederung und Orte in der Nähe
     if (!family && lem && window.__mapPlacesForHe && /^[A-ZÄÖÜ]/.test(lem[1] || '')) {
       const places = window.__mapPlacesForHe(lem[0]).slice(0, 2);

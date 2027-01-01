@@ -403,10 +403,30 @@ window.LibraryMap = (() => {
   const TANAKH_ORD = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi', 'Psalms', 'Proverbs', 'Job', 'Song of Songs', 'Ruth', 'Lamentations', 'Ecclesiastes', 'Esther', 'Daniel', 'Ezra', 'Nehemiah', 'I Chronicles', 'II Chronicles']; // Rückfallebene, falls ein Buch nicht in der Bibliothek ist
   const mapRouteTitle = r => I18N.lang === 'de' ? r.de : r.en;
   const mapLen = ln => { let s = 0; for (let k = 1; k < ln.length; k++) s += mapKm(ln[k - 1], ln[k]); return s; };
+  // Weg einer Person (aus Wortkarte oder Zeitleiste): auf der Karte stehen Anfang und Ende der Wege, nicht die Orte, die vorher offen waren.
+  // Zuerst zählt, was das Kapitel der Route nennt, sonst ein Ort desselben Buches dicht am Punkt; passt nichts, bleibt der Punkt ohne Namen
+  function wegEnden(R) {
+    const m = /^(.*) (\d+)(?::\d+)?(?:[–-](\d+):)?/.exec(R.ref || ''), bi = m ? BM.books.indexOf(m[1]) : -1, von = m ? +m[2] : 0, bis = m && +m[3] || von, set = new Map(); if (bi < 0) return [];
+    const ort = p => !/region|people|structure|tree|natural area/.test(p[1]) && p[0] !== 'City of David' /* dafür steht Jerusalem */, imBuch = BM.places.map((p, i) => ({ i, p, vs: p[4].filter(e => e[0] === bi) })).filter(x => x.vs.length);
+    for (const l of R.lines) { const weit = Math.max(7, Math.min(25, mapLen(l) * 0.04));
+      for (const c of [l[0], l[l.length - 1]]) {
+        const nah = imBuch.map(x => { const k = x.vs.filter(e => +e[1] >= von && +e[1] <= bis); return { ...x, k, d: mapKm(c, [x.p[2], x.p[3]]) }; }).filter(x => ort(x.p) && x.d <= (x.k.length ? weit : 2.5));
+        nah.sort((a, b) => !!b.k.length - !!a.k.length || (b.p[1] === 'settlement') - (a.p[1] === 'settlement') || Math.round(a.d / 3) - Math.round(b.d / 3) || b.p[4].length - a.p[4].length);
+        if (nah[0]) set.set(nah[0].i, nah[0].k.map(e => e[2]));
+      } }
+    return [...set].map(([i, vs]) => ({ i, vs }));
+  }
+  function mapWeg(id) {
+    const R = BR.find(r => r.id === id); if (!BM || !R) return; const list = wegEnden(R), q = host.$('#mapQ'), over = { label: mapRouteTitle(R), list, names: Object.fromEntries(list.map(c => [c.i, zeitName(c.i)])), weg: true };
+    if (q) { q.value = ''; host.$('#mapQList').hidden = true; }
+    mapPush(); MP.over = over; mapOpen(); MP.over = over; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = true;
+    requestAnimationFrame(() => requestAnimationFrame(() => mapRouteSet(id)));
+  }
   function mapRouteSet(id) {
+    if (MP.over?.weg && !id) { MP.over = null; MP.cur = mapChapPlaces(); }
     if (MP.rul && MP.rul.fromRoute) mapRulToggle(false);
     MP.route = BR.find(r => r.id === id) || null; MP.sel = -1; if (MP.over?.zeit && !MP.over.blatt) zeitOrte(ZT.list[ZT.k]);
-    if (MP.route) { const pts = MP.route.lines.flat().map(c => mapXY(c[0], c[1])), { w, h } = mapSize(); const x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0])), y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1])), pad = 60; MP.s = Math.min(Math.max(Math.min(w / (x1 - x0 + 2 * pad), h / (y1 - y0 + 2 * pad)), Math.min(w / BM.w, h / BM.h)), 3); MP.tx = w / 2 - (x0 + x1) / 2 * MP.s; MP.ty = h / 2 - (y0 + y1) / 2 * MP.s; }
+    if (MP.route) { const pts = [...MP.route.lines.flat(), ...(MP.over?.weg ? MP.cur.map(c => [BM.places[c.i][2], BM.places[c.i][3]]) : [])].map(c => mapXY(c[0], c[1])), { w, h } = mapSize(); const x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0])), y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1])), pad = 60; MP.s = Math.min(Math.max(Math.min(w / (x1 - x0 + 2 * pad), h / (y1 - y0 + 2 * pad)), Math.min(w / BM.w, h / BM.h)), 3); MP.tx = w / 2 - (x0 + x1) / 2 * MP.s; MP.ty = h / 2 - (y0 + y1) / 2 * MP.s; }
     mapDraw(); mapInfo();
   }
   function mapRouteDraw(g, r) {
@@ -433,7 +453,7 @@ window.LibraryMap = (() => {
   const mapText = (s, jahr) => window.__zeitStationen?.verlinkt ? window.__zeitStationen.verlinkt(s, jahr) : host.esc(s); // Stellen und Namen im Fließtext
   function mapRouteBox() {
     const R = MP.route, t = I18N.t.bind(I18N); let h = '';
-    if (R) { const tot = R.lines.map(mapLen); h += `<div class="rt"><h4>${host.esc(mapRouteTitle(R))}${I18N.lang === 'de' ? '' : ''} <span class="chip" data-rt="">✕ ${host.esc(t('Route ausblenden'))}</span></h4><div class="rtRef">${mapRefLinkTxt(R.ref)}</div><div class="sub">${R.lines.length} ${host.esc(t(R.lines.length > 1 ? 'Linien' : 'Linie'))} · ≈ ${Math.round(tot.reduce((a, b) => a + b, 0))} km (${host.esc(t('Luftlinie'))})</div>${wegListe(R)}${wegQuelle(R)}</div>`; }
+    if (R) { const tot = R.lines.map(mapLen); h += `<div class="rt"><h4>${host.esc(mapRouteTitle(R))}${I18N.lang === 'de' ? '' : ''} <span class="chip" data-rt="">✕ ${host.esc(t('Route ausblenden'))}</span></h4><div class="rtRef">${mapRefLinkTxt(R.ref)}</div><div class="sub">${R.lines.length} ${host.esc(t(R.lines.length > 1 ? 'Linien' : 'Linie'))} · ≈ ${Math.round(tot.reduce((a, b) => a + b, 0))} km (${host.esc(t('Luftlinie'))})</div>${wegListe(R)}${wegQuelle(R)}</div>`; if (MP.over?.weg) return h; }
     const bh = host.view?.group ? (window.KARTEN_BLAETTER || []).filter(b => [b.ref, ...(b.auch || [])].some(r => r.startsWith(`${kartenBuch()} ${kapHier()}:`))) : []; const gh = gebHier(); if (bh.length || gh.length) h += `<div class="sub blatt">${gh.map(x => `<button type="button" class="blB" data-gebw="${x.id}">▦ ${host.esc(gebSpr(x.name))}</button>`).join('')}${bh.map(b => `<button type="button" class="blB" data-blauf="${b.id}">🗂 ${host.esc(gebSpr(b.n))}</button>`).join('')}</div>`;
     const here = mapRoutesHere().filter(r => !R || r.id !== R.id);
     if (here.length) h += `<div class="sub">${host.esc(t('Routen in diesem Kapitel'))}: ${here.map(r => `<span class="chip" data-rt="${host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>`;
@@ -458,13 +478,13 @@ window.LibraryMap = (() => {
     mapPerCounts();
     if (MP.sel < 0) {
       const cur = mapCur(), hid = MP.cur.length - cur.length; let list = MP.grp ? cur.filter(c => MP.grp.includes(c.i)) : cur.slice(); if (MP.grp && !list.length) { MP.grp = null; list = cur.slice(); }
-      if (!MP.cur.length) { el.innerHTML = `<div class="sub">${host.esc(t('Zu diesem Kapitel sind keine Orte verzeichnet. „Alle Orte“ zeigt die ganze Karte.'))}</div>`; return; }
+      if (!MP.cur.length) { el.innerHTML = MP.over?.weg ? '' : `<div class="sub">${host.esc(t('Zu diesem Kapitel sind keine Orte verzeichnet. „Alle Orte“ zeigt die ganze Karte.'))}</div>`; return; }
       const occ = MP.sort === 'occ' && list.some(c => mapVn(c)), nm = c => BM.places[c.i][0];
       list.sort((a, b) => (occ ? (mapVn(a) || 1e9) - (mapVn(b) || 1e9) : 0) || nm(a).localeCompare(nm(b)) || a.i - b.i);
       const cnt = new Map(), no = new Map(); cur.forEach(c => cnt.set(nm(c), (cnt.get(nm(c)) || 0) + 1)); cur.slice().sort((a, b) => a.i - b.i).forEach(c => { if (cnt.get(nm(c)) > 1) { const k = (no.get('#' + nm(c)) || 0) + 1; no.set('#' + nm(c), k); no.set(c.i, k); } }); // gleichnamige Orte: ¹ ² …
       const chip = c => { const p = BM.places[c.i], v = mapVn(c); return `<span class="chip${MP.vsel && !MP.vsel.has(c.i) ? ' dim' : ''}" data-i="${c.i}" data-k="${host.esc((p[0] + ' ' + mapHe(p) + ' ' + (p[9] || '')).toLowerCase())}">${mapName(c.i, no.get(c.i))}${v ? `<span class="vn">${v}</span>` : ''}</span>`; };
       const head = MP.grp ? `${list.length} ${host.esc(t('Orte an dieser Stelle'))} · <span class="chip" data-i="-3">← ${host.esc(t('alle Orte des Kapitels'))}</span>`
-        : MP.over ? host.esc(t('Orte dieses Abschnitts')) + ': ' + host.esc(MP.over.label) + ' · <span class="chip" data-i="-2">← ' + host.esc(t('Kapitel')) + '</span>' : host.esc(t('Orte in diesem Kapitel')) + ' (' + cur.length + ')';
+        : MP.over ? (MP.over.weg ? host.esc(t('Anfang und Ende der Wege')) : host.esc(t('Orte dieses Abschnitts')) + ': ' + host.esc(MP.over.label)) + ' · <span class="chip" data-i="-2">← ' + host.esc(t('Kapitel')) + '</span>' : host.esc(t('Orte in diesem Kapitel')) + ' (' + cur.length + ')';
       el.innerHTML = `<div class="sub">${head}${hid ? ` · ${hid} ${host.esc(t('durch den Epochenfilter ausgeblendet'))}` : ''}` +
         (MP.vsel ? ` · <span class="chip on" data-i="-4" title="${host.esc(t('Hervorhebung aufheben'))}">${host.esc(t('Vers'))} ${MP.vnum}: ${MP.vsel.size} ✕</span>` : '') +
         (list.length > 2 && list.some(c => mapVn(c)) ? ` <span class="msort"><span class="chip${occ ? '' : ' on'}" data-sort="az">A–Z</span><span class="chip${occ ? ' on' : ''}" data-sort="occ" title="${host.esc(t('In der Reihenfolge des Textes; die kleine Zahl ist der Vers bzw. Abschnitt der ersten Nennung'))}">${host.esc(t('nach Vorkommen'))}</span></span>` : '') + '</div>' +
@@ -1130,7 +1150,7 @@ window.LibraryMap = (() => {
   function zeitLauf(on) { clearInterval(ZT.run); ZT.run = 0; if (on) ZT.run = setInterval(() => { const k = zeitNach(1); if (k == null || !MP.over?.zeit) zeitLauf(false); else if (MP.sel < 0) zeitGo(k, true); }, 4000); const b = host.$('#mapZeit [data-z="lauf"]'); if (b) { b.textContent = on ? '⏸' : '▶'; b.title = I18N.t(on ? 'Anhalten' : 'Abspielen'); b.setAttribute('aria-label', b.title); } }
   function zeitAus() { cancelAnimationFrame(ZT.raf); if (!MP.over?.zeit) { zeitLauf(false); return; } MP.over = null; MP.vsel = null; MP.route = null; zeitStand(); }
   // Weg aus der Suche: bei seinem Ereignis in der Zeitliste zeigen
-  async function mapWegGo(id) { try { await zeitLaden(); } catch { /* ohne Zeitleiste */ } const s = ZT.list?.find(x => x.alle.some(r => r.id === id)); if (s) zeitAn(s.id, null, id); else mapRouteSet(id); }
+  async function mapWegGo(id) { try { await zeitLaden(); } catch { /* ohne Zeitleiste */ } const s = ZT.list?.find(x => x.alle.some(r => r.id === id)); if (s) zeitAn(s.id, null, id); else mapWeg(id); }
   async function zeitAn(id, blatt, weg, reich) {
     if (!BM) return; try { await zeitLaden(); } catch { return; } const c = window.__zeitStationen.hier();
     id ||= c && window.__zeitStationen.zu(c.book, c.ch); const k = ZT.list.findIndex(s => s.id === id), offen = !host.$('#mapPanel').hidden;
@@ -1242,7 +1262,7 @@ window.LibraryMap = (() => {
       const wr = e.target.closest('[data-wer]'); if (wr) { mapFull(false); window.__zeitStationen.wer(wr.dataset.wer, wr.dataset.wo); return; }
       const zt = e.target.closest('[data-zeit]'); if (zt) { window.__zeitleiste(zt.dataset.zeit); return; }
       const pa = e.target.closest('[data-pa]'); if (pa) { MP.pacts?.[+pa.dataset.pa]?.run(); return; }
-      const rt = e.target.closest('[data-rt]'); if (rt) { mapRouteSet(rt.dataset.rt); return; }
+      const rt = e.target.closest('[data-rt]'); if (rt) { if (rt.dataset.rt && MP.over?.weg) mapWeg(rt.dataset.rt); else mapRouteSet(rt.dataset.rt); return; }
       const rl = e.target.closest('[data-rl]'); if (rl && MP.route) { const ln = MP.route.lines[+rl.dataset.rl]; mapElevLoad(); MP.rul = { on: true, pts: ln.map(c => [c[0], c[1], null]), cur: null, fromRoute: true }; host.$('#mapRulB').classList.add('on'); host.$('#mapCv').style.cursor = 'crosshair'; mapRulInfo(); mapDraw(); return; }
       const xr = e.target.closest('.mapText[data-xref]'); if (xr) { window.Xref?.show(xr.dataset.xref); return; }
       const tx = e.target.closest('.mapText[data-text]'); if (tx && MP.over && MP.over.onText) { MP.over.onText(tx.dataset.text); return; }
@@ -1267,7 +1287,7 @@ window.LibraryMap = (() => {
       get mapOpenList() { return mapOpenList; },
       get mapRefresh() { return mapRefresh; },
       get mapSelect() { return mapSelect; },
-      get mapRouteSet() { return mapRouteSet; },
+      get mapRouteSet() { return mapRouteSet; }, mapWeg,
       get mapVerseN() { return mapVerseN; },
       get mapVerseSet() { return mapVerseSet; },
       get mapVerseShow() { return mapVerseShow; },

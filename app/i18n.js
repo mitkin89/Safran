@@ -1692,7 +1692,7 @@
     '{} Belege in {} von 39 Büchern': '{} occurrences in {} of 39 books',
     'Am häufigsten:': 'Most frequent:',
     'Klick auf einen Balken zeigt die Stellen des Buches': 'click a bar to list the verses of that book',
-    'Gleich geschrieben:': 'Same spelling:',
+    'Gleich geschrieben:': 'Same spelling:', 'Zur Namensdeutung und den Trägern des Namens': 'To the meaning of the name and its bearers', 'Anfang und Ende der Wege': 'Start and end of the routes',
     'Belegte Formen der ausgewählten Quellen, nach Lemma, Wortart, Stamm und Zeitform geordnet; die Zahl nennt die Häufigkeit. Mehrdeutig bestimmte Formen stehen unter ihrer ersten Bestimmung.': 'Attested forms of the selected sources, ordered by lemma, part of speech, stem and tense; the number gives the frequency. Ambiguously analysed forms appear under their first analysis.',
     'Dieses Wort': 'This word',
     '{} · {} Wörter': '{} · {} words',
