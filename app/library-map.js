@@ -71,7 +71,7 @@ window.LibraryMap = (() => {
     window.__mapNear = (lim = 3) => { const out = [], only = p => p[4].length && p[4].every(e => BM.alma.has(e[0])), none = p => !p[4].some(e => BM.alma.has(e[0])); BM.places.forEach((a, i) => { for (let j = i + 1; j < BM.places.length; j++) { const b = BM.places[j]; if (Math.abs(a[3] - b[3]) > 0.05) continue; const d = km([a[2], a[3]], [b[2], b[3]]); if (d < lim && ((only(a) && none(b)) || (only(b) && none(a)))) out.push([a[0], b[0], +d.toFixed(2), a[5] || '', b[5] || '']); } }); return out; };
   }
   // Epoche eines Eintrags [Buch, Kapitel, Vers, Stelle?, Epoche?]: Bibel (OpenBible), 2. Tempel (Josephus/Makkabäer), sonst aus ALMA
-  const MPER = new Set(['B', 'S', 'T', 'A']); try { const v = JSON.parse(localStorage.getItem('mapPer') || 'null'); if (Array.isArray(v)) { MPER.clear(); v.forEach(x => MPER.add(x)); } } catch { /* egal */ }
+  const MPER = new Set(['B', 'S', 'T', 'A']); // gewählte Epochen; gelten nur zusammen mit „alle Orte“ und werden nicht gespeichert, sonst fehlten beim nächsten Öffnen Orte des Kapitels
   const mapPerOf = e => e[4] || (BM.nOrig != null && e[0] >= BM.nOrig && !(BM.alma && BM.alma.has(e[0])) ? 'S' : 'B');
   const mapPerOk = e => { const q = mapPerOf(e); return MPER.has(q === 'O' ? 'S' : q); };
   const mapPlaceOk = p => MPER.size === 4 || p[4].some(mapPerOk);
@@ -1241,10 +1241,12 @@ window.LibraryMap = (() => {
     host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
     host.$('#mapZeitB').onclick = zeitKnopf; host.$('#mapListe').onclick = zeitKnopf;
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
-    host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
-    const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { b.setAttribute('aria-pressed', String(MPER.has(b.dataset.p))); b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
+    // „alle Orte“ und Epochen gehören zusammen: Eine Epoche schaltet „alle Orte“ ein (nur ihre Orte), weitere kommen dazu; die letzte aus = wieder nur das Kapitel
+    const perAlle = (an, ks = MPORD) => { host.$('#mapAll').checked = an; MPER.clear(); ks.forEach(k => MPER.add(k)); perPaint(); mapDraw(); mapInfo(); };
+    host.$('#mapAll').onchange = e => perAlle(e.target.checked);
+    const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { const on = host.$('#mapAll').checked && MPER.has(b.dataset.p); b.setAttribute('aria-pressed', String(on)); b.classList.toggle('on', on); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
     perPaint();
-    for (const box of ['#mapPer', '#mapEb']) host.$(box).addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (MPER.has(k)) { if (MPER.size > 1) MPER.delete(k); } else MPER.add(k); perPaint(); try { localStorage.setItem('mapPer', JSON.stringify([...MPER])); } catch { /* egal */ } mapDraw(); mapInfo(); }); // die Epochen filtern auch die Orte des Kapitels; „alle Orte“ bleibt ein eigener Schalter
+    for (const box of ['#mapPer', '#mapEb']) host.$(box).addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (!host.$('#mapAll').checked) return perAlle(true, [k]); const ks = MPORD.filter(x => MPER.has(x) !== (x === k)); ks.length ? perAlle(true, ks) : perAlle(false); });
     try { host.$('#mapRegen').checked = localStorage.getItem('mapRegen') === '1'; } catch { /* egal */ } host.$('#mapRegen').onchange = e => { try { localStorage.setItem('mapRegen', e.target.checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); };
     host.$('#mapGebW').onchange = e => gebSetz(e.target.value);
     ['mapTowns', 'mapRoads', 'mapGeb'].forEach(id => { const el = host.$('#' + id); try { el.checked = localStorage.getItem(id) !== '0'; } catch { el.checked = true; } el.onchange = () => { try { localStorage.setItem(id, el.checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); }; });
