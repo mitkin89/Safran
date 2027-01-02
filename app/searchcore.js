@@ -272,7 +272,7 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
           const idx = wg.ok.map((x, i) => x ? i : -1).filter(i => i >= 0);
           const mm = { idx, toks: [...n.matchAll(/[\p{L}\p{N}]+/gu)].map(m => ({ w: m[0], s: m.index, e: m.index + m[0].length })) };
           const r = { rel: e.rel, title: e.title, heTitle: e.heTitle, versionTitle: e.versionTitle, kind: e.kind, path: p, loc: loc ? { path: loc.path, label: loc.label } : null, where: loc ? (loc.label ? `${loc.sectionLabel} · ${loc.label}` : loc.sectionLabel) : '' };
-          r.snippet = { before: '', hit: '', after: '' }; r.parts = S.snippetParts(n, mm);
+          r.snippet = { before: '', hit: '', after: '' }; r.parts = S.snippetParts(n, mm, 50, 70, str);
           if(match)r.alignment={macula:TanakhSyntax.load(e.title).alignment?.basis||null,bhsa:usesBhsa?bhsaIndex.alignment?.basis||null:null,variants:TanakhSyntax.load(e.title).alignment?.variants.filter(([ref])=>ref===p.slice(0,2).map(i=>i+1).join(':'))||[]};
           if(match)r.sentenceTree=require('./syntax-source-tree').get(e.title,p.slice(0,2).map(i=>i+1).join(':'),d.text,syntaxWords,match.positions);
           if (match) {r.syntax = match.evidence;if(match.explanation)r.explanation=match.explanation;
@@ -305,6 +305,7 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
     if (src && !(!matcher && !needW && !src.n.includes(q))) { // einfache Suche: Datei ohne den Suchtext sofort überspringen
       let locator = null, shown = 0, hits = 0, occ = 0;
       const N = src.n.split('\n'), WN = needW ? src.wn.split('\n') : null, WL = needW ? src.wl.split('\n') : null;
+      if (src.locs && !src.d?.text && e.kind === 'he' && /Westminster|Aleppo/.test(e.versionTitle || '') && !truncated) try { src.d = JSON.parse(await fs.readFile(path.join(dir, e.rel), 'utf8')); } catch { /* dann ohne Vokale */ } // im Browser kommt der Text aus dem Wortverzeichnis, ohne Vokale; beim Tanach lohnt es, die Datei dazuzuladen
       const ensure = () => { // Pfade/Struktur erst bei einem Treffer nachladen (bei Cache-Treffer ohne Parsen vorher)
         if (!src.d) { src.d = JSON.parse(require('fs').readFileSync(path.join(dir, e.rel), 'utf8')); src.paths = []; R.walkStrings(src.d.text, [], (_s, p) => src.paths.push(p)); }
       };
@@ -335,7 +336,9 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
           loc: loc ? { path: loc.path, label: loc.label } : null,
           where: loc ? (loc.label ? `${loc.sectionLabel} · ${loc.label}` : loc.sectionLabel) : '',
         };
-        if (mm) { r.snippet = { before: '', hit: '', after: '' }; r.parts = S.snippetParts(n, mm); }
+        const raw = e.kind === 'he' && src.d?.text ? p.reduce((x, k) => x == null ? x : x[k], src.d.text) : '', pt = !mm && raw ? S.pointed(raw, n, [{ s: pos, e: pos + q.length }]) : null;
+        if (mm) { r.snippet = { before: '', hit: '', after: '' }; r.parts = S.snippetParts(n, mm, 50, 70, raw); }
+        else if (pt) { const { s, e: z } = pt.hits[0]; r.snippet = { before: pt.n.slice(Math.max(0, s - 120), s), hit: pt.n.slice(s, z), after: pt.n.slice(z, z + 160) }; }
         else r.snippet = { before: n.slice(Math.max(0, pos - 60), pos), hit: n.slice(pos, pos + q.length), after: n.slice(pos + q.length, pos + q.length + 80) };
         r.words = mm ? [...new Set(mm.idx.map(i => mm.toks[i] && n.slice(mm.toks[i].s, mm.toks[i].e)).filter(Boolean))] : [q]; // gefundene Wörter (für die Markierung im Lesetext)
         r.sub = !mm; // ohne Wortvergleich: Teilstück eines Wortes
