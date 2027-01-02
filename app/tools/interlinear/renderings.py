@@ -81,6 +81,7 @@ PRON = set('er sie es ich du wir ihr ihn ihm ihnen mich mir dich dir uns euch si
 JUNK = set('und da so dann nun auch o ja denn aber doch also wie als daß dass der die das den dem des ein eine'.split())  # bei Verb/Nomen allein: Zuordnungsfehler
 POSS = re.compile(r'^(mein|dein|sein|unser|euer|eur|ihr)(e|en|em|er|es|m|n|s)?$')
 def clean(t):
+    t = re.sub(r"(?<=\w)['’]s?(?!\w)", '', t.replace('sraél', 'sraël'))  # „Jisraél's“ -> Jisraël (Genitiv und wechselnde Schreibung eines Namens)
     t = re.sub(r'[„“”‚‘’"«»,.;:!?()\[\]—–…]|\.\.\.', ' ', t)
     t = t.replace("'", ' ')
     w = t.split()
@@ -132,6 +133,7 @@ def content(form, pos='V', lem=''):  # Inhaltswörter einer Wiedergabe in Grundf
     if part and out: out[0] = part + out[0]
     return out
 # ----- Paradigma: Wiedergabe je Form der Formentabelle -----
+UML = str.maketrans('äöü', 'aou')
 CONJ = {'und', 'da', 'so', 'dann', 'aber', 'nun', 'auch', 'doch', 'also', 'denn'}  # Bindewörter am Anfang: stehen für das ו
 FUNCW = STOPW | AUX | ART | JUNK | PRON | CONJ
 LOWER = set()  # klein geschriebene Wörter der Übersetzungen (erster Durchlauf): „Sprach“ am Satzanfang -> „sprach“, „König“ bleibt
@@ -182,11 +184,13 @@ def group_title(g):  # Überschrift einer Gruppe (Deutsch: Infinitiv bei Verben)
     inf = [t[:-3] + ('n' if t[:-3].endswith(('er', 'el')) else 'en') if t.endswith('ten') and not t.endswith('eten') and t[:-3] + 'e' in g[3] and len(t) >= 7 else t for t in inf]
     if inf and verb: title = min(inf, key=lambda t: (len(t), -g[3].get(t, 0)))
     elif verb:  # schwaches Verb ohne Infinitiv-Beleg: zugesagt -> zusagen, antwortete -> antworten
-        t0 = max(g[3], key=lambda t: g[3][t]); b0 = re.sub(r'(eten|ete|et|ten|te|t)$', '', t0); title = b0 + ('n' if b0.endswith(('er', 'el')) else 'en')
+        t0 = max(g[3], key=lambda t: g[3][t]); b0 = re.sub(r'(eten|ete|et|ten|te|t|e)$', '', t0); b0 = re.sub(r'(?<=[bcdfgkmnpstzß])(l|(?<!t)r)$', r'e\1', b0); title = b0 + ('n' if b0.endswith(('er', 'el')) else 'en')
         if not title.endswith(('en', 'ern', 'eln')) or len(title) < 4: title = t0
     else:
         mx = max(g[3].values()); same = [t for t in g[3] if ' ' not in t and t == t.lower() and stem(t) == k and g[3][t] * 5 >= mx]  # Adjektive: gut statt guten
         title = min(same, key=lambda t: (len(t), -g[3][t])) if same and low * 2 > g[0] else max(g[3], key=lambda t: (g[3][t], -len(t)))
+        ez = [t for t in g[3] if t[:1].isupper() and ' ' not in t and stem(t) == k and g[3][t] * 20 >= mx]  # Nomen mit Umlaut-Mehrzahl in einer Gruppe: Sohn statt Söhne, Bruder statt Brüder
+        if ez and title[:1].isupper() and ' ' not in title and stem(title) != k: title = max(ez, key=lambda t: (g[3][t], -len(t)))
     return title
 def build(IL_SEL):  # zwei Durchläufe (Eigennamen sammeln, dann zählen) über die gewählten Übersetzungen
     global NAMESET
@@ -230,6 +234,7 @@ def build(IL_SEL):  # zwei Durchläufe (Eigennamen sammeln, dann zählen) über 
                     if not cw or (pos in 'VN' and all(w in JUNK for w in form.lower().split())):
                         continue  # nur Partikeln („Und“)
                     key = ' '.join(stem(w) for w in cw)
+                    if pos == 'N' and len(cw) == 1: key = key.translate(UML)  # Haus, Häuser -> eine Gruppe
                     e = acc.setdefault(lems[i - 1], {}).setdefault(key, [0, {}, {}, {}, key, {}])
                     e[0] += 1; fl = form.lower() if not form[:1].isupper() or len(form.split()) > 1 else form
                     e[1][fl] = e[1].get(fl, 0) + 1

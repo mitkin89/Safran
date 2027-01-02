@@ -15,7 +15,7 @@ const out = {};
 for (const [id, lem] of Object.entries(L)) {
   const [, en, de] = lem; if (!de || /^[A-Z]/.test(en)) continue;            // Eigennamen (englisch großgeschrieben) nicht anfassen
   const c = new Map(), by = new Map(), raw = new Set(); // Wiedergabe -> Belege gesamt / je Übersetzung; Grundformen, die auch wörtlich im Text stehen
-  for (const t of TR) for (const g of (R[t][id] || [[]])[0] || []) { if (!Array.isArray(g) || typeof g[0] !== 'string') continue; const n = g.slice(1).reduce((a, y) => a + (y[1] || 0), 0); c.set(g[0], (c.get(g[0]) || 0) + n); if (g.slice(1).some(y => String(y[0]).toLowerCase() === g[0].toLowerCase())) raw.add(g[0]); if (n >= 3) by.set(g[0], (by.get(g[0]) || 0) + 1); }
+  for (const t of TR) for (const g of (R[t][id] || [[]])[0] || []) { if (!Array.isArray(g) || typeof g[0] !== 'string') continue; const n = g.slice(1).reduce((a, y) => a + (y[1] || 0), 0); c.set(g[0], (c.get(g[0]) || 0) + n); if (g.slice(1).some(y => String(y[0]).toLowerCase().split(' ').pop() === g[0].toLowerCase())) raw.add(g[0]); if (n >= 3) by.set(g[0], (by.get(g[0]) || 0) + 1); }
   const all = [...c].sort((a, b) => b[1] - a[1]), total = all.reduce((a, x) => a + x[1], 0); if (total < MIN) continue;
   const old = de.split(/[,;]\s*/).map(norm).filter(Boolean);
   const oldN = all.filter(([w]) => old.some(o => norm(w) === o || norm(w).startsWith(o) || o.startsWith(norm(w)))).reduce((a, x) => a + x[1], 0);

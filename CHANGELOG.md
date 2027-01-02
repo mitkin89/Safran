@@ -2,6 +2,9 @@
 
 ### Unreleased
 
+- **Word card, tidier:** the usual meaning stands at the top (“segnen, preisen”, base meaning smaller), words spelled the same are folded, the choice of corpus sits with “Occurrences”, all searches are behind one button. Words now start with the translations, names with the person. Rare words (up to three occurrences) show their verses at once.
+- **Word card, translations:** new overview by verb stem (“Pi‘el: segnen”); the filters are folded. Renderings like “sageen” are repaired; singular and plural (Haus, Häuser) and spellings of a name (Jisraél’s, Jisraël) count together. Nouns with a suffix (“sein Name”) no longer count as construct pairs.
+- **Word card, dictionaries:** the entry for the chosen word comes first, other words of the same spelling are folded. The word field needs at least five occurrences, is left out for names and marks Aramaic words. Notes on counting are collected at the end.
 - **Septuagint renderings:** a preposition that is only implied in the Hebrew (“into the house” for plain בית) was counted as the rendering of the noun. Corrected in about 1,100 places: “house” is no longer rendered “into” or “in”.
 - **Clicked word:** the small window shows how often the word stands in the chapter, in the book and in the rest of the Tanakh.
 - **“Tummim” on the whole Torah (German):** Numbers (36 chapters) and Deuteronomy (34 chapters) are new. Genesis, Exodus and Leviticus are revised: the beginner level explains without technical terms or grammar references, each observation stands only once, and the comparisons of translations are shorter. “Für Profis” is unchanged.

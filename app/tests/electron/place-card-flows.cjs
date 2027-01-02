@@ -31,9 +31,9 @@ module.exports=async({js,waitFor,book})=>{
  await js("window.__MP.sel=-1;document.querySelector('#wcBody .plSec .plMap').click()");
  await waitFor("document.querySelector('#dockTabs [data-panel=map]').getAttribute('aria-selected')==='true'&&!document.querySelector('#mapPanel').hidden&&window.__MP.sel>=0",'Karte vorn mit dem Ort');
  await js("document.querySelector('#dockTabs [data-panel=forms]').click()");
- await waitFor("document.querySelector('#fmHead .wsearch')",'Wortkarte für die Suche');
+ await waitFor("document.querySelector('#formsPanel .wsearch')",'Wortkarte für die Suche');
  // „Im Tanach suchen“ öffnet die Suche
- await js("document.querySelector('#fmHead .wsearch').click()");
+ await js("document.querySelector('#formsPanel .wsearch').click()");
  await waitFor("document.querySelector('#sq').value==='יריחו'",'Suche geöffnet');
  await waitFor("document.querySelector('#sGo').textContent==='Suchen'",'Suche abgeschlossen (im Testprofil ist nur Genesis installiert, dort kein Jericho)',90000);
  assert.equal(await js("document.querySelectorAll('#sCatTree input:checked').length"),0,'keine Einschränkung auf Bücher');

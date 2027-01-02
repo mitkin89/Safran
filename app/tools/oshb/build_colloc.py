@@ -67,10 +67,10 @@ for e in manifest['items']:
         for vi, verse in enumerate(ch):
             ws = []
             for m in SPAN.finditer(verse):
-                ws.append((m.group(1).split('/')[-1], pos_of(m.group(2)), ACC.sub('', m.group(3)), m.start(), m.end(), state_of(m.group(2)), '/' in re.sub(r'/S[^/]*$', '', m.group(2))))
+                ws.append((m.group(1).split('/')[-1], pos_of(m.group(2)), ACC.sub('', m.group(3)), m.start(), m.end(), state_of(m.group(2)), '/' in re.sub(r'/S[^/]*$', '', m.group(2)), '/Sp' in m.group(2)))  # a[7]: Pronominalsuffix (שְׁמוֹ „sein Name“) steht nicht im Constructus zum nächsten Wort
             for i in range(len(ws) - 1):
                 a, b = ws[i], ws[i + 1]
-                if a[1] != 'N' or a[5] != 'c' or b[1] not in ('N', 'Np') or a[0] == b[0]: continue
+                if a[1] != 'N' or a[5] != 'c' or a[7] or b[1] not in ('N', 'Np') or a[0] == b[0]: continue
                 glue = verse[a[4]:b[3]]
                 sep = '־' if '־' in glue else ' '
                 k = (a[0], b[0])
