@@ -70,10 +70,6 @@
 
 ## Josua 20,8
 
-**Für Anfänger**
-
-- **„Der Jarden von Jericho“** (jarden jericho, יַרְדֵּן יְרִיחוֹ): Das meint offenbar den ganzen Fluss und nicht nur das Stück bei der Stadt. Er trägt den Namen der wichtigen Stadt an seinem Ufer (Daʿat Mikra).
-
 **Für Fortgeschrittene**
 
 - **Kein „und sie gaben“** (natenu, נָתְנוּ): Der Ort steht vorn. Darum folgt das Perfekt und nicht die Erzählform. So kann der Satz auch „sie *hatten* gegeben“ bedeuten.

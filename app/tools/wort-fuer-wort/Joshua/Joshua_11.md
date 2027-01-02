@@ -224,7 +224,6 @@
 **Für Anfänger**
 
 - **„Und er rottete aus“** (wajachret, וַיַּכְרֵת): In dem Wort steckt „schneiden“ (כרת). Mit demselben Verb „schneidet“ man einen Bund, wie in Kapitel 9.
-- **„Anaw“** (anaw, עֲנָב): Der Ortsname klingt wie „Traube“. Daʿat Mikra fragt, ob er zu dem Tal gehört, in dem die Kundschafter ihre Trauben schnitten (Numeri 13,23).
 
 **Für Fortgeschrittene**
 

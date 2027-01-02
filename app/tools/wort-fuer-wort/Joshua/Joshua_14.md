@@ -67,7 +67,6 @@
 **Für Anfänger**
 
 - **„Vierzig Jahre alt“** (ben arbaim schana, בֶּן־אַרְבָּעִים שָׁנָה): Wörtlich „ein Sohn von vierzig Jahr“. *Schana* steht in der Einzahl (siehe Karte „Zahlen und Alter“).
-- **„Wie es mit meinem Herzen war“** (ka'ascher im lewawi, כַּאֲשֶׁר עִם־לְבָבִי): Das Herz steht für die eigene Überzeugung. Kalew lief nicht den anderen nach und fürchtete auch die Wut des Volkes nicht (Daʿat Mikra). Die Septuaginta schreibt: „nach *seinem* Sinn“.
 
 **Für Fortgeschrittene**
 

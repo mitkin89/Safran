@@ -37,7 +37,6 @@
 **Für Anfänger**
 
 - **„Wo die Sonne untergeht“** (mewo ha-schemesch, מְבוֹא הַשָּׁמֶשׁ): Wörtlich „der *Eingang* der Sonne“. In dem Wort steckt „hineingehen“ (בוא). So heißt der Westen.
-- **„Das große Meer“** (ha-jam ha-gadol, הַיָּם הַגָּדוֹל): So heißt das Mittelmeer. „Groß“ ist es neben den kleinen Meeren des Landes, dem Toten Meer und dem Kinneret (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 

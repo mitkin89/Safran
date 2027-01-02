@@ -57,10 +57,6 @@
 
 ## Josua 16,7
 
-**Für Anfänger**
-
-- **„Und sie stößt an Jericho“** (u-faga bi-jericho, וּפָגַע בִּירִיחוֹ): Gemeint ist nicht die Stadt selbst, sondern ihr Gebiet. Jericho gehört zu Binjamin (18,21; Daʿat Mikra).
-
 **Für Fortgeschrittene**
 
 - **„*Von* Janoach *hin*“?** (mi-janocha, מִיָּנוֹחָה): Vorn steht „von“, hinten die Richtungsendung *-a*, als hieße es „von nach Janoach“. Die Endung hat in solchen Fällen ihren Sinn verloren (vgl. Gesenius § 90e).

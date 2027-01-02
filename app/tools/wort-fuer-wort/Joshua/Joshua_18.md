@@ -191,10 +191,6 @@ Schlagworte: Namen
 
 ## Josua 18,24
 
-**Für Anfänger**
-
-- **„Dorf der Ammoniter“** (u-chefar ha-ammona, וּכְפַר הָעַמֹּנָה): So lässt sich der Name verstehen. Vielleicht hatte sich dort eine Familie aus Ammon angesiedelt (Daʿat Mikra).
-
 **Für Fortgeschrittene**
 
 - **„Und Gawa“** (wa-gawa, וָגָבַע): Der Ort heißt *Gewa*. Am Einschnitt des Verses wird das erste *e* zu *a* gedehnt, und auch das „und“ lautet *wa-* (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).

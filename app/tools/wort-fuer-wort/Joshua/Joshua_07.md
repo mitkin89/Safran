@@ -248,7 +248,7 @@ Schlagworte: Seltene Wörter · Pausa
 
 **Für Anfänger**
 
-- **„Eine Zunge aus Gold“** (leschon sahaw, לְשׁוֹן זָהָב): So heißt ein länglicher Barren, nach seiner Form. Daʿat Mikra kennt einen solchen Fund aus Geser.
+- **„Eine Zunge aus Gold“** (leschon sahaw, לְשׁוֹן זָהָב): So heißt ein länglicher Barren, nach seiner Form.
 - **„Und siehe, sie sind vergraben“** (we-hinnam, וְהִנָּם): In *hinne*, „siehe“, steckt hier das „sie“ gleich mit drin.
 
 **Für Fortgeschrittene**

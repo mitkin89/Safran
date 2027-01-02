@@ -298,7 +298,7 @@ Schlagworte: Schrift und Buch
 **Für Anfänger**
 
 - **„Gebiet“** (bi-gwul, בִּגְבוּל): Das Wort hieß in 22,25 „Grenze“. Es meint den Rand und auch das Land, das er umschließt.
-- **„Ga'asch“** (ga'asch, גָּעַשׁ): In dem Namen steckt „beben, toben“. Daʿat Mikra bemerkt dazu, dass es im Bergland Efrajim Erdbeben gibt.
+- **„Ga'asch“** (ga'asch, גָּעַשׁ): In dem Namen steckt „beben, toben“.
 
 **Für Fortgeschrittene**
 

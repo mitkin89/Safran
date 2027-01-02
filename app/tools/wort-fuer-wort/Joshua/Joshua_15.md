@@ -89,7 +89,6 @@
 **Für Fortgeschrittene**
 
 - **„Und sie bog ab“** (we-ta'ar, וְתָאַר): In dieser Bedeutung steht das Verb nur in Josua und immer von einer Grenze. Es bezeichnet eine deutliche Biegung der Linie (HALOT).
-- **„Berg Efron“** (har efron, הַר־עֶפְרוֹן): So heißt auch der Mann, von dem Awraham die Höhle kaufte (Genesis 23,8). Daʿat Mikra hält es für möglich, dass der Berg nach ihm benannt ist.
 
 ## Josua 15,10
 
@@ -216,10 +215,6 @@
 - **„Und Eder“** (we-eder, וְעֵדֶר): Eine griechische Fassung hat „Arad“. Daʿat Mikra hält beides für denselben Ort. Zwei Buchstaben haben den Platz getauscht, was im Hebräischen auch sonst vorkommt.
 
 ## Josua 15,22
-
-**Für Anfänger**
-
-- **„Und Kina“** (we-kina, וְקִינָה): Der Name erinnert an die Keniter, die Familie von Mosches Schwiegervater. Sie siedelten im Süden (Richter 1,16; Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -484,7 +479,6 @@
 **Für Anfänger**
 
 - **„Giwa“** (giwa, גִּבְעָה): „Hügel“. Mehrere Orte tragen das gewöhnliche Wort als Namen.
-- **„Ha-Kajin“** (ha-kajin, הַקַּיִן): Der Name erinnert an die Keniter. Einige ihrer Familien könnten hier gewohnt haben (Daʿat Mikra).
 
 ## Josua 15,58
 

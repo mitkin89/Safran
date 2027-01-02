@@ -48,7 +48,7 @@ Schlagworte: Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **Einzahl** (Susa, סוּסָה): Das Wort ist die weibliche Einzahl, „Stute“. HALOT versteht den Namen als Hof für die Stutenzucht. Die Einzahl stünde dann für die Gattung. Nach Daʿat Mikra standen an beiden Orten vielleicht einmal Streitwagen und Pferde.
+- **Einzahl** (Susa, סוּסָה): Das Wort ist die weibliche Einzahl, „Stute“. HALOT versteht den Namen als Hof für die Stutenzucht. Die Einzahl stünde dann für die Gattung.
 
 ## Josua 19,6
 

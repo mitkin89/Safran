@@ -68,7 +68,6 @@
 
 **Für Anfänger**
 
-- **„In meiner Mitte“** (be-kirbi, בְּקִרְבִּי): Noch gehört Jisrael vom Land fast nichts. Es spricht aber schon wie der Besitzer, weil Gott ihm das Land bestimmt hat (Daʿat Mikra).
 - **„Und wie?“** (we-ech, וְאֵיךְ): Keine Frage nach dem Weg. „*Wie* soll ich …?“ heißt hier: Das geht doch nicht.
 
 **Für Fortgeschrittene**
