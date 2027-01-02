@@ -46,6 +46,7 @@
       const g = m[2].replace(/<[^>]*>/g, '');
       const off = at, n = gnorm(g).split(' ').filter(Boolean).length; at += n;
       if (!h || !greek(g) || /[mz]/.test(f)) continue;
+      if (f.includes('u') && gnorm(g).split(' ').every(w => !w || ARTICLE.has(w) || FILL.has(w) || PREP.has(w))) continue; // im Hebräischen nur mitgedachtes Verhältniswort (בית – εἰς | τὸν οἶκον): die Wiedergabe steht in der nächsten Gruppe
       const toks = h.split(' ').filter(Boolean), content = toks.filter(t => !PARTICLE.has(t));
       const one = content.length === 1 ? content[0] : (!content.length && toks.length === 1 ? toks[0] : null);
       if (!one) continue; // mehrere hebräische Wörter für eine Gruppe: nicht eindeutig

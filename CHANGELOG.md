@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Septuagint renderings:** a preposition that is only implied in the Hebrew (“into the house” for plain בית) was counted as the rendering of the noun. Corrected in about 1,100 places: “house” is no longer rendered “into” or “in”.
+- **Clicked word:** the small window shows how often the word stands in the chapter, in the book and in the rest of the Tanakh.
 - **Map, routes of an event:** choosing an event (e.g. the years in the desert) draws its first route by itself; clicking that route no longer makes it disappear, only a second click hides it.
 - **Word card, bearers of a name:** clicking a person opens the row together with all passages of that person; only one row is open at a time. The button “Only passages of this person” and the link “DAHPN entry” are gone; for the person at the top, click the number of verses.
 - **Word card, passages:** the passages of one book are ordered by chapter, with a bar per chapter; opening a chapter shows its verses in Hebrew and in translation with the word marked; words with up to 12 passages show the verses at once; the box above the bars gives occurrences per 1000 words, the same measure as the switch.

@@ -8,7 +8,7 @@ test('LXX occurrence metadata covers the full index without empty or invented so
   assert(labels[g]);assert(code);assert.equal(forms.length,refs.split('.').filter(Boolean).length);
   assert.equal(forms.length,n);assert(forms.every(form=>typeof form==='string'&&form.trim()));total+=n;
  }
- assert.equal(total,252548);
+ assert.equal(total,252524);
 });
 test('image occurrences show the original Greek accusative, dative and plural instead of the lemma',()=>{
  const [labels,cells]=D['6754'],found=new Map();
@@ -38,4 +38,9 @@ test('Reverse occurrence rows retain attested forms, morphology and edition',()=
  assert.equal(rows.length,165);
  const exodus=rows.find(r=>r.ref===1015023);
  assert.equal(exodus.source,'LXX');assert.equal(exodus.form.normalize('NFC'),'ἠδύναντο');assert(exodus.code.startsWith('HV'));
+});
+test('a preposition that the Hebrew only implies does not take the place of the noun (בית: εἰς | τὸν οἶκον)',()=>{
+ const he='<span class="w" data-l="1004 b" data-m="HNcmsc">בֵּ֥ית</span>',gr='<span class="wg" data-h="בית" data-f="u">εἰς</span> <span class="wg" data-h="בית">τὸν οἶκον</span>';
+ assert.deepEqual(Lxx.pairs(he,gr,['εἰς','ὁ','οἶκος'],true),[['1004 b','οἶκος','HNcmsc']]);
+ const labels=D['1004 b'][0].map(x=>x.normalize('NFC'));assert(!labels.includes('εἰς'.normalize('NFC')));assert(!labels.includes('ἐν'.normalize('NFC')));assert(labels.includes('υἱός'.normalize('NFC')));
 });
