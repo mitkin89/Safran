@@ -1538,4 +1538,142 @@ window.VFV_BILDER = {
       { a: 'Was hat man davon gefunden?', f: 'jer-52-13-haus.jpg', t: 'Reste von Häusern aus der Königszeit in der Davidstadt in Jerusalem. Hier fand man die Spuren des großen Brandes.', q: 'Foto: Davidbena, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Burnt_house_unearthed_in_City_of_David.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
   },
+  Ezekiel: {
+    1: [
+      { a: 'Ein Fund: In der Stadt Nippur', f: 'jec-01-03-nippur.jpg', t: 'Die Ruinen von Nippur in Babylonien auf einem alten Foto. In dieser Gegend lag der Kanal Kebar, an dem Jecheskel lebte.', q: 'Underwood & Underwood, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2020681903/' },
+      { a: 'Hat Jecheskel das von den Babyloniern?', f: 'jec-01-10-loewe.jpg', t: 'Löwe mit Menschenkopf und Flügeln, Wächterfigur aus einem assyrischen Palast in Nimrud, 9. Jh. v. Auch Jecheskels Wesen verbinden Mensch und Tier.', q: 'The Metropolitan Museum of Art, 32.143.2, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/322609' },
+    ],
+    2: [
+      { a: 'Wie sah eine solche Rolle aus?', f: 'jec-02-09-rolle.jpg', t: 'Eine geschlossene Papyrusrolle als kleines Modell aus blauer Fayence, Ägypten, um 1390 v.', q: 'The Metropolitan Museum of Art, 30.8.34, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/544836' },
+    ],
+    3: [
+      { a: 'Wo lag es? In der Nähe', f: 'jec-03-15-ebene.jpg', t: 'Die Ebene bei Nippur in Babylonien auf einem alten Foto. In dieser Landschaft lagen die Siedlungen der Verschleppten.', q: 'Underwood & Underwood, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2020681896/' },
+    ],
+    4: [
+      { a: 'Konnte man eine Stadt so zeichnen?', f: 'jec-04-01-nippurkarte.jpg', t: 'Ein Plan auf einer Tontafel: Felder und Kanäle bei Nippur, um 1500 v. Ähnlich ritzt Jecheskel Jerusalem in einen Ziegel.', q: 'Foto: Mary Harrsch, Wikimedia Commons, CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File:Babylonian_cuneiform_tablet_with_a_map_from_Nippur_1550-1450_BCE.jpg', l: 'https://creativecommons.org/licenses/by/2.0/deed.de' },
+      { a: 'Gibt es Bilder davon?', f: 'jec-04-02-belagerung.jpg', t: 'Soldaten stürmen auf Leitern eine Stadtmauer. Bruchstück eines assyrischen Reliefs, um 700 v.', q: 'The Metropolitan Museum of Art, 32.143.15, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/322622' },
+      { a: 'We-dochan (', f: 'jec-04-09-hirse.jpg', t: 'Rispenhirse. Ob das hebräische „dochan“ genau diese Pflanze meint, ist nicht sicher.', q: 'Foto: Len Worthington, Wikimedia Commons, CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:Common_Millet_Panicum_miliaceum_(6485810627).jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/deed.de' },
+    ],
+    5: [
+      { a: 'Mit einem Schwert rasieren?', f: 'jec-05-01-messer.jpg', t: 'Ein Rasiermesser aus Bronze, Ägypten, 20.–19. Jh. v.', q: 'The Metropolitan Museum of Art, 34.1.131, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/546441' },
+    ],
+    6: [
+      { a: 'Kleine Räucheraltäre: So', f: 'jec-06-04-altaere.jpg', t: 'Kleine Räucheraltäre aus Stein, von der Küste, aus Beerscheba und aus Lachisch, 5.–4. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Stone_Incense_Altars%2C_5th-4th_Century_BC_(43168341822).jpg' },
+    ],
+    7: [
+      { a: 'Ketten für die Gefangenen: So', f: 'jec-07-23-kette.jpg', t: 'Eine schwere Kette aus Eisen mit einem Gerät in Gabelform, Tel Sera im Negev, 7. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Ritual_Stand%2C_9th_C._BC%2C_%26_Iron_Chain%2C_7th_C._BC_(43168641942).jpg' },
+    ],
+    8: [
+      { a: 'Warum ist gerade der Weihrauch so erschreckend?', f: 'jec-08-11-raeucherarm.jpg', t: 'Ein Räuchergerät in Form eines Arms, Ägypten, 6.–4. Jh. v. Die glühende Kohle lag in der Hand am Ende.', q: 'The Metropolitan Museum of Art, 41.2.2, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/546100' },
+      { a: 'Gab es in Jehuda Sonnendienst?', f: 'jec-08-16-sonne.jpg', t: 'Ein Mann steht vor dem ägyptischen Sonnengott, über dessen Kopf die Sonnenscheibe leuchtet. Bemalte Holztafel, 9.–8. Jh. v.', q: 'The Metropolitan Museum of Art, 22.3.31, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/550806' },
+    ],
+    9: [
+      { a: 'Was trägt er an der Hüfte?', f: 'jec-09-02-palette.jpg', t: 'Schreibpalette aus Ägypten mit zwei Mulden für die Tinte und zwei Schreibrohren, 16.–14. Jh. v. Das hebräische „keset“ kommt von dem ägyptischen Wort für dieses Gerät.', q: 'The Metropolitan Museum of Art, 12.181.203, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/554341' },
+    ],
+    12: [
+      { a: 'Was nimmt man da mit?', f: 'jec-12-03-gefangene.jpg', t: 'Ein assyrischer Soldat bringt Gefangene mit dem Boot über das Wasser. Relief aus Ninive, 7. Jh. v.', q: 'The Metropolitan Museum of Art, 32.143.5, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/322612' },
+    ],
+    15: [
+      { a: 'Alltag im Dorf: So Greenberg', f: 'jec-15-02-weinstock.jpg', t: 'Ein Bauer schneidet seine Weinstöcke, um 1900–1920. Das Holz ist krumm und dünn, niemand baut etwas daraus.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019695293/' },
+    ],
+    16: [
+      { a: 'Geschenke für eine Braut und mehr', f: 'jec-16-12-ohrring.jpg', t: 'Phönizische Ohrringe aus Gold, gefunden auf Zypern, wohl 7. Jh. v.', q: 'The Metropolitan Museum of Art, 74.51.3214, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/242647' },
+      { a: 'Warum „groß“ und „klein“?', f: 'jec-16-46-schomron.jpg', t: 'Die Ausgrabung von Samaria (Schomron), der Hauptstadt des Nordreichs, um 1900–1920.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019695443/' },
+    ],
+    17: [
+      { a: 'Adler oder Geier?', f: 'jec-17-03-adler.jpg', t: 'Ein Kaiseradler. Das hebräische „nescher“ kann Adler oder Geier heißen.', q: 'Foto: Yajuvendraupadhyaya, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:2022_Dec_LRK_Imperial_Eagle_1.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    18: [
+      { a: 'Trauben: So Greenberg', f: 'jec-18-02-trauben.jpg', t: 'Trauben in Israel, manche noch grün und sauer, andere schon reif.', q: 'Foto: Rim Hamed, PikiWiki Israel, Wikimedia Commons, CC BY 2.5', u: 'https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_29229_unmature_red_Grapes..JPG', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
+    ],
+    19: [
+      { a: 'Ein Käfig: So', f: 'jec-19-09-loewe.jpg', t: 'Ein Löwe wird für die Jagd des Königs aus dem Käfig gelassen. Relief aus Ninive, um 640 v., Britisches Museum.', q: 'Foto: Osama Shukir Muhammed Amin, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Detail._A_lion_is_released_from_a_cage_by_a_small_person._Part_of_Ashurbanipal_II\'s_lion-hunt_scenes._Alabaster-bas_relief._From_Room_R%2C_North_Palace_at_Nineveh%2C_Iraq._645-635_BCE._British_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    20: [
+      { a: 'Wie sahen solche Götzen aus?', f: 'jec-20-07-bes.jpg', t: 'Der ägyptische Schutzgott Bes, ein kleines Amulett aus blauer Fayence, 11.–8. Jh. v.', q: 'The Metropolitan Museum of Art, 26.7.878, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/548301' },
+    ],
+    21: [
+      { a: 'Was macht man vor der Schlacht mit einem Schwert?', f: 'jec-21-14-schwerter.jpg', t: 'Zwei Schwerter aus Luristan im Iran, das obere aus Eisen, das untere aus Bronze, um 1000–800 v. Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Swords%2C_Luristan%2C_c._1000_BC%3B_Sassanian_Iron_Helmet_with_Silver_Decoration%2C_Persia%2C_4th_C._AD_(43169866422).jpg' },
+    ],
+    23: [
+      { a: 'Hohe Herren: So', f: 'jec-23-06-assyrer.jpg', t: 'Ein vornehmer Assyrer, vermutlich der Kronprinz, auf einem Relief aus der Zeit Sanheribs, um 700 v.', q: 'The Metropolitan Museum of Art, 32.143.13, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/322620' },
+      { a: 'In assyrischen Palästen fand man große Gestalten', f: 'jec-23-14-wandbild.jpg', t: 'Zwei vornehme Assyrer, auf die Wand gemalt. Aus dem Palast von Til Barsip am Eufrat, 8.–7. Jh. v. So darf man sich die Bilder in diesem Vers vorstellen.', q: 'Wandmalerei, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Detail_of_the_wall_paintings_from_the_governor\'s_palace_at_Til_Barsip_(Tell_Ahmar%2C_Syria).jpg' },
+    ],
+    24: [
+      { a: 'Warum ein Topf?', f: 'jec-24-03-kessel.jpg', t: 'Ein Kessel aus Bronze, Zypern, 7. Jh. v.', q: 'The Metropolitan Museum of Art, 74.51.5636, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/244515' },
+    ],
+    25: [
+      { a: 'Was ist daran so schlimm? Eine Stadt', f: 'jec-25-05-rabba.jpg', t: 'Amman, das alte Rabba der Ammoniter, um 1900–1920. Die Ruine vorn ist viel jünger als Jecheskel.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019693188/' },
+    ],
+    26: [
+      { a: 'Warum griff Nebukadnezar Tyrus an?', f: 'jec-26-07-nebukadnezar.jpg', t: 'Ein Tonzylinder mit einer Inschrift Nebukadnezars, 605–562 v., Israel-Museum. Der König berichtet darin vom Bau eines Tempels.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Clay_Barrel_Cylinder_with_Inscription_of_Nebuchadnezzar_II%2C_King_of_Babylonia%2C_605-562_BC_(43169990592).jpg' },
+    ],
+    27: [
+      { a: 'Gab es so voll beladene Schiffe wirklich?', f: 'jec-27-01-uluburun.jpg', t: 'Ein Nachbau im Kleinen: So sah das Schiff wohl aus, das im 14. Jh. v. bei Ulu Burun vor der türkischen Küste sank.', q: 'Foto: Martin Bahmann, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Uluburun1.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+      { a: 'Gab es Schiffe mit Elfenbein?', f: 'jec-27-06-elfenbein.jpg', t: 'Blüten aus Elfenbein, mit denen man in Samaria Möbel verzierte, 9.–8. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Furniture_Inlays%2C_Samaria%2C_9th-8th_Century_BC_(43218962441).jpg' },
+      { a: 'Ramot (', f: 'jec-27-16-koralle.jpg', t: 'Rote Edelkoralle aus dem Mittelmeer. Das hebräische „ramot“ wird oft so gedeutet, sicher ist es nicht.', q: 'Foto: Géry Parent, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:Corallium_rubrum_(Linnaeus%2C_1758)_1.jpg' },
+    ],
+    28: [
+      { a: 'Du bist kostbar wie ein Siegelring', f: 'jec-28-12-siegel.jpg', t: 'Ein phönizisches Siegel in Form eines Käfers, daneben ein Abdruck, 6.–5. Jh. v.', q: 'The Metropolitan Museum of Art, 41.160.162, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/323744' },
+      { a: 'Ist der König selbst der Cherub?', f: 'jec-28-14-cherub.jpg', t: 'Ein Wesen mit Löwenkörper, Flügeln und Menschenkopf. Elfenbein im phönizischen Stil, gefunden in Nimrud, 9.–8. Jh. v.', q: 'The Metropolitan Museum of Art, 61.197.3, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/325346' },
+    ],
+    29: [
+      { a: 'Das Krokodil: So Alter', f: 'jec-29-03-krokodil.jpg', t: 'Ein Nilkrokodil. Der Pharao gleicht hier dem großen Tier, das in seinen Strömen liegt.', q: 'Foto: safaritravelplus, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:A_Nile_Crocodile.jpg' },
+      { a: 'Sewene (', f: 'jec-29-10-syene.jpg', t: 'Die Stromschnellen des Nils bei Assuan, dem alten Syene, um 1900–1920. Hier war Ägyptens Grenze nach Süden.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019693058/' },
+    ],
+    30: [
+      { a: 'Was ist Nof?', f: 'jec-30-13-memphis.jpg', t: 'Die liegende Riesenfigur von Ramses II. im Palmenhain von Memphis, um 1950–1977.', q: 'Matson Photo Service, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019705730/' },
+      { a: 'Was ist „Pi-Beset“?', f: 'jec-30-17-bastet.jpg', t: 'Die Göttin Bastet mit dem Katzenkopf, kleine Bronzefigur aus Ägypten, 7.–1. Jh. v.', q: 'The Metropolitan Museum of Art, 34.6.1, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/551774' },
+    ],
+    31: [
+      { a: 'Warum eine Zeder?', f: 'jec-31-03-zeder.jpg', t: 'Eine Zeder im Libanon, um 1900–1920.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019695822/' },
+    ],
+    32: [
+      { a: 'Das Krokodil konnte auch in Ägypten ein Feind sein', f: 'jec-32-02-krokodil.jpg', t: 'Ein Krokodil aus Granit, in römischer Zeit nach ägyptischem Vorbild gemacht.', q: 'The Metropolitan Museum of Art, 1992.13, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/544100' },
+    ],
+    33: [
+      { a: 'Hat Jecheskel wirklich gesungen?', f: 'jec-33-32-harfner.jpg', t: 'Ein Harfenspieler, auf eine Kalksteinscherbe gezeichnet, Ägypten, 7. Jh. v.', q: 'The Metropolitan Museum of Art, 23.3.31, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/558429' },
+    ],
+    34: [
+      { a: '„Ich sehe nach ihnen“', f: 'jec-34-12-herde.jpg', t: 'Ein junger Hirte geht seiner Herde voran, in der Ebene bei Jericho, Anfang des 20. Jahrhunderts.', q: 'American Colony (Jerusalem), Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019693705/' },
+    ],
+    35: [
+      { a: 'Zwei Bilder nebeneinander: So', f: 'jec-35-02-seir.jpg', t: 'Die Felsen von Petra im Gebirge Seïr, um 1950–1977. Die Fassade unten stammt erst von den Nabatäern.', q: 'Matson Photo Service, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019705663/' },
+    ],
+    36: [
+      { a: 'Dahinter steht auch Erfahrung', f: 'jec-36-08-berge.jpg', t: 'Ölbäume und Feigenbäume im Bergland Efrajim, um 1920–1933.', q: 'American Colony (Jerusalem), Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019693694/' },
+    ],
+    37: [
+      { a: 'Welche Synagoge hatte die Vision an der Wand?', f: 'jec-37-10-dura.jpg', t: 'Die Wiederbelebten heben die Hände. Ausschnitt aus dem Wandbild der Synagoge von Dura Europos, um 245 n.', q: 'Yale University Art Gallery, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:Dura-Europos_archival_photograph%2C_YUAG_negative_number_y109_-object-id-13291.jpg' },
+      { a: 'Eine Schreibtafel: So', f: 'jec-37-16-tafel.jpg', t: 'Eine beschriebene Holztafel aus Ägypten, 20.–19. Jh. v.', q: 'The Metropolitan Museum of Art, 28.9.4, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/544319' },
+    ],
+    38: [
+      { a: 'Von Gyges von Lydien', f: 'jec-38-02-lyder.jpg', t: 'Kleine Löwenfigur aus einer Gold-Silber-Mischung, Lydien, 6.–5. Jh. v., aus der Zeit nach Gyges.', q: 'The Metropolitan Museum of Art, 1989.281.22, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/327411' },
+      { a: 'Was sind das für Haken?', f: 'jec-38-04-trense.jpg', t: 'Eine Pferdetrense aus Bronze, Iran, 9. Jh. v. Auch Pferde lenkte man mit Metall im Maul.', q: 'The Metropolitan Museum of Art, 65.163.60, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/325789' },
+    ],
+    39: [
+      { a: 'Wie kämpft Gott?', f: 'jec-39-03-koecher.jpg', t: 'Der verzierte Beschlag eines Köchers aus Bronze, Iran, 8.–7. Jh. v.', q: 'The Metropolitan Museum of Art, 41.156, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/323742' },
+    ],
+    40: [
+      { a: 'Was ist eine „Elle und eine Handbreit“?', f: 'jec-40-05-elle.jpg', t: 'Ein Ellenstab aus Holz, Ägypten, 20.–17. Jh. v. Jecheskels Messrute ist sechs Ellen lang.', q: 'The Metropolitan Museum of Art, 15.3.1128, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/557017' },
+      { a: 'Wurden die Tiere auf den Tischen getötet?', f: 'jec-40-39-schlachten.jpg', t: 'Ein Schlachthaus als Holzmodell aus einem ägyptischen Grab, um 1980 v. Oben hängt das Fleisch an Leinen.', q: 'The Metropolitan Museum of Art, 20.3.10, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/544257' },
+    ],
+    41: [
+      { a: 'Kannte man solche Bilder?', f: 'jec-41-18-sphinx.jpg', t: 'Ein geflügeltes Wesen mit Menschenkopf an einem Baum. Elfenbein aus Nimrud, 9.–8. Jh. v.', q: 'The Metropolitan Museum of Art, 52.23.1, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/324198' },
+    ],
+    43: [
+      { a: 'Wozu Hörner am Altar?', f: 'jec-43-15-altar.jpg', t: 'Ein kleiner Altar aus Ton, 10. Jh. v., Israel-Museum. Seine Ecken sind wie Hörner nach oben gezogen.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Altar%2C_10th_Century_BC_(43167313572).jpg' },
+    ],
+    44: [
+      { a: 'Warum jetzt nur Leinen?', f: 'jec-44-17-hemd.jpg', t: 'Ein Hemd aus Leinen, Ägypten, um 1470 v.', q: 'The Metropolitan Museum of Art, 36.3.174, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/548736' },
+    ],
+    45: [
+      { a: 'Ist der Schekel eine Münze?', f: 'jec-45-12-gewicht.jpg', t: 'Ein Gewicht aus Hämatit in Form einer Ente, 2. Jahrtausend v. Solche Gewichte waren in Babylonien üblich.', q: 'The Metropolitan Museum of Art, 74.51.4438, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/321516' },
+    ],
+    47: [
+      { a: 'Was geschah bisher mit Fischen im Toten Meer?', f: 'jec-47-08-jordan.jpg', t: 'Der Jordan bei Jericho, kurz vor dem Toten Meer, um 1898–1914.', q: 'American Colony (Jerusalem), Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019698185/' },
+      { a: 'Netze zum Trocknen, schon wieder?', f: 'jec-47-10-netz.jpg', t: 'Ein zusammengelegtes Fischernetz aus Leinenschnur, Ägypten, vielleicht 1. Jh. n.', q: 'The Metropolitan Museum of Art, 25.3.225, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/552467' },
+      { a: 'Warum bleiben die Sümpfe salzig?', f: 'jec-47-11-salz.jpg', t: 'Der Salzberg Sodom am Toten Meer, Anfang des 20. Jahrhunderts. Auch in der Vision bleibt hier Salz zurück.', q: 'American Colony (Jerusalem), Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019693446/' },
+    ],
+  },
 };
