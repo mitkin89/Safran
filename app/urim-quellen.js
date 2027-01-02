@@ -38,7 +38,7 @@ const Q = [
   ['sasson', '(?:J\\. M\\. )?Sasson', 'Jack M. Sasson: Judges 1–12 (2014) und Judges 13–21 (2025), Anchor Yale Bible'],
   ['bazak', '(?:A\\. )?Bazak', 'Amnon Bazak: I Samuel. A King in Israel (Maggid, 2024); II Samuel. David the King (Maggid, 2025)', { 'I Samuel': 'Amnon Bazak: I Samuel. A King in Israel (Maggid, 2024)', 'II Samuel': 'Amnon Bazak: II Samuel. David the King (Maggid, 2025)' }],
   ['israel', 'Alex Israel', 'Alex Israel: I Kings. Torn in Two (Maggid, 2013); II Kings. In a Whirlwind (Maggid, 2019)', { 'I Kings': 'Alex Israel: I Kings. Torn in Two (Maggid, 2013)', 'II Kings': 'Alex Israel: II Kings. In a Whirlwind (Maggid, 2019)' }],
-  ['helfgot', '(?:N\\. )?Helfgot', 'Nathaniel Helfgot: Vorträge (Torah in Motion)', { 'I Kings': 'Nathaniel Helfgot: Vorträge zu Könige (Torah in Motion)', 'II Kings': 'Nathaniel Helfgot: Vorträge zu Könige (Torah in Motion)', Isaiah: 'Nathaniel Helfgot: Vorträge zu Jeschajahu 40–66 (Torah in Motion)' }],
+  ['helfgot', '(?:N\\. )?Helfgot', 'Nathaniel Helfgot: Vorträge (Torah in Motion)', { 'I Kings': 'Nathaniel Helfgot: Vorträge zu Könige (Torah in Motion)', 'II Kings': 'Nathaniel Helfgot: Vorträge zu Könige (Torah in Motion)', Isaiah: 'Nathaniel Helfgot: Vorträge zu Jeschajahu 40–66 (Torah in Motion)', Ezekiel: 'Nathaniel Helfgot: Vorträge zu Jecheskel 1–30 (Torah in Motion)' }],
   ['mckenzie', 'McKenzie', 'Steven L. McKenzie: 1 Kings 16 – 2 Kings 16 (International Exegetical Commentary on the Old Testament)'],
   ['beuken', 'Beuken', 'Willem A. M. Beuken: Jesaja 1–12 (Herders Theologischer Kommentar); Isaiah 28–39 (Historical Commentary on the Old Testament)'],
   ['berges', '(?<!\\b(?:[Dd]es|[Ee]ines|[Dd]ieses|[Jj]enes|[Ss]eines|\\p{Ll}+en) )Berges', 'Ulrich Berges: Jesaja 40–48, Jesaja 49–54 und Jesaja 55–66 (Herders Theologischer Kommentar)', null, ['Isaiah']],
@@ -53,6 +53,8 @@ const Q = [
   ['melugin', '(?:Roy )?Melugin', 'Roy F. Melugin, in: W. H. Bellinger und W. R. Farmer (Hrsg.): Jesus and the Suffering Servant (1998)', null, ['Isaiah']],
   ['lundbom', '(?:J\\. R\\. |Jack R\\. )?Lundbom', 'Jack R. Lundbom: Jeremiah 1–20 (1999), Jeremiah 21–36 (2004) und Jeremiah 37–52 (2004), Anchor Bible'],
   ['maier', '(?:C\\. M\\. |Christl (?:M\\. )?)?Maier', 'Christl M. Maier: Jeremia 1–25 (Internationaler Exegetischer Kommentar zum Alten Testament, 2022)', null, ['Jeremiah']],
+  ['greenberg', '(?:M\\. |Moshe )?Greenberg', 'Moshe Greenberg (1928–2010), Jerusalem: Ezekiel 1–20 (1983) und Ezekiel 21–37 (1997), Anchor Bible', null, ['Ezekiel']],
+  ['cook', '(?:S\\. L\\. |Stephen (?:L\\. )?)?Cook', 'Stephen L. Cook: Ezekiel 38–48 (Anchor Yale Bible, 2018)', null, ['Ezekiel']],
   ['binnun', '(?:B\\. )?Lau und (?:Y\\. )?Bin-Nun|Bin-Nun', 'Binyamin Lau und Yoel Bin-Nun: Isaiah. Prophet of Righteousness and Justice (Maggid, 2020)'],
   ['lau', '(?:B\\. |Binyamin )?Lau', 'Binyamin Lau: Jeremiah. The Fate of a Prophet (Maggid, 2013)', null, ['Jeremiah']],
   // Klassische jüdische Ausleger
