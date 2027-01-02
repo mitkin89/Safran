@@ -3,7 +3,7 @@
 **Für Anfänger**
 
 - **„Im Anfang“** (bereschit, בְּרֵאשִׁית): „in“ (בְּ) und „Anfang“ (רֵאשִׁית), verwandt mit „Kopf“ (rosch, רֹאשׁ).
-- **„Er schuf“** (bara, בָּרָא): In dieser einfachen Form (Kal) sagt der Tanach es nur von Gott. Menschen „machen“ oder „bauen“.
+- **„Er schuf“** (bara, בָּרָא): In dieser Bedeutung steht das Verb im Tanach nur mit Gott. Menschen „machen“ oder „bauen“.
 - **„Gott“** (elohim, אֱלֹהִים): Der Form nach Mehrzahl. Das Verb steht aber in der Einzahl: „er schuf“ (siehe Karte „Mehrzahlform für einen“).
 - **„Et“** (אֵת): Zeigt an, wen oder was die Handlung trifft. Es wird nicht übersetzt (siehe Karte „Das Objektzeichen et“).
 
@@ -16,7 +16,6 @@
 - **Übersetzungen:** Ein *eigener Satz*, „Im Anfang schuf Gott“: Septuaginta, Hirsch („von Anfang“), Buber-Rosenzweig, Wenham, Hamilton, NIV. Wenham und Hamilton verweisen auf Jesaja 46,10: Auch dort steht *reschit* ohne Artikel und ohne ein zweites Wort. Ein *Nebensatz*, „Als Gott zu schaffen begann“: Alter und die NJPS. Bei ihnen folgt der Hauptsatz erst mit dem Licht in Vers 3. Die NRSV lässt ihn schon mit Vers 2 beginnen. HALOT nennt beide Lesungen.
 - **Fünfmal im Tanach:** So oft zählt die Masora *bereschit* (London, Add. Ms. 15282). Die vier anderen Stellen stehen in Jeremia, zum Beispiel 27,1. Immer folgt dort ein Nomen: „am Anfang *der Regierung* des …“. Damit begründet Raschi seine Lesung: *Reschit* sei stets mit dem nächsten Wort verbunden.
 - **Zeitangabe zuerst:** Dass „Im Anfang“ vor dem Verb steht, ist bei Zeitangaben mit Präposition gewöhnlich (Gesenius § 142g).
-- **Einfaches Perfekt:** „Er schuf“ stellt ein vergangenes Ereignis fest, nichts weiter (Joüon § 112c).
 
 Schlagworte: Artikel · Satzbau · Raschi · Übersetzungsfrage
 
@@ -44,13 +43,10 @@ Schlagworte: Satzbau · Seltene Wörter · Sprachvergleich · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Es werde“** (jehi, יְהִי): Kurzform von „es wird sein“ (jihje, יִהְיֶה). Die Kurzform drückt einen Wunsch oder Befehl aus (siehe Karte „Jussiv“).
-- **„Und es wurde“** (wajehi, וַיְהִי): Dieselbe Kurzform mit „wa-“ davor. Jetzt erzählt sie, was geschah.
-- **„Er sprach“** (wajomer, וַיֹּאמֶר): Einzahl, obwohl „elohim“ wie eine Mehrzahl aussieht (Merwe S. 209, Gesenius § 145h).
+- **„Es werde“ und „es wurde“** (jehi, יְהִי; wajehi, וַיְהִי): Befehl und Ausführung klingen fast gleich. Nur das kleine *wa-* kommt davor. Es macht aus dem Wunsch eine Erzählung (siehe Karte „Jussiv“).
 
 **Für Fortgeschrittene**
 
-- **Befehl und Ausführung in denselben Lauten:** *jehi or – wajehi or*. Waltke zeigt an diesem Vers, wie eng Jussiv und Erzählform zusammenhängen (S. 543).
 - **Verb zuerst:** In Wunschsätzen steht der Jussiv meist vor dem Subjekt. In diesem Kapitel ist das durchgehend so (Joüon § 155l).
 
 ## Genesis 1,4
@@ -80,7 +76,7 @@ Schlagworte: Satzbau · Seltene Wörter · Sprachvergleich · Übersetzungsfrage
 
 - **Wechsel der Form:** „Er nannte (Wajjiqtol) das Licht …, und die Finsternis nannte er (Perfekt) …“. Sobald ein Wort zwischen „und“ und Verb steht, wird aus der Erzählform das Perfekt (Gesenius § 111c, Merwe S. 156).
 - **Was das bedeutet:** Die zweite Handlung folgt nicht auf die erste, sie steht ihr gegenüber: Licht und Finsternis, Tag und Nacht (Joüon § 118f).
-- **„Tag eins“:** Waltke versteht es als „der erste Tag“ und bemerkt, dass dieses Muster sonst nirgends vorkommt. Schon in Vers 8 folgt die Ordnungszahl (S. 274). Raschi zur Stelle fragt, warum nicht „erster“ dasteht. Seine Antwort: Gott war an diesem Tag noch der *Eine*, allein in seiner Welt.
+- **Warum „eins“?** Raschi zur Stelle antwortet: Gott war an diesem Tag noch der *Eine*, allein in seiner Welt. Waltke versteht trotzdem „der erste Tag“, bemerkt aber, dass dieses Muster sonst nirgends vorkommt. Schon in Vers 8 folgt die Ordnungszahl (S. 274).
 - **Betonung verschoben:** In *kara lajla* (קָרָא לָיְלָה) rückt der Ton nach vorn, damit nicht zwei betonte Silben zusammenstoßen (Gesenius § 29e).
 - **Übersetzungen:** „*Ein* Tag“: Hirsch, Buber-Rosenzweig. „*Erster* Tag“: Alter, Wenham, Hamilton, die NJPS. Wenham verweist auf 2,11, wo „eins“ ebenfalls „der erste“ heißt.
 
@@ -124,10 +120,10 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung · Textvarianten
 **Für Anfänger**
 
 - **„Himmel“** (schamajim, שָׁמָיִם): Steht immer in der Mehrzahlform.
+- **„Ein zweiter Tag“** (jom scheni, יוֹם שֵׁנִי): Wörtlich nur „zweiter Tag“, ohne „der“. So auch der dritte, vierte und fünfte. Erst der sechste Tag heißt „*der* sechste“ (V. 31).
 
 **Für Fortgeschrittene**
 
-- **„Ein zweiter Tag“** (jom scheni, יוֹם שֵׁנִי): Ohne Artikel, also genau genommen „*ein* zweiter Tag“. So auch der dritte bis fünfte. Erst der sechste hat den Artikel (Gesenius § 126w, Waltke S. 274; siehe V. 31).
 - **Kein „gut“ am zweiten Tag:** Die Septuaginta ergänzt es (siehe unten). Raschi zu Vers 7 erklärt die Lücke: Die Arbeit am Wasser wird erst am dritten Tag fertig. Darum steht dort zweimal „gut“ (V. 10 und 12).
 
 **Für Profis**
@@ -143,7 +139,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Es sammle sich“** (jikkawu, יִקָּווּ): Nifal, hier „sich sammeln“. „Wasser“ ist im Hebräischen Mehrzahl, deshalb steht auch das Verb in der Mehrzahl.
+- **„Es sammle sich“** (jikkawu, יִקָּווּ): Wörtlich „*sie* sollen sich sammeln“. „Wasser“ ist im Hebräischen immer Mehrzahl, darum auch das Verb.
 - **„Das Trockene“** (ha-jabbascha, הַיַּבָּשָׁה): Von „trocken sein“ (יבשׁ).
 
 **Für Fortgeschrittene**
@@ -197,7 +193,7 @@ Schlagworte: Wortspiel · Akzente · Wortstellung
 
 **Für Anfänger**
 
-- **„Die Erde brachte hervor“** (wattoze, וַתּוֹצֵא): Wörtlich „sie ließ hinausgehen“, Hifil von „hinausgehen“ (jaza, יצא).
+- **„Die Erde brachte hervor“** (wattoze, וַתּוֹצֵא): Wörtlich „sie ließ hinausgehen“. In dem Wort steckt „hinausgehen“ (יצא).
 
 **Für Fortgeschrittene**
 
@@ -208,7 +204,7 @@ Schlagworte: Wortspiel · Akzente · Wortstellung
 
 **Für Anfänger**
 
-- **„Ein dritter Tag“** (jom schelischi, יוֹם שְׁלִישִׁי): Ohne Artikel, siehe V. 8.
+- **„Ein dritter Tag“** (jom schelischi, יוֹם שְׁלִישִׁי): *Schelischi* kommt von *schalosch*, „drei“.
 
 ## Genesis 1,14
 
@@ -241,14 +237,14 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Um zu leuchten“** (leha'ir, לְהָאִיר): Hifil von „Licht werden“, also „Licht geben“.
+- **„Um zu leuchten“** (leha'ir, לְהָאִיר): Wörtlich „Licht machen“. In dem Wort steckt „Licht“ (or, אוֹר) aus Vers 3.
 
 ## Genesis 1,16
 
 **Für Anfänger**
 
 - **„Das größere, das kleinere Licht“** (ha-maor ha-gadol, ha-maor ha-katon): Wörtlich „das große“ und „das kleine“. Das Hebräische hat keine eigene Form für den Vergleich. Raschi zur Stelle erklärt, warum zuerst *beide* „groß“ heißen: Sie wurden gleich geschaffen, dann wurde der Mond verkleinert.
-- **„Die Sterne“** (ha-kochawim, הַכּוֹכָבִים): Mit Artikel, weil alle gemeint sind (Joüon S. 477).
+- **„Die Sterne“** (ha-kochawim, הַכּוֹכָבִים): Mit „die“, weil alle gemeint sind (siehe Karte „Der Artikel“).
 
 **Für Fortgeschrittene**
 
@@ -276,7 +272,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Ein vierter Tag“** (jom rewii, יוֹם רְבִיעִי): Ohne Artikel, siehe V. 8.
+- **„Ein vierter Tag“** (jom rewii, יוֹם רְבִיעִי): *Rewii* gehört zu *arba*, „vier“. Das Alef vorn fehlt hier.
 
 ## Genesis 1,20
 
@@ -320,7 +316,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Ein fünfter Tag“** (jom chamischi, יוֹם חֲמִישִׁי): Ohne Artikel, siehe V. 8.
+- **„Ein fünfter Tag“** (jom chamischi, יוֹם חֲמִישִׁי): *Chamischi* kommt von *chamesch*, „fünf“.
 
 ## Genesis 1,24
 
@@ -403,7 +399,7 @@ Schlagworte: Stil · Grammatisches Geschlecht · Textvarianten
 
 **Für Anfänger**
 
-- **Fünf Befehle:** seid fruchtbar, mehrt euch, füllt, macht sie euch untertan, herrscht (Joüon § 114a).
+- **Fünf Befehle:** seid fruchtbar, mehrt euch, füllt, macht sie euch untertan, herrscht. Die ersten drei hörten in Vers 22 schon die Fische. Neu sind die beiden letzten.
 - **„Macht sie euch untertan“** (chiwschuha, כִבְשֻׁהָ): Die Endung *-ha* („sie“) meint die Erde. Erde ist im Hebräischen weiblich.
 
 **Für Fortgeschrittene**
@@ -421,7 +417,7 @@ Schlagworte: Stil · Grammatisches Geschlecht · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zusage im Perfekt:** Gesenius erklärt es aus der festen Zusage, besonders in Versprechen Gottes (§ 106m). Merwe übersetzt „I hereby give“ (S. 411).
+- **Warum „ich habe gegeben“?** Gesenius denkt an die feste Zusage: Was Gott verspricht, ist so gut wie geschehen (§ 106m).
 - **„Samen samend“** (sorea sara, זֹרֵעַ זָרַע): Hier im Kal, in Vers 11 im Hifil (masria, מַזְרִיעַ). Auch hier entsteht das Objekt erst durch die Handlung (Joüon § 125p).
 
 ## Genesis 1,30
@@ -446,6 +442,6 @@ Schlagworte: Stil · Grammatisches Geschlecht · Textvarianten
 - **„*Der* sechste Tag“** (jom ha-schischi, יוֹם הַשִּׁשִּׁי): Hier steht erstmals der Artikel, aber nur vor dem Zahlwort. Eigentlich: „ein Tag, nämlich der sechste“ (Gesenius § 126w). Joüon hält eher eine Genitivverbindung für wahrscheinlich: „der Tag des sechsten“ (§ 138b).
 - **„Alles, was er *gemacht hatte*“** (assa, עָשָׂה): Das Perfekt steht hier für Vorvergangenes (Joüon § 112c).
 - **Gott sah alles, „und da: sehr gut“:** Statt „dass es gut war“ (V. 4) steht jetzt „und da“. Beides sind Wege, den Inhalt des Sehens anzugeben (Joüon § 177i).
-- **Höchster Grad:** Adjektiv mit *meod* ist der gewöhnliche Weg, eine Eigenschaft aufs Höchste zu steigern (Joüon § 141k, Gesenius § 131q, Waltke S. 268).
 
 Schlagworte: Artikel · Steigerung · Satzbau
+
