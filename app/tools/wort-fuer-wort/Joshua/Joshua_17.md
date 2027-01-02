@@ -10,11 +10,19 @@
 
 ## Josua 17,2
 
+**Für Anfänger**
+
+- **„Awieser“** (awi'eser, אֲבִיעֶזֶר): „Mein Vater ist Hilfe“. Mit dem Vater ist nach Daʿat Mikra Gott gemeint, ähnlich wie Mosche den Namen seines Sohnes Elieser erklärt (Exodus 18,4).
+
 **Für Fortgeschrittene**
 
 - **Siebenmal „für die Söhne“** (li-wne, לִבְנֵי): Das erste nennt das Ganze, „die übrigen Söhne Menasches“. Die sechs folgenden zerlegen es in Sippen. Erst „diese sind“ (elle, אֵלֶּה) fasst sie wieder zusammen.
 
 ## Josua 17,3
+
+**Für Anfänger**
+
+- **Die Namen der Töchter** (machla, מַחְלָה): Nach Daʿat Mikra heißt Machla vielleicht „die Süße“ (Dozeman: „Krankheit“). Chogla ist ein Vogel, wohl das Rebhuhn. Milka heißt „Königin“, Tirza „die Begehrte“ oder „die Liebliche“.
 
 **Für Fortgeschrittene**
 
@@ -26,6 +34,7 @@
 **Für Anfänger**
 
 - **„Sie traten heran“** (wattikrawna, וַתִּקְרַבְנָה): Am Ende hört man *-na*. So klingt die Mehrzahl, wenn nur Frauen handeln.
+- **„Unsere Brüder“** (achenu, אַחֵינוּ): Die Töchter haben keine Brüder. Das Wort meint auch Verwandte im weiteren Sinn. So nennt Awraham seinen Neffen Lot „Bruder“ (Genesis 13,8; Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -37,6 +46,7 @@
 **Für Anfänger**
 
 - **„Außer“** (lewad me-, לְבַד מֵ): Wörtlich „für sich, weg von“. In *lewad* steckt *bad*, „das Abgesonderte, allein“.
+- **„Die Anteile“** (chawle, חַבְלֵי): *Chewel* ist ein Seil und auch ein Stück Land, denn Felder maß man mit der Messschnur aus (Amos 7,17; Daʿat Mikra). In Psalm 16,6 „fallen“ dem Beter die Seile auf schönen Boden.
 
 **Für Fortgeschrittene**
 
@@ -57,6 +67,7 @@
 **Für Anfänger**
 
 - **„Und die Grenze ging“** (we-halach ha-gewul, וְהָלַךְ הַגְּבוּל): Im Hebräischen bewegt sich die Grenze wie ein Wanderer: Sie geht, steigt hinauf und hinab und wendet sich.
+- **„Zur Rechten“** (el ha-jamin, אֶל־הַיָּמִין): Wer nach Osten blickt, hat den Süden rechts. So versteht es Daʿat Mikra hier. Andere halten *Jamin* für einen Ort, so schon die Septuaginta.
 
 **Für Fortgeschrittene**
 
@@ -87,7 +98,7 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Die Bewohner von“** (joschwe, יֹשְׁבֵי): Die ersten beiden Städte stehen als bloße Namen da. Ab Dor heißt es viermal „die Bewohner von“. Nun geht es um die Menschen.
+- **„Bei Jissachar und bei Ascher“** (be-jissachar u-we-ascher, בְּיִשָּׂשכָר וּבְאָשֵׁר): Das kleine *be-* heißt meist „in“. Daʿat Mikra versteht hier „bei“: Die Städte lagen in Menasche, nahe der Grenze. Alter übersetzt „innerhalb“.
 
 **Für Fortgeschrittene**
 
@@ -118,6 +129,7 @@ Schlagworte: Infinitiv · Streitfrage
 **Für Anfänger**
 
 - **„Ich bin *doch* ein großes Volk“** (wa-ani am raw, וַאֲנִי עַם־רַב): Das kleine *wa-* heißt sonst „und“. Hier stellt es etwas entgegen: „wo ich doch …“.
+- **„Los“ und „Seil“** (goral, גּוֹרָל; chewel, חֶבֶל): Zwei Wörter für dieselbe Sache, das eine zugeteilte Stück Land (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -131,8 +143,8 @@ Schlagworte: Infinitiv · Streitfrage
 
 **Für Fortgeschrittene**
 
-- **„In den Wald“** (ha-ja'ra, הַיַּעְרָה): *Ja'ar* verliert vor der Richtungsendung *-a* seinen zweiten Vokal (Gesenius § 90i).
-- **Immer im Piel** (u-wereta, וּבֵרֵאתָ): „Roden“ gibt es nur in diesem Stamm. Das gleich geschriebene „erschaffen“ steht im Kal oder Nifal, und es schafft nach HALOT immer Gott.
+- **„In den Wald“** (ha-ja'ra, הַיַּעְרָה): *Ja'ar* verliert vor der Richtungsendung *-a* seinen zweiten Vokal (Gesenius § 90i). Einige deuten das Wort nach dem Arabischen als steiniges Ödland (bei Daʿat Mikra).
+- **„Und du rodest“** (u-wereta, וּבֵרֵאתָ): Die Wurzel heißt „schneiden“, in Ezechiel 23,47 „niederhauen“ mit dem Schwert. Manche hören „gesund machen“ mit: Roden heilt den Boden (Daʿat Mikra). „Roden“ gibt es nur im Piel. Das gleich geschriebene „erschaffen“ steht im Kal oder Nifal (HALOT).
 
 ## Josua 17,16
 
@@ -142,7 +154,7 @@ Schlagworte: Infinitiv · Streitfrage
 
 **Für Fortgeschrittene**
 
-- **„Für uns“ oder „von uns“?** (lo jimmaze lanu, לֹא־יִמָּצֵא לָנוּ): HALOT nimmt das Nifal mit *le-* als feste Wendung: „ausreichen für“. Waltke führt die Stelle dagegen unter den Passivsätzen, in denen *le-* den Handelnden nennt (Waltke S. 385).
+- **„Es reicht nicht für uns“** (lo jimmaze lanu, לֹא־יִמָּצֵא לָנוּ): Wörtlich „wird nicht gefunden“. Dasselbe Verb steht in Numeri 11,22 für „genügen“ (Daʿat Mikra). HALOT nimmt das Nifal mit *le-* als feste Wendung: „ausreichen für“. Nach Waltke nennt *le-* den Handelnden: „von uns“ (Waltke S. 385).
 - **„Sowohl … als auch“** (la-ascher … we-la-ascher, לַאֲשֶׁר … וְלַאֲשֶׁר): Das doppelte *le-* gliedert „alle Kenaanim“ in zwei Gruppen (Gesenius § 143e).
 
 ## Josua 17,17
@@ -160,5 +172,5 @@ Schlagworte: Infinitiv · Streitfrage
 
 **Für Fortgeschrittene**
 
-- **„Obwohl“ ist selten** (ki chasak hu, כִּי חָזָק הוּא): Dass *ki* ein „obwohl“ einleitet, belegt Merwe nur in wenigen Fällen, und dort steht der *ki*-Satz voran (vgl. Merwe S. 433). Hier steht er hinten, wo *ki* meist begründet: „denn“.
+- **Fünfmal *ki*** (ki chasak hu, כִּי חָזָק הוּא): Daʿat Mikra wechselt zwischen zwei Bedeutungen: „*Gewiss* wirst du vertreiben, *obwohl* er stark ist.“ Merwe belegt „obwohl“ nur in wenigen Fällen, und dort steht der *ki*-Satz voran (vgl. Merwe S. 433). Hier steht er hinten, wo *ki* meist begründet: „denn“.
 - **„Und du rodest *ihn*“** (u-wereto, וּבֵרֵאתוֹ): Die Endung „ihn“ geht wohl auf den Wald. So auch Buber-Rosenzweig.

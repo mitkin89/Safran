@@ -41,7 +41,7 @@
 
 **Für Anfänger**
 
-- **„Heiligt euch“** (hitkaddaschu, הִתְקַדָּשׁוּ): In dem Wort steckt „heilig“ (קדש). Die Vorsilbe *hit-* richtet das Tun auf einen selbst: „macht *euch* heilig“.
+- **„Heiligt euch“** (hitkaddaschu, הִתְקַדָּשׁוּ): In dem Wort steckt „heilig“ (קדש). Die Vorsilbe *hit-* richtet das Tun auf einen selbst: „macht *euch* heilig“. Das Targum sagt: „macht euch bereit“. Nach Daʿat Mikra gehört auch das Reinigen dazu, wie in Exodus 19,10.
 
 **Für Fortgeschrittene**
 
@@ -94,11 +94,13 @@
 **Für Anfänger**
 
 - **„Vertreiben, ja vertreiben wird er“** (horesch jorisch, הוֹרֵשׁ יוֹרִישׁ): Das doppelte Verb beteuert (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Ein lebendiger Gott“** (el chaj, אֵל חַי): „Lebendig“ heißt hier: Er kann handeln, anders als Götter aus Holz und Stein (Daʿat Mikra, mit Deuteronomium 4,28). Dozeman versteht die Worte als Titel: „El, der Lebendige“.
 
 **Für Fortgeschrittene**
 
 - **„Daran“** (be-sot, בְּזֹאת): Das Wort weist nach vorn, auf das, was Vers 11 ankündigt.
 - **Die Völkerliste:** Jeder Name steht in der Einzahl mit Artikel, „*der* Kenaani“, und meint das ganze Volk. Vor den ersten fünf steht *et*, vor den letzten beiden nur „und“.
+- **„Der Perisi“** (ha-perisi, הַפְּרִזִּי): Vielleicht verwandt mit *perasot*, „Orte ohne Mauer“ (Ezechiel 38,11). Dann hieße der Name einfach „Dorfbewohner“ (Daʿat Mikra).
 
 Schlagworte: Namen
 
@@ -110,7 +112,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **Die Einzahl** (adon kol ha-arez, אֲדוֹן כָּל הָאָרֶץ): Von Gott gebraucht man sonst die Mehrzahlform *adonim*. Die Einzahl *adon* beschränkt sich nach Waltke auf diese Wendung (S. 123).
+- **Die Einzahl** (adon kol ha-arez, אֲדוֹן כָּל הָאָרֶץ): Von Gott gebraucht man sonst die Mehrzahlform *adonim*. Die Einzahl *adon* beschränkt sich nach Waltke auf diese Wendung (S. 123). Daʿat Mikra nennt die Parallelen: Micha 4,13, Secharja 4,14 und 6,5, Psalm 97,5.
 - **Ein Satz, dem etwas fehlt** (aron ha-berit, אֲרוֹן הַבְּרִית): Wörtlich „die Lade des Bundes, der Herr der ganzen Erde“. „Bund“ hat den Artikel, daran lässt sich kein Genitiv mehr hängen. Radak ergänzt „Bund“ ein zweites Mal: „*des Bundes* des Herrn“. HALOT hält die Stelle für unsicher.
 
 ## Josua 3,12
@@ -133,7 +135,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Infinitiv mit *o*:** Bei solchen Verben steht im Infinitiv sonst *u* (Joüon S. 200).
-- **„Ein Damm“** (ned echad, נֵד אֶחָד): Ohne „wie“: „Sie stehen, *ein Damm*.“ Das Nomen sagt, als was sie stehen. Buber-Rosenzweig behalten das bei, Breuer macht einen Vergleich daraus: „*wie* eine Mauer“.
+- **„Ein Damm“** (ned echad, נֵד אֶחָד): Das seltene Wort meint einen Haufen, Hügel oder Wall. Saadja übersetzt „Berg“ (Daʿat Mikra). Ein „wie“ fehlt: „Sie stehen, *ein Damm*.“ Das Nomen sagt, als was sie stehen. Buber-Rosenzweig behalten das bei, Breuer macht einen Vergleich daraus: „*wie* eine Mauer“.
 - **Subjekt in zwei Anläufen** (ha-majim ha-jordim, הַמַּיִם הַיֹּרְדִים): Vor dem Verb heißt es „das Wasser des Jarden“. Dahinter wird genauer gesagt, welches Wasser: das von oben kommt.
 
 ## Josua 3,14
@@ -167,6 +169,7 @@ Schlagworte: Namen
 
 - **„Ganz fern“** (harchek me'od, הַרְחֵק מְאֹד): Ein Infinitivus absolutus, der zum bloßen Adverb geworden ist (Joüon S. 397).
 - **„Sie gingen zu Ende, wurden abgeschnitten“** (tammu nichratu, תַּמּוּ נִכְרָתוּ): Zwei Verben ohne „und“. Das erste sagt, *wie* das zweite geschah: „völlig abgeschnitten“ (Joüon S. 611).
+- **„*Von* Adam“ oder „*bei* Adam“?** (me-adam, מֵאָדָם): So wird gelesen, geschrieben steht *be-*, „bei“ (באדם). Daʿat Mikra hört in „von“ vielleicht einen Hinweis: Der Damm stand nicht unmittelbar an der Stadt. Olam ha-Tanach hält „bei“ für richtig.
 
 ## Josua 3,17
 

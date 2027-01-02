@@ -3,11 +3,11 @@
 **Für Anfänger**
 
 - **„Du bist alt geworden“** (sakanta, זָקַנְתָּה): Für „alt sein“ hat das Hebräische ein eigenes Verb. Das „du“ steckt in der Endung *-ta*. Nur hier ist sie bei diesem Wort mit einem He geschrieben.
+- **„Es in Besitz zu nehmen“** (le-rischta, לְרִשְׁתָּהּ): Das Verb kann „erobern“ und „erben“ heißen. Daʿat Mikra versteht hier: sich im Land niederlassen. In Richter 1,18–19 steht „einnehmen“ für den Sieg, unser Verb aber für das, was danach kommt.
 
 **Für Fortgeschrittene**
 
 - **„Sehr viel“** (harbe meod, הַרְבֵּה מְאֹד): *Harbe* ist der Form nach ein Infinitiv, „viel machen“. Er ist zum festen Wort für „viel“ geworden und bleibt deshalb unverändert, obwohl „Land“ weiblich ist.
-- **„*Du*“** (atta, אַתָּה): Das Pronomen wäre nicht nötig. Es ist betont, und „das Land“ folgt ebenso betont vor seinem Verb.
 
 ## Josua 13,2
 
@@ -24,20 +24,23 @@
 **Für Anfänger**
 
 - **„Der Gasati und der Aschdodi“** (ha-asati we-ha-aschdodi, הָעַזָּתִי וְהָאַשְׁדּוֹדִי): Genannt sind nicht die Städte, sondern ihre Leute. Die Endung *-i* heißt „der aus …“.
+- **„Der Schichor“** (ha-schichor, הַשִּׁיחוֹר): Der Name kommt wohl aus dem Ägyptischen und bedeutet „Wasser“ oder „Teich“ des Gottes Horus (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Es wird gerechnet“** (techaschew, תֵּחָשֵׁב): Das Verb ist weiblich und hat kein ausgesprochenes Subjekt. Zu denken ist an *erez*, „Land“, aus Vers 2.
+- **„Die Fürsten der Pelischtim“** (sarne felischtim, סַרְנֵי פְלִשְׁתִּים): Der Titel ist wohl ein philistäisches Wort. Daʿat Mikra stellt ihn neben das griechische *tyrannos*, „Alleinherrscher“.
 
 ## Josua 13,4
 
 **Für Anfänger**
 
-- **„Das den Zidonim gehört“** (ascher la-zidonim, אֲשֶׁר לַצִּידֹנִים): Ein Verb für „gehören“ hat das Hebräische nicht. Es sagt: „das den Zidonim“.
+- **„Das den Zidonim gehört“** (la-zidonim, לַצִּידֹנִים): Ein Verb für „gehören“ hat das Hebräische nicht. Gemeint sind nicht nur die Bürger von Zidon. Der Name steht für alle Phönizier, und auch der griechische Dichter Homer gebraucht ihn so (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
-- **„Bis nach Afek“** (ad afeka, עַד־אֲפֵקָה): Die Richtung ist doppelt ausgedrückt, durch *ad* und durch das *-a* am Ende. Die Endung hat ihre eigene Kraft hier schon verloren (Gesenius § 90e).
+- **„Bis nach Afek“** (ad afeka, עַד־אֲפֵקָה): Die Richtung ist doppelt ausgedrückt, durch *ad* und durch das *-a* am Ende. Die Endung hat ihre eigene Kraft hier schon verloren (Gesenius § 90e). Daʿat Mikra stellt den Namen zu einem Wort für Wasserläufe.
+- **„Im Süden“** (mi-teman, מִתֵּימָן): Das Wort lässt sich zu beiden Seiten ziehen (Daʿat Mikra). Es kann Vers 3 abschließen: „die Awim im Süden“. Oder es beginnt Neues: „vom Süden her das ganze Land des Kenaani“. So teilt die Septuaginta ab.
 
 ## Josua 13,5
 
@@ -58,7 +61,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Lass *es* fallen“** (happileha, הַפִּלֶהָ): Die Endung wechselt. In „ich vertreibe *sie*“ meint sie die Bewohner, männliche Mehrzahl. Hier ist sie weibliche Einzahl und meint das Land, das im Vers gar nicht genannt ist.
+- **„Lass *es* fallen“** (happileha, הַפִּלֶהָ): Gemeint ist: durch das Los, denn Lose lässt man fallen. In Numeri 34,2 „fällt“ das Land Jisrael ebenso zu (Daʿat Mikra). Die Endung ist weibliche Einzahl und meint das Land, das der Vers nicht nennt. In „ich vertreibe *sie*“ meinte sie die Bewohner.
 - **„Als Erbe“** (be-nachala, בְּנַחֲלָה): Das *be-* heißt hier nicht „in“, sondern sagt, *als was* das Land gegeben wird (Joüon S. 458).
 
 ## Josua 13,7
@@ -80,6 +83,7 @@
 **Für Fortgeschrittene**
 
 - **„Das Mosche ihnen *gegeben hatte*“** (natan, נָתַן): Das Hebräische hat für die Vorvergangenheit keine eigene Form. Sie ergibt sich aus dem Zusammenhang (Waltke S. 484).
+- **„Mit ihm“** (immo, עִמּוֹ): Nach Vers 7 wäre das der westliche halbe Stamm Menasche. Gemeint ist aber die andere, östliche Hälfte, die man sich dazudenken muss (Daʿat Mikra). Die Septuaginta schreibt deshalb ausdrücklich: „den zwei Stämmen und dem halben Stamm“.
 
 ## Josua 13,9
 
@@ -97,6 +101,10 @@
 
 - **„Der König war“** (malach, מָלַךְ): In dem Verb steckt *melech*, „König“. Das Hebräische braucht für „König sein“ nur ein Wort.
 
+**Für Fortgeschrittene**
+
+- **„Bis zum Gebiet“** (ad gewul, עַד־גְּבוּל): *Gewul* heißt die Linie und auch das Land, das sie umschließt (Daʿat Mikra). In diesem Kapitel ist meist das Gebiet gemeint.
+
 ## Josua 13,11
 
 **Für Anfänger**
@@ -112,6 +120,7 @@
 **Für Fortgeschrittene**
 
 - **„Königreich“** (mamlechut, מַמְלְכוּת): Eine seltene Nebenform des gewöhnlichen *mamlacha*. Von neun Stellen im Tanach stehen fünf in diesem Kapitel.
+- **„Und Mosche schlug *sie*“** (wajakkem, וַיַּכֵּם): Wer sind „sie“? Daʿat Mikra bezieht die Endung auf Sichon und Og und damit auf beide Kriege. Geschur und Maacha können nicht gemeint sein, denn nach Vers 13 wohnten sie weiter dort.
 
 ## Josua 13,13
 
@@ -121,14 +130,16 @@
 
 **Für Fortgeschrittene**
 
-- **Einzahl vor zwei Namen** (wajeschew, וַיֵּשֶׁב): Das Verb richtet sich nach dem ersten, „Geschur“.
 - **„Maachat“** (u-ma'achat, וּמַעֲכָת): Der Name lautet sonst Maacha. Mit *-t* steht er nur hier.
+- **„Sie vertrieben nicht“** (we-lo horischu, וְלֹא הוֹרִישׁוּ): Daʿat Mikra grenzt das Verb ab. Es meint, dass die Bewohner vertrieben oder getötet werden. Wer den Krieg gewann, sagt es nicht. „Nicht vertrieben“ heißt also nicht „nicht besiegt“.
+- **„Mitten in Jisrael“** (be-kerew jisrael, בְּקֶרֶב יִשְׂרָאֵל): Räumlich versteht es Daʿat Mikra: ringsum von Jisraels Besitz umgeben. Alter denkt an das Zusammenleben: friedlich nebeneinander.
 
 ## Josua 13,14
 
 **Für Anfänger**
 
 - **„Nur dem Stamm Lewi“** (rak le-schewet ha-lewi, רַק לְשֵׁבֶט הַלֵּוִי): Was ausgenommen wird, steht ganz vorn, noch vor dem Verb.
+- **„Erbe“** (nachala, נַחֲלָה): Das Wort meint ein zusammenhängendes Stück Land, das einem Stamm oder einer Familie gehört. Einzelne, verstreute Städte sind noch keine *nachala* (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -155,6 +166,7 @@
 **Für Anfänger**
 
 - **„Cheschbon und alle *ihre* Städte“** (areha, עָרֶיהָ): Städte sind im Hebräischen weiblich. Darum heißt es „ihre“ und nicht „seine“.
+- **„Bamot-Baal“** (bamot baal, בָמוֹת בַּעַל): „Höhen des Baal“. Der Ort heißt nach dem Gott, den man dort verehrte (Daʿat Mikra).
 
 ## Josua 13,18
 
@@ -172,7 +184,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Abhänge“** (we-aschdot, וְאַשְׁדּוֹת): In 12,8 stand *aschedot*. Hier ist das Wort an „Pisga“ gebunden und verliert deshalb einen Vokal.
+- **„Abhänge des Pisga“** (we-aschdot ha-pisga, וְאַשְׁדּוֹת הַפִּסְגָּה): In 12,8 stand *aschedot*. Hier ist das Wort an „Pisga“ gebunden und verliert deshalb einen Vokal. Für Daʿat Mikra ist es kein Stadtname, sondern bezeichnet die steilen Hänge zum Toten Meer.
 
 ## Josua 13,21
 
@@ -183,7 +195,7 @@
 **Für Fortgeschrittene**
 
 - **„Den Mosche schlug, *ihn* und die Fürsten“** (oto, אֹתוֹ): Das „den“ bezieht sich auf Sichon. *Oto* nimmt ihn noch einmal auf, damit die übrigen Objekte sich anhängen können.
-- **„Fürsten Sichons“** (nesiche, נְסִיכֵי): Das Wort steht viermal im Tanach, immer in der Mehrzahl. HALOT übersetzt „Anführer, Stammesoberhaupt“.
+- **„Fürsten Sichons“** (nesiche, נְסִיכֵי): Das Wort steht viermal im Tanach, immer in der Mehrzahl. Nach Daʿat Mikra bedeutet es „Gesalbter“. HALOT übersetzt „Anführer, Stammesoberhaupt“.
 
 ## Josua 13,22
 
@@ -204,7 +216,8 @@
 
 **Für Fortgeschrittene**
 
-- **„Und *ihre* Gehöfte“** (we-chazrehen, וְחַצְרֵיהֶן): Die Endung *-hen* ist weiblich und meint die Städte. Das Wort *arim*, „Städte“, sieht mit *-im* männlich aus, ist aber weiblich.
+- **„Und *ihre* Gehöfte“** (we-chazrehen, וְחַצְרֵיהֶן): Das sind Dörfer ohne Mauer (Levitikus 25,31), die zu einer befestigten Stadt gehören (Daʿat Mikra). Die Endung *-hen* ist weiblich und meint die Städte. Das Wort *arim*, „Städte“, sieht mit *-im* männlich aus, ist aber weiblich.
+- **„Der Jarden und Gebiet“** (ha-jarden u-gewul, הַיַּרְדֵּן וּגְבוּל): Das zweite Wort wiederholt nicht einfach „Grenze“. Daʿat Mikra versteht: der Fluss *und* der Streifen Land an ihm. So übersetzt auch das Targum.
 
 ## Josua 13,24
 
@@ -223,6 +236,7 @@
 **Für Anfänger**
 
 - **„Ramat-ha-Mizpe“** (ramat ha-mizpe, רָמַת הַמִּצְפֶּה): „Anhöhe der Warte“. In *mizpe* steckt „spähen“.
+- **„Und Betonim“** (u-wetonim, וּבְטֹנִים): Der Name kommt wohl von der Terebinthe, einem Baum mit essbaren Nüsschen (Daʿat Mikra). In Genesis 43,11 heißen die Nüsse so, die Jaakow nach Ägypten schickt.
 
 **Für Fortgeschrittene**
 
@@ -236,7 +250,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Kinneret“** (kinneret, כִּנֶּרֶת): In 12,3 hat der See die Mehrzahlform Kinerot. Beide Formen stehen im Tanach nebeneinander.
+- **„Kinneret“** (kinneret, כִּנֶּרֶת): In 12,3 hat der See die Mehrzahlform Kinerot. Beide Formen stehen im Tanach nebeneinander. Manche leiten den Namen des Sees von der Stadt Kinneret an seinem Ufer ab (19,35; bei Daʿat Mikra).
 
 ## Josua 13,28
 
@@ -259,10 +273,11 @@
 **Für Anfänger**
 
 - **„Das ganze … das ganze … alle“** (kol, כָּל): Dreimal steht *kol* in einem Vers. Zweimal heißt es „ganz“, vor „Dörfer“ heißt es „alle“.
+- **„Die Dörfer Jaïrs“** (chawwot ja'ir, חַוֺּת יָאִיר): *Chawwot* sind nach Daʿat Mikra wohl Siedlungen, die ringsum eine Steinmauer hatten. Andere denken an Zeltdörfer (Dozeman).
 
 **Für Fortgeschrittene**
 
-- **„Sechzig Stadt“** (schischim ir, שִׁשִּׁים עִיר): Nach den Zehnerzahlen kann das Gezählte in der Einzahl stehen. In 1 Könige 4,13 steht bei derselben Zahl die Mehrzahl *arim*.
+- **„Sechzig Stadt“** (schischim ir, שִׁשִּׁים עִיר): Nach den Zehnerzahlen kann das Gezählte in der Einzahl stehen. In 1 Könige 4,13 steht bei derselben Zahl die Mehrzahl *arim*. Mit Deuteronomium 3,4 zeigt die Stelle: „Sechzig Städte“ war ein fester Begriff für diese Gegend (Daʿat Mikra).
 
 ## Josua 13,31
 

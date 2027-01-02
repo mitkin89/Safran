@@ -14,6 +14,7 @@
 **Für Anfänger**
 
 - **„Tu *an* Ai“** (la-ai, לָעַי): Das Hebräische sagt „jemandem tun“, mit *le-*. Ob Gutes oder Schlechtes, sagt erst der Zusammenhang.
+- **„Von hinter ihr“** (me-achareha, מֵאַחֲרֶיהָ): Gemeint ist der Westen. Die Himmelsrichtungen gehen von einem Menschen aus, der nach Osten schaut. Daʿat Mikra belegt das mit Ijob 23,8–9.
 
 **Für Fortgeschrittene**
 
@@ -39,6 +40,7 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
+- **„Seht!“** (re'u, רְאוּ): Zu sehen gibt es hier nichts. Das Wort fordert Aufmerksamkeit, vielleicht im Ton eines Befehlshabers (Daʿat Mikra). Vers 8 schließt genauso.
 - **„Macht es nicht weit“** (al tarchiku, אַל־תַּרְחִיקוּ): In dem Wort steckt „fern“ (רחק). „Sehr“ steht erst am Satzende und wird trotzdem mitverneint: nicht *sehr* weit.
 
 **Für Fortgeschrittene**
@@ -66,7 +68,8 @@ Schlagworte: Zahlen
 **Für Fortgeschrittene**
 
 - **Partizip ohne Subjekt:** Gewöhnlich braucht ein Partizip ein Nomen oder Fürwort bei sich. Hier muss man es ergänzen (Waltke S. 624).
-- **„Unser Losreißen *sie*“** (hattikenu otam, הַתִּיקֵנוּ אוֹתָם): Am Infinitiv hängt das Subjekt, „wir“. Für das Objekt ist dann nur noch *otam* frei. Das N der Wurzel ist im T verschwunden (נתק).
+- **„Unser Losreißen *sie*“** (hattikenu otam, הַתִּיקֵנוּ אוֹתָם): Das Verb (נתק) heißt, etwas von seinem Platz zu reißen (Daʿat Mikra). Das N ist im T verschwunden. Am Infinitiv hängt das Subjekt, „wir“. Für das Objekt ist dann nur noch *otam* frei.
+- **„Und wir fliehen vor ihnen“** (we-nasnu lifnehem, וְנַסְנוּ לִפְנֵיהֶם): Dieselben Worte beenden schon Vers 5. Dazwischen ist ein Grund eingeschoben. Danach kehrt der Satz zu seinem Ausgangspunkt zurück (Daʿat Mikra).
 
 ## Josua 8,7
 
@@ -96,6 +99,7 @@ Schlagworte: Zahlen
 
 - **„Im Westen“** (mi-jam, מִיָּם): *Jam* ist das Meer. Von Jisrael aus liegt es im Westen.
 - **„Zwischen Bet-El und *zwischen* Ai“** (u-wen, וּבֵין): Das Hebräische sagt „zwischen“ zweimal.
+- **„Inmitten des Volkes“** (be-toch ha-am, בְּתוֹךְ הָעָם): Wie in 7,3 versteht Daʿat Mikra unter „Volk“ die Kämpfer.
 
 **Für Fortgeschrittene**
 
@@ -137,12 +141,14 @@ Schlagworte: Auffällige Formen · Ketiv und Qere
 
 - **Zwei Objekte** (wajassem otam orew, וַיָּשֶׂם אוֹתָם אֹרֵב): „Er setzte *sie* (als) *Hinterhalt*“. Das erste Objekt steht in der Mehrzahl, das zweite in der Einzahl. Das zweite sagt, wozu sie gemacht wurden.
 - **Zahl im Verbund** (chameschet alafim isch, חֲמֵשֶׁת אֲלָפִים אִישׁ): „Fünf“ ist eng an „Tausende“ gebunden, „Mann“ steht lose daneben (vgl. Waltke S. 278).
+- **„Stadt“ oder „Ai“?** (la-ir, לָעִיר): Die Handschriften aus Aleppo und Leningrad haben „westlich *der Stadt*“. Ein venezianischer Druck von 1525 schreibt ebenso, lässt aber *la-aj* lesen. So M. Breuer im Anhang zur Einleitung von Daʿat Mikra.
 
 ## Josua 8,13
 
 **Für Anfänger**
 
 - **„Sie stellten auf“** (wajassimu, וַיָּשִׂימוּ): Dasselbe Verb wie in den Versen 2 und 12 beim Hinterhalt.
+- **„Seine Ferse“** (akewo, עֲקֵבוֹ): Die Ferse ist hinten am Fuß. Daʿat Mikra versteht darum den hinteren Teil des Heeres. Alter denkt an ein verwandtes Wort für „List“, also an den Hinterhalt.
 
 **Für Fortgeschrittene**
 
@@ -159,6 +165,7 @@ Schlagworte: Auffällige Formen · Ketiv und Qere
 
 - **Ein Satz, der wechselt:** Der König sieht, aber „sie“ eilen. Das Subjekt „die Männer der Stadt“ folgt erst nach drei Verben, und „er und sein ganzes Volk“ wird noch nachgetragen.
 - **„Er aber wusste nicht“** (we-hu lo jada, וְהוּא לֹא יָדַע): Das Fürwort steht vor dem Verb. So liefert der Text eine Angabe im Hintergrund, neben der laufenden Erzählung (Merwe S. 296).
+- **Ort oder Zeit?** (la-mo'ed, לַמּוֹעֵד): *Mo'ed* ist das, was man festgesetzt hat. Daʿat Mikra nennt zuerst einen Ort, der sich zum Kampf eignete, dann auch eine bestimmte Stunde. Einen Treffpunkt meint das Wort in 1 Samuel 20,35.
 
 Schlagworte: Wortstellung
 
@@ -170,7 +177,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **Nifal mit „vor“** (wajinnag'u, וַיִּנָּגְעוּ): Von „berühren, schlagen“. Die Täter stehen nicht mit „von“ dabei, sondern mit *lifne*, „vor ihnen“. HALOT verzeichnet diesen militärischen Gebrauch nur für diesen Vers.
+- **„Sie ließen sich schlagen“** (wajinnag'u, וַיִּנָּגְעוּ): Ein Nifal von „berühren, schlagen“. Er kann auch heißen, dass man etwas zulässt oder vorspielt. So hier Daʿat Mikra: Die Niederlage war gespielt. Statt „*von* ihnen“ steht *lifne*, „*vor* ihnen“. HALOT verzeichnet diesen militärischen Gebrauch nur für diesen Vers.
 - **Nachgetragenes Subjekt:** Hier steht das Verb in der Mehrzahl vor „Jehoschua und ganz Jisrael“. In Vers 3 stand in gleicher Stellung die Einzahl.
 
 ## Josua 8,16
@@ -181,6 +188,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
+- **Geschrieben „Stadt“, gelesen „Ai“** (ba-aj, בָּעַי): Im Text steht „in der Stadt“ (בעיר), am Rand „in Ai“. Aus der gelesenen Form schließt Daʿat Mikra, dass auch Männer aus Nachbarorten des kleinen Königreichs mitzogen.
 - **Nifal statt Hifil** (wajinnatku, וַיִּנָּתְקוּ): In Vers 6 hieß es aktiv „bis *wir* sie losreißen“. Jetzt sind sie das Subjekt, „sie wurden losgerissen“. Hier ist das N der Wurzel wieder zu sehen.
 
 ## Josua 8,17
@@ -199,6 +207,7 @@ Schlagworte: Wortstellung
 **Für Anfänger**
 
 - **„Streck aus!“** (nete, נְטֵה): Dasselbe Verb braucht man für das Aufspannen eines Zeltes, so in Genesis 12,8.
+- **„Kidon“** (kidon, כִּידוֹן): Daʿat Mikra versteht einen langen Speer. Goliat hat einen zwischen den Schultern (1 Samuel 17,6). Alter erwägt ein Krummschwert.
 
 **Für Fortgeschrittene**
 
@@ -229,7 +238,7 @@ Schlagworte: Einzahl und Mehrzahl
 **Für Fortgeschrittene**
 
 - **„Der Rauch der Stadt“** (aschan, עֲשַׁן): „Rauch“ heißt allein *aschan* mit langem *a* in beiden Silben. Vor einem zweiten Nomen werden die Vokale gekürzt (Joüon S. 279).
-- **Hände in der Zweizahl** (jadajim, יָדַיִם): Nicht die Mehrzahl, sondern die Form für ein Paar. Sie steht ohne Artikel und mit Infinitiv danach: „Hände *zum* Fliehen“.
+- **„Keine Hände“** (jadajim, יָדַיִם): Die Form für ein Paar, mit Infinitiv danach: „Hände *zum* Fliehen“. Daʿat Mikra versteht „Kraft“, wie bei „Hand“ in Deuteronomium 32,36. Alter versteht „Platz“, wie in Deuteronomium 23,13.
 - **„Hierhin und dorthin“** (henna wa-henna, הֵנָּה וָהֵנָּה): Zweimal dasselbe Wort. Vor der betonten Silbe wird „und“ zu *wa-*.
 
 ## Josua 8,21
@@ -250,6 +259,7 @@ Schlagworte: Zeitstufen
 **Für Anfänger**
 
 - **„Diese von hier, diese von hier“** (elle mi-se, אֵלֶּה מִזֶּה): Für „die einen“ und „die anderen“ nimmt das Hebräische zweimal dasselbe Wort.
+- **„Überlebender und Entronnener“** (sarid u-falit, שָׂרִיד וּפָלִיט): Die beiden sind nicht dasselbe. Daʿat Mikra unterscheidet: Der *sarid* hat den Kampf überstanden, der *palit* ist vorher entkommen.
 
 **Für Fortgeschrittene**
 
@@ -321,12 +331,13 @@ Schlagworte: Einzahl und Mehrzahl
 
 **Für Anfänger**
 
+- **„Ai“** (ha-aj, הָעָי): Mit Artikel, wohl „*die* Ruine“. Daʿat Mikra stellt den Ortsnamen *Tel*, „Schutthügel“, daneben und führt auch die Deutung „Gipfel, Rand“ an.
 - **„Öde“** (schemama, שְׁמָמָה): In dem Wort steckt „erstarren, verstummen“ (שמם). An einem solchen Ort ist nichts mehr zu hören.
 
 **Für Fortgeschrittene**
 
 - **„Er machte sie (zu) …“** (wajesimeha, וַיְשִׂימֶהָ): Das Verb hat zwei Objekte, die Stadt als Suffix und „Hügel“. Ein „zu“ steht nicht da. „Öde“ folgt ohne „und“ als Erklärung.
-- **Genitiv der Eigenschaft** (tel olam, תֵּל־עוֹלָם): „Ein Hügel der Ewigkeit“ heißt „ein ewiger Hügel“. Ein Nomen ersetzt das Adjektiv.
+- **„Ein Hügel der Ewigkeit“** (tel olam, תֵּל־עוֹלָם): Ein Nomen ersetzt das Adjektiv „ewig“. Daʿat Mikra verweist auf denselben Ausdruck in Deuteronomium 13,17. *Olam* könne hier aber auch nur eine sehr lange Zeit meinen.
 
 ## Josua 8,29
 
@@ -347,7 +358,7 @@ Schlagworte: Einzahl und Mehrzahl
 
 **Für Fortgeschrittene**
 
-- **„Damals *wird* er bauen“?** (as jiwne, אָז יִבְנֶה): Nach *as* steht oft das Imperfekt, obwohl von Vergangenem die Rede ist (Joüon S. 341, Waltke S. 514). Danach läuft die Erzählform weiter (Waltke S. 558).
+- **„Damals *wird* er bauen“?** (as jiwne, אָז יִבְנֶה): Nach *as* steht oft das Imperfekt, obwohl von Vergangenem die Rede ist (Joüon S. 341, Waltke S. 514). Daʿat Mikra hört darin einen feierlichen Einsatz, wie in Exodus 15,1. Danach läuft die Erzählform weiter (Waltke S. 558).
 
 Schlagworte: Zeitstufen
 
@@ -379,13 +390,13 @@ Schlagworte: Auffällige Formen
 
 **Für Anfänger**
 
-- **„Von hier und von hier“** (mi-se u-mi-se, מִזֶּה וּמִזֶּה): So sagt man „auf beiden Seiten“.
+- **„Wie der Fremde, wie der Einheimische“** (ka-ger ka-esrach, כַּגֵּר כָּאֶזְרָח): So wörtlich, mit doppeltem „wie“. Keiner von beiden hat einen Vorrang (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Die seine Hälfte“** (we-ha-chezjo, וְהַחֶצְיוֹ): Artikel und Suffix an einem Wort, wie in 7,21. Gesenius hält den Artikel für unmöglich (§ 127i). Kurz davor steht dasselbe Wort richtig, ohne ihn (חֶצְיוֹ).
-- **Einer ohne „sein“** (we-schoterim, וְשֹׁטְרִים): „*seine* Ältesten, Aufseher, *seine* Richter“. Nur das mittlere Glied hat kein Suffix.
 - **„Die Priester, die Lewijim“** (ha-kohanim ha-lewijim, הַכֹּהֲנִים הַלְוִיִּם): Zwei Nomen mit Artikel nebeneinander, ohne „und“. Das zweite bestimmt das erste. Septuaginta und Peschitta setzen wohl ein „und“.
+- **„Zum Berg hin“** (el mul, אֶל־מוּל): *Mul* bezeichnet das Gegenüber. Daʿat Mikra folgert: Die Stämme standen unten vor den Bergen, nicht oben darauf.
 
 Schlagworte: Auffällige Formen
 

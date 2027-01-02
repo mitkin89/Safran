@@ -6,7 +6,7 @@
 
 **Für Fortgeschrittene**
 
-- **Aktiv und passiv** (sogeret u-mesuggeret, סֹגֶרֶת וּמְסֻגֶּרֶת): Das erste Partizip ist Kal, „schließend“, das zweite Pual, „verschlossen“. Beide sind weiblich, weil Städte im Hebräischen weiblich sind.
+- **Aktiv und passiv** (sogeret u-mesuggeret, סֹגֶרֶת וּמְסֻגֶּרֶת): Kal „schließend“, dann Pual „verschlossen“, beide weiblich wie die Stadt. Daʿat Mikra hört zwei Seiten: Drinnen schließt man zu, draußen riegelt Jisrael ab. Oder es ist eine Steigerung wie in Sprüche 30,24. Das Targum denkt an Tore und Riegel.
 - **Stillstand der Handlung:** Jericho steht vor dem Partizip, eine Erzählform fehlt. So gibt der Vers die Lage an. *En* mit Partizip verneint das Dasein eines Handelnden (Waltke S. 623).
 
 ## Josua 6,2
@@ -19,22 +19,25 @@
 
 - **Ein Objekt ohne Zeichen** (gibbore he-chajil, גִּבּוֹרֵי הֶחָיִל): Vor Jericho und vor dem König steht *et*, vor den Kriegern weder *et* noch „und“. Die Worte sind also kein drittes Glied der Reihe, sondern ein loser Zusatz. Die NJPS ergänzt „und seine“.
 - **„Sieh“** (re'e, רְאֵה): Der Befehl steht allein vor einem ganzen Satz. Er fordert nicht zum Hinsehen auf, sondern zum Aufmerken.
+- **„Ich habe gegeben“** (natatti, נָתַתִּי): Ein Perfekt für etwas Künftiges. Daʿat Mikra vergleicht die Sprache der Propheten, die so von dem reden, was ganz sicher kommt. Ebenso spricht Gott in Genesis 15,18.
 
 ## Josua 6,3
 
 **Für Anfänger**
 
 - **Von „ihr“ zu „du“** (ta'asse, תַעֲשֶׂה): Erst sind alle Krieger angeredet, „ihr sollt umkreisen“, dann Jehoschua allein: „so sollst *du* tun“.
+- **„Umringt!“** (we-sabbotem, וְסַבֹּתֶם): Das Verb passt zu Belagerung und Umzug. In 2 Könige 6,14–15 umringt ein Heer eine Stadt, in Psalm 48,13 umrunden Pilger den Zion (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
-- **„Ein Umkreisen“** (hakkef, הַקֵּיף): Infinitivus absolutus mit eigenem Objekt. Er setzt das erste Verb fort und sagt hier fast dasselbe (Joüon S. 396, Waltke S. 589). Hier ist er mit Jod geschrieben, in Vers 11 ohne.
+- **„Ein Umkreisen“** (hakkef, הַקֵּיף): Infinitivus absolutus mit eigenem Objekt. Er setzt das erste Verb fort und sagt fast dasselbe (Joüon S. 396, Waltke S. 589). Daʿat Mikra sieht darin guten Stil: Die Bibel wechselt gern den Ausdruck. In Vers 11 stehen beide Verben beieinander, dort ist *hakkef* ohne Jod geschrieben.
 
 ## Josua 6,4
 
 **Für Anfänger**
 
 - **„Blasen“** (jitke'u, יִתְקְעוּ): *Taka* heißt auch „hineinstoßen“, etwa einen Pflock. Darum heißt es hebräisch: „*in* die Hörner stoßen“.
+- **„Hörner der Widder“** (schoferot ha-jowelim, שׁוֹפְרוֹת הַיּוֹבְלִים): *Jowel* ist der Widder. Auch im Phönizischen ist das Wort bezeugt (Daʿat Mikra). Der Talmud erzählt, dass man den Widder in Arabien *jowla* nannte (Rosch Haschana 26a).
 
 **Für Fortgeschrittene**
 
@@ -48,12 +51,12 @@ Schlagworte: Zahlen
 **Für Anfänger**
 
 - **„Wenn man zieht“** (bi-mschoch, בִּמְשֹׁךְ): *Maschach* heißt „ziehen“. Dasselbe Verb braucht man, wenn jemand einen Bogen spannt, so in 1 Könige 22,34. Hier wird der Ton gedehnt.
-- **„Schreien ein Geschrei“** (terua, תְּרוּעָה): Verb und Nomen aus derselben Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
 
 **Für Fortgeschrittene**
 
 - **„Sobald ihr hört“** (ke-schom'achem, כְּשָׁמְעֲכֶם): Geschrieben steht *be-*, gelesen *ke-*. Beide stehen beim Infinitiv für „wenn“. Kurz davor steht in „wenn man zieht“ wirklich *be-*.
-- **„Unter sich“** (tachteha, תַּחְתֶּיהָ): Das Suffix meint die Mauer selbst. Das *tachat* bezeichnet den Platz, den sie einnimmt (Merwe S. 378).
+- **„Unter sich“** (tachteha, תַּחְתֶּיהָ): Das Suffix meint die Mauer selbst, *tachat* den Platz, den sie einnimmt (Merwe S. 378). Daʿat Mikra versteht: Sie brach zusammen, und der Schutt blieb an Ort und Stelle liegen.
+- **„Jeder vor sich hin“** (isch negdo, אִישׁ נֶגְדּוֹ): *Neged* ist, was man vor sich hat. Jeder geht von seinem Platz geradeaus hinein. Daʿat Mikra vergleicht Amos 4,3, wo man durch die Breschen hinauszieht.
 
 Schlagworte: Ketiv und Qere
 
@@ -80,12 +83,14 @@ Schlagworte: Auffällige Formen
 
 - **„Der Gerüstete“** (he-chaluz, הֶחָלוּץ): Ein Partizip Passiv in der Einzahl, das eine ganze Gruppe nennt (HALOT). Auch das Verb steht dann in der Einzahl (ja'awor, יַעֲבֹר).
 - **Von „ihr“ zu „er soll“:** Das Volk bekommt Befehle, die Vorhut steht in der dritten Person. Über sie wird vor den anderen gesprochen.
+- **„Er sagte“** (wajomer, וַיֹּאמֶר): So wird gelesen. Geschrieben steht die Mehrzahl, „sie sagten“ (ויאמרו). Dann hätten Priester oder Aufseher den Befehl weitergegeben (Daʿat Mikra). Eine Handschrift aus Qumran nennt Jehoschua als Sprecher.
 
 ## Josua 6,8
 
 **Für Anfänger**
 
 - **„*Die* sieben Priester“** (ha-kohanim, הַכֹּהֲנִים): In Vers 4 waren es „sieben Priester“, jetzt sind es „*die* sieben“. Man kennt sie schon (siehe Karte „Der Artikel“).
+- **„Vor dem EWIGEN“** (lifne adonaj, לִפְנֵי יְהוָה): Man erwartet „vor der Lade“, wie in Vers 4. Die Lade steht für Gottes Gegenwart, darum kann der Gottesname sie vertreten (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -195,7 +200,7 @@ Schlagworte: Pausa
 **Für Fortgeschrittene**
 
 - **„Sie hat versteckt“** (hechbe'ata, הֶחְבְּאַתָה): In Vers 25 heißt es regelmäßig *hechbi'a*. Hier trägt das Verb zwei weibliche Endungen, das alte *-at* und dazu *-a*. Radak vergleicht Nomen mit solcher Doppelung und hört einen Nachdruck: gut versteckt.
-- **„Bann“ als Prädikat** (cherem, חֵרֶם): Die Stadt wird nicht „zu“ etwas, sie *ist* es. In 7,12 steht dagegen ein „zu“ davor.
+- **„Bann“** (cherem, חֵרֶם): Verwandte Wörter in anderen semitischen Sprachen bezeichnen das Heilige, Unberührbare, so arabisch *al-Haram* (Daʿat Mikra). Die Stadt wird hier nicht „zu“ Bann, sie *ist* es. In 7,12 steht dagegen ein „zu“ davor.
 
 Schlagworte: Auffällige Formen
 
@@ -246,7 +251,7 @@ Schlagworte: Einzahl und Mehrzahl
 **Für Fortgeschrittene**
 
 - **Die Reihe wird kürzer:** Bei den Menschen steht „von … bis“ (me-isch we-ad, מֵאִישׁ וְעַד), zweimal. Bei den Tieren fehlt das „von“, und „bis“ steht nur noch beim ersten.
-- **„Nach dem Mund“** (le-fi, לְפִי): *Le-* gibt hier das Maß oder die Art an, so wie *lefi* sonst „gemäß“ heißt.
+- **„Nach dem Mund des Schwertes“** (le-fi charew, לְפִי חָרֶב): *Le-* gibt das Maß oder die Art an, so wie *lefi* sonst „gemäß“ heißt. Im „Mund“ steckt ein Bild: Das Schwert frisst. In Jeremia 46,10 ist das ausgesprochen (ähnlich Daʿat Mikra).
 
 ## Josua 6,22
 
@@ -266,6 +271,7 @@ Schlagworte: Zeitstufen
 **Für Anfänger**
 
 - **Sechsmal *et*** (et rachaw, אֶת־רָחָב): Vor jedem, der herausgeführt wird, steht das kleine Zeichen neu. So wird jeder eigens genannt (siehe Karte „Das Objektzeichen et“).
+- **„Die jungen Männer“** (ha-ne'arim, הַנְּעָרִים): *Na'ar* ist nicht nur ein Junge. Es kann auch ein Diener oder ein Soldat sein, so schon in den Amarnabriefen aus dem 14. Jahrhundert v. d. Z. (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -293,7 +299,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Er ließ leben“** (hechaja, הֶחֱיָה): Das Hifil von „leben“. Mit dem Kal „sie soll leben“ in Vers 17 bildet es ein Paar: Was dort ein Wunsch ist, bewirkt hier Jehoschua.
+- **„Er ließ leben“** (hechaja, הֶחֱיָה): Das Hifil von „leben“. Mit dem Kal „sie soll leben“ in Vers 17 bildet es ein Paar: Was dort ein Wunsch ist, bewirkt hier Jehoschua. Radak, den Daʿat Mikra anführt, hört noch mehr: Er gab ihnen Geld oder Land, also ihren *Unterhalt*.
 - **Regelmäßig** (hechbi'a, הֶחְבִּיאָה): So lautet die übliche Form von „sie hat versteckt“. Ihre Nebenform steht in Vers 17.
 
 ## Josua 6,26
@@ -301,6 +307,7 @@ Schlagworte: Wortstellung
 **Für Anfänger**
 
 - **„Der aufsteht und baut“** (jakum, יָקוּם): „Aufstehen“ meint hier nicht das Erheben vom Boden. Es heißt „sich daranmachen“.
+- **„Er ließ schwören“** (wajaschba, וַיַּשְׁבַּע): Die Form heißt nicht „er schwor“. Jehoschua lässt andere schwören, nach Daʿat Mikra das Volk, das den Fluch auf sich nimmt.
 
 **Für Fortgeschrittene**
 

@@ -3,21 +3,23 @@
 **Für Anfänger**
 
 - **„Nach dem Tod Mosches“** (mot mosche, מוֹת מֹשֶׁה): Allein stehend heißt „Tod“ *mawet*. Vor einem Namen, zu dem es gehört, schrumpft das Wort zu *mot*. So sagt das Hebräische „der Tod *von* …“, ganz ohne ein Wort für „von“.
+- **„Jehoschua“** (jehoschua, יְהוֹשֻׁעַ): Im Namen stecken der Gottesname und „retten“: „Der EWIGE ist Rettung“ (Daʿat Mikra). Zur Zeit des Zweiten Tempels sagte man kürzer *Jeschua*, so in Nehemia 8,17.
 
 **Für Fortgeschrittene**
 
 - **„Und es war“ am Buchanfang** (wajehi, וַיְהִי): Die Erzählform setzt gewöhnlich etwas fort. Joüon zählt Bücher auf, die trotzdem damit anfangen, neben Josua auch Samuel, Ruth und Ester (S. 361).
-- **„Gehilfe“** (mescharet, מְשָׁרֵת): Ein Partizip, das als Nomen dient, „einer, der bedient“. Darum kann Mosches Name wie ein Besitzer dahinterstehen.
+- **„Sohn Nuns“** (bin nun, בִּן נוּן): „Sohn“ lautet sonst *ben*. Für Daʿat Mikra ist *bin* nur eine seltenere Nebenform, die auch in „Agur *bin* Jake“ vorkommt (Sprüche 30,1).
 
 ## Josua 1,2
 
 **Für Anfänger**
 
 - **„Auf, geh hinüber!“** (kum awor, קוּם עֲבֹר): *Kum* heißt „steh auf“. Vor einem zweiten Befehl treibt es nur an: „Los!“ Ein „und“ dazwischen ist nicht nötig.
+- **„Der Jarden“** (ha-jarden, הַיַּרְדֵּן): Oft hört man im Namen „hinabsteigen“ (ירד): der Fluss, der hinabfließt. Daʿat Mikra nennt zwei andere Erklärungen: „der von Dan herabkommt“, so die Weisen, oder ein Wort für „Fluss“ aus der Sprache Kretas.
 
 **Für Fortgeschrittene**
 
-- **„Ihnen, den Kindern Jisrael“** (lahem li-wne jisrael, לָהֶם לִבְנֵי יִשְׂרָאֵל): Erst das Pronomen, dann das Nomen, das es erklärt. Die Präposition wird dabei wiederholt (Gesenius § 131n, Joüon S. 509).
+- **„Ihnen, den Kindern Jisrael“** (lahem li-wne jisrael, לָהֶם לִבְנֵי יִשְׂרָאֵל): Erst das Pronomen, dann das Nomen, das es erklärt. Die Präposition wird dabei wiederholt (Gesenius § 131n, Joüon S. 509). Daʿat Mikra versteht die Doppelung als Verstärkung, wie in Numeri 32,33. In der Septuaginta fehlt das zweite Glied.
 
 ## Josua 1,3
 
@@ -27,7 +29,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Jeder Ort … *ihn*“** (netattiw, נְתַתִּיו): „Jeder Ort“ steht voran, ohne Platz im Satz. Zwei Endungen holen ihn zurück: „auf *ihn*“ tretet ihr, und „*ihn*“ habe ich gegeben.
+- **„Jeder Ort … *ihn* habe ich gegeben“** (netattiw, נְתַתִּיו): „Jeder Ort“ steht voran, ohne Platz im Satz. Zwei Endungen holen ihn zurück: „auf *ihn*“ und „*ihn*“. Das Verb steht im Perfekt, obwohl noch niemand drüben ist. Daʿat Mikra vergleicht die Zusage an Awraham in Genesis 15,18, ebenfalls im Perfekt.
 - **„Treten wird“** (tidroch, תִּדְרֹךְ): Im Relativsatz nach „jeder“ lässt das Imperfekt offen, wo es geschieht: „wohin auch immer ihr tretet“ (vgl. Waltke S. 508).
 
 ## Josua 1,4
@@ -35,16 +37,19 @@
 **Für Anfänger**
 
 - **„Wo die Sonne untergeht“** (mewo ha-schemesch, מְבוֹא הַשָּׁמֶשׁ): Wörtlich „der *Eingang* der Sonne“. In dem Wort steckt „hineingehen“ (בוא). So heißt der Westen.
+- **„Das große Meer“** (ha-jam ha-gadol, הַיָּם הַגָּדוֹל): So heißt das Mittelmeer. „Groß“ ist es neben den kleinen Meeren des Landes, dem Toten Meer und dem Kinneret (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Soll euer Gebiet sein“** (jihje gewulchem, יִהְיֶה גְּבוּלְכֶם): Das Verb kommt erst nach der ganzen Kette „von … bis … bis“. *Gewul* ist zugleich die Grenze und das, was sie umschließt. Breuer übersetzt „Gebiet“, Buber-Rosenzweig „Gemarkung“.
+- **„*Dieser* Libanon“** (ha-lewanon ha-se, הַלְּבָנוֹן הַזֶּה): „Dieser“ zeigt auf etwas Nahes. Daʿat Mikra erklärt es damit, dass das Gebirge in Sichtweite kam. Wolf Heidenheim, den es anführt, bezieht „dieser“ auf die Wüste statt auf den Libanon.
 
 ## Josua 1,5
 
 **Für Anfänger**
 
 - **„Standhalten“** (jitjazzew, יִתְיַצֵּב): Wörtlich „sich hinstellen“. Erst mit „vor dir“ wird daraus „Widerstand leisten“.
+- **„Ich lasse dich nicht sinken“** (lo arpecha, לֹא אַרְפְּךָ): In dem Verb steckt „schlaff“ (rafe, רָפֶה). Gott lässt nicht zu, dass Jehoschua die Kraft ausgeht (Daʿat Mikra). Dieselbe Zusage steht in Deuteronomium 31,8.
 
 **Für Fortgeschrittene**
 
@@ -56,6 +61,7 @@
 **Für Anfänger**
 
 - **„Du wirst zum Erbe geben“** (tanchil, תַּנְחִיל): In dem Verb steckt „erben“ (נחל). Wörtlich: „du wirst erben *lassen*“.
+- **„Stark und fest“** (chasak we-emaz, חֲזַק וֶאֱמָץ): Zwei Wörter, nach Daʿat Mikra mit derselben Bedeutung. Es führt aber auch eine Unterscheidung des Gaon von Wilna an: Das erste meint den Körper, das zweite das Herz.
 
 **Für Fortgeschrittene**
 
@@ -66,17 +72,19 @@
 **Für Anfänger**
 
 - **„Darauf achten, zu tun“** (lischmor la'assot, לִשְׁמֹר לַעֲשׂוֹת): Zwei Verben nebeneinander, „hüten“ und „tun“. Das erste sagt, *wie* man das zweite tut: gewissenhaft.
+- **„Nach rechts oder links“** (jamin u-smol, יָמִין וּשְׂמֹאול): Im Ausdruck steckt das Bild eines Weges. Wer auf ihm bleibt, biegt nach keiner Seite ab (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
-- **„Weiche nicht ab“** (al tassur, אַל תָּסוּר): Nach *al* erwartet man die verkürzte Form, hier steht die volle (Gesenius § 107p).
-- **„In allem“** (taskil, תַּשְׂכִּיל): Hier folgt auf das Verb die Präposition *be-*. HALOT ordnet diese Verbindung unter „Erfolg haben“ ein, nicht unter „verstehen“.
+- **„Weiche nicht davon ab“** (mimmennu, מִמֶּנּוּ): „Davon“ ist männlich, „Tora“ aber weiblich. Daʿat Mikra denkt das männliche „Buch“ (sefer, סֵפֶר) aus Vers 8 hinzu. Auffällig ist auch das Verb: Nach *al* erwartet man die verkürzte Form, hier steht die volle (Gesenius § 107p).
+- **„Erfolg“ oder „Einsicht“?** (taskil, תַּשְׂכִּיל): Daʿat Mikra versteht mit dem Targum „damit es dir gelingt“. So ordnet auch HALOT das Verb mit *be-* ein. Die Septuaginta hat „damit du verständig bist“. Dozeman zieht das vor.
 
 ## Josua 1,8
 
 **Für Anfänger**
 
 - **„Tag und Nacht“** (jomam wa-laila, יוֹמָם וָלַיְלָה): Aus *jom*, „Tag“, macht die Endung *-am* ein „bei Tag“. „Nacht“ braucht keine Endung, um „bei Nacht“ zu heißen.
+- **„Du sollst nachsinnen“** (we-hagita, וְהָגִיתָ): Das Verb kann leises Sprechen und stilles Denken meinen. Daʿat Mikra belegt beides aus den Psalmen: In 35,28 tut es die Zunge, in 19,15 das Herz. Alter übersetzt „murmeln“.
 
 **Für Fortgeschrittene**
 
@@ -87,7 +95,8 @@
 
 **Für Anfänger**
 
-- **„Habe ich nicht …?“** (halo, הֲלוֹא): Zusammengesetzt aus der Fragesilbe *ha-* und *lo*, „nicht“. Eine Antwort wird nicht erwartet.
+- **„Habe ich nicht …?“** (halo, הֲלוֹא): Zusammengesetzt aus der Fragesilbe *ha-* und *lo*, „nicht“. Eine Antwort wird nicht erwartet. Daʿat Mikra hört darin einen Ansporn, wie in Richter 6,14: „Sende ich dich nicht?“
+- **„Erschrick nicht und verzage nicht“** (ta'aroz, תַּעֲרֹץ; techat, תֵּחָת): In beiden Verben hört Daʿat Mikra das Zerbrechen: Das Herz soll nicht brechen. Dasselbe Wortpaar verteilt sich in Deuteronomium 31 auf die Verse 6 und 8.
 
 **Für Fortgeschrittene**
 
@@ -102,13 +111,14 @@
 
 **Für Fortgeschrittene**
 
-- **„Die Aufseher“** (schotre, שֹׁטְרֵי): Der Form nach ein Partizip. Das Verb dazu kommt im Hebräischen sonst nicht vor, es lebt nur in diesem Titel weiter (HALOT).
+- **„Die Aufseher“** (schotre, שֹׁטְרֵי): Der Form nach ein Partizip. Das Verb dazu kommt im Hebräischen sonst nicht vor, es lebt nur in diesem Titel weiter (HALOT). Daʿat Mikra verbindet es mit einem Wort für „schreiben“, das im Akkadischen gut belegt ist.
 
 ## Josua 1,11
 
 **Für Anfänger**
 
 - **„Bereitet *euch*“** (hachinu lachem, הָכִינוּ לָכֶם): In dem Verb steckt „fest sein, bereit stehen“ (כון). Das „euch“ sagt, für wen der Vorrat ist.
+- **„Vorrat“** (zeda, צֵידָה): Das Wort meint zuerst Essen für unterwegs. Daʿat Mikra rechnet auch alles andere dazu, was man auf einem Weg braucht. In Psalm 78,25 heißt sogar das Man so.
 
 **Für Fortgeschrittene**
 
@@ -130,7 +140,7 @@
 
 **Für Anfänger**
 
-- **„Er verschafft Ruhe“** (meniach, מֵנִיחַ): In dem Wort steckt „ruhen“ (נוח), wörtlich „er lässt ruhen“. Die Form beschreibt, was gerade im Gange ist.
+- **„Er verschafft Ruhe“** (meniach, מֵנִיחַ): In dem Wort steckt „ruhen“ (נוח), wörtlich „er lässt ruhen“. Die Form beschreibt, was gerade im Gange ist. Daʿat Mikra versteht darunter ein eigenes Erbteil, in dem man bleiben kann, Alter die Sicherheit vor den Nachbarn.
 
 **Für Fortgeschrittene**
 
@@ -145,7 +155,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Gerüstet“** (chamuschim, חֲמֻשִׁים): Nur viermal im Tanach (noch Exodus 13,18; Josua 4,12; Richter 7,11). HALOT leitet es von der Zahl ab: in Gruppen zu *fünfzig* aufgestellt. Im Satz sagt es, in welchem Zustand sie hinübergehen (Waltke S. 171).
+- **„Gerüstet“** (chamuschim, חֲמֻשִׁים): Nur viermal im Tanach (noch Exodus 13,18; Josua 4,12; Richter 7,11). Daʿat Mikra versteht „bewaffnet“, in 4,13 heißen dieselben Männer „zum Heer Gerüstete“. HALOT geht von der Zahl aus: in Gruppen zu *fünfzig* aufgestellt. Im Satz sagt das Wort, in welchem Zustand sie hinübergehen (Waltke S. 171).
 - **„Ihnen helfen“** (wa-asartem otam, וַעֲזַרְתֶּם אוֹתָם): Das Verb hat hier *et* bei sich, meist steht *le-* (Joüon S. 411).
 
 ## Josua 1,15
@@ -177,7 +187,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Nur sei er“** (rak jihje, רַק יִהְיֶה): Für einen Wunsch gibt es die Kurzform *jehi* (siehe Karte „Jussiv: „es werde““). Hier steht die volle Form. Sie kann auch wünschen, aber eindeutig ist sie nicht. Breuer sagt „möge“, und HALOT gibt *rak* hier mit „jedoch“ wieder.
+- **„Nur sei er“** (rak jihje, רַק יִהְיֶה): Für einen Wunsch gibt es die Kurzform *jehi* (siehe Karte „Jussiv: „es werde““). Hier steht die volle Form. Sie kann auch wünschen, aber eindeutig ist sie nicht. Daʿat Mikra hört Wunsch und Bitte, ebenso Breuer mit „möge“. HALOT gibt *rak* hier mit „jedoch“ wieder.
 
 ## Josua 1,18
 

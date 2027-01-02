@@ -7,6 +7,7 @@
 **Für Fortgeschrittene**
 
 - **„Den Reuweni“** (la-re'uweni, לָראוּבֵנִי): Die Einzahl „der Reuweniter“ steht für den ganzen Stamm, ebenso „der Gadi“. Die NJPS übersetzt mit der Mehrzahl.
+- **„Damals rief“** (as jikra, אָז יִקְרָא): Nach *as* steht ein Imperfekt, obwohl alles vergangen ist, wie in 8,30 und 10,12. Daʿat Mikra hört darin gehobenen Stil. So beginnt auch das Lied am Meer (Exodus 15,1).
 
 ## Josua 22,2
 
@@ -34,6 +35,7 @@
 **Für Anfänger**
 
 - **„Er hat Ruhe verschafft“** (heniach, הֵנִיחַ): Wörtlich „er ließ ruhen“. In dem Wort steckt „ruhen“ (נוח).
+- **„Zu euren Zelten“** (le-oholechem, לְאָהֳלֵיכֶם): Das heißt einfach „nach Hause“. Im Osten hatten die Stämme längst Städte. Die Redensart ist wohl ein Rest aus der Zeit in der Wüste (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -44,7 +46,8 @@
 
 **Für Anfänger**
 
-- **„Euer ganzes Herz“** (lewawchem, לְבַבְכֶם): Viele sind angeredet, aber „Herz“ und „Seele“ stehen in der Einzahl. In 23,11 steht „Seelen“ dagegen in der Mehrzahl.
+- **„Das Gebot und die Tora“** (ha-mizwa, הַמִּצְוָה; ha-tora, הַתּוֹרָה): Das „Gebot“ umfasst alles Tun und Lassen. *Tora* reicht weiter: Auch die Lehre und der Glaube gehören dazu (Daʿat Mikra).
+- **„Ihm anhängen“** (u-le-dowka, וּלְדָבְקָה): Das Verb heißt „kleben“. In Genesis 2,24 „hängt“ so der Mann an seiner Frau. Gemeint ist treue Liebe (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -77,6 +80,7 @@
 **Für Fortgeschrittene**
 
 - **„Sehr viele Kleider“** (harbe me'od, הַרְבֵּה מְאֹד): *Harbe* ist ein erstarrter Infinitiv, „ein Vermehren“. Er steht hinter dem Nomen und richtet sich weder nach Geschlecht noch nach Zahl. „Viel Vieh“ hat dagegen das gewöhnliche Adjektiv *raw*.
+- **„Vermögen“** (bi-nchasim, בִּנְכָסִים): Das Wort steht sonst nur in Kohelet (5,18; 6,2) und 2 Chronik (1,11–12). Daʿat Mikra weist darauf hin, dass es schon im Akkadischen vorkommt.
 
 ## Josua 22,9
 
@@ -115,6 +119,7 @@
 **Für Anfänger**
 
 - **„Sie versammelten sich“** (wajikkahalu, וַיִּקָּהֲלוּ): In dem Wort steckt *kahal*, „Versammlung“.
+- **„Die ganze Gemeinde“** (kol adat, כָּל עֲדַת): Daʿat Mikra denkt bei *eda* nicht an jeden Einzelnen, sondern an die Männer, die für das Volk sprechen: Älteste, Häupter und Richter.
 
 **Für Fortgeschrittene**
 
@@ -140,6 +145,7 @@
 **Für Fortgeschrittene**
 
 - **„Jeder … waren sie“** (we-isch, וְאִישׁ; hemma, הֵמָּה): Der Satz beginnt mit „jeder Mann“ in der Einzahl und endet mit „sie“ in der Mehrzahl. *Isch* heißt hier „jeder“.
+- **„Die Tausende“** (le-alfe, לְאַלְפֵי): *Elef* ist hier keine Zahl, sondern eine Gruppe, Sippe oder Stamm. Daʿat Mikra hört auch einen militärischen Ton: Im Krieg führen die Fürsten die Truppen.
 
 ## Josua 22,15
 
@@ -216,9 +222,9 @@ Schlagworte: Fragesätze
 
 **Für Fortgeschrittene**
 
-- **„Es wird“ oder „es soll wissen“?** (jeda, יֵדָע): Die Form kann beides heißen. Breuer wünscht: „möge es wissen“. Buber-Rosenzweig: „soll wissen“.
+- **„Es wird“ oder „es soll wissen“?** (jeda, יֵדָע): Die Form kann beides heißen. Breuer wünscht: „möge es wissen“. Daʿat Mikra versteht: Jisrael soll es wissen, sobald es die Stämme angehört hat.
 - **Ein Wechsel der Person** (al toschi'enu, אַל תּוֹשִׁיעֵנוּ): Auf „er weiß“ folgt unvermittelt „rette *du* uns nicht“. Breuer setzt den Ausruf in Klammern.
-- **„Auflehnung“** (mered, בְּמֶרֶד): In dieser Bedeutung steht das Nomen nur hier (HALOT). Sonst gebraucht die Bibel das Verb.
+- **„Auflehnung“ und „Treubruch“** (be-mered, בְּמֶרֶד; be-ma'al, בְּמַעַל): *Mered* ist bewusster Trotz. *Ma'al* kann auch aus Versehen geschehen, wie in Levitikus 5,15 (Daʿat Mikra). Als Nomen steht *mered* in dieser Bedeutung nur hier (HALOT).
 
 Schlagworte: Schwur
 
@@ -238,11 +244,12 @@ Schlagworte: Schwur
 **Für Anfänger**
 
 - **„Was habt ihr mit dem EWIGEN zu tun?“** (ma lachem, מַה לָּכֶם): Wörtlich nur „Was euch und dem EWIGEN?“, ohne Verb.
+- **„Morgen“** (machar, מָחָר): Nicht der nächste Tag, sondern irgendwann später. Ebenso in Exodus 13,14: „wenn dein Sohn dich morgen fragt“ (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Und wenn nicht“** (we-im lo, וְאִם לֹא): Im Schwur bejaht „wenn nicht“: „Wahrlich, aus Sorge haben wir es getan“ (siehe Karte „Schwören mit „wenn““).
-- **„Aus Sorge, vor einer Sache“** (mi-de'aga mi-dawar, מִדְּאָגָה מִדָּבָר): Zweimal *mi-*. HALOT versteht „aus Furcht *vor* etwas“ oder ein bloßes Nebeneinander. *Dawar* ist „Sache“ oder „Wort“. Breuer sagt „aus einer gewissen Besorgnis“, Buber-Rosenzweig „vor einem Gerede“.
+- **„Aus Sorge, vor einer Sache“** (mi-de'aga mi-dawar, מִדְּאָגָה מִדָּבָר): Das Wort für „Sorge“ kann auch Furcht meinen (Daʿat Mikra). Zweimal steht *mi-*. HALOT versteht „aus Furcht *vor* etwas“ oder ein bloßes Nebeneinander. Breuer sagt „aus einer gewissen Besorgnis“, Buber-Rosenzweig „vor einem Gerede“.
 
 ## Josua 22,25
 
@@ -294,7 +301,7 @@ Schlagworte: Schwur
 
 **Für Fortgeschrittene**
 
-- **Eine Form, zwei Personen** (mimmennu, מִמֶּנּוּ): „Von uns“ und „von ihm“ lauten gleich. Nach HALOT verstärkt das Wort hier das „uns“ davor. Dass nach *chalila* auch Gott stehen kann, zeigt 1. Samuel 24,7: „Fern sei es mir vom EWIGEN“.
+- **Eine Form, zwei Personen** (mimmennu, מִמֶּנּוּ): „Von uns“ und „von ihm“ lauten gleich. Nach HALOT verstärkt das Wort hier das „uns“ davor. Daʿat Mikra versteht „von uns aus“, also ohne dass ihr uns mahnen müsst. Nach *chalila* kann aber auch Gott stehen (1. Samuel 24,7).
 
 ## Josua 22,30
 
@@ -342,5 +349,5 @@ Schlagworte: Schwur
 
 **Für Fortgeschrittene**
 
-- **Zweimal *ki*** (כִּי): Breuer übersetzt das erste mit „denn“, das zweite mit „daß“. Buber-Rosenzweig hören beide Male ein bekräftigendes „ja“. Dann ist der Satz ein Ausruf und kein Name.
+- **Zweimal *ki*** (כִּי): Breuer übersetzt das erste mit „denn“, das zweite mit „daß“. Nach Daʿat Mikra ist der Satz verkürzt: Den Namen „Zeuge“ (ed, עֵד) muss man ergänzen. Buber-Rosenzweig hören beide Male ein bekräftigendes „ja“. Dann ist der Satz ein Ausruf und kein Name.
 - **„Zwischen uns“** (benotenu, בֵּינֹתֵינוּ): In Vers 27 hieß es *benenu*. Die längere Form mit *-ot-* steht so nur noch in Genesis 26,28 und Richter 11,10.

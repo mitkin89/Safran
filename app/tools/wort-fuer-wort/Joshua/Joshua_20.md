@@ -19,6 +19,7 @@
 **Für Anfänger**
 
 - **„Wer einen Menschen erschlägt“** (makke nefesch, מַכֵּה־נֶפֶשׁ): *Nefesch* ist hier kein „Geist“, sondern ein Leben, ein Mensch.
+- **„Aus Versehen, ohne Wissen“** (bi-schgaga bi-wli da'at, בִּשְׁגָגָה בִּבְלִי דָעַת): Zwei Ausdrücke für dieselbe Sache: ohne Absicht. Der erste steht auch in Numeri 35,11, der zweite in Deuteronomium 19,4. Hier treffen sie zusammen (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -29,6 +30,7 @@
 **Für Anfänger**
 
 - **„In ihre Ohren“** (be-osne, בְּאָזְנֵי): „In die Ohren reden“ heißt: so sprechen, dass der andere es wirklich hört.
+- **„Sie sammeln ihn ein“** (we-asfu, וְאָסְפוּ): Das Verb heißt sonst „sammeln“. Mit einem Menschen als Ziel bedeutet es: ins Haus holen. In Richter 19,15 bleibt ein Reisender auf dem Platz sitzen, weil genau das keiner tut (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -42,7 +44,7 @@
 
 **Für Fortgeschrittene**
 
-- **Ein festes Verbot** (lo jasgiru, לֹא־יַסְגִּרוּ): *Lo* mit Imperfekt verbietet bestimmter als *al* (vgl. Gesenius § 107o).
+- **Ein festes Verbot** (lo jasgiru, לֹא־יַסְגִּרוּ): *Lo* mit Imperfekt verbietet bestimmter als *al* (vgl. Gesenius § 107o). Dasselbe Verb für „ausliefern“ steht in Deuteronomium 23,16. Dort schützt das Verbot den entlaufenen Sklaven (Daʿat Mikra).
 - **„Und nicht hassend war er ihm“** (we-lo sone hu lo, וְלֹא־שֹׂנֵא הוּא לוֹ): Nach dem Perfekt „er erschlug“ folgt ein Partizip. Es nennt keine Tat, sondern eine Haltung, und es steht betont vor dem „er“.
 
 ## Josua 20,6
@@ -64,18 +66,19 @@
 
 **Für Fortgeschrittene**
 
-- **Hifil statt Piel** (wajakdischu, וַיַּקְדִּשׁוּ): In 7,13 steht für das „Heiligen“ des Volkes das Piel. Das Hifil heißt „als heilig kennzeichnen“ (HALOT), hier mit einem Ort als Objekt.
+- **Hifil statt Piel** (wajakdischu, וַיַּקְדִּשׁוּ): In 7,13 steht für das „Heiligen“ des Volkes das Piel. Das Hifil heißt „als heilig kennzeichnen“ (HALOT). Daʿat Mikra versteht es hier als „festlegen“ und hört ein Wortspiel mit dem Ortsnamen *Kedesch* (קֶדֶשׁ), der gleich folgt.
 
 ## Josua 20,8
 
 **Für Anfänger**
 
-- **„In der Ebene“** (ba-mischor, בַּמִּישֹׁר): In dem Wort steckt „gerade, eben“ (ישר).
+- **„Der Jarden von Jericho“** (jarden jericho, יַרְדֵּן יְרִיחוֹ): Das meint offenbar den ganzen Fluss und nicht nur das Stück bei der Stadt. Er trägt den Namen der wichtigen Stadt an seinem Ufer (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **Kein „und sie gaben“** (natenu, נָתְנוּ): Der Ort steht vorn. Darum folgt das Perfekt und nicht die Erzählform. So kann der Satz auch „sie *hatten* gegeben“ bedeuten.
 - **„In der Wüste, in der Ebene“** (ba-midbar ba-mischor, בַּמִּדְבָּר בַּמִּישֹׁר): Zwei Ortsangaben ohne „und“: Die zweite macht die erste genauer. Deuteronomium 4,43 sagt dafür „im *Land* der Ebene“.
+- **Geschrieben und gelesen** (golan, גּוֹלָן): Geschrieben steht גלון, das wäre „Galon“ oder „Gilon“. Gelesen wird *Golan*. Vielleicht waren beide Namensformen in Gebrauch (Daʿat Mikra).
 
 ## Josua 20,9
 
@@ -85,6 +88,6 @@
 
 **Für Fortgeschrittene**
 
-- **Ein Nomen, kein Beiwort** (ha-mu'ada, הַמּוּעָדָה): Es steht in der Einzahl und hängt als Genitiv an „Städte“: „Städte der Festsetzung“. Die Wurzel (יעד) ist dieselbe wie in *eda* (עֵדָה), „Gemeinde“, am Ende des Verses.
+- **Ein Nomen, kein Beiwort** (ha-mu'ada, הַמּוּעָדָה): Es hängt als Genitiv an „Städte“. Die Wurzel (יעד) ist dieselbe wie in *eda* (עֵדָה), „Gemeinde“, am Ende des Verses. Daʿat Mikra führt zwei Deutungen an: Städte, die für diesen Zweck festgesetzt sind, so auch Alter, oder Städte, in denen die Totschläger sich sammeln.
 
 Schlagworte: Nur hier

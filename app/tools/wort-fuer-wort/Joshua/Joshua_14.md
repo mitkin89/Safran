@@ -6,7 +6,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Zum Erbe geben“** (nichalu, נִחֲלוּ): Außer diesem Piel gibt es auch ein Hifil desselben Verbs mit fast gleichem Sinn. Es steht in 1,6, wo Jehoschua den Auftrag bekommt (Merwe S. 88).
+- **„Sie erhielten“ und „sie gaben zum Erbe“** (nachalu … nichalu, נָחֲלוּ … נִחֲלוּ): Nur die Vokale unterscheiden, wer nimmt und wer gibt. Auch in Mari in Syrien hieß das Zuteilen von Land so (Daʿat Mikra). Neben dem Piel *nichalu* steht in 1,6 ein Hifil mit fast gleichem Sinn (Merwe S. 88).
 - **„Sie“** (otam, אוֹתָם): Bezieht man das Wort auf das Volk, hat der Satz zwei Empfänger, denn am Ende folgt noch „den Söhnen Jisraels“. Man kann diesen Schluss aber auch zu „Stämme“ ziehen, wie Breuer.
 
 ## Josua 14,2
@@ -17,7 +17,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Durch das Los ihres Erbes“** (be-goral nachalatam, בְּגוֹרַל נַחֲלָתָם): Der Vers hat kein eigenes Hauptverb. Er sagt, wie das „Zuteilen“ aus Vers 1 geschah.
+- **„Durch das Los ihres Erbes“** (be-goral nachalatam, בְּגוֹרַל נַחֲלָתָם): *Goral* ist das Los und kann auch den Anteil bezeichnen, der einem dadurch zufällt (Daʿat Mikra). Der Vers hat kein eigenes Hauptverb. Er sagt, wie das „Zuteilen“ aus Vers 1 geschah.
 
 ## Josua 14,3
 
@@ -34,10 +34,12 @@
 **Für Anfänger**
 
 - **„Sondern nur“** (ki im, כִּי אִם): Nach einem „nicht“ heißen die beiden Wörter zusammen „außer, sondern nur“. Einzeln wären es „denn“ und „wenn“.
+- **„Für ihr Vieh und ihren Besitz“** (le-miknehem u-le-kinjanam, לְמִקְנֵיהֶם וּלְקִנְיָנָם): In beiden Wörtern steckt dieselbe Wurzel, „erwerben“ (קנה). Vielleicht meinen sie auch dasselbe, denn Herden waren der wichtigste Reichtum (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Zum Wohnen“** (la-schewet, לָשֶׁבֶת): Der Infinitiv sagt, wofür die Städte bestimmt sind. Vom Verb *jaschaw* bleiben dabei nur zwei Buchstaben, das *-t* kommt hinzu.
+- **„Und ihre Weideflächen“** (u-migreschehem, וּמִגְרְשֵׁיהֶם): Die Herkunft des Wortes ist ungeklärt. Manche leiten es von „hinaustreiben“ (גרש) ab, weil man das Vieh dorthin hinausschickt (bei Daʿat Mikra).
 
 ## Josua 14,5
 
@@ -54,6 +56,7 @@
 **Für Anfänger**
 
 - **„Meinetwegen und deinetwegen“** (al odotai we-al odotecha, עַל אֹדוֹתַי וְעַל אֹדוֹתֶיךָ): *Al odot* heißt „wegen“. Das „mein“ und das „dein“ stecken in den Endungen.
+- **„Jefunne“** (jefunne, יְפֻנֶּה): Vielleicht ein Wunsch der Eltern: Gott möge dem Kind den Weg frei machen. Der Name käme dann von einem Verb für „räumen“ (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -64,6 +67,7 @@
 **Für Anfänger**
 
 - **„Vierzig Jahre alt“** (ben arbaim schana, בֶּן־אַרְבָּעִים שָׁנָה): Wörtlich „ein Sohn von vierzig Jahr“. *Schana* steht in der Einzahl (siehe Karte „Zahlen und Alter“).
+- **„Wie es mit meinem Herzen war“** (ka'ascher im lewawi, כַּאֲשֶׁר עִם־לְבָבִי): Das Herz steht für die eigene Überzeugung. Kalew lief nicht den anderen nach und fürchtete auch die Wut des Volkes nicht (Daʿat Mikra). Die Septuaginta schreibt: „nach *seinem* Sinn“.
 
 **Für Fortgeschrittene**
 
@@ -74,10 +78,11 @@
 **Für Anfänger**
 
 - **„Sie ließen schmelzen“** (himsiw, הִמְסִיו): In Psalm 147,18 sagt man dasselbe Verb vom Eis, das Gott schmelzen lässt.
+- **„Ich folgte ganz nach“** (milleti achare, מִלֵּאתִי אַחֲרֵי): Wörtlich „ich machte voll hinter“. Die Wendung heißt: jemandes Willen ohne Abstriche tun (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
-- **Die Endung** (himsiw, הִמְסִיו): Regelmäßig wäre *himsu*. Dass vor dem *-w* der Mehrzahl ein *-i-* stehen bleibt, ist nach Gesenius rein aramäisch (Gesenius § 75ii).
+- **Die Endung** (himsiw, הִמְסִיו): Regelmäßig wäre *himsu*. Dass vor dem *-w* der Mehrzahl ein *-i-* stehen bleibt, nennt Gesenius rein aramäisch (Gesenius § 75ii). In Deuteronomium 1,28 heißt es *hemassu*. Daʿat Mikra führt beide Formen auf zwei verwandte Wurzeln mit gleicher Bedeutung zurück.
 - **„Ich *aber*“** (we-anochi, וְאָנֹכִי): Das Pronomen steht vor dem Verb, obwohl dieses die Person schon enthält. Erst diese Stellung macht aus „und“ ein „aber“.
 
 ## Josua 14,9
@@ -88,7 +93,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Wenn nicht“** (im lo, אִם־לֹא): Die Folge, etwa „so treffe mich dies und das“, bleibt ungesagt (Merwe S. 392). Buber-Rosenzweig lassen den Satz wörtlich stehen und offen enden.
+- **„Wenn nicht“** (im lo, אִם־לֹא): Im Schwur bedeutet das „ganz gewiss“ (Daʿat Mikra). Die Folge, etwa „so treffe mich dies und das“, bleibt ungesagt (Merwe S. 392). Buber-Rosenzweig lassen den Satz wörtlich stehen und offen enden.
 - **„Das Land … dir wird es gehören“** (ha-arez, הָאָרֶץ): Das Subjekt steht weit vor seinem Verb *tihje*. Dazwischen nimmt „dir“ die betonte Stelle ein.
 
 ## Josua 14,10
@@ -106,12 +111,12 @@
 
 **Für Anfänger**
 
-- **„Noch bin ich“** (odenni, עוֹדֶנִּי): Das „ich“ steckt in der Endung *-enni*.
-- **„Jetzt“** (atta, עָתָּה): In Vers 12 beginnt das Wort mit einem kurzen *a*. Hier, am Einschnitt des Satzes, ist es gedehnt (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
+- **„Auszuziehen und heimzukommen“** (we-la-zet we-la-wo, וְלָצֵאת וְלָבוֹא): So spricht man von dem, der ein Heer anführt (Numeri 27,17). Kalew sagt also, dass er selbst kämpfen und andere führen kann (Daʿat Mikra). Dozeman hört dagegen das tägliche Leben heraus.
 
 **Für Fortgeschrittene**
 
 - **„Am Tag, als Mosche mich aussandte“** (schloach oti mosche, שְׁלֹחַ אוֹתִי מֹשֶׁה): Nach dem Infinitiv steht das Objekt „mich“ vor dem Subjekt „Mosche“. In Vers 7 war es umgekehrt. Beides ist möglich.
+- **Zweimal „wie“** (ke-chochi … u-che-chochi, כְּכֹחִי … וּכְכֹחִי): Das doppelte *ke-* setzt zwei Dinge völlig gleich: „damals wie jetzt“. So sagt Jehuda zu Josef: „Du bist wie der Pharao“ (Genesis 44,18; Daʿat Mikra).
 
 ## Josua 14,12
 
@@ -148,6 +153,7 @@
 **Für Anfänger**
 
 - **„Früher“** (lefanim, לְפָנִים): In dem Wort steckt *panim*, „Gesicht“. Die Vergangenheit ist das, was vor einem liegt.
+- **„Stadt des Arba“** (kirjat arba, קִרְיַת אַרְבַּע): *Arba* heißt auch „vier“. Damit niemand an die Zahl denkt, steht ausdrücklich „der Mann“ dabei. Im Namen Chewron klingt „verbinden“ an (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 

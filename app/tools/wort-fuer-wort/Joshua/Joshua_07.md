@@ -2,18 +2,19 @@
 
 **Für Anfänger**
 
-- **„Die Nase glühte“** (wajichar af, וַיִּחַר־אַף): *Af* ist „Nase“ und „Zorn“. Im Hebräischen brennt dem Zornigen die Nase.
-- **„Untreu sein eine Untreue“** (ma'al, מַעַל): Verb und Nomen aus derselben Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
+- **„Untreu sein eine Untreue“** (ma'al, מַעַל): Verb und Nomen aus derselben Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“). Das Wort gilt für Betrug am Nächsten (Levitikus 5,21), für Untreue in der Ehe (Numeri 5,12) und für Missbrauch von Heiligem (Levitikus 5,15). Daʿat Mikra hört hier alles drei.
 
 **Für Fortgeschrittene**
 
 - **„*Am* Bann“** (ba-cherem, בַּחֵרֶם): Die Sache, an der man sich vergreift, steht mit *be-*. Beim Nehmen steht dann *min*, „*vom* Bann“: ein Teil aus einem Ganzen.
+- **„Achan“** (achan, עָכָן): In 1 Chronik 2,7 lautet der Name *Achar*. Daʿat Mikra erwägt, dass N und R in Namen wechseln können, und nennt Luzzattos Vermutung: Voll laute der Name *Achran*, wie in Numeri 7,72.
+- **„Sawdi“** (sawdi, זַבְדִּי): 1 Chronik 2,6 nennt ihn *Simri*. Daʿat Mikra verweist darauf, dass Dalet und Resch einander in der Schrift gleichen und dass B und M nahe Laute sind.
 
 ## Josua 7,2
 
 **Für Anfänger**
 
-- **„Bei Bet-Awen“** (im, עִם): *Im* heißt sonst „mit“. Bei Orten heißt es „nahe bei“.
+- **„Bei Bet-Awen“** (im bet awen, עִם־בֵּית אָוֶן): *Im* heißt sonst „mit“, bei Orten „nahe bei“. Der Name bedeutet „Haus des Unrechts“. Mit ihm verspottet Hosea (4,15) die Stadt Bet-El. Hier steht er nach Daʿat Mikra für einen eigenen Ort daneben.
 
 **Für Fortgeschrittene**
 
@@ -24,6 +25,7 @@
 
 **Für Anfänger**
 
+- **„Das ganze Volk“** (kol ha-am, כָּל־הָעָם): *Am* heißt „Volk“, im Krieg aber oft das Heer. Nach Daʿat Mikra sind hier alle gemeint, die kämpfen.
 - **„Zweitausend“** (alpajim, אַלְפַּיִם): Eine eigene Form für genau zwei. Man sagt nicht „zwei tausend“, sondern hängt *-ajim* an.
 
 **Für Fortgeschrittene**
@@ -48,13 +50,13 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
+- **„Etwa sechsunddreißig“** (ki-schloschim we-schischa, כִּשְׁלֹשִׁים וְשִׁשָּׁה): Das *ki-* heißt „wie“, vor Zahlen „ungefähr“. Für Daʿat Mikra ist auch diese Zahl nur geschätzt. Wer wie die Babylonier nach Sechsern zählt, für den ist 36 rund.
 - **„Am Abhang“** (ba-morad, בַּמּוֹרָד): In dem Wort steckt „hinabgehen“ (ירד). Vorher hieß es immer „hinauf“.
 
 **Für Fortgeschrittene**
 
 - **„Es wurde zu Wasser“** (wajehi le-majim, וַיְהִי לְמָיִם): „Sein“ mit *le-* heißt „werden“. So auch „zum Bann werden“ in Vers 12.
-- **„Vor dem Tor“** (lifne ha-scha'ar, לִפְנֵי הַשַּׁעַר): Der Ausgangspunkt der Jagd. Zu „bis“ würde man ein „von“ erwarten, doch es fehlt.
-- **„Die Schewarim“** (ha-schewarim, הַשְּׁבָרִים): Die Form ist ein Nomen mit Artikel, wohl ein Ortsname (HALOT). Für „bis sie sie zerbrachen“ würde man dort einen Infinitiv erwarten.
+- **„Die Schewarim“** (ha-schewarim, הַשְּׁבָרִים): Ein Nomen mit Artikel, in dem „brechen“ steckt, wohl ein Ortsname (HALOT). Daʿat Mikra denkt an die Gegend, in der das Gebirge zum Jarden hin abbricht. Für „bis sie sie zerbrachen“ würde man einen Infinitiv erwarten.
 
 ## Josua 7,6
 
@@ -88,6 +90,7 @@ Schlagworte: Wunschsätze · Auffällige Formen
 
 **Für Anfänger**
 
+- **„Was soll ich sagen?“** (ma omar, מָה אֹמַר): So fragt, wer nichts mehr zu erwidern weiß. Daʿat Mikra vergleicht Jehuda vor Josef: „Was sollen wir sagen?“ (Genesis 44,16).
 - **„Nacken“** (oref, עֹרֶף): Nicht der ganze Rücken, sondern die Rückseite des Halses. Wer sich umdreht, zeigt sie.
 
 **Für Fortgeschrittene**
@@ -117,7 +120,7 @@ Schlagworte: Auffällige Formen
 
 **Für Fortgeschrittene**
 
-- **Kein weibliches „dir“** (lach, לָךְ): Das sieht aus wie die Anrede an eine Frau. Es ist aber das männliche *lecha*, das am Einschnitt des Satzes zu *lach* wird (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
+- **„Steh *dir* auf“** (kum lach, קֻם לָךְ): *Lach* sieht aus wie die Anrede an eine Frau. Es ist aber das männliche *lecha* am Einschnitt des Satzes (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Daʿat Mikra hört in diesem „dir“ eine Ermunterung, wie in „geh *dir*“ (Genesis 12,1).
 - **„Du bist am Fallen“** (nofel, נֹפֵל): Ein Partizip, obwohl Jehoschua längst liegt. Es beschreibt den Zustand, in den das Fallen geführt hat.
 
 Schlagworte: Pausa
@@ -131,7 +134,7 @@ Schlagworte: Pausa
 **Für Fortgeschrittene**
 
 - **„Den ich *sie* geboten habe“** (ziwwiti otam, צִוִּיתִי אוֹתָם): „Gebieten“ hat zwei Objekte: den Inhalt (den Bund) und die Personen. Beide stehen ohne Präposition. HALOT gibt „Bund“ hier mit „Gebot“ wieder.
-- **„Sie haben verheimlicht“** (kichaschu, כִּחֲשׁוּ): HALOT wählt „geheim halten“. Das Verb steht ohne Objekt und kann auch „leugnen“ heißen.
+- **„Sie haben verheimlicht“** (kichaschu, כִּחֲשׁוּ): HALOT wählt „geheim halten“, das Verb kann auch „leugnen“ heißen. Ein Objekt fehlt. Daʿat Mikra erwägt zwei Zeiten: Achan hat es schon jemandem gegenüber bestritten, oder er wird es noch tun.
 
 ## Josua 7,12
 
@@ -172,6 +175,7 @@ Schlagworte: Redewendungen
 
 **Für Anfänger**
 
+- **„Schandtat“** (newala, נְבָלָה): Etwas, das in Jisrael nicht geschehen darf. Meist steht das Wort bei sexuellen Vergehen, zuerst in Genesis 34,7 nach der Tat an Dina (Daʿat Mikra). Hier gilt es dem Griff nach dem Bann.
 - **„Denn … und denn“** (we-chi, וְכִי): Die Begründung wird zweimal mit „denn“ eingeleitet. So zählt jeder Grund für sich.
 
 **Für Fortgeschrittene**
@@ -199,6 +203,7 @@ Schlagworte: Redewendungen
 **Für Fortgeschrittene**
 
 - **„Und er fasste“** (wajilkod, וַיִּלְכֹּד): In den Versen 16 bis 18 steht nur hier das Kal, mit *et* vor dem Objekt. Das Subjekt ist aus Vers 14 zu ergänzen: „der EWIGE“.
+- **„Nach Männern“** (la-gewarim, לַגְּבָרִים): Nach Vers 14 erwartet man „nach Häusern“. Daʿat Mikra hält am Wort fest und versteht darunter die Männer, die den Häusern vorstehen.
 
 ## Josua 7,18
 
@@ -217,18 +222,19 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
+- **„Mein Sohn“** (beni, בְּנִי): Die Anrede verlangt keine Verwandtschaft, sie drückt Nähe aus. Daʿat Mikra verweist auf Eli, der den jungen Schmuel so ruft (1 Samuel 3,16).
 - **„Leg Ehre hin“** (sim, שִׂים): Ehre wird hier wie ein Gegenstand vor jemanden „gelegt“. Gleich danach wird „gegeben“ (ten, תֶן).
+- **„Gib ihm ein Bekenntnis“** (ten lo toda, תֶן־לוֹ תוֹדָה): *Toda* kennt man als „Dank“. Hier heißt es, seine Schuld einzugestehen. Dieselbe Wendung gebraucht Esra vor dem Volk (Esra 10,11; Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
-- **Zweimal *na*** (na, נָא): Es steht beim ersten und beim dritten Befehl, nicht beim zweiten (siehe Karte „„Na“: Bitte oder nicht?“).
 - **„Verbirg nicht *vor mir*“** (al techached, אַל־תְּכַחֵד): Auf drei Befehle folgt ein Verbot mit *al*. Was verborgen wird, bleibt ungesagt. Vor wem, steht mit *min*.
 
 ## Josua 7,20
 
 **Für Anfänger**
 
-- **„Wahrhaftig“** (omna, אָמְנָה): Verwandt mit *amen*. Das Wort steht nur zweimal im Tanach.
+- **„Wahrhaftig“** (omna, אָמְנָה): Verwandt mit *amen*. Das Wort steht nur zweimal im Tanach. Daʿat Mikra vergleicht die andere Stelle, Genesis 20,12: Awraham rechtfertigt sich so, Achan gesteht.
 
 **Für Fortgeschrittene**
 
@@ -242,13 +248,13 @@ Schlagworte: Seltene Wörter · Pausa
 
 **Für Anfänger**
 
+- **„Eine Zunge aus Gold“** (leschon sahaw, לְשׁוֹן זָהָב): So heißt ein länglicher Barren, nach seiner Form. Daʿat Mikra kennt einen solchen Fund aus Geser.
 - **„Und siehe, sie sind vergraben“** (we-hinnam, וְהִנָּם): In *hinne*, „siehe“, steckt hier das „sie“ gleich mit drin.
 
 **Für Fortgeschrittene**
 
 - **„In dem meinem Zelt“** (ha-oholi, הָאָהֳלִי): Artikel und Suffix schließen einander aus. Gesenius streicht den Artikel (§ 127i). Vielleicht sind zwei Lesungen verschmolzen, „das Zelt“ und „mein Zelt“ (Joüon S. 487, Waltke S. 249).
 - **„Ich sah“** (wa-ere, וָאֵרֶא): Gelesen wird die Kurzform, geschrieben steht die volle (ואראה). Diese ist in der ersten Person nicht selten (Gesenius § 75t).
-- **„Ein schöner Mantel“** (achat towa, אַחַת טוֹבָה): Das Zahlwort „eins“ steht vor dem Adjektiv, wie üblich (Joüon S. 492).
 
 Schlagworte: Auffällige Formen · Ketiv und Qere
 
@@ -270,7 +276,7 @@ Schlagworte: Auffällige Formen · Ketiv und Qere
 
 **Für Fortgeschrittene**
 
-- **Gießen oder hinstellen?** (wajazzikum, וַיַּצִּקֻם): Der Form nach gehört das Verb zu „gießen“ (יצק), und HALOT übersetzt „ausleeren“. Für „hinstellen“ gebraucht man sonst ein ähnlich lautendes Verb (יצג).
+- **Gießen oder hinstellen?** (wajazzikum, וַיַּצִּקֻם): Der Form nach gehört das Verb zu „gießen“ (יצק), und HALOT übersetzt „ausleeren“. Daʿat Mikra versteht „hinstellen“ und vergleicht 2 Samuel 15,24: Dort setzt man mit demselben Verb die Lade ab.
 - **Zweimal „zu“** (we-el, וְאֶל): *El* wird vor „alle Kinder Jisraels“ wiederholt. Beide Empfänger stehen gleichrangig da.
 
 ## Josua 7,24
@@ -281,7 +287,7 @@ Schlagworte: Auffällige Formen · Ketiv und Qere
 
 **Für Fortgeschrittene**
 
-- **„Sie führten sie hinauf“** (wajja'alu otam, וַיַּעֲלוּ אֹתָם): Das Objekt zeigt das Hifil an. Das Ziel „Tal Achor“ folgt ohne Präposition.
+- **„Sie führten sie hinauf“** (wajja'alu otam, וַיַּעֲלוּ אֹתָם): Das Objekt zeigt das Hifil an. Das Ziel „Tal Achor“ folgt ohne Präposition. Daʿat Mikra erwägt, ob „hinaufführen“ hier ein Ausdruck aus der Gerichtssprache ist.
 - **Wer „nahm“?** (wajikkach, וַיִּקַּח): Das Verb steht in der Einzahl bei Jehoschua. „Und ganz Jisrael mit ihm“ ist hinter der langen Liste nachgetragen. Erst danach wechselt das Verb in die Mehrzahl.
 
 ## Josua 7,25
@@ -289,11 +295,11 @@ Schlagworte: Auffällige Formen · Ketiv und Qere
 **Für Anfänger**
 
 - **„Wie hast du …!“** (me, מֶה): Eigentlich „was?“. Im Ausruf heißt es „wie sehr!“.
+- **„Du hast uns ins Unglück gestürzt“** (achartanu, עֲכַרְתָּנוּ): Die Weisen gebrauchen das Verb für Wasser, das aufgewühlt und trüb ist (Daʿat Mikra). Auch im Namen des Tals, *Achor*, steckt es.
 
 **Für Fortgeschrittene**
 
 - **Steinigen mit und ohne *be-*** (ewen, אֶבֶן; ba-awanim, בָּאֲבָנִים): Beim ersten Verb steht „Stein“ bloß und in der Einzahl. Joüon hält es für ein inneres Objekt, „einen Steinwurf werfen“ (S. 430). Beim zweiten Verb steht „*mit* Steinen“.
-- **„An diesem Tag“** (ba-jom ha-se, בַּיּוֹם הַזֶּה): Nach einer Präposition genügt der Artikel nicht für „heute“, es braucht „dieser“ (Joüon S. 475, Waltke S. 247).
 - **Übersetzungen:** „Er *stürzt* dich“, eine Ankündigung: Breuer, die NJPS. „Er *zerrütte* dich“, ein Wunsch: Buber-Rosenzweig. Die Form (ja'korcha, יַעְכֳּרְךָ) erlaubt beides.
 
 Schlagworte: Zeitstufen

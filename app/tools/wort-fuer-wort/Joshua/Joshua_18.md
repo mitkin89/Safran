@@ -3,11 +3,12 @@
 **Für Anfänger**
 
 - **„Gemeinde“ und „Begegnung“** (adat, עֲדַת, und mo'ed, מוֹעֵד): Beide Wörter kommen von derselben Wurzel, „sich verabreden“ (יעד). Die Gemeinde trifft sich am Zelt des Treffens.
+- **„Und sie ließen wohnen“** (wajaschkinu, וַיַּשְׁכִּינוּ): Ein Zelt „spannt“ man sonst. In diesem Verb steckt dagegen „wohnen“, wie in *mischkan*, der „Wohnung“ in der Wüste. Daʿat Mikra hört heraus: Diesmal soll das Zelt bleiben.
 
 **Für Fortgeschrittene**
 
 - **„Wobei das Land schon unterworfen war“** (we-ha-arez nichbescha, וְהָאָרֶץ נִכְבְּשָׁה): Das Subjekt steht vor dem Verb, die Erzählform bricht ab. So entsteht ein Nebenumstand. Buber-Rosenzweig übersetzen „da“.
-- **„[Nach] Schilo“** (schilo, שִׁלֹה): Kein „nach“, keine Richtungsendung. Der bloße Ortsname genügt nach „sich versammeln“ (HALOT).
+- **„[Nach] Schilo“** (schilo, שִׁלֹה): Daʿat Mikra deutet den Namen als „Ruhe“. Ein „nach“ fehlt, denn der bloße Ortsname genügt nach „sich versammeln“ (HALOT).
 
 ## Josua 18,2
 
@@ -127,7 +128,7 @@
 
 **Für Fortgeschrittene**
 
-- **Kann *-a* auch „wo“ heißen?** (jamma, יָמָּה): Ja, manchmal nennt die Endung nur den Ort und keine Richtung (vgl. Gesenius § 90d). Darauf kann sich Buber-Rosenzweigs „im Westen“ stützen.
+- **Kann *-a* auch „wo“ oder „woher“ heißen?** (jamma, יָמָּה): Die Grenze läuft nach Osten, „nach Westen“ passt also nicht. Manchmal nennt die Endung nur den Ort (vgl. Gesenius § 90d). Darauf kann sich Buber-Rosenzweigs „im Westen“ stützen. Daʿat Mikra versteht „von Westen her“.
 
 ## Josua 18,16
 
@@ -190,6 +191,10 @@ Schlagworte: Namen
 
 ## Josua 18,24
 
+**Für Anfänger**
+
+- **„Dorf der Ammoniter“** (u-chefar ha-ammona, וּכְפַר הָעַמֹּנָה): So lässt sich der Name verstehen. Vielleicht hatte sich dort eine Familie aus Ammon angesiedelt (Daʿat Mikra).
+
 **Für Fortgeschrittene**
 
 - **„Und Gawa“** (wa-gawa, וָגָבַע): Der Ort heißt *Gewa*. Am Einschnitt des Verses wird das erste *e* zu *a* gedehnt, und auch das „und“ lautet *wa-* (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
@@ -221,4 +226,4 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **Zwei Namen ohne Ende** (giwat kirjat, גִּבְעַת קִרְיַת): Beide Wörter stehen in der Form, auf die ein Genitiv folgen muss: „Hügel von …, Stadt von …“. Das nächste Wort, „Städte“, gehört aber schon zur Summe.
+- **Zwei Namen ohne Ende** (giwat kirjat, גִּבְעַת קִרְיַת): Beide Wörter stehen in der Form, auf die ein Genitiv folgen muss: „Hügel von …, Stadt von …“. Das nächste Wort, „Städte“, gehört aber schon zur Summe. Daʿat Mikra hält *kirjat* für eine Kürzung: gemeint sei der „Hügel von Kirjat-Jearim“.

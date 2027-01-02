@@ -2,6 +2,7 @@
 
 **Für Anfänger**
 
+- **„Jenseits des Jarden“** (be-ewer ha-jarden, בְּעֵבֶר הַיַּרְדֵּן): Welches Ufer das ist, hängt vom Standort ab. Meist ist es das östliche, hier das westliche. Der Blick kommt von Osten, woher auch Jisrael kam (Daʿat Mikra).
 - **„Der Chiti“** (ha-chiti, הַחִתִּי): Alle sechs Völker stehen in der Einzahl mit Artikel, „*der* Chiti“. Gemeint ist jeweils das ganze Volk.
 
 **Für Fortgeschrittene**
@@ -17,7 +18,7 @@
 
 **Für Fortgeschrittene**
 
-- **Ein Nomen als Umstandsangabe** (pe echad, פֶּה אֶחָד): „*Ein* Mund“ steht ohne „mit“ am Satzende und sagt, *wie* sie sich versammeln (Gesenius § 118q, Joüon S. 427).
+- **Ein Nomen als Umstandsangabe** (pe echad, פֶּה אֶחָד): „*Ein* Mund“ steht ohne „mit“ am Satzende und sagt, *wie* sie sich versammeln (Gesenius § 118q, Joüon S. 427). Gemeint ist: nach gemeinsamem Beschluss (Daʿat Mikra).
 - **„Kämpfen mit“** (im, עִם): Das Wörtchen heißt sonst „zusammen mit“. Nach „kämpfen“ nennt es den Gegner.
 
 ## Josua 9,3
@@ -38,8 +39,8 @@
 
 **Für Fortgeschrittene**
 
-- **„Auch sie taten“** (wajaasu gam hemma, וַיַּעֲשׂוּ גַם־הֵמָּה): Das „auch“ hängt am Verb „tun“. Dieses Verb stand gerade in Vers 3: „was Jehoschua *getan* hatte“.
-- **Die Form des seltenen Verbs** (wajiztajaru, וַיִּצְטַיָּרוּ): Es ist ein Hitpael. Hinter dem Zade wird das *t* der Vorsilbe zu Tet und rückt hinter den ersten Wurzellaut. Genauso gebaut ist *hiztajadnu* in Vers 12, dort mit Dalet. HALOT liest darum auch hier Dalet.
+- **„Auch sie taten“** (wajaasu gam hemma, וַיַּעֲשׂוּ גַם־הֵמָּה): Das „auch“ hängt am Verb „tun“, das gerade in Vers 3 stand. Daʿat Mikra erwägt zwei Bezüge: wie die Könige, die ebenfalls handelten, oder wie Jisrael, das Ai durch List gewann.
+- **Die Form des seltenen Verbs** (wajiztajaru, וַיִּצְטַיָּרוּ): Ein Hitpael. Das *t* der Vorsilbe wird zu Tet und rückt hinter das Zade, wie bei *hiztajadnu* in Vers 12, dort mit Dalet. HALOT liest darum auch hier Dalet. Daʿat Mikra führt auch die Ableitung von *zir*, „Bote“, an: Sie gaben sich als Gesandte aus.
 
 ## Josua 9,5
 
@@ -50,29 +51,30 @@
 **Für Fortgeschrittene**
 
 - **Eine besondere Mehrzahl** (ne'alot, נְעָלוֹת): „Schuhe“ endet sonst im Tanach nie auf *-ot*. Joüon (S. 249) erklärt es damit, dass es alte, wertlose Schuhe sind. In Vers 13 sagen die Giwonim wieder gewöhnlich *ne'alenu*.
-- **„War Krümel“** (haja nikkudim, הָיָה נִקֻּדִים): *Nikkudim* ist kein Adjektiv, sondern ein Nomen, und es steht immer in der Mehrzahl. HALOT übersetzt „Krumen“, ebenso Buber-Rosenzweig. Wörtlich ist das Brot also nicht krümelig, es *ist* Krümel.
+- **Punkte oder Krümel?** (haja nikkudim, הָיָה נִקֻּדִים): Kein Adjektiv, sondern ein Nomen, immer in der Mehrzahl. Daʿat Mikra denkt an Schimmelpunkte. Dann gehört es zu „gepunktet“ in Genesis 30,32. HALOT übersetzt „Krumen“, ebenso Buber-Rosenzweig.
 
 ## Josua 9,6
 
 **Für Anfänger**
 
-- **„Wir sind gekommen“ und „uns“** (banu, בָּאנוּ; lanu, לָנוּ): Beide Wörter enden auf *-nu*. Am Verb heißt die Endung „wir“, hinter dem Wörtchen *la-* heißt sie „uns“.
+- **„Wir sind gekommen“ und „uns“** (banu, בָּאנוּ; lanu, לָנוּ): Das *-nu* heißt am Verb „wir“, hinter *la-* „uns“. Sie sagen „*für* uns“, nicht „mit uns“. So bittet der Schwächere den Stärkeren, auch in 1 Samuel 11,1 (Daʿat Mikra).
+- **„Einen Bund schneiden“** (kirtu, כִּרְתוּ): Man zerteilte Tiere und schritt zwischen den Hälften hindurch (Genesis 15,17; Jeremia 34,18). Aus diesem Brauch erklärt Daʿat Mikra die Wendung.
 
 **Für Fortgeschrittene**
 
-- **„Der Mann Jisrael“** (isch jisrael, אִישׁ יִשְׂרָאֵל): Joüon (S. 467) bemerkt, dass diese Einzahl häufiger ist als „Männer Jisraels“. Sie drückt die Gruppe besser aus.
-- **Wortstellung** (me-erez rechoka, מֵאֶרֶץ רְחוֹקָה): „Aus einem fernen Land“ steht vor dem Verb. Darauf liegt der Ton.
+- **„Der Mann Jisrael“** (isch jisrael, אִישׁ יִשְׂרָאֵל): Diese Einzahl ist häufiger als „Männer Jisraels“ (Joüon S. 467). Daʿat Mikra denkt hier an die Fürsten aus Vers 15. „Mann“ könne ein Titel sein: Amarnabriefe nennen den Stadtherrn „Mann von Akko“.
 
 ## Josua 9,7
 
 **Für Anfänger**
 
+- **„In meiner Mitte“** (be-kirbi, בְּקִרְבִּי): Noch gehört Jisrael vom Land fast nichts. Es spricht aber schon wie der Besitzer, weil Gott ihm das Land bestimmt hat (Daʿat Mikra).
 - **„Und wie?“** (we-ech, וְאֵיךְ): Keine Frage nach dem Weg. „*Wie* soll ich …?“ heißt hier: Das geht doch nicht.
 
 **Für Fortgeschrittene**
 
+- **Geschrieben „sie“, gelesen „er“** (wajomer, וַיֹּאמֶר): Im Text steht „sie sagten“ (ויאמרו), gelesen wird „er sagte“. Daʿat Mikra lässt beides gelten: Ein Sprecher redet im Namen aller Fürsten.
 - **Ein zweites Ketiv im Vers** (echrot, אֶכְרָת): Auch „ich schließe“ ist anders geschrieben als gelesen. Geschrieben steht es mit Waw. Gelesen wird ein kurzes *o*, weil das Wort durch den Bindestrich eng am nächsten hängt (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
-- **„Du wohnst“** (atta joschew, אַתָּה יוֹשֵׁב): Das Partizip meint einen Zustand: Du bist hier ansässig.
 
 ## Josua 9,8
 
@@ -83,7 +85,7 @@
 **Für Fortgeschrittene**
 
 - **„Wer seid ihr?“** (mi attem, מִי אַתֶּם): *Mi* hat nur eine Form. Es kann nach einem Menschen fragen und wie hier nach mehreren (Gesenius § 137a).
-- **Wortstellung** (awadecha anachnu, עֲבָדֶיךָ אֲנָחְנוּ): „Deine Knechte“ steht vor „wir“. Das Hebräische stellt die Aussage voran, wenn sie das Neue ist.
+- **„Deine Knechte sind wir“** (awadecha anachnu, עֲבָדֶיךָ אֲנָחְנוּ): Die Aussage steht vor dem „wir“, denn sie ist das Neue. Für Daʿat Mikra ist das keine bloße Höflichkeit: Man unterstellt sich einem Schutzherrn, wie Achas in 2 Könige 16,7.
 
 ## Josua 9,9
 
@@ -93,14 +95,14 @@
 
 **Für Fortgeschrittene**
 
-- **„Wegen“** (le-schem, לְשֵׁם): Hinter „zum Namen“ steht eine feste Wendung, die den Grund nennt (Merwe S. 357).
+- **„Wegen“** (le-schem, לְשֵׁם): Hinter „zum Namen“ steht eine feste Wendung, die den Grund nennt (Merwe S. 357). Daʿat Mikra hört „Name“ hier noch in vollem Sinn: Gottes Ruhm und Ehre.
 - **Von „deine Knechte“ zu „wir“:** „Deine Knechte *sind gekommen*“ steht in der dritten Person, „*wir* haben gehört“ in der ersten. Die höfliche Umschreibung hält nur einen Satz lang.
 
 ## Josua 9,10
 
 **Für Anfänger**
 
-- **„Der in Aschtarot“** (ascher be-aschtarot, אֲשֶׁר בְּעַשְׁתָּרוֹת): Das Verb fehlt, man ergänzt „war“ oder „wohnte“. Das Hebräische braucht in solchen Sätzen keines.
+- **„Der in Aschtarot“** (ascher be-aschtarot, אֲשֶׁר בְּעַשְׁתָּרוֹת): Das Verb fehlt, man ergänzt „war“ oder „wohnte“. Das Hebräische braucht in solchen Sätzen keines. Im Ortsnamen steckt wohl die Göttin Aschtoret (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -157,16 +159,18 @@
 **Für Anfänger**
 
 - **„Die Fürsten“** (nesi'e, נְשִׂיאֵי): In dem Wort steckt „erheben“ (נשא). Ein *nasi* ist ein „Erhobener“.
+- **„Frieden“ und „Bund“** (schalom, שָׁלוֹם; berit, בְּרִית): Daʿat Mikra nimmt beide Wörter hier fast als eines. Ezechiel 34,25 spricht vom „Bund des Friedens“.
 
 **Für Fortgeschrittene**
 
-- **„Um sie leben zu lassen“** (lechajjotam, לְחַיּוֹתָם): Ein Infinitiv im Piel, der den Inhalt des Bundes angibt. In Vers 20 steht für dasselbe der Hifil. Beide Stämme bedeuten bei diesem Verb „am Leben lassen“.
+- **„Um sie leben zu lassen“** (lechajjotam, לְחַיּוֹתָם): Ein Infinitiv im Piel, der den Inhalt des Bundes angibt. In Vers 20 steht dafür der Hifil. Daʿat Mikra versteht „in Frieden leben“, denn von einer Todesgefahr der Fremden wissen die Fürsten noch nichts.
 - **Dreimal „ihnen“** (lahem, לָהֶם): Frieden, Bund und Schwur haben jeder ein eigenes „ihnen“. Alles geht in eine Richtung, eine Gegenleistung nennt der Satz nicht.
 
 ## Josua 9,16
 
 **Für Anfänger**
 
+- **„Am Ende von drei Tagen“** (mikze, מִקְצֵה): „Ende“ meint den letzten Abschnitt. Nach Daʿat Mikra hatte der dritte Tag gerade begonnen. Darum kann Vers 17 „am dritten Tag“ sagen.
 - **„Drei Tage“** (scheloschet jamim, שְׁלֹשֶׁת יָמִים): „Tag“ ist männlich, die Zahl davor hat trotzdem eine weibliche Endung. Bei den Zahlen von drei bis zehn ist das im Hebräischen die Regel.
 
 **Für Fortgeschrittene**
@@ -179,6 +183,7 @@
 **Für Anfänger**
 
 - **„Und sie brachen auf“** (wajis'u, וַיִּסְעוּ): Das Verb heißt ursprünglich „herausreißen“. Man denkt an die Zeltpflöcke, die man vor der Reise auszieht.
+- **„Kefira“** (ha-kefira, הַכְּפִירָה): In dem Namen könnte *kefir*, „Junglöwe“, stecken. Daʿat Mikra denkt an Löwen, die einst in den Wäldern dort lebten.
 
 **Für Fortgeschrittene**
 
@@ -190,6 +195,7 @@
 **Für Anfänger**
 
 - **„Und sie schlugen sie nicht“** (we-lo hikkum, וְלֹא הִכּוּם): Im Verb stecken zwei Personen. Das *-u* heißt „sie“, die es tun, das *-m* „sie“, denen es geschieht.
+- **„Gemeinde“** (ha-eda, הָעֵדָה): In dem Wort steckt „sich treffen“ (יעד). Nach Daʿat Mikra sind hier wohl nur die Männer gemeint, die in den Krieg ziehen können.
 
 **Für Fortgeschrittene**
 
@@ -212,6 +218,7 @@
 **Für Anfänger**
 
 - **„Schwur“ und „schwören“** (schewua, שְּׁבוּעָה; nischbanu, נִשְׁבַּעְנוּ): Nomen und Verb aus derselben Wurzel (שבע) stehen nebeneinander: „der Schwur, den wir schworen“.
+- **„Zorn“** (kezef, קֶצֶף): Wer zürnt, sagt der Vers nicht. Daʿat Mikra ergänzt: Gott. Oft meint das Wort auch das Unheil, das er schickt (Alter).
 
 **Für Fortgeschrittene**
 
@@ -276,6 +283,7 @@
 **Für Anfänger**
 
 - **„Und er tat ihnen so“** (wajaas lahem ken, וַיַּעַשׂ לָהֶם כֵּן): Das antwortet auf das letzte Wort von Vers 25. „*Tu!*“, sagten sie, „und er *tat*“.
+- **„Und er rettete“** (wajazzel, וַיַּצֵּל): Mit demselben Verb schützt die Gemeinde in Numeri 35,25 einen Menschen, der versehentlich getötet hat, vor dem Bluträcher. Daran erinnert Daʿat Mikra.
 
 **Für Fortgeschrittene**
 
@@ -285,9 +293,10 @@
 
 **Für Anfänger**
 
+- **„Und er gab sie“** (wajittenem, וַיִּתְּנֵם): Von „geben“ kommt auch *netinim*, „Gegebene“. So heißen in Esra 2,43 die Diener des Tempels. Daʿat Mikra hält sie für dieselben Leute.
 - **„Und für den Altar“** (u-le-misbach, וּלְמִזְבַּח): In dem Wort steckt „schlachten“ (זבח). Die Vorsilbe *mi-* macht daraus den Ort. Buber-Rosenzweig übersetzen „Schlachtstatt“.
 
 **Für Fortgeschrittene**
 
-- **„Den er erwählen wird“** (ascher jiwchar, אֲשֶׁר יִבְחָר): Ein Imperfekt mitten im Rückblick. Breuer lässt es als Zukunft stehen, „erwählen wird“. Buber-Rosenzweig blicken aus der Vergangenheit: „wählen würde“.
+- **„Den er erwählen wird“** (ascher jiwchar, אֲשֶׁר יִבְחָר): Ein Imperfekt mitten im Rückblick. Breuer lässt es als Zukunft stehen, Buber-Rosenzweig schreiben „wählen würde“. Daʿat Mikra versteht keinen einzelnen Ort, sondern den jeweiligen Platz des Heiligtums.
 - **Ein später Anschluss** (el ha-makom, אֶל־הַמָּקוֹם): „An den Ort“ gehört zu „er gab sie“, steht aber erst nach „bis auf diesen Tag“.

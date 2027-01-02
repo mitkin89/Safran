@@ -2,29 +2,32 @@
 
 **Für Anfänger**
 
+- **„Adoni-Zedek“** (adoni zedek, אֲדֹנִי־צֶדֶק): In dem Namen stecken „Herr“ und „Gerechtigkeit“. Daʿat Mikra hält ihn für einen Titel, nicht für einen persönlichen Namen. Ebenso gebaut: Malki-Zedek (Genesis 14,18).
 - **„Sie schlossen Frieden“** (hischlimu, הִשְׁלִימוּ): Im Hebräischen ein einziges Verb. In ihm steckt *schalom*. Das *hi-* am Anfang macht daraus ein Tun: Frieden *machen*.
 
 **Für Fortgeschrittene**
 
 - **Zweimal „dass“** (ki, כִּי; we-chi, וְכִי): „*Dass* Jehoschua Ai erobert hatte … und *dass* die Bewohner von Giwon …“. Beide Sätze hängen an „hörte“. Der Vergleich dazwischen, wie Jericho, so Ai, unterbricht sie.
-- **Anders gelesen als geschrieben** (jeruschalajim, יְרוּשָׁלִַם): Zwischen *l* und *m* fehlt ein Jod. Man liest trotzdem *-lajim*. Bei diesem Namen gilt das fast überall im Tanach, ohne dass es am Rand vermerkt wird.
+- **Anders gelesen als geschrieben** (jeruschalajim, יְרוּשָׁלִַם): Zwischen *l* und *m* fehlt ein Jod. Man liest trotzdem *-lajim*, fast überall im Tanach. Der Name heißt wohl „Gründung des Schalem“, nach einem Gott (Dozeman, ähnlich Daʿat Mikra).
 
 ## Josua 10,2
 
 **Für Anfänger**
 
+- **„Und sie fürchteten sich“** (wajir'u, וַיִּירְאוּ): In Vers 1 „hörte“ nur der König. Die Mehrzahl hier schließt seine Leute ein (Daʿat Mikra).
 - **„Größer als Ai“** (gedola min ha-aj, גְדוֹלָה מִן־הָעַי): Eine eigene Form für „größer“ gibt es nicht. Man sagt „groß *von* Ai *aus*“, von Ai her gesehen.
 
 **Für Fortgeschrittene**
 
-- **„Städte des Königtums“** (are ha-mamlacha, עָרֵי הַמַּמְלָכָה): Das zweite Nomen ersetzt ein Adjektiv: „königliche Städte“.
-- **Zweimal „denn“:** Beide *ki*-Sätze geben Gründe für die Furcht an. Der dritte Grund, „und alle ihre Männer“, folgt ohne neues *ki*.
+- **„Wie eine der Königsstädte“** (ke-achat are ha-mamlacha, כְּאַחַת עָרֵי הַמַּמְלָכָה): Das zweite Nomen ersetzt ein Adjektiv, „königliche Städte“. Auf das „wie“ kommt es an: Giwon hatte keinen König, führte aber vier Städte an (Daʿat Mikra).
+- **„Helden“** (gibborim, גִּבֹּרִים): Daʿat Mikra erwägt den stärkeren Sinn „Riesen“, wie in Genesis 6,4.
 
 ## Josua 10,3
 
 **Für Anfänger**
 
 - **„König von Chewron“** (melech chewron, מֶלֶךְ חֶבְרוֹן): „König“ hat keinen Artikel und heißt doch „*der* König“. Der Name dahinter macht ihn bestimmt.
+- **„Jafia“** (jafia, יָפִיעַ): In dem Namen steckt „leuchten“ (יפע). Daʿat Mikra hört einen Wunsch für den Träger: Sein Gott möge ihm ein leuchtendes Gesicht zeigen.
 
 **Für Fortgeschrittene**
 
@@ -67,7 +70,7 @@
 
 **Für Anfänger**
 
-- **„Starke Helden“** (gibbore he-chajil, גִּבּוֹרֵי הֶחָיִל): *Chajil* heißt „Kraft“, dann auch „Heer“. Wörtlich: „die Helden der Kraft“.
+- **„Starke Helden“** (gibbore he-chajil, גִּבּוֹרֵי הֶחָיִל): *Chajil* heißt „Kraft“, dann auch „Heer“. Wörtlich: „die Helden der Kraft“. Daʿat Mikra versteht darunter besondere Abteilungen des Heeres.
 
 **Für Fortgeschrittene**
 
@@ -98,13 +101,14 @@
 
 **Für Anfänger**
 
+- **„Und er verwirrte sie“** (wajehummem, וַיְהֻמֵּם): Das Verb geht über bloßen Schrecken hinaus, es kann bis zur Vernichtung reichen (Daʿat Mikra). In Exodus 14,24 trifft es die Ägypter am Meer.
 - **„Und er schlug sie einen großen Schlag“** (wajakkem makka gedola, וַיַּכֵּם מַכָּה־גְדוֹלָה): Verb und Nomen kommen aus derselben Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
+- **„Bet-Choron“** (bet choron, בֵית־חוֹרֹן): Vielleicht „Haus des Choron“, eines Gottes (Dozeman). Daʿat Mikra erwägt auch ein altes Wort für „Weg“.
 
 **Für Fortgeschrittene**
 
 - **Das Subjekt läuft weiter:** Nach „der EWIGE verwirrte sie“ nennt der Vers kein neues. Der Form nach bleibt Gott also auch bei „schlug“ und „verfolgte“ das Subjekt.
 - **Übersetzungen:** Gott bleibt Subjekt: Buber-Rosenzweig. Jisrael schlägt: Breuer. Jehoschua wird ergänzt: die NJPS.
-- **„Den Weg der Steige“** (derech maale, דֶּרֶךְ מַעֲלֵה): „Weg“ steht ohne Präposition und heißt hier „in Richtung auf“.
 
 ## Josua 10,11
 
@@ -115,7 +119,7 @@
 **Für Fortgeschrittene**
 
 - **„Zahlreicher, die starben …“** (rabbim ascher metu, רַבִּים אֲשֶׁר־מֵתוּ): „Zahlreich“ ist die Aussage, der ganze Relativsatz ist das Subjekt (Joüon S. 554). Der Vergleich folgt mit *me-ascher*, „als die, welche“ (Waltke S. 331).
-- **„Sie gerade am Abstieg“** (hem be-morad, הֵם בְּמוֹרַד): Ein Satz ohne Verb, eingeschoben zwischen Zeitangabe und Hauptsatz. Er hält fest, wo sie in diesem Augenblick sind.
+- **„Sie gerade am Abstieg“** (hem be-morad, הֵם בְּמוֹרַד): Ein Satz ohne Verb, eingeschoben zwischen Zeitangabe und Hauptsatz. Nach Daʿat Mikra heißt der untere Teil der Straße „Abstieg“, der obere „Steige“ (Vers 10).
 
 ## Josua 10,12
 
@@ -128,7 +132,7 @@
 
 - **„Damals redete“** (as jedabber, אָז יְדַבֵּר): Nach *as* steht das Imperfekt, obwohl alles vergangen ist (Waltke S. 558, vgl. Joüon S. 341).
 - **„Sonne“ ohne Artikel** (schemesch, שֶׁמֶשׁ): Die Angeredete hätte sonst den Artikel. Joüon (S. 476) sieht darin gehobene, altertümliche Sprache. In Vers 13 heißt es „*die* Sonne“.
-- **Ein Verb für zwei Zeilen** (dom, דּוֹם): Der Befehl steht nur bei der Sonne. Beim Mond denkt man ihn sich dazu. So bauen hebräische Verse oft.
+- **„Steh still!“ oder „schweig!“** (dom, דּוֹם): Das Verb kann beides heißen (1 Samuel 14,9; Levitikus 10,3). Dozeman zieht „stillstehen“ vor. Daʿat Mikra hört beides: Wenn die Sonne nicht mehr läuft, verstummt ihr Lied (vgl. Psalm 19,2). Beim Mond denkt man sich das Verb dazu.
 
 Schlagworte: Dichtung
 
@@ -136,7 +140,7 @@ Schlagworte: Dichtung
 
 **Für Anfänger**
 
-- **„An der Hälfte des Himmels“** (ba-chazi ha-schamajim, בַּחֲצִי הַשָּׁמַיִם): So wörtlich. Das Wort für „halb“ bezeichnet hier die Mitte.
+- **„Buch des *Jaschar*“** (sefer ha-jaschar, סֵפֶר הַיָּשָׁר): *Jaschar* heißt „gerade, aufrecht“. Wer so genannt wird, ist offen. Daʿat Mikra zählt auf: Gott (Deuteronomium 32,4), Jisrael als Jeschurun oder ein Held.
 
 **Für Fortgeschrittene**
 
@@ -170,6 +174,7 @@ Schlagworte: Dichtung
 
 **Für Anfänger**
 
+- **„*Diese* fünf Könige“** (ha-melachim ha-elle, הַמְּלָכִים הָאֵלֶּה): Eigennamen und Städte fehlen hier. In dem bloßen „diese“ hört Daʿat Mikra Verachtung.
 - **„Und sie versteckten sich“** (wajechaw'u, וַיֵּחָבְאוּ): Ein eigenes Wort für „sich“ gibt es hier nicht. Es steckt in der Form des Verbs.
 
 **Für Fortgeschrittene**
@@ -268,6 +273,7 @@ Schlagworte: Dichtung
 **Für Fortgeschrittene**
 
 - **„Die ihr bekämpft“** (nilchamim otam, נִלְחָמִים אוֹתָם): „Kämpfen“ steht oft mit *be-*, *im* oder *al*. Hier nimmt es ein direktes Objekt: „sie“.
+- **„So“** (kacha, כָכָה): Das Wort zeigt auf die Szene aus Vers 24, die Besiegten unter den Füßen der Sieger (Daʿat Mikra).
 
 ## Josua 10,26
 
@@ -367,6 +373,7 @@ Schlagworte: Dichtung
 **Für Anfänger**
 
 - **„Alles Leben“** (kol ha-nefesch, כָּל־הַנֶּפֶשׁ): *Nefesch* steht in der Einzahl mit Artikel. Gemeint sind alle, die leben, als Menge.
+- **„An jenem Tag“** (ba-jom ha-hu, בַּיּוֹם הַהוּא): Die Worte können auch unbestimmt gemeint sein, „damals“ (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -376,6 +383,7 @@ Schlagworte: Dichtung
 
 **Für Anfänger**
 
+- **„Und er zog hinauf“** (wajaal, וַיַּעַל): In Vers 34 stand noch „er zog hinüber“. Daʿat Mikra erklärt den Wechsel aus dem Gelände: Chewron liegt im Gebirge.
 - **„Chewron“** (chewrona, חֶבְרוֹנָה): In dem Namen steckt wohl „verbinden“ (חבר), ein „Ort des Bündnisses“.
 
 **Für Fortgeschrittene**
@@ -428,7 +436,7 @@ Schlagworte: Dichtung
 
 **Für Anfänger**
 
-- **„Von … *und* bis“** (mi-kadesch barnea we-ad asa, מִקָּדֵשׁ בַּרְנֵעַ וְעַד־עַזָּה): Das Hebräische setzt vor „bis“ gern ein „und“. Im Deutschen fällt es weg.
+- **„Von … *und* bis“** (mi-kadesch barnea we-ad asa, מִקָּדֵשׁ בַּרְנֵעַ וְעַד־עַזָּה): Das Hebräische setzt vor „bis“ gern ein „und“. Im Deutschen fällt es weg. „Bis Asa (Gaza)“ kann auch nur das Umland der Stadt meinen (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -438,7 +446,7 @@ Schlagworte: Dichtung
 
 **Für Anfänger**
 
-- **„Ein Mal“** (pa'am echat, פַּעַם אֶחָת): *Pa'am* heißt auch „Schritt, Tritt“.
+- **„Ein Mal“** (pa'am echat, פַּעַם אֶחָת): *Pa'am* heißt auch „Schritt, Tritt“. Nach Daʿat Mikra heißt es hier: in *einem* Zug, der Krieg setzte zwischendurch nicht aus.
 
 **Für Fortgeschrittene**
 

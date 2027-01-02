@@ -6,7 +6,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Bis sie hinübergezogen waren“** (ovram, עָבְרָם): Ein Infinitiv mit Endung, „bis zu ihrem Hinüberziehen“. Der erste Vokal ist ein kurzes *o*, kein *a*. Das geschriebene „wir“ hat dieselbe Bauart, *ovrenu*. In 4,23 stehen beide Endungen, „euer“ und „unser Hinüberziehen“, in einem Vers.
+- **„Bis sie hinübergezogen waren“** (ovram, עָבְרָם): Ein Infinitiv mit Endung, „bis zu ihrem Hinüberziehen“. Der erste Vokal ist ein kurzes *o*. Geschrieben steht „bis *wir* …“, *ovrenu* (עברנו). Nach Daʿat Mikra sprechen so die Augenzeugen. Das gelesene „sie“ passt für spätere Leser. In 4,23 stehen „euer“ und „unser Hinüberziehen“ in einem Vers.
 - **Nebensatz, dann Hauptsatz:** „Als sie hörten“ zieht sich über zwei Gruppen von Königen hin. Erst „da schmolz“ (wajimmas, וַיִּמַּס) bringt den Hauptsatz. Das Herz steht in der Einzahl, obwohl es viele Könige sind: jedem das seine.
 
 ## Josua 5,2
@@ -17,7 +17,7 @@
 
 **Für Fortgeschrittene**
 
-- **Zwei Befehle, eine Handlung** (schuw mol, שׁוּב מֹל): Das erste Verb gibt nur an, *wie* das zweite geschieht. Es steht ohne „und“ davor. Mit *schenit* (שֵׁנִית) ist die Wiederholung also doppelt ausgedrückt.
+- **Zwei Befehle, eine Handlung** (schuw mol, שׁוּב מֹל): Das erste Verb gibt nur an, *wie* das zweite geschieht. Es steht ohne „und“ davor. Mit *schenit*, „zum zweiten Mal“ (שֵׁנִית), ist die Wiederholung doppelt ausgedrückt. Radak, den Daʿat Mikra anführt, hört auch darin nur „immer wieder“.
 - **„Beschneide!“** (mol, מֹל): Von *mul* (מוּל) erwartet man ein langes *u* im Befehl, wie bei *schuw* daneben. HALOT stellt die Form deshalb zu einer Nebenwurzel mit doppeltem L (מלל). Als Befehl im Kal steht sie nur hier.
 
 Schlagworte: Auffällige Formen
@@ -26,7 +26,7 @@ Schlagworte: Auffällige Formen
 
 **Für Anfänger**
 
-- **„Hügel der …“** (giw'at, גִּבְעַת): „Hügel“ allein heißt *giw'a*. Folgt ein zweites Wort, das sagt, *welcher* Hügel, wird aus dem *-a* ein *-at*. Daran erkennt man das „der“ dazwischen.
+- **„Hügel der Vorhäute“** (giw'at ha-aralot, גִּבְעַת הָעֲרָלוֹת): „Hügel“ allein heißt *giw'a*. Folgt ein Wort, das sagt, *welcher* Hügel, wird aus dem *-a* ein *-at*. Daʿat Mikra versteht es als Ortsnamen bei Gilgal. Er kam von dem, was hier geschah.
 
 **Für Fortgeschrittene**
 
@@ -63,13 +63,13 @@ Schlagworte: Einzahl und Mehrzahl
 
 **Für Anfänger**
 
-- **„Vierzig Jahre“** (arba'im schana, אַרְבָּעִים שָׁנָה): „Jahr“ steht in der Einzahl, wie oft nach größeren Zahlen.
-- **„Hören auf die Stimme“** (schamu be-kol, שָׁמְעוּ בְּקוֹל): Mit dem kleinen *be-* heißt „hören“ mehr als wahrnehmen. Es heißt „gehorchen“.
+- **„Milch und Honig“** (chalaw u-dwasch, חָלָב וּדְבָשׁ): „Honig“ ist wohl dicker Saft aus Datteln und Feigen, „Milch“ die der Herden. Daʿat Mikra erwähnt auch eine Deutung nach *chelew*, „das Beste“ der Früchte.
 
 **Für Fortgeschrittene**
 
 - **„Dass er sie nicht sehen lasse“** (lewilti har'otam, לְבִלְתִּי הַרְאוֹתָם): Einen Infinitiv verneint man nicht mit *lo*, sondern mit *bilti*. Nach „schwören“ leitet es ein, was nicht geschehen soll, ebenso in Deuteronomium 4,21 (HALOT).
 - **Dreimal *ascher***: Beim ersten sind die Krieger das Subjekt, „die nicht hörten“. Beim zweiten nimmt „ihnen“ (lahem, לָהֶם) sie als Empfänger auf. Beim dritten ist das Land gemeint, und das aufnehmende „es“ bleibt weg.
+- **„*Uns* zu geben“** (latet lanu, לָתֶת לָנוּ): Mitten im Satz über die Väter steht die erste Person. Daʿat Mikra bezieht sie auf die, die jetzt im Land angekommen sind.
 
 Schlagworte: Relativsätze
 
@@ -83,6 +83,7 @@ Schlagworte: Relativsätze
 
 - **Objekt am Anfang:** „Ihre Söhne“ steht vor dem Verb. Später nimmt „sie“ (otam, אֹתָם) das Objekt wieder auf und steht selbst vorn: „*diese* beschnitt Jehoschua“.
 - **Zweimal „denn“** (ki, כִּי): Das erste nennt den Zustand mit einem Adjektiv, „unbeschnitten waren sie“. Das zweite nennt die Ursache dieses Zustands mit einem Verb.
+- **„An ihre Stelle“** (tachtam, תַּחְתָּם): Entweder kamen die Söhne nur zeitlich *nach* den Vätern, oder sie rückten auf deren *Platz* und sollen das Land besitzen. Daʿat Mikra erwägt beides. In Vers 8 heißt dasselbe Wort „wo sie gerade sind“.
 
 Schlagworte: Wortstellung
 
@@ -95,7 +96,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Sie waren damit fertig“** (le-himmol, לְהִמּוֹל): *Tammu* (תַּמּוּ) mit Infinitiv meint den Abschluss. *Himmol* ist Nifal: „beschnitten zu werden“. Das Verb steht in der Mehrzahl, „Volk“ in der Einzahl.
-- **„Bis zu ihrem Aufleben“** (chajotam, חֲיוֹתָם): Ein Infinitiv mit Endung. Der kurze Hilfsvokal unter dem Chet ist hier ein *a*, während das verwandte *heje* ein *e* hat (Gesenius § 63q).
+- **„Bis zu ihrem Aufleben“** (chajotam, חֲיוֹתָם): „Leben“ heißt hier „gesund werden“. Daʿat Mikra vergleicht Numeri 21,8–9 und Jesaja 38,21. Die Form ist ein Infinitiv mit Endung. Der Hilfsvokal unter dem Chet ist ein *a*, während das verwandte *heje* ein *e* hat (Gesenius § 63q).
 - **„An ihrer Stelle“** (tachtam, תַחְתָּם): *Tachat* mit Endung bezeichnet selten den eigenen Platz, den man gerade einnimmt (Merwe S. 378).
 
 ## Josua 5,9
@@ -106,7 +107,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Ich habe abgewälzt“** (galloti, גַּלּוֹתִי): Von einer Wurzel mit zwei gleichen Buchstaben (גלל). Im Perfekt wird der Doppelbuchstabe einmal geschrieben und verstärkt. Vor der Endung tritt ein *o* ein.
+- **„Ich habe abgewälzt“** (galloti, גַּלּוֹתִי): Von einer Wurzel mit zwei gleichen Buchstaben (גלל). Vor der Endung tritt ein *o* ein. Der Vers hört das Verb im Namen Gilgal (גִּלְגָּל). Nach Daʿat Mikra hieß der Ort wohl schon vorher so, und der Name bekommt nun einen neuen Sinn.
 - **Was für ein „von“?** (cherpat mizrajim, חֶרְפַּת מִצְרַיִם): Der Genitiv bezeichnet hier die Herkunft, „die Schmach, die aus der Zeit in Mizrajim stammt“ (Joüon S. 438).
 - **„Und er nannte“** (wajikra, וַיִּקְרָא): Ein Subjekt fehlt. Gemeint ist „man nannte“, wie in 7,26.
 
@@ -119,7 +120,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Am vierzehnten Tag des Monats“** (be-arba'a asar jom la-chodesch, בְּאַרְבָּעָה עָשָׂר יוֹם לַחֹדֶשׁ): Für Tage im Monat nimmt man die gewöhnliche Zahl, „vierzehn“, nicht „vierzehnter“. Die Zugehörigkeit drückt *la-* aus.
-- **„In den Steppen“** (be-arwot, בְּעַרְבוֹת): Mehrzahl von *arawa*. Die Septuaginta leitete das Wort wohl von *erew*, „Abend“, ab und übersetzte „im Westen“ (ἐπὶ δυσμῶν).
+- **„Am Abend in den Steppen“** (ba-erew be-arwot, בָּעֶרֶב בְּעַרְבוֹת): Daʿat Mikra hört hier ein Klangspiel, zu dem auch *awur* in Vers 11 passt. *Arwot* ist die Mehrzahl von *arawa*. Die Septuaginta leitete es wohl selbst von *erew*, „Abend“, ab und übersetzte „im Westen“ (ἐπὶ δυσμῶν).
 
 ## Josua 5,11
 
@@ -129,7 +130,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Vom Ertrag“** (me-awur, מֵעֲבוּר): *Me-* nennt den Teil eines Ganzen. Was sie daraus aßen, folgt lose am Ende: „Mazzot und Geröstetes“.
+- **„Vom Ertrag“** (me-awur, מֵעֲבוּר): *Awur* steht im Tanach nur hier und in Vers 12. Daʿat Mikra verweist auf verwandte Wörter im Akkadischen und Aramäischen. *Me-* nennt den Teil eines Ganzen. Was sie daraus aßen, folgt lose am Ende: „Mazzot und Geröstetes“.
 - **„Geröstetes“** (kaluj, קָלוּי): Ein Partizip Passiv, das wie ein Nomen gebraucht wird, von „rösten“ (קלה).
 
 ## Josua 5,12
@@ -152,7 +153,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Als Jehoschua bei Jericho war“** (bi-hejot, בִּהְיוֹת): *Be-* mit Infinitiv meint hier die Dauer, „während“ (Joüon S. 588).
+- **„Als Jehoschua bei Jericho war“** (bi-hejot, בִּהְיוֹת; biricho, בִּירִיחוֹ): *Be-* mit Infinitiv meint hier die Dauer, „während“ (Joüon S. 588). Vor dem Ortsnamen heißt *be-* gewöhnlich „in“. Die Stadt ist aber verschlossen. Daʿat Mikra versteht darum „in der Nähe“.
 - **Doppelfrage** (im, אִם): Das erste Glied hat *ha-*, das zweite *im*, „oder“ (Joüon S. 575, Waltke S. 685).
 - **„Und sein Schwert gezückt“** (schelufa, שְׁלוּפָה): Ein Nebenumstand ohne Verb. Die weibliche Endung zeigt: Das Partizip gehört zu „Schwert“, nicht zum Mann.
 
@@ -166,7 +167,7 @@ Schlagworte: Fragesätze
 
 **Für Fortgeschrittene**
 
-- **„Nein, sondern“** (lo ki, לֹא כִּי): Nach einer Verneinung heißt *ki* „sondern“ (Joüon S. 603). Mit *ani* (אֲנִי), „ich“, beginnt danach ein ganz neuer Satz.
+- **„Nein, sondern“** (lo ki, לֹא כִּי): Nach einer Verneinung heißt *ki* „sondern“ (Joüon S. 603). Was wird verneint? Daʿat Mikra versteht zuerst die ganze Frage: „nicht so, wie du denkst“. Möglich sei auch nur ihr letztes Glied: „nicht zu den Feinden“. Mit *ani* (אֲנִי), „ich“, beginnt ein neuer Satz.
 - **„Er warf sich nieder“** (wajischtachu, וַיִּשְׁתָּחוּ): Eine verkürzte Form. In der Erzählform fällt der letzte Teil des Verbs weg, und ein *u* bleibt übrig. Es sieht aus wie eine Mehrzahl, ist aber Einzahl.
 
 Schlagworte: Auffällige Formen

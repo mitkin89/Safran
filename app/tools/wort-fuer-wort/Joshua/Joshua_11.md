@@ -2,6 +2,7 @@
 
 **Für Anfänger**
 
+- **„Jawin“** (jawin, יָבִין): In dem Namen hört man „verstehen“ (בין). Daʿat Mikra führt zwei Erklärungen an: Gott gebe auf das Gebet acht. Oder der Name denkt an den Richter, der Gut und Böse auseinanderhält.
 - **„Und er schickte zu“** (wajischlach el, וַיִּשְׁלַח אֶל): *Wen* er schickte, steht nicht da. Im Hebräischen genügt „schicken zu“. Man ergänzt „Boten“.
 
 **Für Fortgeschrittene**
@@ -20,13 +21,14 @@
 
 - **„Im Norden, im Gebirge“** (mi-zefon ba-har, מִצְּפוֹן בָּהָר): „Norden“ hat die Form, die sonst ein folgendes Nomen verlangt. Hier steht sie vor einer Präposition (Joüon S. 442).
 - **Ein Hauch von Vokal** (kinerot, כִּנֲרוֹת): Unter dem Nun steht nicht das gewöhnliche Schwa, sondern eines mit *a*-Färbung. Gesenius (§ 10g) kennt das nach kurzem *i* vor bestimmten Lauten.
+- **„Nafot-Dor“** (nafot dor, נָפוֹת דּוֹר): Daʿat Mikra übersetzt „Bezirke“, andere nach seiner Auskunft „Höhen“. In 12,23 steht das Wort in der Einzahl.
 
 ## Josua 11,3
 
 **Für Anfänger**
 
 - **„Im Osten“** (mi-misrach, מִמִּזְרָח): In dem Wort steckt „aufgehen, aufleuchten“ (זרח). Der Osten ist die Stelle, an der die Sonne aufgeht.
-- **„Unter dem Chermon“** (tachat chermon, תַּחַת חֶרְמוֹן): So wörtlich. Wir sagen „am Fuß“.
+- **„Unter dem Chermon“** (tachat chermon, תַּחַת חֶרְמוֹן): So wörtlich. Wir sagen „am Fuß“. In dem Namen steckt vielleicht *cherem*, das Gott Geweihte. Es wäre also ein „heiliger Berg“ (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -72,7 +74,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Fallen in“** (wajippelu bahem, וַיִּפְּלוּ בָּהֶם): Erst das *be-* macht aus dem Fallen einen Überfall (HALOT).
+- **„Fallen in“** (wajippelu bahem, וַיִּפְּלוּ בָּהֶם): Erst das *be-* macht aus dem Fallen einen Überfall (HALOT). Daʿat Mikra vergleicht die Räuber in Ijob 1,15. Dort steht das Verb ohne *be-*.
 - **„Plötzlich“** (pit'om, פִּתְאֹם): Das Wort steht erst nach Gegner und Ort, als Letztes im Satz. In 10,9 folgt es ebenso spät.
 
 ## Josua 11,8
@@ -83,8 +85,8 @@
 
 **Für Fortgeschrittene**
 
-- **„Groß-Zidon“** (zidon rabba, צִידוֹן רַבָּה): Ein Eigenname ist bestimmt. Man erwartet darum „*das* große“. In solchen festen Namen fehlt der Artikel manchmal (Gesenius § 126y).
-- **„Misrefot-Majim“** (misrefot majim, מִשְׂרְפוֹת מַיִם): Im ersten Wort steckt „verbrennen“ (שרף). HALOT denkt an Kalköfen am Wasser.
+- **„Groß-Zidon“** (zidon rabba, צִידוֹן רַבָּה): Ein Eigenname ist bestimmt. Man erwartet darum „*das* große“. In solchen festen Namen fehlt der Artikel manchmal (Gesenius § 126y). *Rabba* kann auch „Hauptstadt“ heißen (Daʿat Mikra).
+- **„Misrefot-Majim“** (misrefot majim, מִשְׂרְפוֹת מַיִם): HALOT findet im ersten Wort „verbrennen“ (שרף) und denkt an Kalköfen am Wasser. Daʿat Mikra vergleicht ein arabisches Wort für „hoch sein“: eine wasserreiche Höhe.
 
 ## Josua 11,9
 
@@ -100,7 +102,7 @@
 
 **Für Anfänger**
 
-- **„Früher“** (lefanim, לְפָנִים): In dem Wort steckt „Gesicht“. Die Vergangenheit liegt im Hebräischen also *vor* einem.
+- **„Früher“** (lefanim, לְפָנִים): In dem Wort steckt „Gesicht“. Die Vergangenheit liegt im Hebräischen also *vor* einem. Die Grenze zieht nach Daʿat Mikra die Eroberung, von der hier erzählt wird.
 - **„Haupt“** (rosch, רֹאשׁ): Das gewöhnliche Wort für „Kopf“.
 
 **Für Fortgeschrittene**
@@ -135,6 +137,7 @@
 **Für Anfänger**
 
 - **„Nur“** (rak, רַק): Das Wort am Satzanfang schränkt ein, was Vers 12 gesagt hat: alles wie befohlen, *nur* …
+- **„Auf ihrem Hügel“** (al tillam, עַל־תִּלָּם): *Tel* kann der Hügel aus Trümmern früherer Städte sein oder eine Höhe, die sich gut verteidigen lässt. Daʿat Mikra nennt beides. Die Wendung kehrt nur in Jeremia 30,18 wieder.
 
 **Für Fortgeschrittene**
 
@@ -180,6 +183,7 @@
 **Für Anfänger**
 
 - **„Der nach Se'ir hinaufsteigt“** (ha-ole se'ir, הָעוֹלֶה שֵׂעִיר): Der Berg „steigt“ selbst. Das Hebräische gibt der Landschaft ein Verb der Bewegung, wie auch wir von einem „ansteigenden“ Weg sprechen.
+- **„Glatt“ und „behaart“** (he-chalak, הֶחָלָק; se'ir, שֵׂעִיר): In den beiden Bergnamen hört man ein Gegensatzpaar. Daʿat Mikra denkt an das Aussehen: der eine ohne Bäume, der andere voller Wald.
 
 **Für Fortgeschrittene**
 
@@ -213,13 +217,14 @@
 **Für Fortgeschrittene**
 
 - **Ein Infinitiv als Subjekt** (me'et adonaj hajeta le-chasek, מֵאֵת יְהוָה הָיְתָה לְחַזֵּק): „Vom EWIGEN her war *ihr Herz zu stärken*“ (Waltke S. 605). Das Verb „war“ steht dabei weiblich.
-- **„Für sie sein“** (hejot lahem, הֱיוֹת לָהֶם): So sagt das Hebräische „haben, bekommen“. HALOT versteht es hier so. Das spricht dafür, dass *techinna* etwas ist, das man empfängt.
+- **„Für sie sein“** (hejot lahem, הֱיוֹת לָהֶם): So sagt das Hebräische „haben, bekommen“. HALOT versteht es hier so. *Techinna* ist also etwas, das man empfängt: nicht wie oft das „Flehen“, sondern die „Gnade“ (Daʿat Mikra).
 
 ## Josua 11,21
 
 **Für Anfänger**
 
 - **„Und er rottete aus“** (wajachret, וַיַּכְרֵת): In dem Wort steckt „schneiden“ (כרת). Mit demselben Verb „schneidet“ man einen Bund, wie in Kapitel 9.
+- **„Anaw“** (anaw, עֲנָב): Der Ortsname klingt wie „Traube“. Daʿat Mikra fragt, ob er zu dem Tal gehört, in dem die Kundschafter ihre Trauben schnitten (Numeri 13,23).
 
 **Für Fortgeschrittene**
 
@@ -240,6 +245,7 @@
 **Für Anfänger**
 
 - **„Und er gab es“** (wajittenah, וַיִּתְּנָהּ): Das „es“ ist im Hebräischen ein „sie“, denn „Land“ ist weiblich. Auch „hatte Ruhe“ (*schaketa*) hat die weibliche Endung *-a*.
+- **„Nach ihren Anteilen“** (ke-machlekotam, כְּמַחְלְקֹתָם): In dem Wort steckt „teilen“ (חלק). Daʿat Mikra versteht es schlicht vom Verteilen des Landes. Erst später wurde daraus das Wort für „Streit“, *machloket*.
 
 **Für Fortgeschrittene**
 

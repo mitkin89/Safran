@@ -38,6 +38,7 @@
 **Für Fortgeschrittene**
 
 - **„*Als* Erbteil“** (be-nachala, בְּנַחֲלָה): Das *be-* heißt hier nicht „in“. Es gibt an, *als was* etwas zufällt. So auch Buber-Rosenzweig: „als Eigentum“.
+- **Ein verwickelter Satz** (min ha-jarden, מִן הַיַּרְדֵּן; we-ha-jam, וְהַיָּם): „Alle Völker, die ich ausgerottet habe“ unterbricht die Grenzangabe, und vor dem Meer steht kein „bis“. Gemeint sind die Völker zwischen dem Jarden und dem großen Meer (Daʿat Mikra).
 
 ## Josua 23,5
 
@@ -70,6 +71,8 @@
 **Für Fortgeschrittene**
 
 - **Zweimal „diese“** (ha-elle ha-nisch'arim ha-elle, הָאֵלֶּה הַנִּשְׁאָרִים הָאֵלֶּה): Das zweite engt ein: diese Völker, und zwar die, die bei euch übrig sind. Ebenso in Vers 12.
+- **„Nicht unter sie kommen“** (lewilti wo, לְבִלְתִּי בוֹא): Daʿat Mikra versteht: nicht in ihrer Gemeinschaft aufgehen. Dozeman denkt zuerst an sexuelle Verbindungen, denn auch dafür gebraucht die Bibel das Verb.
+- **Schwören oder schwören lassen?** (taschbi'u, תַשְׁבִּיעוּ): Das Hifil heißt eigentlich „schwören lassen“. Daʿat Mikra hört beides: Schwört nicht selbst bei ihren Göttern, und nehmt auch keinem anderen einen solchen Schwur ab. Olam ha-Tanach versteht nur „schwören“.
 
 ## Josua 23,8
 
@@ -101,7 +104,7 @@
 
 **Für Anfänger**
 
-- **„Eure Seelen“** (nafschotechem, לְנַפְשֹׁתֵיכֶם): Hier steht die Mehrzahl: Jeder hat seine eigene. In Vers 14 heißt es „eure ganze Seele“, in der Einzahl.
+- **„Für eure Seelen“** (le-nafschotechem, לְנַפְשֹׁתֵיכֶם): „Seele“ heißt hier „Leben“. Ebenso warnt Deuteronomium 4,15 (Daʿat Mikra). Das Wort steht in der Mehrzahl: Jeder hat seine eigene. In Vers 14 heißt es „eure ganze Seele“, in der Einzahl.
 
 **Für Fortgeschrittene**
 
@@ -123,21 +126,22 @@
 **Für Anfänger**
 
 - **„Wissen sollt ihr“** (jadoa tede'u, יָדוֹעַ תֵּדְעוּ): Das Verb steht doppelt: „ganz gewiss sollt ihr wissen“ (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Falle“** (le-fach, לְפַח): Gemeint ist die Falle des Vogelfängers. Sie liegt verborgen am Boden, und der Vogel merkt nichts davon (Amos 3,5; Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Er wird nicht hinzufügen zu vertreiben“** (lo josif, לֹא יוֹסִיף): So sagt das Hebräische „nicht mehr“. Das eigentliche Geschehen steht im Infinitiv.
-- **„Sie werden euch *zu*“** (we-haju lachem le-fach, וְהָיוּ לָכֶם לְפַח): „Sein“ mit *le-* heißt „werden zu“. Die Vorsilbe wird vor jedem der vier Bilder wiederholt.
+- **„Geißel“** (schotet, וּלְשֹׁטֵט): So kommt das Wort nur hier vor. Daʿat Mikra versteht „Peitsche“ wie *schot* in Sprüche 26,3, ebenso Alter. Andere denken an Dornen, weil das nächste Wort Dornen meint, oder an „umherstreifen“, also an Räuberbanden.
 
 ## Josua 23,14
 
 **Für Anfänger**
 
-- **„Der Weg aller Welt“** (be-derech kol ha-arez, בְּדֶרֶךְ כָּל הָאָרֶץ): In Genesis 19,31 meint dieselbe Wendung etwas anderes: was überall Brauch ist.
+- **„Der Weg aller Welt“** (be-derech kol ha-arez, בְּדֶרֶךְ כָּל הָאָרֶץ): Gemeint ist der Tod. So spricht auch David in 1 Könige 2,2 (Daʿat Mikra). In Genesis 19,31 meint die Wendung etwas anderes: was überall Brauch ist.
 
 **Für Fortgeschrittene**
 
-- **„Ich gehe“** (holech, הוֹלֵךְ): Das Partizip meint die nahe Zukunft (siehe Karte „Partizip für die nahe Zukunft“).
+- **„Ich gehe heute“** (holech ha-jom, הוֹלֵךְ הַיּוֹם): Das Partizip meint die nahe Zukunft (siehe Karte „Partizip für die nahe Zukunft“). Zu „heute“ sagt Daʿat Mikra: Es bedeutet „bald“.
 - **„Alles, sie kamen“** (ha-kol ba'u, הַכֹּל בָּאוּ): „Alles“ ist Einzahl, das Verb Mehrzahl. Es richtet sich nach den „Worten“, die gemeint sind. Gleich danach folgt „davon“ (mimmennu, מִמֶּנּוּ) wieder in der Einzahl.
 
 ## Josua 23,15

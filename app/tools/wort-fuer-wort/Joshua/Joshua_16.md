@@ -3,6 +3,7 @@
 **Für Anfänger**
 
 - **„Nach Osten“** (misracha, מִזְרָחָה): In dem Wort steckt „aufgehen, strahlen“ (זרח). Der Osten heißt nach dem Aufgang der Sonne.
+- **„Das Los“** (ha-goral, הַגּוֹרָל): Das Wort heißt „Los“ und auch „zugelostes Land“. Hier klingt beides an, der Wurf und das Gebiet, das nun beschrieben wird (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -13,6 +14,7 @@
 **Für Anfänger**
 
 - **„Nach Lus“** (lusa, לוּזָה): Das *-a* am Ende heißt „hin“ (siehe Karte „Die Richtungsendung -a“).
+- **„Atarot“** (atarot, עֲטָרוֹת): „Kronen“. Vermutlich nannte man so Städte auf Hügeln, deren Mauer den Gipfel wie ein Kranz umgab (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -40,19 +42,24 @@
 **Für Fortgeschrittene**
 
 - **Zweimal *gewul*** (gewul, גְּבוּל): Das Wort heißt „Grenze“ und „Gebiet“. Breuer und die NJPS unterscheiden: Zuerst ist das Gebiet der Söhne Efrajims gemeint, dann die Grenze ihres Erbteils.
-- **„Atrot“** (atrot, עַטְרוֹת): Vor „Addar“ wird aus *atarot* die kurze Form *atrot*, wie vor einem Genitiv. HALOT hört darin „Viehhürden“.
+- **„Atrot-Addar“** (atrot addar, עַטְרוֹת אַדָּר): Vor „Addar“ wird aus *atarot* die kurze Form *atrot*, wie vor einem Genitiv. HALOT hört darin „Viehhürden“. Addar hieß eine Familie in Binjamin (1 Chronik 8,3). Nach ihr nannte man wohl den Ort (Daʿat Mikra).
 
 ## Josua 16,6
 
 **Für Anfänger**
 
 - **„Sie wendet sich“** (we-nasaw, וְנָסַב): In dem Wort steckt „herumgehen“ (סבב). Die Grenze macht einen Bogen.
+- **„Taanat-Schilo“** (taanat schilo, תַּאֲנַת שִׁלֹה): Das erste Wort klingt wie *te'ena*, „Feige“. Vielleicht stand dort ein bekannter Feigenbaum (bei Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Und zieht an *ihm* vorüber“** (we-awar oto, וְעָבַר אוֹתוֹ): Worauf geht „ihm“? Buber-Rosenzweig und die NJPS beziehen es auf Taanat-Schilo, den nächststehenden Namen. *Awar* ist hier mit einem Objekt verbunden: „an etwas vorbeiziehen“.
 
 ## Josua 16,7
+
+**Für Anfänger**
+
+- **„Und sie stößt an Jericho“** (u-faga bi-jericho, וּפָגַע בִּירִיחוֹ): Gemeint ist nicht die Stadt selbst, sondern ihr Gebiet. Jericho gehört zu Binjamin (18,21; Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -69,7 +76,7 @@
 
 **Für Fortgeschrittene**
 
-- **Eine Mischform?** (ha-miwdalot, הַמִּבְדָּלוֹת): Die Form steht nur hier, und ihr *i* in der Vorsilbe passt zu keinem üblichen Passiv. HALOT vermutet eine Mischung aus Nifal (*nivdalot*) und Hofal (*mowdalot*).
+- **„Die abgesonderten“** (ha-miwdalot, הַמִּבְדָּלוֹת): Von „trennen“ (בדל): vom Land Efrajims getrennt, vom Land Menasches umschlossen (Daʿat Mikra). Die Form steht nur hier, und ihr *i* in der Vorsilbe passt zu keinem üblichen Passiv. HALOT vermutet eine Mischung aus Nifal (*nivdalot*) und Hofal (*mowdalot*).
 
 Schlagworte: Nur hier
 
@@ -78,4 +85,4 @@ Schlagworte: Nur hier
 **Für Fortgeschrittene**
 
 - **„Sie vertrieben nicht“** (we-lo horischu, וְלֹא הוֹרִישׁוּ): In 15,63 steht „sie *konnten* nicht vertreiben“. Hier fehlt das „können“. Der Satz stellt nur fest und nennt keinen Grund.
-- **Beiwort oder Genitiv?** (mas owed, מַס־עֹבֵד): HALOT lässt offen, ob *owed* die Fron näher beschreibt („dienende Fron“) oder von ihr abhängt („Fron eines Dienenden“). Gemeint sei die härteste Art, die völlige Knechtschaft.
+- **Beiwort oder Genitiv?** (mas owed, מַס־עֹבֵד): So heißt die Pflichtarbeit für den Herrn des Landes, zuerst in Genesis 49,15 (Daʿat Mikra). HALOT lässt offen, ob *owed* die Fron näher beschreibt („dienende Fron“) oder von ihr abhängt („Fron eines Dienenden“). Gemeint sei die härteste Art, die völlige Knechtschaft.

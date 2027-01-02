@@ -20,6 +20,7 @@
 **Für Anfänger**
 
 - **„Ich ließ ihn gehen“** (wa-olech, וָאוֹלֵךְ): In dem Wort steckt „gehen“ (הלך). Awraham geht selbst, Gott führt.
+- **„Ich nahm“** (wa-ekkach, וָאֶקַּח): „Nehmen“ bedeutet hier „erwählen“. Ebenso in Exodus 6,7, wo Gott sich Jisrael zum Volk nimmt (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -95,13 +96,14 @@
 
 **Für Fortgeschrittene**
 
-- **Eine ungewöhnliche Form** (baroch, בָּרוֹךְ): Beim Verdoppeln von „segnen“ steht sonst immer *barech*, auch in Balaks Klage in Numeri 23,11 und 24,10. Nur hier steht *baroch*. Dort wie hier verschärft die Verdoppelung den Gegensatz zum Fluch (vgl. Joüon S. 395).
+- **„Segnend segnete er“** (wajewarech baroch, וַיְבָרֶךְ בָּרוֹךְ): Die Verdoppelung verstärkt. Daʿat Mikra hört darin, dass Bilam mehrmals segnete, jedes Mal stärker. Auch die Form fällt auf: Sonst steht immer *barech*, so in Balaks Klage in Numeri 23,11 und 24,10 (vgl. Joüon S. 395).
 
 ## Josua 24,11
 
 **Für Anfänger**
 
 - **„Der Emori, der Perisi“** (ha-emori, הָאֱמֹרִי; we-ha-perisi, וְהַפְּרִזִּי): Jedes Volk steht in der Einzahl, als wäre es ein einziger Mann.
+- **„Die Herren von Jericho“** (ba'ale jericho, בַּעֲלֵי יְרִיחוֹ): *Ba'al* ist ein Herr oder Besitzer. Gemeint sind wohl die Mächtigen der Stadt: König, Älteste, Hauptleute, Grundbesitzer (Daʿat Mikra). Richter 9,2 nennt ebenso die „Herren“ von Schechem.
 
 **Für Fortgeschrittene**
 
@@ -115,7 +117,7 @@
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen zu *zir'a*** (הַצִּרְעָה): „Hornisse“: Breuer, so auch HALOT. „Verzagtheit“: Buber-Rosenzweig. „Plage“: die NJPS.
+- **Was ist die *zir'a*?** (הַצִּרְעָה): „Hornisse“: Daʿat Mikra, HALOT, Breuer. Der Ortsname *Zor'a* (15,33) hängt vielleicht damit zusammen (Daʿat Mikra). Daʿat Mikra führt auch „Schrecken“ (nach Exodus 23,27) und eine Krankheit an. „Verzagtheit“: Buber-Rosenzweig. „Plage“: die NJPS.
 - **Ein Nachtrag** (schene malche ha-emori, שְׁנֵי מַלְכֵי הָאֱמֹרִי): „Die zwei Könige“ stehen hinter dem „sie“ und erklären es nachträglich. Die NJPS löst sie davon und ergänzt „so wie“.
 - **„*Dein* Schwert“** (charbecha, בְחַרְבְּךָ): Mitten im „ihr“ wechselt der Satz in die Einzahl.
 
@@ -137,7 +139,7 @@
 
 **Für Fortgeschrittene**
 
-- **Ein Adjektiv als Nomen** (be-tamim, בְּתָמִים): *Tamim* heißt „ganz“. Mit *be-* und neben dem Nomen *emet* wird es selbst zum Nomen, „in Ganzheit“ (HALOT).
+- **Ein Adjektiv als Nomen** (be-tamim u-we-emet, בְּתָמִים וּבֶאֱמֶת): *Tamim*, „ganz“, wird mit *be-* selbst zum Nomen, „in Ganzheit“ (HALOT). Gemeint ist ein ungeteiltes Herz ohne Hintergedanken, wie in Genesis 17,1 (Daʿat Mikra). *Emet* heißt hier „Treue“. Alter nimmt beide Wörter als einen Ausdruck.
 
 ## Josua 24,15
 
@@ -175,6 +177,10 @@ Schlagworte: Fragesätze
 
 ## Josua 24,18
 
+**Für Anfänger**
+
+- **„Auch wir“** (gam anachnu, גַּם אֲנַחְנוּ): Das „auch“ greift zurück auf Vers 15. Dort hatte Jehoschua gesagt: „Ich und mein Haus“ (Daʿat Mikra).
+
 **Für Fortgeschrittene**
 
 - **„Alle Völker *und* den Emori“** (we-et ha-emori, וְאֶת הָאֱמֹרִי): Der Emori gehört doch zu „allen“. Das „und“ fügt hier nichts hinzu, es hebt heraus. Buber-Rosenzweig lassen es weg.
@@ -185,10 +191,11 @@ Schlagworte: Fragesätze
 **Für Anfänger**
 
 - **„Er wird nicht tragen“** (lo jissa, לֹא יִשָּׂא): Schuld „tragen“ heißt, sie jemandem abnehmen, also vergeben.
+- **„Vergehen“ und „Sünden“** (le-fisch'achem, לְפִשְׁעֲכֶם; u-le-chattotechem, וּלְחַטֹּאותֵיכֶם): Das erste Wort meint bewusste Auflehnung, das zweite, was aus Versehen geschieht. Daʿat Mikra führt dafür die Tosefta an.
 
 **Für Fortgeschrittene**
 
-- **Ein Adjektiv in der Mehrzahl** (kedoschim, קְדֹשִׁים): Zu *elohim* für den einen Gott gehört in der Regel ein Adjektiv in der Einzahl (Gesenius § 132h). Hier richtet es sich nach der Form des Wortes (Joüon S. 515).
+- **Ein Adjektiv in der Mehrzahl** (kedoschim, קְדֹשִׁים): Sonst steht es bei *elohim* für den einen Gott in der Einzahl (Gesenius § 132h). Hier richtet es sich nach der Form des Wortes (Joüon S. 515). Daʿat Mikra hört in der Mehrzahl Größe. Das „er“ (hu, הוּא) danach schließt mehrere Götter aus.
 - **„Ihr könnt nicht“** (lo tuchelu, לֹא תוּכְלוּ): Das Imperfekt kann auch Zukunft sein. Breuer fügt „am Ende“ ein, die Peschitta mildert: „Seht zu, dass ihr nicht etwa unfähig seid“.
 
 ## Josua 24,20
@@ -244,6 +251,7 @@ Schlagworte: Fragesätze
 **Für Fortgeschrittene**
 
 - **„*Dem* Volk“** (la-am, לָעָם): Die Präposition ist *le-*, nicht „mit“. Die NJPS sagt „für das Volk“, Buber-Rosenzweig „dem Volk“, Breuer trotzdem „mit“. „Und er setzte *ihm*“ (lo, לוֹ) greift das Volk in der Einzahl auf.
+- **„Satzung und Recht“** (chok u-mischpat, חֹק וּמִשְׁפָּט): Was ist gemeint? Daʿat Mikra denkt an Regeln für das Leben im Land und führt auch die Deutung auf die Gebote der Tora an. Dozeman meint die Verpflichtung dieses Tages.
 
 ## Josua 24,26
 
@@ -255,6 +263,7 @@ Schlagworte: Fragesätze
 
 - **„Tora Gottes“** (torat elohim, תּוֹרַת אֱלֹהִים): Der Artikel fehlt, die NJPS übersetzt deshalb „ein Buch“. In Nechemja 8,18 heißt es mit Artikel *torat ha-elohim*. Die Masora merkt unsere Form als einmalig an (Vatikan, Urb. hebr. 1).
 - **„Terebinthe“** (ha-alla, הָאַלָּה): HALOT hält die Form für eine bloße Nebenform des üblichen *ela*.
+- **Was ist „im Heiligtum“?** (be-mikdasch, בְּמִקְדַּשׁ): Der Nebensatz folgt auf die Terebinthe. S. Grinberg (bei Daʿat Mikra) bezieht ihn auf das Buch: Jehoschua schrieb in das Buch, das im Heiligtum lag, in Schilo.
 
 Schlagworte: Schrift und Buch
 
@@ -289,10 +298,12 @@ Schlagworte: Schrift und Buch
 **Für Anfänger**
 
 - **„Gebiet“** (bi-gwul, בִּגְבוּל): Das Wort hieß in 22,25 „Grenze“. Es meint den Rand und auch das Land, das er umschließt.
+- **„Ga'asch“** (ga'asch, גָּעַשׁ): In dem Namen steckt „beben, toben“. Daʿat Mikra bemerkt dazu, dass es im Bergland Efrajim Erdbeben gibt.
 
 **Für Fortgeschrittene**
 
 - **„Nördlich vom Berg“** (mi-zefon le-har, מִצְּפוֹן לְהַר): Wörtlich „von Norden zum Berg“. *Mi-* gibt die Seite an, *le-* den Punkt, von dem aus man rechnet.
+- **„Timnat-Serach“** (timnat serach, תִמְנַת סֶרַח): Richter 2,9 schreibt die Buchstaben umgekehrt: *Cheres*. Für Daʿat Mikra ist das ein bloßer Tausch, wie bei *kewes* und *kesew*, „Schaf“. Olam ha-Tanach erwägt Absicht, denn *cheres* kann „Sonne“ heißen.
 
 ## Josua 24,31
 
@@ -309,10 +320,12 @@ Schlagworte: Schrift und Buch
 **Für Anfänger**
 
 - **„Feldstück“** (be-chelkat ha-sade, בְּחֶלְקַת הַשָּׂדֶה): In *chelka* steckt „teilen“ (חלק), wie in „Anteil“ in 22,25.
+- **„Kesita“** (kesita, קְשִׂיטָה): Wohl ein Gewicht für Silber oder Gold, mit dem man bezahlte (Daʿat Mikra). Das Wort steht sonst nur in Genesis 33,19 und Ijob 42,11.
 
 **Für Fortgeschrittene**
 
 - **Das Objekt voran:** „Und die Gebeine Josefs“ (we-et azmot, וְאֶת עַצְמוֹת) steht vor dem Verb, und das Verb ist ein Perfekt. Der Satz führt die Erzählung nicht weiter. Breuer übersetzt deshalb „hatten sie … begraben“.
+- **Was wurde zum Erbbesitz?** (wajihju, וַיִּהְיוּ): Die Mehrzahl „sie wurden“ passt zu den Gebeinen, nicht zum Feld. Daʿat Mikra bezieht sie trotzdem auf das Feld, das beiden Josefstämmen gemeinsam blieb. Andere beziehen sie auf beides.
 
 ## Josua 24,33
 

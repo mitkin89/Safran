@@ -3,18 +3,20 @@
 **Für Anfänger**
 
 - **„Kundschafter“** (meraggelim, מְרַגְּלִים): In dem Wort steckt *regel*, „Fuß“: Leute, die das Land ablaufen.
+- **„Jericho“** (jericho, יְרִיחוֹ): Meist hört man im Namen *jareach*, „Mond“. Daʿat Mikra nennt auch *reach*, „Duft“, wegen der Balsambäume in der Gegend.
 
 **Für Fortgeschrittene**
 
 - **„Heimlich“** (cheresch, חֶרֶשׁ): Ein Nomen, „Stille“, das ohne Präposition als Adverb dient: „in Stille“ (HALOT).
 - **„Das Land und Jericho“** (et ha-arez we-et jericho, אֶת הָאָרֶץ וְאֶת יְרִיחוֹ): Jericho liegt doch im Land. Das „und“ hebt aus dem Ganzen einen Teil hervor. Buber-Rosenzweig sagen „zumal Jericho“.
-- **„Eine Frau, eine *sona*“** (ischa sona, אִשָּׁה זוֹנָה): Zwei Nomen nebeneinander, das zweite nennt den Beruf. So sagt man auch „eine Frau, eine Prophetin“ (HALOT, mit Richter 4,4).
+- **„Eine Frau, eine *sona*“** (ischa sona, אִשָּׁה זוֹנָה): Zwei Nomen nebeneinander, das zweite nennt den Beruf, wie in „eine Frau, eine Prophetin“ (HALOT, mit Richter 4,4). Sonst heißt das Wort „Dirne“. Nach Daʿat Mikra bezeichnet es hier zugleich eine Wirtin, die Reisende versorgt.
 
 ## Josua 2,2
 
 **Für Anfänger**
 
 - **„Heute Nacht“** (ha-laila, הַלַּיְלָה): Wörtlich „*die* Nacht“. Der Artikel zeigt auf die Nacht, in der man gerade spricht. So wird aus „der Tag“ auch „heute“.
+- **„Ausforschen“** (lachpor, לַחְפֹּר): Eigentlich „graben“. Wer gräbt, legt frei, was verborgen war, und untersucht es (Daʿat Mikra). Mit demselben Verb bat das Volk in Deuteronomium 1,22 um Kundschafter.
 
 **Für Fortgeschrittene**
 
@@ -41,6 +43,7 @@
 
 - **„Und sie nahm“** (wattikkach, וַתִּקַּח): Die Erzählform führt zum nächsten Schritt. Als „sie *hatte* genommen“ wäre sie nach Joüon sehr regelwidrig (S. 362).
 - **„Ja“** (ken, כֵּן): Das biblische Hebräisch hat kein gewöhnliches Wort für „ja“. Hier bestätigt *ken*, „so“, was die Boten sagen (HALOT, vgl. Joüon S. 577).
+- **„Sie versteckte *ihn*“** (wattizpeno, וַתִּצְפְּנוֹ): Es sind zwei Männer, doch das Suffix steht in der Einzahl. Daʿat Mikra schließt daraus: Sie verbarg jeden für sich. Man hat auch an eine alte Mehrzahlform gedacht. Septuaginta und Targum übersetzen einfach „sie“.
 
 ## Josua 2,5
 
@@ -61,7 +64,7 @@
 
 **Für Fortgeschrittene**
 
-- **Ein verborgen weibliches Wort** (pischte, פִשְׁתֵּי; ha-aruchot, הָעֲרֻכוֹת): „Flachs“ hat die Endung einer männlichen Mehrzahl. Erst „die aufgereihten“ dahinter zeigt, dass das Wort weiblich ist. Joüon reiht es unter Pflanzen und Erzeugnisse ein, die ihre Mehrzahl so bilden (S. 248). Die Mehrzahl meint die einzelnen Stängel (HALOT).
+- **„Flachse des Baumes“** (pischte ha-ez, פִשְׁתֵּי הָעֵץ; ha-aruchot, הָעֲרֻכוֹת): Gemeint sind die Stängel, die auf dem Dach trockneten (Daʿat Mikra). „Flachs“ hat die Endung einer männlichen Mehrzahl. Erst „die aufgereihten“ dahinter zeigt, dass das Wort weiblich ist. So bilden manche Pflanzen und Erzeugnisse ihre Mehrzahl (Joüon S. 248).
 
 ## Josua 2,7
 
@@ -90,6 +93,7 @@
 **Für Anfänger**
 
 - **„Euer Schrecken“** (ematchem, אֵימַתְכֶם): Die Endung heißt „euer“, doch erschrocken sind die anderen. Gemeint ist der Schrecken *vor euch*.
+- **„Sie vergehen“** (namogu, נָמֹגוּ): Das Verb heißt eigentlich „zerschmelzen“. In Vers 11 steht ein anderes Wort für „schmelzen“, dort vom Herzen. Beide malen die Angst (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -104,7 +108,8 @@
 **Für Fortgeschrittene**
 
 - **„Das, *wie* er austrocknete“** (et ascher, אֵת אֲשֶׁר): Ein ganzer Satz ist Objekt von „wir haben gehört“. Darum kann *et* vor *ascher* stehen (Joüon S. 555).
-- **„Bei eurem Auszug“** (be-zetchem, בְּצֵאתְכֶם): Ein Infinitiv mit Suffix statt eines Nebensatzes. Für den Auszug aus Mizrajim steht dabei immer *be-*, nicht *ke-* (Joüon S. 588).
+- **„Ihr habt gebannt“** (hecheramtem, הֶחֱרַמְתֶּם): Das Verb heißt, etwas so an Gott zu geben, dass es niemand mehr nutzen oder auslösen darf (Daʿat Mikra, mit Levitikus 27,28). Im Krieg bedeutet das Vernichtung.
+- **„Der Emori“** (ha-emori, הָאֱמֹרִי): Zum Namen vergleicht Daʿat Mikra das „Land Amurru“. So nannte man in Mesopotamien die Gegend im Westen, das „Westland“.
 
 ## Josua 2,11
 
@@ -122,11 +127,12 @@
 **Für Anfänger**
 
 - **„Schwört mir doch!“** (hischawe'u na, הִשָּׁבְעוּ נָא): Im Wort für „schwören“ hört man *schewa*, „sieben“. Ob beide verwandt sind, ist umstritten (siehe auch Karte „„Na“: Bitte oder nicht?“).
+- **„Güte“** (chessed, חֶסֶד): Zuerst eine Wohltat, die niemand schuldet. Im Bund heißt das Wort auch Treue zum gegebenen Wort, so in Deuteronomium 7,12 (Daʿat Mikra). Dozeman hört hier beides.
 
 **Für Fortgeschrittene**
 
 - **Was wird geschworen?** (ki assiti, כִּי עָשִׂיתִי): Das *ki* gibt den Grund an, der Inhalt des Schwurs beginnt erst mit „und ihr sollt tun“. So lesen Breuer und die NJPS: „schwört mir, *da* ich euch Güte erwiesen habe, dass auch ihr …“
-- **„Auch ihr“** (gam attem, גַּם אַתֶּם): Das Fürwort wäre entbehrlich, die Verbform sagt schon „ihr“. Mit „auch“ stellt es die zweite Tat neben die erste (Merwe S. 404).
+- **„Ein Zeichen der Wahrheit“** (ot emet, אוֹת אֱמֶת): Der Genitiv nennt die Eigenschaft: ein Zeichen, auf das Verlass ist. Nach Daʿat Mikra wird es sicher eingelöst. Die Verbindung steht nur hier.
 
 ## Josua 2,13
 
@@ -137,16 +143,18 @@
 **Für Fortgeschrittene**
 
 - **„Meine“ und „unsere“** (nafschotenu, נַפְשֹׁתֵינוּ): Bei den Verwandten sagt Rachaw viermal „mein“, zuletzt aber „*unsere* Seelen“. *Nefesch* mit Suffix umschreibt „uns selbst“, und das Suffix schließt die Sprecherin ein.
+- **„Meine Schwestern“** (achjotaj, אַחְיוֹתַי): Geschrieben steht אחותי, das sieht aus wie „meine Schwester“. Gelesen wird die Mehrzahl. Daʿat Mikra hält auch die geschriebene Form für eine Mehrzahl, nur für eine alte. In der Septuaginta fehlt das Wort.
 
 ## Josua 2,14
 
 **Für Anfänger**
 
-- **„Unsere Seele an eurer Stelle“** (tachtechem, תַחְתֵּיכֶם): *Tachat* heißt „unter“ und auch „anstelle von“. Der Satz hat kein Verb. Er lautet nur: „unsere Seele an eurer Stelle zum Sterben“.
+- **„Unsere Seele an eurer Stelle“** (tachtechem, תַחְתֵּיכֶם): *Tachat* heißt „unter“ und auch „anstelle von“. Der Satz hat kein Verb: „unsere Seele an eurer Stelle zum Sterben“. Die Männer setzen ihr Leben zum Pfand: Brechen wir das Wort, sollen wir sterben (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Und es wird sein, wenn er gibt“** (we-haja be-tet, וְהָיָה בְּתֵת): „Und es wird sein“ kündigt Künftiges an. Dann steht *be-* mit dem Infinitiv, wo wir „wenn“ sagen (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“).
+- **„Güte und Treue“** (chessed we-emet, חֶסֶד וֶאֱמֶת): Zwei Nomen mit „und“, aber *ein* Gedanke. Daʿat Mikra versteht: echte, verlässliche Güte. Ebenso verbunden stehen beide in Genesis 47,29.
 
 ## Josua 2,15
 
@@ -189,12 +197,14 @@
 
 - **Kein „dann“:** „Siehe, wir kommen ins Land: Die Schnur bindest du …“ Die Sätze stehen ohne Bindewort nebeneinander (Joüon S. 610). Das Objekt ist nach vorn gerückt.
 - **„Du hast uns hinabgelassen“** (horadtenu, הוֹרַדְתֵּנוּ): Die Form ist ganz ungewöhnlich. Nach der Regel müsste sie *horadtinu* lauten (Gesenius § 59h).
+- **„Schnur“** (tikwat, תִּקְוַת): Das seltene Wort gehört nach Daʿat Mikra zu *kaw*, „Leine“. Gemeint ist eine gedrehte Schnur aus rot gefärbten Fäden.
 
 ## Josua 2,19
 
 **Für Anfänger**
 
 - **„Nach draußen“** (ha-chuza, הַחוּצָה): *Chuz* ist das Draußen, von der Tür aus gesehen die Gasse. Das *-a* gibt die Richtung an.
+- **„Sein Blut auf seinem Haupt“** (damo we-roscho, דָּמוֹ בְרֹאשׁוֹ): „Blut“ steht hier für die Schuld an einem Tod (Daʿat Mikra). Wer hinausgeht, trägt sie selbst. Für alle im Haus tragen sie die beiden Männer.
 
 **Für Fortgeschrittene**
 
@@ -219,7 +229,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Sie ließ sie gehen“** (watteschallechem, וַתְּשַׁלְּחֵם): In den Versen 1 und 3 steht dasselbe Verb im Grundstamm, „er schickte“, mit einem Auftrag. Hier, im Piel, heißt es „entlassen, ziehen lassen“.
+- **„Sie ließ sie gehen“** (watteschallechem, וַתְּשַׁלְּחֵם): In den Versen 1 und 3 steht das Verb im Grundstamm, „er schickte“. Hier, im Piel, heißt es „entlassen, ziehen lassen“. Daʿat Mikra versteht „sie ließ sie hinab“ und verweist auf Jeremia 38,6. Dort lässt man mit demselben Verb Jirmejahu an Stricken hinunter.
 
 ## Josua 2,22
 

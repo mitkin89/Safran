@@ -12,7 +12,7 @@
 
 **Für Anfänger**
 
-- **„Die sich wendet“** (ha-pone, הַפֹּנֶה): In dem Verb steckt *panim*, „Gesicht“. Auch eine Meereszunge hat eine Seite, in die sie blickt.
+- **„Von der Zunge“** (min ha-laschon, מִן־הַלָּשֹׁן): „Zunge“ kann eine Bucht oder eine Landzunge sein. Daʿat Mikra versteht den Rand des Meeres. „Die nach Süden blickt“ unterscheidet sie von der nördlichen Zunge in Vers 5.
 
 **Für Fortgeschrittene**
 
@@ -50,6 +50,7 @@
 **Für Anfänger**
 
 - **„Nördlich von“** (mi-zefon le-, מִצְּפוֹן לְבֵית): Wörtlich „vom Norden zu“. So drückt das Hebräische aus, auf welcher Seite etwas liegt.
+- **„Der Stein Bohans“** (ewen bohan, אֶבֶן בֹּהַן): *Bohan* bedeutet „Daumen“. Manche denken deshalb an einen Felsen bei Jericho, der „Fingerstein“ heißt (bei Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -60,6 +61,7 @@
 **Für Anfänger**
 
 - **„En-Schemesch“** (en schemesch, עֵין שֶׁמֶשׁ): *Ajin* ist das „Auge“ und auch die „Quelle“.
+- **„Adummim“** (adummim, אֲדֻמִּים): In dem Namen steckt „rot“. Am alten Weg von Jericho nach Jeruschalajim liegt dort rötliches Gestein (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -70,6 +72,8 @@
 **Für Anfänger**
 
 - **„Zum Gipfel des Berges“** (el rosch ha-har, אֶל־רֹאשׁ הָהָר): *Rosch* ist der „Kopf“. Der Berg hat hier Kopf und Schulter wie ein Mensch.
+- **„Zur Schulter des Jewussi“** (el ketef ha-jewussi, אֶל־כֶּתֶף הַיְבוּסִי): „Schulter“ nennt man einen steilen Berghang (Daʿat Mikra).
+- **„Tal Hinnoms“** (ge hinnom, גֵי־הִנֹּם): Aus diesen beiden Wörtern wurde später *Gehinnom*, bei den Weisen der Name für den Ort der Strafe nach dem Tod (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -80,16 +84,19 @@
 **Für Anfänger**
 
 - **„Zur Quelle“** (el majan, אֶל־מַעְיַן): Das Wort ist mit *ajin* aus Vers 7 gebildet. Das *ma-* am Anfang macht daraus den Ort, an dem etwas entspringt.
+- **„Baala, das ist Kirjat-Jearim“** (baala, בַּעֲלָה; kirjat jearim, קִרְיַת יְעָרִים): Der erste Name erinnert an den Gott Baal, den man dort verehrte. Der zweite heißt „Stadt der Wälder“ (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **„Und sie bog ab“** (we-ta'ar, וְתָאַר): In dieser Bedeutung steht das Verb nur in Josua und immer von einer Grenze. Es bezeichnet eine deutliche Biegung der Linie (HALOT).
+- **„Berg Efron“** (har efron, הַר־עֶפְרוֹן): So heißt auch der Mann, von dem Awraham die Höhle kaufte (Genesis 23,8). Daʿat Mikra hält es für möglich, dass der Berg nach ihm benannt ist.
 
 ## Josua 15,10
 
 **Für Anfänger**
 
 - **„Kesalon“** (kesalon, כְסָלוֹן): In dem Namen steckt wohl *kesel*, „Lende“. Kurz davor steht *ketef*, „Schulter“.
+- **„Berg Seïr“** (har se'ir, הַר שֵׂעִיר): *Se'ir* heißt „behaart“. Daʿat Mikra denkt an den dichten Wald, der den Berg bedeckte. Dazu passt der Nachbar, der „Berg der Wälder“.
 
 **Für Fortgeschrittene**
 
@@ -144,12 +151,14 @@
 **Für Fortgeschrittene**
 
 - **„Und er zog hinauf“** (wajaal, וַיַּעַל): Dasselbe Verb wie bei der Grenze, aber in der Erzählform. Daran erkennt man, dass hier nicht beschrieben, sondern erzählt wird.
+- **„Dewir“ und „Kirjat-Sefer“** (kirjat sefer, קִרְיַת־סֵפֶר): *Sefer* ist „Buch“ oder „Schriftstück“. Der Talmud brachte auch *Dewir* mit einem persischen Wort für „Buch“ zusammen (bei Daʿat Mikra). Dann hätten alter und neuer Name denselben Sinn.
 
 ## Josua 15,16
 
 **Für Anfänger**
 
 - **„Zur Frau“** (le-ischa, לְאִשָּׁה): Das *le-* sagt, was jemand werden soll. Die Worte kehren im nächsten Vers wieder: Versprechen und Erfüllung klingen gleich.
+- **„Achsa“** (achsa, עַכְסָה): Der Name gehört wohl zu dem Wort für Fußkettchen, das in Jesaja 3,18 steht (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -175,18 +184,19 @@
 
 - **„*Ein* Feld“** (sade, שָׂדֶה): Hier fehlt der Artikel, sie bittet um irgendein Feld. In Richter 1,14 heißt es *ha-sade*, „*das* Feld“.
 - **„Und sie glitt herab“** (wa-tiznach, וַתִּצְנַח): Das Verb steht nur in dieser Geschichte (auch Richter 1,14) und bei Jaels Zeltpflock (Richter 4,21). Seine Herkunft ist ungeklärt (HALOT).
+- **„Und sie überredete ihn“** (wattesitehu, וַתְּסִיתֵהוּ): Das Verb heißt in der Bibel sonst „zu etwas Schlechtem verleiten“. Daʿat Mikra schließt daraus, dass Otniel die Bitte wohl unpassend fand.
 
 ## Josua 15,19
 
 **Für Anfänger**
 
-- **„Gib mir“** (tena li, תְּנָה־לִּי): So bat schon ihr Vater in 14,12. In Richter 1,15 steht dafür ein anderes Wort, *hawa li*.
+- **„Einen Segen“** (weracha, בְרָכָה): Das Wort meint auch ein Geschenk. So nennt Jaakow seine Gabe an Esaw (Genesis 33,11). Daʿat Mikra hört *berecha* mit, „Teich“: Achsa sagt „Segen“ und denkt an Wasser.
 
 **Für Fortgeschrittene**
 
 - **„Du hast mir gegeben“** (netattani, נְתַתָּנִי): Wörtlich „du hast mich gegeben“. Nach einem Verb des Gebens kann die Endung „mir“ bedeuten: zwei Objekte, die Person und das Land (Gesenius § 117x, Joüon S. 412).
 - **Übersetzungen:** „Du gabst mir dürres Land“: Breuer, ähnlich Buber-Rosenzweig. „Du hast *mich* weggegeben, als Negew-Land“: NJPS. Dann wäre Achsa selbst das trockene Land.
-- **„Becken“** (gullot, גֻּלֹּת): *Gulla* ist sonst ein rundes Gefäß, etwa oben auf den Säulen des Tempels (1 Könige 7,41).
+- **„Becken“** (gullot, גֻּלֹּת): *Gulla* ist sonst ein rundes Gefäß, etwa oben auf den Säulen des Tempels (1 Könige 7,41). Daʿat Mikra versteht sprudelnde Quellen, die oberen am Hang, die unteren im Tal.
 
 ## Josua 15,20
 
@@ -203,8 +213,13 @@
 **Für Fortgeschrittene**
 
 - **„Im Süden“** (ba-negba, בַּנֶּגְבָּה): „In“ steht hier neben dem *-a* für „hin“. Die Endung ist so fest geworden, dass sie nichts mehr bedeutet (Gesenius § 90e, Joüon S. 258). Diese Form steht nur hier.
+- **„Und Eder“** (we-eder, וְעֵדֶר): Eine griechische Fassung hat „Arad“. Daʿat Mikra hält beides für denselben Ort. Zwei Buchstaben haben den Platz getauscht, was im Hebräischen auch sonst vorkommt.
 
 ## Josua 15,22
+
+**Für Anfänger**
+
+- **„Und Kina“** (we-kina, וְקִינָה): Der Name erinnert an die Keniter, die Familie von Mosches Schwiegervater. Sie siedelten im Süden (Richter 1,16; Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -227,6 +242,7 @@
 **Für Anfänger**
 
 - **„Kerijot“** (kerijot, קְרִיּוֹת): Wohl „Städte“, die Mehrzahl von *kirja*. Dieses Wort steckt auch in Kirjat-Arba und Kirjat-Sefer.
+- **„Neu-Chazor“** (chazor chadatta, חָצוֹר חֲדַתָּה): *Chazor* ist mit dem Wort für „Gehöft“ verwandt. Wahrscheinlich hieß so ein Platz, den Hirten mit einer Steinmauer umgaben (Daʿat Mikra). *Chadatta* ist Aramäisch für „neu“.
 
 ## Josua 15,26
 
@@ -277,6 +293,7 @@
 **Für Anfänger**
 
 - **„Lewaot“** (lewaot, לְבָאוֹת): „Löwinnen“. Nach dem Fuchshof (Vers 28) ist es der zweite Tiername der Liste.
+- **„Und ihre Gehöfte“** (we-chazrehen, וְחַצְרֵיהֶן): Siedlungen ohne Mauer, so erklärt es Levitikus 25,31 (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -319,6 +336,7 @@
 **Für Anfänger**
 
 - **„Chadascha“** (chadascha, חֲדָשָׁה): „Die Neue“. Das ist die hebräische Form, in Vers 25 stand für „neu“ die aramäische, *chadatta*.
+- **„Migdal-Gad“** (migdal gad, מִגְדַּל־גָּד): „Turm des Gad“. So hieß ein Glücksgott (Jesaja 65,11; Daʿat Mikra).
 
 ## Josua 15,38
 
@@ -343,6 +361,7 @@
 **Für Anfänger**
 
 - **„Naama“** (naama, נַעֲמָה): „Die Liebliche“. Derselbe Wortstamm steckt in den Namen Noomi und Naaman.
+- **„Bet-Dagon“** (bet dagon, בֵּית־דָּגוֹן): „Haus Dagons“. Diesen Gott verehrten Kenaanim und Pelischtim (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -375,6 +394,7 @@
 **Für Anfänger**
 
 - **„*Ihre* Gehöfte“** (wa-chazereha, וַחֲצֵרֶיהָ): Hier ist es eine einzige Stadt, darum endet das Wort auf *-eha*. In den Listen davor hieß es *-ehen*, „ihre“ von vielen Städten.
+- **„Und ihre Töchter“** (u-wenoteha, וּבְנֹתֶיהָ): So heißen kleinere Orte, die von einer großen Stadt abhängen. Die Stadt ist ihre „Mutter“ (Daʿat Mikra).
 
 ## Josua 15,46
 
@@ -387,6 +407,7 @@
 **Für Fortgeschrittene**
 
 - **„Aschdod, ihre Töchter“** (benoteha, בְּנוֹתֶיהָ): Bei Ekron in Vers 45 stand „*und* ihre Töchter“. Hier fehlt das „und“ beide Male. Die Aufzählung wird knapper.
+- **Geschrieben und gelesen** (ha-gadol, הַגָּדוֹל): Geschrieben steht „das Meer der Grenze“, *ha-gewul*, gelesen wird „das große Meer“. Vielleicht war dem Schreiber schon das nächste Wort, „und die Grenze“, in der Feder (Daʿat Mikra).
 
 ## Josua 15,48
 
@@ -422,7 +443,15 @@
 
 - **„Ruma“** (ruma, רוּמָה): In dieser Form klingt der Name an *rum*, „hoch sein“, an.
 
+**Für Fortgeschrittene**
+
+- **„Ruma“ oder „Duma“?** (ruma, רוּמָה): R und D sehen im Hebräischen fast gleich aus und wechseln öfter. Die Handschriften aus Aleppo und Leningrad haben *Ruma*, der Bibeldruck aus Venedig um 1525 hat *Duma* (Daʿat Mikra).
+
 ## Josua 15,53
+
+**Für Anfänger**
+
+- **„Und Afeka“** (wa-afeka, וַאֲפֵקָה): Der Ort heißt nach den Wasserläufen in seiner Nähe (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -455,6 +484,7 @@
 **Für Anfänger**
 
 - **„Giwa“** (giwa, גִּבְעָה): „Hügel“. Mehrere Orte tragen das gewöhnliche Wort als Namen.
+- **„Ha-Kajin“** (ha-kajin, הַקַּיִן): Der Name erinnert an die Keniter. Einige ihrer Familien könnten hier gewohnt haben (Daʿat Mikra).
 
 ## Josua 15,58
 

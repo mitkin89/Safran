@@ -2,7 +2,7 @@
 
 **Für Anfänger**
 
-- **„Zu … zu … zu“** (el, אֶל): Dreimal steht das kleine Wort *el*, vor jedem, zu dem die Lewiten treten. Im Deutschen reicht es einmal.
+- **„Sie traten heran“** (wajiggeschu, וַיִּגְּשׁוּ): Das Verb heißt „näher kommen“. Wer so herantritt, hat eine Forderung. Ebenso beginnt 14,6, wo es um Kalews Land geht (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -34,6 +34,7 @@
 **Für Fortgeschrittene**
 
 - **„Aus den Lewiten“** (min ha-lewijim, מִן הַלְוִיִּם): Das *min* nennt den Teil eines Ganzen. Die Priester sind also selbst Lewiten. Gleich danach steht *min* dreimal für die Herkunft der Städte: „vom Stamm“.
+- **„Der Schimoni“** (ha-schim'oni, הַשִּׁמְעֹנִי): Jehuda und Binjamin stehen ohne Artikel. Nur bei Schimon heißt es „vom Stamm *des* Schimoniters“ (Daʿat Mikra).
 
 ## Josua 21,5
 
@@ -84,6 +85,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **Nicht „das erste Los“:** *Goral* ist männlich, *rischona* weiblich. Das Wort gehört also nicht als Beiwort zu „Los“. Es heißt „zuerst“: Ihnen fiel das Los als Ersten zu.
+- **Eine alte Schreibung** (rischona, רִיאשֹׁנָה): Hier steht ein Jod, das man sonst nicht schreibt. Daʿat Mikra vergleicht Ijob 15,7, wo das Wort ähnlich geschrieben ist.
 
 ## Josua 21,11
 
@@ -94,6 +96,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Das ist Chewron“** (hi Chewron, הִיא חֶבְרוֹן): Das „sie“ richtet sich nach der Stadt, die im Hebräischen weiblich ist. So erklärt der Text einen alten Namen durch den neuen.
+- **„Anok“** (ha-anok, הָעֲנוֹק): Sonst lautet der Name *Anak*, hier hat er ein *o*. Er bezeichnet die Riesen, die Kalew vertrieb, oder ihren Stammvater (Daʿat Mikra).
 
 Schlagworte: Ortsnamen
 
@@ -102,6 +105,7 @@ Schlagworte: Ortsnamen
 **Für Anfänger**
 
 - **„Als seinen Besitz“** (ba-achusato, בַּאֲחֻזָּתוֹ): In dem Wort steckt „festhalten“ (אחז). Besitz ist das, was man in der Hand hält.
+- **„Das Feld der Stadt und ihre Dörfer“** (sede, שְׂדֵה; chazereha, חֲצֵרֶיהָ): Das „Feld“ ist das offene Land hinter dem Weidestreifen. *Chazerim* sind Dörfer ohne Mauer (Daʿat Mikra). Alter denkt dabei eher an eingezäunte Weiden.
 
 **Für Fortgeschrittene**
 
@@ -177,6 +181,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Bet-Choron“** (Bet Choron, בֵית חוֹרֹן): Zwei lange *o*, aber nur eines ist mit Waw geschrieben, das erste. In 18,13 ist es umgekehrt. Gesprochen wird beides gleich.
+- **„Kibzajim“** (Kibzajim, קִבְצַיִם): In dem Namen klingt „sammeln“ (קבץ) an. 1 Chronik 6,53 sagt dafür *Jokme'am*. Daʿat Mikra nennt zwei Erklärungen: Auch diese Wurzel bedeute im Arabischen „sammeln“ (M. Seidel), oder die Stadt wurde nach der Familie *Jekam'am* umbenannt.
 
 Schlagworte: Schreibung
 
@@ -211,6 +216,7 @@ Schlagworte: Schreibung
 **Für Fortgeschrittene**
 
 - **„Golan“** (Golan, גּוֹלָן): Geschrieben steht גלון, das Waw hinter dem Lamed. Gelesen wird *Golan*. Ebenso in 20,8. HALOT erwägt für den Namen die Bedeutung „Umfassung“.
+- **„Be'eschtera“** (Be'eschtera, בְּעֶשְׁתְּרָה): Der Name steht nur hier, 1 Chronik 6,56 hat *Aschtarot*. Nach einer Deutung bei Daʿat Mikra ist das *be-* ein Rest von *bet*, „Haus“. Dozeman hält auch ein einfaches „in“ für möglich.
 
 Schlagworte: Ketiv und Qere
 
@@ -229,6 +235,7 @@ Schlagworte: Ketiv und Qere
 **Für Fortgeschrittene**
 
 - **„Jarmut“** (Jarmut, יַרְמוּת): Die Septuaginta schreibt Ρεμμαθ, ohne das *j* am Anfang.
+- **„En-Gannim“** (En Gannim, עֵין גַּנִּים): In 1 Chronik 6,58 steht *Anem*. Daʿat Mikra sieht darin denselben Namen, verkürzt oder verschrieben.
 
 ## Josua 21,30
 
@@ -274,6 +281,7 @@ Schlagworte: Ketiv und Qere
 **Für Fortgeschrittene**
 
 - **„Nahalal“** (Nahalal, נַהֲלָל): In Richter 1,30 heißt der Ort *Nahalol*, mit anderem letzten Vokal. HALOT deutet beide Formen als „Wasserplatz, Tränke“.
+- **„Dimna“** (Dimna, דִּמְנָה): Der Name kommt sonst nicht vor. In 1 Chronik 6,62 steht *Rimmono*, in 19,13 *Rimmon*. Dalet (ד) und Resch (ר) sind leicht zu verwechseln (Daʿat Mikra).
 
 ## Josua 21,36
 
@@ -333,7 +341,7 @@ Schlagworte: Zahlen
 
 **Für Fortgeschrittene**
 
-- **Das Imperfekt nach der Erzählung** (tihjena, תִּהְיֶינָה): Es kann in der Vergangenheit beschreiben, was für jeden Fall ebenso galt. So fassen es Breuer („gehörten“) und die NJPS auf. Danach wechselt „ihr“ von der Mehrzahl zur Einzahl: Es geht um jede Stadt für sich.
+- **Das Imperfekt nach der Erzählung** (tihjena, תִּהְיֶינָה): Es kann in der Vergangenheit beschreiben, was für jeden Fall ebenso galt. So fassen es Breuer („gehörten“) und die NJPS auf. Daʿat Mikra erwägt einen Auftrag: Es *sollen* immer achtundvierzig sein, auch wenn eine Stadt verloren geht. Danach wechselt „ihr“ von der Mehrzahl zur Einzahl: Es geht um jede Stadt für sich.
 
 Schlagworte: Nur hier
 
@@ -364,9 +372,9 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Nicht … von allem“** (lo … mi-kol, לֹא נָפַל דָּבָר מִכֹּל): Das *mi-* heißt „von“ und nennt das Ganze, von dem nicht einmal ein Teil fehlt.
+- **„Nicht fiel ein Wort“** (lo nafal dawar, לֹא נָפַל דָּבָר): Ein Wort „fällt“, wenn es sich nicht erfüllt. Hier blieb nichts aus. Dieselbe Redewendung gebraucht Schlomo in 1 Könige 8,56 (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
-- **Einzahl für viele** (ha-dawar ha-tow, הַדָּבָר הַטּוֹב): Die Einzahl fasst alle Zusagen zusammen. In 23,14 steht im selben Zusammenhang die Mehrzahl „die guten Worte“.
+- **Einzahl für viele** (ha-dawar ha-tow, הַדָּבָר הַטּוֹב): *Dawar* heißt „Wort“ und „Sache“. Die Einzahl fasst alle Zusagen zusammen, in 23,14 steht die Mehrzahl „die guten Worte“. Daʿat Mikra vergleicht Numeri 10,29: Der EWIGE hat Jisrael „Gutes“ zugesagt.
 - **„Traf ein“** (ba, בָּא): Auch das Verb steht in der Einzahl, passend zu „alles“. In 23,14 heißt es nach demselben „alles“ in der Mehrzahl „sie kamen“.

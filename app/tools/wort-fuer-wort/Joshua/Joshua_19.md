@@ -16,7 +16,7 @@
 
 **Für Fortgeschrittene**
 
-- **Das kleine „und“** (we-Schewa, וְשֶׁבַע): Ein *we-* kann aufzählen, aber auch erklären: „und zwar“. So lesen es hier Buber-Rosenzweig und die NJPS („oder Schewa“).
+- **Das kleine „und“** (we-Schewa, וְשֶׁבַע): Ein *we-* kann aufzählen, aber auch erklären: „und zwar“. So lesen es hier Buber-Rosenzweig und die NJPS („oder Schewa“). Daʿat Mikra erwägt einen Ortsteil von Beer-Schewa, bei dem Brunnen, den Jizchak „Schiwa“ nannte (Genesis 26,33).
 
 Schlagworte: Ortsnamen
 
@@ -32,6 +32,10 @@ Schlagworte: Ortsnamen
 
 ## Josua 19,4
 
+**Für Anfänger**
+
+- **„Chorma“** (Chorma, חָרְמָה): In dem Namen steckt *cherem*, „Bann“. Der Ort hieß früher Zefat und wurde umbenannt, als Jehuda und Schimon ihn mit dem Bann belegten (Richter 1,17; Daʿat Mikra).
+
 **Für Fortgeschrittene**
 
 - **„Eltolad“** (Eltolad, אֶלְתּוֹלַד): In 1 Chronik 4,29 heißt der Ort nur *Tolad*. In dem Namen klingt „gebären“ (ילד) an. Was er bedeutet, hält HALOT für völlig unsicher.
@@ -44,7 +48,7 @@ Schlagworte: Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **Einzahl** (Susa, סוּסָה): Das Wort ist die weibliche Einzahl, „Stute“. HALOT versteht den Namen als Hof für die Stutenzucht. Die Einzahl stünde dann für die Gattung, nicht für ein einzelnes Tier.
+- **Einzahl** (Susa, סוּסָה): Das Wort ist die weibliche Einzahl, „Stute“. HALOT versteht den Namen als Hof für die Stutenzucht. Die Einzahl stünde dann für die Gattung. Nach Daʿat Mikra standen an beiden Orten vielleicht einmal Streitwagen und Pferde.
 
 ## Josua 19,6
 
@@ -77,13 +81,14 @@ Schlagworte: Zahlen
 **Für Fortgeschrittene**
 
 - **Eine Stadt mit zwei Namen?** (Ba'alat Be'er Ramat Negew, בַּעֲלַת בְּאֵר רָאמַת נֶגֶב) Zwischen den Namen steht kein „und“. Breuer und Buber-Rosenzweig verstehen den zweiten als Erklärung des ersten. Die NJPS ergänzt „und“ und zählt zwei Orte.
-- **Ein stummes Alef** (Ramat, רָאמַת): Das Alef gehört nicht zur Wurzel und wird nicht gesprochen. Ebenso ist es in „Ramot“ in 20,8.
+- **„Rama des Südens“** (Ramat Negew, רָאמַת נֶגֶב): *Rama* heißt „Anhöhe“. Der Zusatz unterscheidet den Ort von den vielen anderen dieses Namens (Daʿat Mikra). Das Alef gehört nicht zur Wurzel und wird nicht gesprochen, ebenso in „Ramot“ in 20,8.
 
 ## Josua 19,9
 
 **Für Anfänger**
 
 - **„Und sie erbten“** (wajinchalu, וַיִּנְחֲלוּ): Das Verb und „Erbteil“ (*nachala*) gehören zusammen. Der Vers setzt „Erbteil“ an den Anfang und an den Schluss und das Verb dazwischen.
+- **„Vom Anteil“** (me-chewel, מֵחֶבֶל): *Chewel* ist eigentlich der Strick, mit dem man Land vermaß, und dann das zugemessene Stück selbst (Daʿat Mikra; siehe 17,5).
 
 **Für Fortgeschrittene**
 
@@ -105,11 +110,12 @@ Schlagworte: Zahlen
 **Für Anfänger**
 
 - **„Und sie stößt auf“** (u-faga, וּפָגַע): Die Grenze wird wie ein Wanderer beschrieben. Sie steigt hinauf und trifft auf Orte. Das Verb heißt sonst „jemandem begegnen“.
+- **„Dabbeschet“** (Dabbaschet, דַבָּשֶׁת): Der Name kann „Höcker“ bedeuten, wie beim Kamel (Jesaja 30,6). Vielleicht ist ein Berg gemeint, der sich so aus dem Land hebt (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
 - **Zweimal „stoßen“, zwei Präpositionen** (faga be-, faga el, וּפָגַע בְּדַבָּשֶׁת, וּפָגַע אֶל): Erst steht *be-*, dann *el*. Bei Grenzen ist *be-* die Regel. Für *el* nennt HALOT nur diese Stelle.
-- **Doppelt angezeigte Richtung** (la-jamma, לַיָּמָּה): Vorn steht *le-* mit Artikel, hinten das *-a* der Richtung. Eines von beiden hätte genügt.
+- **„Zum Meer“** (la-jamma, לַיָּמָּה): Vorn steht *le-* mit Artikel, hinten das *-a* der Richtung. Daʿat Mikra versteht das wörtlich: nicht nur „nach Westen“, sondern bis ans Mittelmeer.
 
 Schlagworte: Bild · Richtungsendung
 
@@ -215,7 +221,7 @@ Schlagworte: Nur hier · Pausa
 
 **Für Fortgeschrittene**
 
-- **„Schachazima“** (Schachazima, שַׁחֲצִימָה): Geschrieben steht *Schachazuma*, gelesen *Schachazima*. Nach HALOT heißt der Ort *Schachazajim*, und das *-a* zeigt die Richtung an.
+- **„Schachazima“** (Schachazima, שַׁחֲצִימָה): Geschrieben steht *Schachazuma*, gelesen *Schachazima*. Nach HALOT heißt der Ort *Schachazajim*, und das *-a* zeigt die Richtung an. Ein Gelehrter hört darin ein altes Wort für „Löwe“ (bei Daʿat Mikra).
 
 Schlagworte: Ketiv und Qere
 
@@ -249,7 +255,7 @@ Schlagworte: Ketiv und Qere
 
 **Für Fortgeschrittene**
 
-- **„Schichor“** (Schichor, שִׁיחוֹר): Ein ägyptisches Wort, „Teich des Horus“ (HALOT). Als Name ist es ins Hebräische gewandert.
+- **„Schichor-Liwnat“** (Schichor Liwnat, שִׁיחוֹר לִבְנָת): *Schichor* ist ein ägyptisches Wort, „Teich des Horus“ (HALOT). Als Name ist es ins Hebräische gewandert. *Liwnat* klingt nach „weiß“. Vielleicht dachte man an den hellen Sand der Dünen (Daʿat Mikra).
 - **„Zum Meer hin“** (ha-jamma, הַיָּמָּה): Artikel und *-a* der Richtung stehen zusammen an einem Wort. So sagt der Vers, in welcher Richtung die Grenze auf den Karmel trifft.
 
 Schlagworte: Herkunft
@@ -283,7 +289,7 @@ Schlagworte: Herkunft
 **Für Fortgeschrittene**
 
 - **Geschrieben und gelesen** (we-haju, וְהָיוּ): Geschrieben steht eine Form mit *j* am Anfang (ויהיו). Gelesen wird *we-haju*, „und sie sind“, wie in den Versen 14 und 22.
-- **Übersetzungen zu „me-chewel“** (me-chewel, מֵחֶבֶל): „Vom Anteil“: Targum Jonathan. Als Ortsname: Breuer („von Chebel“), NJPS. In Vers 9 hieß dieselbe Form „vom Anteil“, dort aber mit einem Besitzer dahinter.
+- **Übersetzungen zu „me-chewel“** (me-chewel, מֵחֶבֶל): „Vom Anteil“: Targum Jonathan. Als Ortsname: Breuer („von Chebel“), NJPS. Viele denken dabei an Achlaw aus Richter 1,31 (bei Daʿat Mikra). In Vers 9 hieß dieselbe Form „vom Anteil“, dort aber mit einem Besitzer dahinter.
 
 Schlagworte: Ketiv und Qere
 
@@ -311,11 +317,11 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Von … von … bis“** (me-Chelef me-elon … ad, מֵחֵלֶף מֵאֵלוֹן): Das *me-* heißt „von“, *ad* heißt „bis“. So spannt der Vers eine Linie von einem Ort zum andern.
+- **„Von der Eiche“** (me-elon, מֵאֵלוֹן): *Elon* ist ein großer Baum, meist die Eiche. Das Wort kann aber auch „Ebene“ bedeuten (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
-- **„Adami“** (Adami, אֲדָמִי): HALOT verbindet den Namen mit „rot“. Die Wurzel ist dieselbe wie in *adama*, „Erdboden“, und im Namen Adama in Vers 36.
+- **„Adami ha-Nekew“** (Adami ha-Nekew, אֲדָמִי הַנֶּקֶב): HALOT verbindet *Adami* mit „rot“, von derselben Wurzel wie *adama*, „Erdboden“. *Nekew* ist vielleicht ein Durchgang, also ein Pass. Die Weisen und die Septuaginta zählen zwei Orte, manche Neueren nur einen (Daʿat Mikra).
 - **Einzahl statt Mehrzahl** (wajehi toz'otaw, וַיְהִי תֹצְאֹתָיו): Wörtlich „und es war ihre Ausgänge“. Bei den anderen Stämmen steht die Mehrzahl (*we-haju*, Verse 14, 22 und 29).
 
 ## Josua 19,34
@@ -363,6 +369,7 @@ Schlagworte: Wortstellung
 **Für Anfänger**
 
 - **„Migdal-El“** (Migdal El, מִגְדַּל אֵל): *Migdal* ist der „Turm“. In dem Wort steckt „groß sein“ (גדל).
+- **„Bet-Anat“ und „Bet-Schemesch“** (Bet Anat, בֵית־עֲנָת): „Haus der Anat“, einer kenaanäischen Göttin, und „Haus der Sonne“. Der Gelehrte M. Seidel fand in allen fünf Namen dieses Verses fremde Götter (bei Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -400,7 +407,7 @@ Schlagworte: Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Schaalabbin“** (Scha'alabbin, שַׁעֲלַבִּין): In Richter 1,35 heißt der Ort *Schaalwim*. Die Endung *-in* statt *-im* ist die Mehrzahl, wie sie das Aramäische kennt.
+- **„Schaalabbin“** (Scha'alabbin, שַׁעֲלַבִּין): In dem Namen steckt wohl der Fuchs, *schu'al* (Daʿat Mikra). In Richter 1,35 heißt der Ort *Schaalwim*. Die Endung *-in* statt *-im* ist die Mehrzahl, wie sie das Aramäische kennt.
 
 ## Josua 19,43
 
@@ -448,7 +455,7 @@ Schlagworte: Ortsnamen
 **Für Fortgeschrittene**
 
 - **„Von ihnen“** (mehem, מֵהֶם): Die Mehrzahl bezieht sich auf „Söhne Dans“, nicht auf „Gebiet“. Das *min* kann „von ihnen weg“ heißen, aber auch „mehr als sie“, wie in Vers 9.
-- **Übersetzungen:** „Es ging ihnen verloren“: Buber-Rosenzweig („entging ihnen“), NJPS. „Es ging weiter“: Breuer („über diese hinaus“), „diese“ sind dann wohl die Orte davor.
+- **Übersetzungen:** „Es ging ihnen verloren“: Buber-Rosenzweig („entging ihnen“), NJPS. „Es ging weiter“: Breuer („über diese hinaus“). Für das Ausdehnen verweist Daʿat Mikra auf die Septuaginta, nach der es dem Stamm zu eng wurde.
 - **Acht Verben in einer Kette:** Hinausgehen, hinaufziehen, kämpfen, einnehmen, schlagen, besetzen, wohnen, nennen. Dreimal folgt „sie“ (*otah*, אוֹתָהּ), denn die Stadt ist weiblich. So wird aus der Liste eine Erzählung.
 
 Schlagworte: Wajjiqtol
@@ -474,6 +481,7 @@ Schlagworte: Wajjiqtol
 **Für Anfänger**
 
 - **„Nach dem Wort“** (al pi, עַל פִּי): Wörtlich „auf den Mund“. Der Mund steht für das, was er sagt.
+- **„Timnat-Serach“** (Timnat Serach, תִּמְנַת־סֶרַח): Der Zusatz unterscheidet die Stadt von Timna an der Grenze Jehudas (Vers 43; Daʿat Mikra). In Richter 2,9 lautet er *Cheres*, mit denselben Buchstaben in umgekehrter Folge.
 
 **Für Fortgeschrittene**
 

@@ -56,6 +56,7 @@
 **Für Anfänger**
 
 - **„Was *euch* diese Steine?“** (lachem, לָכֶם): So kurz ist die Frage. Ein Verb „bedeuten“ hat der Satz nicht. Das „euch“ allein trägt den Sinn.
+- **„Morgen“** (machar, מָחָר): Nicht der nächste Tag ist gemeint, sondern „später einmal“ (Daʿat Mikra). Das Wort kann die ganze Zukunft meinen.
 
 **Für Fortgeschrittene**
 
@@ -70,7 +71,7 @@
 
 **Für Fortgeschrittene**
 
-- **„*Dass* sie abgeschnitten wurden“** (ascher nichretu, אֲשֶׁר נִכְרְתוּ): Die Antwort beginnt mit *ascher*. Es leitet hier den Inhalt der Rede ein: „dass“, so Buber-Rosenzweig, oder „wie“, so Breuer.
+- **„*Dass* es abgeschnitten wurde“** (ascher nichretu, אֲשֶׁר נִכְרְתוּ): *Ascher* leitet hier den Inhalt der Rede ein: „dass“, so Buber-Rosenzweig, oder „wie“, so Breuer. Am Ende kehrt das Verb wieder. Daʿat Mikra liest darum zwei Verszeilen, die einander antworten. Die Septuaginta hat es nur einmal.
 - **Zwei Formen für „Wasser des“** (meme, מֵימֵי; me, מֵי): Erst die verdoppelte, seltenere Form, dann im selben Vers die gewöhnliche. Der Sinn ist gleich.
 
 ## Josua 4,8
@@ -78,6 +79,7 @@
 **Für Anfänger**
 
 - **„Sie legten sie nieder“** (wajannichum, וַיַּנִּחוּם): In dem Verb steckt „ruhen“ (נוח): Die Steine kommen zur Ruhe. In 3,13 ruhten die Füße der Priester.
+- **„Die Kinder Jisrael“** (bene jisrael, בְּנֵי יִשְׂרָאֵל): Getragen haben nur zwölf Männer. Weil sie für alle handeln, steht der Name des ganzen Volkes (Daʿat Mikra).
 
 **Für Fortgeschrittene**
 
@@ -92,7 +94,8 @@
 **Für Fortgeschrittene**
 
 - **Das Objekt zuerst:** „Zwölf Steine richtete Jehoschua auf“, mit Perfekt statt Erzählform. So setzt sich der Vers vom Vorigen ab.
-- **„Und sie sind dort“** (wajihju scham, וַיִּהְיוּ שָׁם): Die Erzählform reicht hier ausnahmsweise bis in die Gegenwart des Erzählers (Waltke S. 556).
+- **„Und sie sind dort bis heute“** (wajihju scham, וַיִּהְיוּ שָׁם): Die Erzählform reicht hier ausnahmsweise bis in die Gegenwart des Erzählers (Waltke S. 556). „Heute“ ist nach Daʿat Mikra die Zeit, in der das Buch geschrieben wurde.
+- **„Zwölf Steine“** (awanim, אֲבָנִים): Der Artikel fehlt. Daʿat Mikra schließt daraus, dass es andere Steine sind als in Vers 8. Die bekannten heißen in Vers 20 „*die* Steine“. Die Septuaginta sagt ausdrücklich „andere“.
 
 ## Josua 4,10
 
@@ -150,6 +153,10 @@
 
 ## Josua 4,16
 
+**Für Anfänger**
+
+- **„Lade des Zeugnisses“** (aron ha-edut, אֲרוֹן הָעֵדוּת): „Zeugnis“ heißen die Tafeln darin. Die Tora sagt oft so (Exodus 25,22), dieses Buch nur hier. Daʿat Mikra überlegt, ob auch das Wunder gemeint ist, das Gottes Macht bezeugt. Für Alter heißt es einfach „Lade des Bundes“.
+
 **Für Fortgeschrittene**
 
 - **„Gebiete …, dass sie heraufsteigen“** (we-ja'alu, וְיַעֲלוּ): Nach dem Befehl steht „und sie sollen heraufsteigen“ statt „dass sie“. Das Hebräische reiht an, wo das Deutsche unterordnet (Joüon S. 612).
@@ -168,8 +175,9 @@
 
 **Für Fortgeschrittene**
 
-- **„Losgelöst auf das Trockene“** (nitteku, נִתְּקוּ; el he-charawa, אֶל הֶחָרָבָה): „Losreißen“ nennt den Anfang der Bewegung, „auf“ schon ihr Ziel. Das Setzen des Fußes dazwischen wird nicht gesagt.
+- **„Losgerissen auf das Trockene“** (nitteku, נִתְּקוּ; el he-charawa, אֶל הֶחָרָבָה): Die Sohlen hafteten am Boden des Flussbetts und lösen sich nun (Daʿat Mikra). Das Verb nennt den Anfang der Bewegung, „auf“ schon ihr Ziel. Das Setzen des Fußes dazwischen wird nicht gesagt.
 - **„An *ihren* Ort“** (li-mkomam, לִמְקוֹמָם): „Wasser“ ist im Hebräischen immer Mehrzahl. Darum „*sie* kehrten zurück“ und „*ihr* Ort“.
+- **„*Als* sie heraufstiegen“** (ka'alot, כַּעֲלוֹת): So wird gelesen. Geschrieben steht *be-*, „*beim* Heraufsteigen“ (בעלות). Daʿat Mikra erwägt, ob die geschriebene Form den Augenblick selbst betont.
 
 ## Josua 4,19
 
@@ -179,7 +187,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Gilgal“** (ba-gilgal, בַּגִּלְגָּל): Der Name steht mit Artikel, war also wohl einmal ein gewöhnliches Wort.
+- **„Gilgal“** (ba-gilgal, בַּגִּלְגָּל): Der Name steht mit Artikel, war also wohl einmal ein gewöhnliches Wort. Daʿat Mikra nennt zwei Möglichkeiten: „Steinhaufen“, von *gal*, oder, nach J. Yadin, ein rund angelegtes Heerlager.
 - **„Am Ostrand“** (bi-kze misrach jericho, בִּקְצֵה מִזְרַח יְרִיחוֹ): Drei Nomen in einer Kette: „am Rand des Ostens von Jericho“. Jedes hängt am nächsten, nur das letzte ist ein Name.
 
 ## Josua 4,20
@@ -206,7 +214,7 @@
 
 **Für Fortgeschrittene**
 
-- **„*Im Trockenen*“** (ba-jabbascha, בַּיַּבָּשָׁה): Die Umstandsangabe steht vor dem Verb und ist das Betonte an der Antwort. Die NJPS rücken sie ans Ende, Breuer und Buber-Rosenzweig lassen sie vorn.
+- **„*Im Trockenen*“** (ba-jabbascha, בַּיַּבָּשָׁה): Betont steht es vor dem Verb. In 3,17 hieß es *charawa*. Daʿat Mikra unterscheidet die Wörter nach Genesis 8,13–14: *Charawa* ist Boden, von dem das Wasser abgelaufen ist, *jabbascha* ist ganz trocken.
 
 ## Josua 4,23
 

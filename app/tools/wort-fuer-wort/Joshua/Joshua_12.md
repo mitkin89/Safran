@@ -38,6 +38,7 @@
 
 **Für Fortgeschrittene**
 
+- **„Und die Grenze Ogs“** (u-gewul og, וּגְבוּל עוֹג): Der Vers setzt mit einem Nomen ein, zu dem kein Verb kommt. Daʿat Mikra verbindet es darum eher mit Vers 3.
 - **„Der wohnte“** (ha-joschew, הַיּוֹשֵׁב): Ein Partizip mit Artikel steht, wo das Deutsche einen Relativsatz bildet. Es bezieht sich auf Og und nicht auf das näher stehende „Refaim“, denn es ist Einzahl.
 
 ## Josua 12,5
@@ -77,6 +78,7 @@
 **Für Anfänger**
 
 - **„Und im Hügelland“** (u-wa-schefela, וּבַשְּׁפֵלָה): *Schefela* kommt von „niedrig sein“. Gemeint ist das Land, das niedriger liegt als das Gebirge.
+- **„In der Wüste“** (ba-midbar, בַמִּדְבָּר): Keine Sandwüste. Daʿat Mikra versteht darunter trockene Weiden am östlichen Rand des Gebirges.
 
 **Für Fortgeschrittene**
 
@@ -116,6 +118,7 @@
 **Für Anfänger**
 
 - **„Dewir“** (dewir, דְּבִר): Ohne Jud geschrieben. In Richter 1,11 steht derselbe Name mit Jud. Der Klang bleibt gleich.
+- **„Geder“** (geder, גֶּדֶר): Das Wort bezeichnet eine Steinmauer. Daʿat Mikra vergleicht ähnliche Ortsnamen in Jehuda, etwa in 15,36 und 15,58.
 
 ## Josua 12,14
 
@@ -145,7 +148,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Ein König, dem Scharon zugehörig“** (melech la-scharon, מֶלֶךְ לַשָּׁרוֹן): Alle übrigen Könige sind ohne Zwischenwort mit ihrer Stadt verbunden. Hier löst ein *la-* die Verbindung. Darin steckt der Artikel, den Landschaften oft haben und Städte meist nicht.
+- **„Ein König, dem Scharon zugehörig“** (melech la-scharon, מֶלֶךְ לַשָּׁרוֹן): Alle übrigen Könige sind ohne Zwischenwort mit ihrer Stadt verbunden. Hier löst ein *la-* die Verbindung. Darin steckt der Artikel, den Landschaften oft haben. Auch Daʿat Mikra denkt an den Herrscher einer ganzen Gegend.
 
 ## Josua 12,19
 
@@ -161,7 +164,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Meron“** (meron, מְראוֹן): Das Alef ist geschrieben, aber stumm. Es hat auch kein Vokalzeichen.
+- **„Schimron-Meron“** (schimron meron, שִׁמְרוֹן מְראוֹן): Ein Doppelname oder zwei Städte? Daʿat Mikra neigt zu zwei. Das Alef in *Meron* ist geschrieben, aber stumm.
 
 ## Josua 12,21
 
@@ -174,12 +177,17 @@
 **Für Anfänger**
 
 - **„Kedesch“** (kedesch, קֶדֶשׁ): Dieselben Buchstaben wie *Kadesch* in Kadesch-Barnea (14,6). Nur die Vokale unterscheiden die Orte.
+- **„Karmel“** (karmel, כַּרְמֶל): In dem Namen steckt vielleicht *kerem*, „Weinberg“. Daʿat Mikra erinnert an das viele Grün des Berges (Jesaja 35,2).
 
 **Für Fortgeschrittene**
 
 - **„Jokneam *am* Karmel“** (la-karmel, לַכַּרְמֶל): Das *la-* heißt nicht „nach“, sondern ordnet zu: Jokneam, das zum Karmel gehört.
 
 ## Josua 12,23
+
+**Für Anfänger**
+
+- **„König von Gojim“** (melech gojim, מֶלֶךְ־גּוֹיִם): Sonst heißt *gojim* „Völker“. Daʿat Mikra nimmt es hier als Namen eines Volkes, wie in Genesis 14,1. Andere denken an ein Gemisch von Völkern.
 
 **Für Fortgeschrittene**
 
@@ -189,6 +197,7 @@
 
 **Für Anfänger**
 
+- **„Tirza“** (tirza, תִּרְצָה): In dem Namen steckt „Gefallen haben“ (רצה). Daʿat Mikra verweist auf das Hohelied (6,4). Dort ist die Freundin schön wie diese Stadt.
 - **„Dreißig und einer“** (schloschim we-echad, שְׁלֹשִׁים וְאֶחָד): Anders als im Deutschen kommt der Zehner zuerst.
 
 **Für Fortgeschrittene**
