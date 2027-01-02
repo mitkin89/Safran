@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **List of proper names:** now ordered by kind – people, towns, lands, mountains, waters, peoples and tribes, names of God, foreign gods, months and others – as sections to unfold and as buttons. A name can stand in several (Edom: person, land and people).
 - **Septuagint renderings:** a preposition that is only implied in the Hebrew (“into the house” for plain בית) was counted as the rendering of the noun. Corrected in about 1,100 places: “house” is no longer rendered “into” or “in”.
 - **Clicked word:** the small window shows how often the word stands in the chapter, in the book and in the rest of the Tanakh.
 - **“Tummim” on the whole Torah (German):** Numbers (36 chapters) and Deuteronomy (34 chapters) are new. Genesis, Exodus and Leviticus are revised: the beginner level explains without technical terms or grammar references, each observation stands only once, and the comparisons of translations are shorter. “Für Profis” is unchanged.

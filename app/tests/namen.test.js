@@ -12,5 +12,7 @@ test('Liste der Eigennamen: Personen, Orte und übrige, ohne gewöhnliche Wörte
   assert.equal(hat('40')?.name, 'Awimelech'); assert.ok(hat('40').person); assert.ok(hat('7927').ort); assert.ok(hat('1095').person);
   assert.ok(l.every(x => x.name && x.kons && x.n > 0), JSON.stringify(l.find(x => !x.name || !x.kons)));
   for (const id of ['17', '595', '4428', '1323']) assert.ok(!hat(id), id);
-  console.log(l.length, l.filter(x => x.person).length, l.filter(x => x.ort).length, l.filter(x => !x.person && !x.ort).map(x => x.name).filter((x, i) => i % 7 === 0).join(', '));
+const art = (id, ...a) => assert.deepEqual([...hat(id).arten].sort(), a.sort(), id);
+  art('7927', 'person', 'stadt'); art('123', 'land', 'person', 'volk'); art('2768', 'berg'); art('3383', 'wasser'); art('5212', 'monat'); art('1712', 'goetze'); art('3050', 'gott'); art('5872', 'stadt'); art('7585', 'rest');
+  assert.ok(l.every(x => x.arten.size)); assert.ok(l.filter(x => x.arten.has('rest')).length < 20);
 });
