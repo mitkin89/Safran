@@ -1407,4 +1407,135 @@ window.VFV_BILDER = {
       { a: 'Ein Vers auf der Mauer', f: 'jes-66-14-inschrift.jpg', t: '„Ihr werdet es sehen, und euer Herz wird sich freuen“: Unser Vers, in einen Stein der Westmauer des Tempelbergs in Jerusalem geritzt. Wann das geschah, ist umstritten.', q: 'Foto: Bukvoed, Wikimedia Commons, CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Jerusalem-Ophel-786c.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
     ],
   },
+  Jeremiah: {
+    1: [
+      { a: 'Heute: Der Name lebt im Dorf Anata', f: 'jer-01-01-anatot.jpg', t: 'Das Dorf Anata aus der Luft, 1931. Der Name bewahrt das alte Anatot, die Heimat Jirmejahus. Gleich dahinter beginnt die Wüste Jehuda.', q: 'American Colony (Jerusalem), 1931, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019713053/' },
+      { a: 'Warum gerade der Mandelbaum?', f: 'jer-01-11-mandelbluete.jpg', t: 'Ein Mandelbaum in voller Blüte, um 1900–1920. Er blüht, wenn die anderen Bäume noch kahl sind.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019696158/' },
+    ],
+    2: [
+      { a: 'Was ist der Unterschied zwischen Quelle und Zisterne?', f: 'jer-02-13-zisterne.jpg', t: 'Eine Frau aus Betlehem schöpft an einer Zisterne, um 1934–1939. Oben ist nur eine kleine Öffnung. Der Raum darunter ist aus dem Fels gehauen und sammelt Regenwasser.', q: 'American Colony (Jerusalem), um 1934–1939, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019713288/' },
+      { a: 'Neter (hier', f: 'jer-02-22-natron.jpg', t: 'Ein Leinenbeutel mit Natron aus Ägypten, 14. Jh. v., aus der Zeit Tutanchamuns. Man brauchte das Salz zum Waschen und zum Einbalsamieren.', q: 'The Metropolitan Museum of Art, 1988.437.2, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/587568' },
+    ],
+    4: [
+      { a: 'Reiter und Schützen', f: 'jer-04-29-reiter.jpg', t: 'Pferde mit Reitern, kleine Tonfiguren aus Achsiw an der Küste, 8.–6. Jh. v., Israel-Museum. Auch im Land kannte man also Krieger zu Pferd.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Horses_%26_Riders%2C_8th-6th_Century_BC_(29346447008).jpg' },
+      { a: 'Augenschminke: Wörtlich', f: 'jer-04-30-schminke.jpg', t: 'Ein Schminkrohr aus Ägypten mit Stäbchen, 16.–15. Jh. v. Darin bewahrte man die schwarze Augenschminke auf.', q: 'The Metropolitan Museum of Art, 26.7.1447, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/547624' },
+    ],
+    7: [
+      { a: 'Was war Schilo?', f: 'jer-07-12-schilo.jpg', t: 'Felder und Mauerreste bei den Ruinen von Schilo, um 1900–1920. „Geht doch hin und seht“, sagt Jirmejahu.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019697896/' },
+    ],
+    8: [
+      { a: 'Der Storch, chasida', f: 'jer-08-07-storch.jpg', t: 'Ein weißer Storch im Norden Israels, im Tal der Quellen. Zweimal im Jahr ziehen große Schwärme durch das Land.', q: 'Foto: MinoZig, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Ciconia_ciconia%2C_Israel.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Was ist ein „Griffel“?', f: 'jer-08-08-palette.jpg', t: 'Die Palette eines ägyptischen Schreibers mit drei Schreibrohren, 7.–4. Jh. v. In die Mulden am oberen Ende kam die Tinte.', q: 'The Metropolitan Museum of Art, 14.1.393a–d, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/544302' },
+      { a: 'Von welcher Pflanze?', f: 'jer-08-22-balsam.jpg', t: 'Ein Balsamstrauch (Commiphora gileadensis) in Oman. Ob Jirmejahu diese Pflanze meint, ist nicht sicher.', q: 'Foto: Krzysztof Ziarnek, Kenraiz, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Commiphora_gileadensis_kz03.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    9: [
+      { a: 'Wer waren die Klagefrauen?', f: 'jer-09-16-klagefrauen.jpg', t: 'Klagende Frauen auf einem ägyptischen Grabbild, 14. Jh. v. Sie heben die Arme und schlagen sich an die Stirn. Moderne Kopie der Malerei aus dem Grab des Neferhotep in Theben.', q: 'The Metropolitan Museum of Art, 31.6.6, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/557785' },
+    ],
+    12: [
+      { a: 'Eine Hyäne: So die Septuaginta', f: 'jer-12-09-hyaene.jpg', t: 'Eine Streifenhyäne, aufgenommen in freier Natur. Auf Hebräisch heißt sie heute zawua.', q: 'Foto: Jenis Patel, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Hyaena_hyaena_DSCN6073.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Ein Sprichwort: Ein Bauer sät', f: 'jer-12-13-dornen.jpg', t: 'Eine Eselsdistel aus dem Land Israel, um 1900–1920. Solche Stacheln stehen auf Feldern, um die sich niemand kümmert.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019696141/' },
+    ],
+    13: [
+      { a: 'Ein Tal bei Anatot: So', f: 'jer-13-04-prat.jpg', t: 'Die Berge am Wadi Kelt zwischen der Quelle En Prat (arabisch En Fara) und En Mabua. In dieser Gegend, nicht weit von Anatot, suchen viele den „Perat“.', q: 'Foto: Bukvoed, Wikimedia Commons, CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Ein-Prat-to-Ein-Mabua-654.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+      { a: 'Wurde wirklich „ganz“ Jehuda verbannt?', f: 'jer-13-19-gefangene.jpg', t: 'Ein Soldat führt Gefangene ab. Assyrisches Relief aus der Zeit Sanheribs, um 700 v. Aus der Zeit Nebukadnezars kennt man solche Bilder nicht.', q: 'The Metropolitan Museum of Art, 32.143.17, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/322624' },
+      { a: 'Was ist ein Kuschiter?', f: 'jer-13-23-kuschiter.jpg', t: 'Nubische und ägyptische Soldaten beim Marsch. Kopie eines Grabbildes aus Theben, um 1400 v. Nubien hieß auf Hebräisch Kusch.', q: 'The Metropolitan Museum of Art, 31.6.3, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/557733' },
+    ],
+    16: [
+      { a: 'Kannte man in Jerusalem Fischer?', f: 'jer-16-16-fischer.jpg', t: 'Ein Fischerboot auf dem See Kinneret, um 1900–1920. Im Hintergrund der verschneite Hermon.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019697883/' },
+    ],
+    17: [
+      { a: 'Welcher Vogel ist das?', f: 'jer-17-11-chukar.jpg', t: 'Ein Chukarhuhn, eine Art Steinhuhn, in den Bergen westlich von Jerusalem. Es brütet am Boden zwischen Steinen und Gras.', q: 'Foto: MinoZig, bearbeitet von Dllu, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Alectoris_chukar_6_-_Israel_-_edit_by_dllu.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    18: [
+      { a: 'Was sind die „zwei Steine“?', f: 'jer-18-03-toepfer.jpg', t: 'Ein Töpfer an der Scheibe, um 1934–1939. Er treibt sie mit dem Fuß an. Zu Jirmejahus Zeit drehte man sie wohl noch mit der Hand.', q: 'American Colony (Jerusalem), um 1934–1939, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019694301/' },
+    ],
+    19: [
+      { a: 'Was für ein Krug?', f: 'jer-19-01-flasche.jpg', t: 'Rechts eine bauchige Flasche aus Ramat Rachel bei Jerusalem, 7. Jh. v. Das Israel-Museum nennt sie mit unserem Wort: bakbuk.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Bottle%2C_Ramat_Rahel%2C_7th_Century_BC_(29346549148).jpg' },
+    ],
+    22: [
+      { a: 'Hat man den Palast gefunden?', f: 'jer-22-14-balustrade.jpg', t: 'Die steinerne Fensterbrüstung aus dem Palast von Ramat Rachel, 7. Jh. v., Israel-Museum. Vielleicht gehörte sie zu dem Haus, das Jirmejahu hier meint.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Limestone_Balustrade%2C_7th_Century_BC_(42498463334).jpg' },
+      { a: 'Was war so kostbar an einem Siegelring?', f: 'jer-22-24-siegel.jpg', t: 'Ein Siegel aus rotem Jaspis, um 600 v., daneben der Abdruck: „Dem Jehoachas, dem Sohn des Königs“. Es kommt aus dem Handel, der Fundort ist unbekannt.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Jasper_Seal%2C_c._600_BC_(43217136501).jpg' },
+    ],
+    23: [
+      { a: 'Was muss ein Hirte tun?', f: 'jer-23-01-hirte.jpg', t: 'Ein Hirte mit seiner Herde in der Wüste Jehuda, um 1900–1920.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019695351/' },
+    ],
+    24: [
+      { a: 'Was ist an Frühfeigen so besonders?', f: 'jer-24-02-feigen.jpg', t: 'Ein Feigenzweig aus dem Land Israel, um 1900–1920. Unten sitzen die großen frühen Feigen, weiter oben wachsen schon die kleinen der zweiten Ernte.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019697018/' },
+    ],
+    25: [
+      { a: 'Ein schönes Bild wird umgedreht', f: 'jer-25-15-weingeschirr.jpg', t: 'Weingeschirr aus Silber: Schalen, Schöpfkellen und ein Sieb, aus Tell el-Fara im Süden und Geser, 5.–4. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Silver_Wine_Set%2C_5th-4th_Century_BC_(42313767145).jpg' },
+    ],
+    27: [
+      { a: 'Wie sah so ein Joch aus?', f: 'jer-27-02-joch.jpg', t: 'Ein Bauer pflügt mit zwei Rindern, Anfang des 20. Jahrhunderts. Die Stange auf ihren Nacken ist das Joch.', q: 'Matson-Sammlung, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019697148/' },
+    ],
+    28: [
+      { a: 'Wo lag Gibeon?', f: 'jer-28-01-giwon.jpg', t: 'Das Dorf el-Dschib auf seinem Hügel, um 1900–1920. Hier lag Gibeon, die Heimat des Propheten Chananja.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019693852/' },
+    ],
+    29: [
+      { a: 'Haben sie seinen Rat befolgt?', f: 'jer-29-05-al-jahudu.jpg', t: 'Eine der Tontafeln aus Al-Jahudu in Babylonien, 6.–5. Jh. v. Solche Urkunden zeigen, wie die Verschleppten dort lebten: Sie bebauten Felder, kauften und verkauften.', q: 'Foto: Amit Avidan, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Al-Yahudu_Tablets3.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    31: [
+      { a: 'Wer trommelte im alten Israel?', f: 'jer-31-04-trommel.jpg', t: 'Zwei Frauen mit Handtrommeln. Tonfiguren aus Tel Ira und einem weiteren Ort im Negev, 8.–7. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Dancer_%26_Drummers%2C_8th-6th_Century_BC_(42499994404).jpg' },
+      { a: 'Eine Stadt: So Daʿat Mikra', f: 'jer-31-15-rama.jpg', t: 'Das Dorf er-Ram nördlich von Jerusalem, um 1900–1920. Dort lag wohl das alte Rama.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019691771/' },
+    ],
+    32: [
+      { a: 'So machte man es: Der Text', f: 'jer-32-11-archiv.jpg', t: 'Siegelabdrücke in Ton aus einem Haus in der Davidstadt, Anfang des 6. Jh. v., Israel-Museum. Sie verschlossen einst Urkunden aus Papyrus. Die Urkunden sind verbrannt, der Ton wurde im Feuer hart.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Clay_Seal_Impressions%2C_6th_Century_BC_(43217157361).jpg' },
+      { a: 'Warum ein Tonkrug?', f: 'jer-32-14-krug.jpg', t: 'Ein Vorratskrug mit steinernem Deckel aus Lachisch, Ende des 8. Jh. v., Israel-Museum. So gut verschlossen konnte sein Inhalt lange halten.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_%26_Stone_Storage_Jar%2C_Lachish%2C_Late_8th_Century_BC_(43218605961).jpg' },
+    ],
+    34: [
+      { a: 'Aseka liegt auf einem steilen Bergrücken', f: 'jer-34-07-aseka.jpg', t: 'Blick vom Hügel von Aseka auf das Tal Ela. Von hier sah man weit ins Land.', q: 'Foto: Ian Scott, Wikimedia Commons, CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:Elah_valley_from_Tel_Azekah_(7023837711).jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/deed.de' },
+    ],
+    35: [
+      { a: 'Wie ungewöhnlich war es, keinen Wein zu trinken?', f: 'jer-35-05-wein.jpg', t: 'Eine Wanne zum Keltern und ein Krug mit einem Sieb im Hals, 11.–8. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Wine_Press%2C_Jug%2C_Strainer%2C_%26_Raisins%2C_11th-8th_Century_BC_(29346807628).jpg' },
+    ],
+    36: [
+      { a: 'Wer stellt dafür sein Zimmer zur Verfügung?', f: 'jer-36-10-gemarjahu.jpg', t: '„Dem Gemarjahu, dem Sohn Schafans“: rechts der kleine Siegelabdruck aus Ton, links die Umzeichnung. Gefunden in der Davidstadt, Anfang des 6. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Clay_Seal_Impressions%2C_6th_Century_BC_(43217157361).jpg' },
+    ],
+    37: [
+      { a: 'Eine eigene Bäckergasse?', f: 'jer-37-21-baeckerei.jpg', t: 'Eine Bäckerei und Brauerei als Holzmodell aus einem ägyptischen Grab, um 1980 v. Die Leute mahlen, kneten und backen.', q: 'The Metropolitan Museum of Art, 20.3.12, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/544258' },
+    ],
+    38: [
+      { a: 'Wie sah so eine Zisterne aus?', f: 'jer-38-06-zisterne.jpg', t: 'Die Öffnung einer alten Zisterne auf Tell en-Nasbe, 1926. Durch so ein enges Loch kam niemand ohne Seile wieder heraus.', q: 'American Colony (Jerusalem), 1926, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019695435/' },
+    ],
+    39: [
+      { a: 'Im Norden der Stadt: So Daʿat Mikra', f: 'jer-39-02-pfeile.jpg', t: 'Pfeilspitzen aus Bronze und Eisen, gefunden in Jerusalem, Anfang des 6. Jh. v., also aus der Zeit der Belagerung. Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_%26_Iron_Arrowheads_%26_Spearheads%2C_11th-6th_Century_BC_(42499589694).jpg' },
+    ],
+    40: [
+      { a: 'Warum blieb der Ort heil?', f: 'jer-40-06-mizpa.jpg', t: 'Die Stadtmauer von Tell en-Nasbe bei der Ausgrabung 1926. Hier lag wohl Mizpa, der Sitz Gedaljas.', q: 'American Colony (Jerusalem), 1926, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019695474/' },
+      { a: 'Ein Hahn auf einem Siegel', f: 'jer-40-08-jaasanjahu.jpg', t: 'Das Siegel aus Tell en-Nasbe, um 600 v., Israel-Museum. Links der Abdruck: „Dem Jaasanjahu, dem Diener des Königs“, darunter der Hahn.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Agate_Seal%2C_c._600_BC_(43217130451).jpg' },
+    ],
+    43: [
+      { a: 'Was sind die „Pfeiler“?', f: 'jer-43-13-obelisk.jpg', t: 'Der Obelisk von Heliopolis, um 1900–1920. Er ist fast viertausend Jahre alt und steht noch heute dort.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019692970/' },
+    ],
+    44: [
+      { a: 'Elephantine: Auf dieser Nilinsel', f: 'jer-44-01-elefantine.jpg', t: 'Aramäische Urkunde aus Elephantine, 402 v. Ein Jude namens Ananja schenkt darin seiner Tochter Jehojischma ein Haus.', q: 'Brooklyn Museum, 47.218.88, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Ananiah_Gives_Yehoishema_a_House%2C_Marh_10%2C_402_B.C.E%2C_47.218.88.jpg' },
+      { a: 'Wer war Hofra?', f: 'jer-44-30-chofra.jpg', t: 'Bruchstücke eines Reliefs aus dem Palast des Pharao Hofra (Apries) in Memphis, 589–570 v.', q: 'The Metropolitan Museum of Art, 09.183.1a1–23, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/547705' },
+    ],
+    46: [
+      { a: 'Der heilige Stier Apis', f: 'jer-46-15-apis.jpg', t: 'Der Apisstier, kleine Figur aus Metall, Ägypten, zwischen 664 und 30 v. Auf dem Rücken trägt er eine verzierte Decke.', q: 'The Metropolitan Museum of Art, 89.2.562, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/570713' },
+      { a: 'Wer ist „Amon von No“?', f: 'jer-46-25-amon.jpg', t: 'Der Gott Amon, Figur aus Gold, Ägypten, 10.–8. Jh. v.', q: 'The Metropolitan Museum of Art, 26.7.1412, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/544874' },
+    ],
+    47: [
+      { a: 'Das passt zur Geschichte: Aschkelon', f: 'jer-47-05-aschkelon.jpg', t: 'Die Küste bei Aschkelon, Anfang des 20. Jahrhunderts. Die Philisterstadt lag direkt am Meer.', q: 'American Colony (Jerusalem), um 1900–1926, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019692863/' },
+    ],
+    48: [
+      { a: 'Eine Königin auf dem Boden', f: 'jer-48-18-diwon.jpg', t: 'Die Ruinen von Dibon beim heutigen Dhiban in Jordanien. Hier wurde der Stein des Königs Mescha gefunden.', q: 'Foto: Bashar Tabbah, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Dhiban_(Mesha_Stele_Discovery_Site).jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    49: [
+      { a: 'Wer war Edom?', f: 'jer-49-07-edom.jpg', t: 'Ein Krieger aus Ton, daneben sein Schwert, um 600 v. Er stammt aus einem edomitischen Heiligtum. Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Warrior_%26_Sword%2C_Edomite%2C_c._600_BC_(43218622931).jpg' },
+      { a: 'Sela (hier', f: 'jer-49-16-petra.jpg', t: 'Blick vom Berg Umm el-Bijara hinunter auf das Tal von Petra. Hier oben lebten im 7. Jh. v. Edomiter.', q: 'Foto: Schreckgespenst, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Petra_view_from_Umm_al-Biyara.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Gottes Thron in Elam?', f: 'jer-49-38-thron.jpg', t: 'Füße eines Throns aus Bronze, aus der Gegend von Samaria, 6.–4. Jh. v., Israel-Museum. Die Könige von Persien saßen auf ähnlichen Thronen.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Legs_of_a_Throne%2C_Samaria%2C_6th-4th_Century_BC_(41407781080).jpg' },
+    ],
+    50: [
+      { a: 'Warum pfeift man?', f: 'jer-50-13-babylon.jpg', t: 'Die Ruinen von Babel, 1932. Von der größten Stadt ihrer Zeit blieb ein Feld aus Ziegelmauern.', q: 'American Colony (Jerusalem), 1932, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019706847/' },
+    ],
+    51: [
+      { a: 'Babel als Becher', f: 'jer-51-07-goldbecher.jpg', t: 'Ein goldener Trinkbecher in Form eines Löwen, Persien, 5. Jh. v. Er ist etwas jünger als unser Vers.', q: 'The Metropolitan Museum of Art, 54.3.3, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/324291' },
+      { a: 'Ararat (', f: 'jer-51-27-van.jpg', t: 'Die Felsenburg von Wan in der heutigen Türkei. Hier lag die Hauptstadt von Urartu, dem biblischen Ararat.', q: 'Foto: Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Van_Fortress_From_Northwest.JPG', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+      { a: 'Wie groß waren die Mauern?', f: 'jer-51-58-zylinder.jpg', t: 'Ein Tonzylinder Nebukadnezars in Keilschrift, um 600 v. Der König erzählt darin, wie er die äußere Mauer Babels baute.', q: 'The Metropolitan Museum of Art, 86.11.60, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/321676' },
+    ],
+    52: [
+      { a: 'Was hat man davon gefunden?', f: 'jer-52-13-haus.jpg', t: 'Reste von Häusern aus der Königszeit in der Davidstadt in Jerusalem. Hier fand man die Spuren des großen Brandes.', q: 'Foto: Davidbena, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Burnt_house_unearthed_in_City_of_David.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+  },
 };

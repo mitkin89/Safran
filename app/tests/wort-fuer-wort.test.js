@@ -16,7 +16,7 @@ const load = title => {
   }
   return book;
 };
-for (const name of ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy']) {
+for (const name of ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua']) {
   const book = load(`Tummim (KI-Entwurf) on ${name}`);
   assert.deepEqual(book.text.map(c => c.length), shapes[name]);
   for (const ch of book.text) assert.ok(ch.every(t => t) || ch.every(t => !t)); // Kapitel ganz oder noch gar nicht

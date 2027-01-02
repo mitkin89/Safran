@@ -4380,6 +4380,7 @@ html[data-tab=karte] :is(#mapPanel, #zlDlg) .kzW button[aria-pressed=true] { bac
 /* Liste aller Eigennamen */
 #apBody .nmKopf + .apThTools { position: sticky; top: 46px; z-index: 2; margin: 0; padding: 8px 0; background: var(--bg); } #allPanel.docked .nmKopf + .apThTools { background: var(--side-bg); }
 #apBody .nmB { margin: 12px 0 2px; font-size: 14px; color: var(--muted); } #apBody .nmListe .apThWords { margin: 2px 0; }
+#apBody .nmAb { border-top: 1px solid var(--line); } #apBody .nmAb > summary { cursor: pointer; padding: 9px 2px; font-weight: 600; } #apBody .nmAb[open] { padding-bottom: 10px; } #apBody .nmAb .nmB:first-of-type { margin-top: 2px; }
 :is(#wcBody, #fmHead) .psSec .psMeist { font-size: 13px; }
 #fmHead .psKopf .psJahr { padding: 1px 9px; border-radius: 999px; font-size: 12.5px; }
 #fmHead .psKopf { flex-basis: 100%; min-width: 0; }

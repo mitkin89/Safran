@@ -71,7 +71,8 @@ window.LibraryMap = (() => {
     window.__mapNear = (lim = 3) => { const out = [], only = p => p[4].length && p[4].every(e => BM.alma.has(e[0])), none = p => !p[4].some(e => BM.alma.has(e[0])); BM.places.forEach((a, i) => { for (let j = i + 1; j < BM.places.length; j++) { const b = BM.places[j]; if (Math.abs(a[3] - b[3]) > 0.05) continue; const d = km([a[2], a[3]], [b[2], b[3]]); if (d < lim && ((only(a) && none(b)) || (only(b) && none(a)))) out.push([a[0], b[0], +d.toFixed(2), a[5] || '', b[5] || '']); } }); return out; };
   }
   // Epoche eines Eintrags [Buch, Kapitel, Vers, Stelle?, Epoche?]: Bibel (OpenBible), 2. Tempel (Josephus/Makkabäer), sonst aus ALMA
-  const MPER = new Set(['B', 'S', 'T', 'A']); // gewählte Epochen; gelten nur zusammen mit „alle Orte“ und werden nicht gespeichert, sonst fehlten beim nächsten Öffnen Orte des Kapitels
+  let mapAlle = false; // true: Epochen gewählt, ihre Orte stehen auf der ganzen Karte; false: nur die Orte des Kapitels
+  const MPER = new Set(['B', 'S', 'T', 'A']); // gewählte Epochen; gelten nur mit mapAlle und werden nicht gespeichert, sonst fehlten beim nächsten Öffnen Orte des Kapitels
   const mapPerOf = e => e[4] || (BM.nOrig != null && e[0] >= BM.nOrig && !(BM.alma && BM.alma.has(e[0])) ? 'S' : 'B');
   const mapPerOk = e => { const q = mapPerOf(e); return MPER.has(q === 'O' ? 'S' : q); };
   const mapPlaceOk = p => MPER.size === 4 || p[4].some(mapPerOk);
@@ -217,7 +218,7 @@ window.LibraryMap = (() => {
       } else if (grp.length > 8 || same) lay.push({ i: a.i, x: cx, y: cy, chap: true, n: a.n, bub: grp.map(k => pts[k].i) });
       else grp.forEach(k => lay.push(pts[k])); // viele Orte, aber nicht deckungsgleich: an der wahren Lage lassen (kleinere Marker)
     });
-    if (host.$('#mapAll').checked) { const mask = mapPerMask(), all = MPER.size === 4; BM.places.forEach((p, i) => { if (inCh.has(i) || !(all || (mapPm(i) & mask))) return; const [x, y] = mapPx(p); lay.push({ i, x: x * MP.s + MP.tx, y: y * MP.s + MP.ty, chap: false, n: p[4].length }); }); }
+    if (mapAlle) { const mask = mapPerMask(), all = MPER.size === 4; BM.places.forEach((p, i) => { if (inCh.has(i) || !(all || (mapPm(i) & mask))) return; const [x, y] = mapPx(p); lay.push({ i, x: x * MP.s + MP.tx, y: y * MP.s + MP.ty, chap: false, n: p[4].length }); }); }
     return lay;
   }
   function mapDraw() {
@@ -268,7 +269,7 @@ window.LibraryMap = (() => {
     MBASE.forEach(b => { if (MP.s < b[5] || MP.s >= b[6] || shown.has(b[0])) return; const t = ll === 'de' ? b[1] : ll === 'he' ? b[2] : b[0], [x, y] = mapXY(b[3], b[4]), X = x * MP.s + MP.tx, Y = y * MP.s + MP.ty, tw = mapTextWidth(g, t), bb = { x: X - tw / 2 - 3 * r, y: Y - 8 * r, w: tw + 6 * r, h: 16 * r };
       if (!inside(bb) || hit(bb)) return; boxes.push(bb); g.globalAlpha = 0.85; txt(t, X - tw / 2, Y, b[7] ? '#1f4f7a' : '#5a4524', 2.5, 'rgba(255,255,255,.55)'); g.globalAlpha = 1; });
     blattWeg(g, r); mapRouteDraw(g, r); // Routen liegen unter Markern und Namen
-    // übrige Orte („alle Orte“): kleine Punkte in der Farbe der frühesten Epoche
+    // übrige Orte (Epochen gewählt): kleine Punkte in der Farbe der frühesten Epoche
     const colc = {}, col1 = i => { const k = mapPm(i); return colc[k] || (colc[k] = mapCols(i)[0] || MPCOL.B); };
     g.globalAlpha = 0.85; g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = r; MP.lay.forEach(o => { if (o.chap || o.x < -4 || o.y < -4 || o.x > w + 4 || o.y > h + 4) return; g.beginPath(); g.arc(o.x, o.y, 3 * r, 0, 7); g.fillStyle = col1(o.i); g.fill(); g.stroke(); }); g.globalAlpha = 1;
     chap.filter(o => o.spread).forEach(o => { g.strokeStyle = 'rgba(255,255,255,.8)'; g.lineWidth = 1.5 * r; g.beginPath(); g.moveTo(o.cx, o.cy); g.lineTo(o.x, o.y); g.stroke(); });
@@ -298,7 +299,7 @@ window.LibraryMap = (() => {
       const name = mapLabel(o.i), bb = spot(o, mapTextWidth(g, name), 16 * r, MP.over?.texte ? 12 * r : R0 + 4 * r); if (!bb) return; boxes.push(bb); g.globalAlpha = fade(o) ? 0.45 : 1; txt(name, bb.x + 2 * r, bb.y + 8 * r, '#000', 4.5, '#fff'); g.globalAlpha = 1; });
     g.font = areaFont; chap.forEach(o => { if (!o.area) return; g.globalAlpha = fade(o) ? 0.35 : mapConf(BM.places[o.i]) < 500 ? 0.7 : 1; txt(o.name, o.lb.x + 3 * r, o.y, col1(o.i), 3.5); g.globalAlpha = 1; });
     // übrige Orte: die meistgenannten beschriften, soweit Platz ist
-    if (host.$('#mapAll').checked) { let left = chap.length ? 24 : 45, tries = 0; const same = new Map(); // zwei Vorschläge für denselben Ort dicht beieinander: ein Name genügt
+    if (mapAlle) { let left = chap.length ? 24 : 45, tries = 0; const same = new Map(); // zwei Vorschläge für denselben Ort dicht beieinander: ein Name genügt
        const rest = MP.lay.filter(o => !o.chap && o.i !== MP.sel && o.x > 0 && o.y > 0 && o.x < w && o.y < h).sort((a, b) => b.n - a.n);
       for (const o of rest) { if (!left || ++tries > 260) break; const p = BM.places[o.i], q = same.get(p[0]); if (q && Math.hypot(q.x - o.x, q.y - o.y) < 60 * r) continue; g.font = `${MAREA.test(p[1]) ? 'italic ' : ''}500 ${12 * r}px ${FONT}`; const bb = spot(o, mapTextWidth(g, p[0]), 14 * r, 6 * r); if (!bb) continue; same.set(p[0], o); boxes.push(bb); left--; txt(p[0], bb.x + 2 * r, bb.y + 7 * r, '#111', 3.8, 'rgba(255,255,255,.95)'); } }
     mapBackLabels(g, r, w, h, { boxes, hit, inside, shown }); g.textAlign = 'start'; g.textBaseline = 'middle';
@@ -467,7 +468,7 @@ window.LibraryMap = (() => {
   // Zahl der Orte je Epoche in der aktuellen Ansicht auf den Epochen-Knöpfen (die Knöpfe sind zugleich die Farblegende)
   function mapPerCounts() {
     const n = [0, 0, 0, 0], add = i => { const m = mapPm(i); for (let k = 0; k < 4; k++) if (m >> k & 1) n[k]++; };
-    if (host.$('#mapAll').checked) BM.places.forEach((p, i) => add(i)); else MP.cur.forEach(c => add(c.i));
+    if (mapAlle) BM.places.forEach((p, i) => add(i)); else MP.cur.forEach(c => add(c.i));
     host.$$('#mapPer button').forEach(b => { const s = b.querySelector('.n'); if (s) s.textContent = n[MPORD.indexOf(b.dataset.p)] || ''; });
   }
   const mapVn = c => { let v = 0; (c.vs || []).forEach(x => { if (x > 0 && (!v || x < v)) v = x; }); return v; }; // erste Stelle (Vers/Abschnitt) im Kapitel
@@ -478,7 +479,7 @@ window.LibraryMap = (() => {
     mapPerCounts();
     if (MP.sel < 0) {
       const cur = mapCur(), hid = MP.cur.length - cur.length; let list = MP.grp ? cur.filter(c => MP.grp.includes(c.i)) : cur.slice(); if (MP.grp && !list.length) { MP.grp = null; list = cur.slice(); }
-      if (!MP.cur.length) { el.innerHTML = MP.over?.weg ? '' : `<div class="sub">${host.esc(t('Zu diesem Kapitel sind keine Orte verzeichnet. „Alle Orte“ zeigt die ganze Karte.'))}</div>`; return; }
+      if (!MP.cur.length) { el.innerHTML = MP.over?.weg ? '' : `<div class="sub">${host.esc(t('Zu diesem Kapitel sind keine Orte verzeichnet. Die Epochen über der Karte zeigen alle Orte ihrer Quellen.'))}</div>`; return; }
       const occ = MP.sort === 'occ' && list.some(c => mapVn(c)), nm = c => BM.places[c.i][0];
       list.sort((a, b) => (occ ? (mapVn(a) || 1e9) - (mapVn(b) || 1e9) : 0) || nm(a).localeCompare(nm(b)) || a.i - b.i);
       const cnt = new Map(), no = new Map(); cur.forEach(c => cnt.set(nm(c), (cnt.get(nm(c)) || 0) + 1)); cur.slice().sort((a, b) => a.i - b.i).forEach(c => { if (cnt.get(nm(c)) > 1) { const k = (no.get('#' + nm(c)) || 0) + 1; no.set('#' + nm(c), k); no.set(c.i, k); } }); // gleichnamige Orte: ¹ ² …
@@ -1241,12 +1242,11 @@ window.LibraryMap = (() => {
     host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
     host.$('#mapZeitB').onclick = zeitKnopf; host.$('#mapListe').onclick = zeitKnopf;
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
-    // „alle Orte“ und Epochen gehören zusammen: Eine Epoche schaltet „alle Orte“ ein (nur ihre Orte), weitere kommen dazu; die letzte aus = wieder nur das Kapitel
-    const perAlle = (an, ks = MPORD) => { host.$('#mapAll').checked = an; MPER.clear(); ks.forEach(k => MPER.add(k)); perPaint(); mapDraw(); mapInfo(); };
-    host.$('#mapAll').onchange = e => perAlle(e.target.checked);
-    const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { const on = host.$('#mapAll').checked && MPER.has(b.dataset.p); b.setAttribute('aria-pressed', String(on)); b.classList.toggle('on', on); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
+    // Eine Epoche zeigt alle Orte ihrer Quellen, weitere kommen dazu; die letzte aus = wieder nur das Kapitel
+    const perAlle = (an, ks = MPORD) => { mapAlle = an; MPER.clear(); ks.forEach(k => MPER.add(k)); perPaint(); mapDraw(); mapInfo(); };
+    const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { const on = mapAlle && MPER.has(b.dataset.p); b.setAttribute('aria-pressed', String(on)); b.classList.toggle('on', on); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
     perPaint();
-    for (const box of ['#mapPer', '#mapEb']) host.$(box).addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (!host.$('#mapAll').checked) return perAlle(true, [k]); const ks = MPORD.filter(x => MPER.has(x) !== (x === k)); ks.length ? perAlle(true, ks) : perAlle(false); });
+    for (const box of ['#mapPer', '#mapEb']) host.$(box).addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (!mapAlle) return perAlle(true, [k]); const ks = MPORD.filter(x => MPER.has(x) !== (x === k)); ks.length ? perAlle(true, ks) : perAlle(false); });
     try { host.$('#mapRegen').checked = localStorage.getItem('mapRegen') === '1'; } catch { /* egal */ } host.$('#mapRegen').onchange = e => { try { localStorage.setItem('mapRegen', e.target.checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); };
     host.$('#mapGebW').onchange = e => gebSetz(e.target.value);
     ['mapTowns', 'mapRoads', 'mapGeb'].forEach(id => { const el = host.$('#' + id); try { el.checked = localStorage.getItem(id) !== '0'; } catch { el.checked = true; } el.onchange = () => { try { localStorage.setItem(id, el.checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); }; });
