@@ -158,7 +158,7 @@ Schlagworte: Dichtung
 
 **Für Fortgeschrittene**
 
-- **„Er kämpfte“** (nilcham, נִלְחָם): Mit langem *a* ist es der Form nach ein Partizip. Das Perfekt hätte ein kurzes *a*. Mit dem Gottesnamen davor betont der Satz, *wer* hier kämpfte.
+- **„Er kämpfte“** (nilcham, נִלְחָם): Mit langem *a* ist es der Form nach ein Partizip. Das Perfekt hätte ein kurzes *a*. Die Wortbestimmung in Safran führt es trotzdem als Perfekt. Mit dem Gottesnamen davor betont der Satz, *wer* hier kämpfte.
 
 ## Josua 10,15
 
@@ -356,7 +356,7 @@ Schlagworte: Dichtung
 **Für Fortgeschrittene**
 
 - **„Damals zog herauf“** (as ala, אָז עָלָה): Nach *as* steht hier das Perfekt, in Vers 12 das Imperfekt. Joüon (S. 341) belegt beides für dieselbe Aufgabe.
-- **„Bis er nicht übrig ließ“** (ad bilti hisch'ir, עַד־בִּלְתִּי הִשְׁאִיר): Die Form sieht aus wie ein Perfekt. HALOT führt sie als seltene Form des Infinitivs.
+- **„Bis er nicht übrig ließ“** (ad bilti hisch'ir, עַד־בִּלְתִּי הִשְׁאִיר): Die Form sieht aus wie ein Perfekt. So bestimmt sie auch Safran. HALOT führt sie als seltene Form des Infinitivs, denn nach *bilti* steht gewöhnlich ein Infinitiv.
 
 ## Josua 10,34
 
