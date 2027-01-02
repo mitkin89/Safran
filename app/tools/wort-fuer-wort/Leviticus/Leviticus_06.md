@@ -8,14 +8,16 @@
 
 **Für Anfänger**
 
-- **„Gebiete“** (zaw, צַו): Piel von „befehlen“ (צוה), dieselbe Wurzel wie in *mizwa*. Nach diesem Wort heißt der Wochenabschnitt *Zaw*. Raschi hört darin ein Drängen: sofort und für alle Zeiten.
+- **„Gebiete“** (zaw, צַו): In dem Wort steckt „befehlen“ (צוה), wie in *mizwa*. Nach ihm heißt der Wochenabschnitt *Zaw*. Raschi hört darin ein Drängen: sofort und für alle Zeiten.
 - **„Die Weisung für das Ganzopfer“** (torat ha-ola, תּוֹרַת הָעֹלָה): *Tora* ist hier noch nicht der Name des Buches. Das Wort heißt „Weisung, Anleitung“. So beginnen in Levitikus viele Regeln: „Dies ist die *tora* für …“.
-- **„Es wird in Brand gehalten“** (tukad, תּוּקַד): Hofal von „brennen“ (יקד). Dreimal steht es in diesem Abschnitt, in den Versen 2, 5 und 6.
+- **„Es wird in Brand gehalten“** (tukad, תּוּקַד): In dem Wort steckt „brennen“ (יקד). Es steht dreimal in diesem Abschnitt, in den Versen 2, 5 und 6.
 
 **Für Fortgeschrittene**
 
-- **„Auf der Brandstätte“ oder „auf *ihrem* Brand“?** (al mokda, עַל מוֹקְדָה) Das Wort steht nur hier. Die Endung *-a* kann zum Wort gehören: *mokda*, „Feuerstelle“, neben dem bekannten *moked*. So Ibn Esra. Sie kann auch „ihr“ heißen: „auf ihrem Brand“, dem des Ganzopfers. So versteht es Hoffmann. Dann erwartet man einen Punkt im He. Die Masora vermerkt eigens: einmalig und *ohne* diesen Punkt (München, Cod. hebr. 2). Das Mem schreibt man klein, einen Grund kennt man nicht (Daʿat Mikra).
-- **Übersetzungen:** „Brandstätte“: Hirsch. „Auf seinem Brande“: Hoffmann, ähnlich Buber-Rosenzweig („auf ihrer Glut“).
+- **„Auf der Brandstätte“ oder „auf *ihrem* Brand“?** (al mokda, עַל מוֹקְדָה) Das Wort steht nur hier.
+  - *Die Endung gehört zum Wort:* *mokda*, „Feuerstelle“, neben dem bekannten *moked*. So Ibn Esra, ähnlich Hirsch („Brandstätte“).
+  - *Die Endung heißt „ihr“:* auf dem Brand des Ganzopfers. So Hoffmann und Buber-Rosenzweig. Dann erwartet man einen Punkt im He. Die Masora vermerkt eigens: einmalig und *ohne* diesen Punkt (München, Cod. hebr. 2).
+  - Das Mem schreibt man klein, einen Grund kennt man nicht (Daʿat Mikra).
 - **„Sie ist die *ola*“** (hi ha-ola, הִוא הָעֹלָה): Das klingt wie eine Erklärung des Namens. Ibn Esra: Sie heißt so, weil sie ganz *aufsteigt*. Luzzatto hört in der Wurzel das *Brennen*, wie beim Anzünden der Lampen in Numeri 8,2 (be-ha'alotecha, בְּהַעֲלֹתְךָ). **Davon hängt ab, ob der Name die Richtung nach oben meint oder die Flamme.**
 - **„In ihm“ oder „währenddessen“?** (tukad bo, תּוּקַד בּוֹ) *Bo* ist männlich und passt zu „Altar“. Ibn Esra: auf ihm und nirgends sonst. Hoffmann übersetzt „während dessen“ und denkt an die Zeit.
 
@@ -33,13 +35,13 @@ Schlagworte: Opfer · Seltene Wörter · Masora · Textvarianten
 **Für Anfänger**
 
 - **„Leinen“** (wad, בַד): Der Stoff der Priesterkleider. Manche leiten das Wort aus dem Ägyptischen ab (Olam ha-Tanach).
-- **„Beinkleider“** (michnese, מִכְנְסֵי): Eine kurze Hose. Der Dual passt zu den zwei Beinen. In Exodus 28,42 soll sie die Blöße bedecken. „Auf seinem Fleisch“ (al besaro, עַל־בְּשָׂרוֹ) ist nach Ibn Esra eine schonende Umschreibung dafür.
+- **„Beinkleider“** (michnese, מִכְנְסֵי): Eine kurze Hose. Das Wort hat die Form für Paare, passend zu den zwei Beinen. In Exodus 28,42 soll sie die Blöße bedecken. „Auf seinem Fleisch“ (al besaro, עַל־בְּשָׂרוֹ) ist nach Ibn Esra eine schonende Umschreibung dafür.
 
 **Für Fortgeschrittene**
 
-- **„Sein Gewand, Leinen“** (middo wad, מִדּוֹ בַד): Nach „sein“ dürfte kein weiteres Nomen im Genitiv folgen. Gemeint ist: „sein Gewand, *nämlich* das aus Leinen“ (Gesenius § 128d). Ebenso gebaut ist „mein Becher, der silberne Becher“ in Genesis 44,2 (Waltke S. 304).
-- **Warum „middo“?** (middo, מִדּוֹ) *Mad* ist ein seltenes Wort für ein Gewand. Es gehört zu „messen“ (מדד). Raschi hört das heraus: nach seinem Maß, also passend. Ibn Esra nennt es schlicht ein Hemd und berichtet die Deutung der Weisen.
-- **„Die Asche, die das Feuer das Opfer frisst“** (ha-deschen ascher tochal ha-esch et ha-ola, הַדֶּשֶׁן אֲשֶׁר תֹּאכַל הָאֵשׁ אֶת־הָעֹלָה): Wörtlich klingt es, als fresse das Feuer die Asche. „Fressen“ hat hier zwei Objekte: Das Feuer verzehrt das Opfer *zu* Asche (HALOT). Luzzatto umschreibt es genauso. Hirsch, Hoffmann und die NJPS ergänzen „zu welcher“.
+- **„Sein Gewand, Leinen“** (middo wad, מִדּוֹ בַד): Die beiden Wörter stehen unverbunden nebeneinander. Gemeint ist: „sein Gewand, *nämlich* das aus Leinen“ (Gesenius § 128d). Ebenso gebaut ist „mein Becher, der silberne Becher“ in Genesis 44,2 (Waltke S. 304).
+- **Warum „middo“?** (middo, מִדּוֹ) *Mad* ist ein seltenes Wort für ein Gewand. Es gehört zu „messen“ (מדד). Raschi hört das heraus: nach seinem Maß, also passend. Ibn Esra nennt es schlicht ein Hemd.
+- **„Die Asche, die das Feuer das Opfer frisst“** (ha-deschen ascher tochal ha-esch et ha-ola, הַדֶּשֶׁן אֲשֶׁר תֹּאכַל הָאֵשׁ אֶת־הָעֹלָה): Wörtlich klingt es, als fresse das Feuer die Asche. Gemeint ist: Das Feuer verzehrt das Opfer *zu* Asche. So HALOT, Luzzatto, Hirsch, Hoffmann, NJPS.
 
 **Für Profis**
 
@@ -54,7 +56,7 @@ Schlagworte: Kleidung · Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Er zieht aus … er zieht an“** (u-faschat … we-lawasch, וּפָשַׁט … וְלָבַשׁ): Ein Gegensatzpaar. In 1,6 stand die Wurzel פשׁט im Hifil für das Abziehen der Haut.
+- **„Er zieht aus … er zieht an“** (u-faschat … we-lawasch, וּפָשַׁט … וְלָבַשׁ): Ein Gegensatzpaar. Das erste Verb steht in 1,6 für das Abziehen der Haut.
 
 **Für Fortgeschrittene**
 
@@ -65,7 +67,7 @@ Schlagworte: Kleidung · Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Es erlischt nicht“** (lo tichbe, לֹא תִכְבֶּה): Qal von כבה, „ausgehen“. *Esch*, „Feuer“, ist weiblich. Darum heißt es *ti-* und dreimal „auf *ihr*“ (עָלֶיהָ).
+- **„Es erlischt nicht“** (lo tichbe, לֹא תִכְבֶּה): In dem Wort steckt „ausgehen“ (כבה). *Esch*, „Feuer“, ist weiblich. Darum heißt es *ti-* und dreimal „auf *ihr*“ (עָלֶיהָ).
 - **„Morgen für Morgen“** (ba-boker ba-boker, בַּבֹּקֶר בַּבֹּקֶר): Die Verdopplung heißt „jeden“, wie *jom jom*, „Tag für Tag“.
 
 **Für Fortgeschrittene**
@@ -83,8 +85,8 @@ Schlagworte: Masora · Wortwiederholung
 
 **Für Fortgeschrittene**
 
-- **Ein Satz, der wächst** (esch tamid tukad, אֵשׁ תָּמִיד תּוּקַד): Vers 2: Das Feuer brennt. Vers 5: Es brennt und erlischt nicht. Vers 6: *Beständig* brennt es und erlischt nicht. Jedes Mal kommt etwas hinzu (Olam ha-Tanach). Ibn Esra sagt es knapp: Der Vers steht wegen des Wortes *tamid* da.
-- **„Ein ständiges Feuer“ oder „ständig brennt es“?** (esch tamid, אֵשׁ תָּמִיד) *Tamid* kann zum Nomen gehören oder zum Verb. Buber-Rosenzweig und die NJPS nehmen es zum Nomen, Hirsch und Hoffmann zum Verb.
+- **Ein Satz, der wächst** (esch tamid tukad, אֵשׁ תָּמִיד תּוּקַד): Vers 2: Das Feuer brennt. Vers 5: Es brennt und erlischt nicht. Vers 6: *Beständig* brennt es und erlischt nicht (Olam ha-Tanach). Nach Ibn Esra steht der Vers wegen des Wortes *tamid* da.
+- **„Ein ständiges Feuer“ oder „ständig brennt es“?** (esch tamid, אֵשׁ תָּמִיד) *Tamid* kann zum „Feuer“ gehören, so Buber-Rosenzweig und die NJPS, oder zum „Brennen“, so Hirsch und Hoffmann.
 
 Schlagworte: Wortwiederholung
 
@@ -96,7 +98,7 @@ Schlagworte: Wortwiederholung
 
 **Für Fortgeschrittene**
 
-- **„Darbringen sollen es“** (hakrew otah bene Aharon, הַקְרֵב אֹתָהּ בְּנֵי־אַהֲרֹן): Ein Infinitivus absolutus anstelle eines Befehls. So klingt oft eine Regel nach der Überschrift „Dies ist die Weisung“ (Joüon S. 399). Selten steht wie hier auch dabei, *wer* es tun soll (Joüon S. 401).
+- **„Darbringen sollen es“** (hakrew otah bene Aharon, הַקְרֵב אֹתָהּ בְּנֵי־אַהֲרֹן): Die Grundform des Verbs steht anstelle eines Befehls. So klingt oft eine Regel nach der Überschrift „Dies ist die Weisung“ (Joüon S. 399). Selten steht wie hier dabei, *wer* es tun soll.
 - **Alle oder einer?** (bene Aharon, בְּנֵי־אַהֲרֹן) Hier „die Söhne“, in Vers 8 „er hebt ab“. Ibn Esra: Gemeint ist *einer* von ihnen.
 
 ## Levitikus 6,8
@@ -108,7 +110,6 @@ Schlagworte: Wortwiederholung
 **Für Fortgeschrittene**
 
 - **„Von ihm“, obwohl „mincha“ weiblich ist** (mimmennu, מִמֶּנּוּ): Man erwartet „von *ihr*“ (*mimmenna*). Die Masora warnt davor, das zu „verbessern“: Die Vermutung liegt nahe, ist aber falsch (München, Cod. hebr. 2). Gemeint ist wohl das Opfer als Ganzes.
-- **„Davon, vom Mehl“** (mimmennu … mi-solet, מִמֶּנּוּ … מִסֹּלֶת): Erst steht das Fürwort, dann folgt die Sache mit derselben Präposition: „von ihm, *nämlich* vom Mehl“ (Joüon S. 509).
 
 **Für Profis**
 
@@ -123,13 +124,12 @@ Schlagworte: Masora · Geschlecht der Wörter · Textvarianten
 
 **Für Anfänger**
 
-- **„Das Übrige“** (ha-noteret, הַנּוֹתֶרֶת): Partizip Nifal von „übrig sein“ (יתר). Aus derselben Wurzel kommt *joteret* in 3,4.
+- **„Das Übrige“** (ha-noteret, הַנּוֹתֶרֶת): In dem Wort steckt „übrig sein“ (יתר). Aus derselben Wurzel kommt *joteret* in 3,4.
 - **„Im Hof“** (ba-chazar, בַּחֲצַר): Der Vorhof erklärt, was „an heiligem Ort“ heißt (Raschi).
 
 **Für Fortgeschrittene**
 
-- **„*Als* ungesäuerte Brote“** (mazzot te'achel, מַצּוֹת תֵּאָכֵל): *Mazzot* ist weder Subjekt noch Objekt. Es nennt den Zustand: „*als* Mazzot soll es gegessen werden“ (Joüon S. 427).
-- **Dreimal „essen“** (jochelu … te'achel … jocheluha, יֹאכְלוּ … תֵּאָכֵל … יֹאכְלוּהָ): Aktiv, passiv, aktiv. Der erste Satz sagt, *wer* isst, der zweite, *wie*, der dritte, *wo*.
+- **„*Als* ungesäuerte Brote“** (mazzot te'achel, מַצּוֹת תֵּאָכֵל): *Mazzot* nennt hier den Zustand: „*als* Mazzot soll es gegessen werden“ (Joüon S. 427).
 
 Schlagworte: Satzbau · Wortwiederholung
 
@@ -142,7 +142,10 @@ Schlagworte: Satzbau · Wortwiederholung
 
 **Für Fortgeschrittene**
 
-- **Wohin gehört „ihr Anteil“?** (chelkam, חֶלְקָם) Die Akzente setzen die Pause *davor*: Erst das Verbot, nicht gesäuert zu backen. Dann neu: „*Ihr Anteil* ist es, den ich gab.“ So lesen auch Hirsch, Hoffmann, Buber-Rosenzweig und die NJPS. Raschi zieht das Wort zum ersten Satz: „Nicht gesäuert gebacken werde *ihr Anteil*“. Er lernt daraus, dass das Verbot auch für den Rest der Priester gilt, nicht nur für den Teil auf dem Altar. **Davon hängt ab, ob „ihr Anteil“ das Geschenk nennt oder das, was nicht gesäuert werden darf.**
+- **Wohin gehört „ihr Anteil“?** (chelkam, חֶלְקָם)
+  - *Zum Folgenden:* „*Ihr Anteil* ist es, den ich gab.“ Die Akzente setzen die Pause davor. So lesen auch Hirsch, Hoffmann, Buber-Rosenzweig und die NJPS.
+  - *Zum Verbot:* „Nicht gesäuert gebacken werde *ihr Anteil*“, so Raschi. Er lernt daraus, dass das Verbot auch für den Rest der Priester gilt, nicht nur für den Teil auf dem Altar.
+  - **Davon hängt ab, ob „ihr Anteil“ das Geschenk nennt oder das, was nicht gesäuert werden darf.**
 - **Plötzlich „ich“** (natati … me-ischai, נָתַתִּי … מֵאִשָּׁי): „*Ich* habe es gegeben von *meinen* Feueropfern“. Sonst heißt es „die Feueropfer des EWIGEN“, so gleich in Vers 11. Hier spricht Gott selbst als der, der von seinem Tisch abgibt. Die Septuaginta bleibt bei der gewohnten Formel.
 
 **Für Profis**
@@ -163,8 +166,10 @@ Schlagworte: Satzbau · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„*Was* sie berührt“ oder „*wer* sie berührt“?** (kol ascher jigga bahem jikdasch, כֹּל אֲשֶׁר־יִגַּע בָּהֶם יִקְדָּשׁ) *Kol ascher* lässt beides zu. Raschi: andere *Speisen*, die etwas davon aufnehmen. Für sie gelten dann dieselben Regeln. Milgrom denkt an *Gegenstände*. Raschbam versteht *Menschen* und liest das Imperfekt als Forderung: Wer sie anfasst, muss *vorher* rein sein. Die gleiche Frage stellt sich in Exodus 29,37. **Davon hängt ab, ob das Heilige etwas überträgt oder ob es eine Bedingung stellt.**
-- **Übersetzungen:** *Was* berührt, *wird* heilig: Hirsch, Buber-Rosenzweig, NJPS. „*Soll* heilig sein“: Hoffmann.
+- **„*Was* sie berührt“ oder „*wer* sie berührt“?** (kol ascher jigga bahem jikdasch, כֹּל אֲשֶׁר־יִגַּע בָּהֶם יִקְדָּשׁ) *Kol ascher* lässt beides zu.
+  - *Was:* Raschi denkt an andere *Speisen*, die etwas davon aufnehmen. Für sie gelten dann dieselben Regeln. Milgrom denkt an *Gegenstände*. „Was“ und „*wird* heilig“ übersetzen Hirsch, Buber-Rosenzweig und die NJPS.
+  - *Wer:* Raschbam versteht Menschen und hört eine Forderung: Wer sie anfasst, muss *vorher* rein sein.
+  - Die gleiche Frage stellt sich in Exodus 29,37. **Davon hängt ab, ob das Heilige etwas überträgt oder ob es eine Bedingung stellt.**
 
 Schlagworte: Heiligkeit · Übersetzungsfrage
 
@@ -182,8 +187,9 @@ Schlagworte: Heiligkeit · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Am Tag, da man *ihn* salbt“** (be-jom himmaschach oto, בְּיוֹם הִמָּשַׁח אֹתוֹ): Das Verb ist ein Infinitiv im Nifal, also passiv: „gesalbt werden“. Trotzdem steht „ihn“ mit dem Objektzeichen. Solche Passive klingen im Deutschen besser mit „man“ (Joüon S. 432).
-- **An einem Tag oder jeden Tag?** (be-jom … tamid, בְּיוֹם … תָּמִיד) „Am Tag der Salbung“ und „beständig“ scheinen sich zu widersprechen. Ibn Esra führt eine verbreitete Erklärung an: *Be-*, „an“, steht für *min*, „*von* diesem Tag *an*“. So verstehen auch Hoffmann und Milgrom. Raschi verteilt es auf zwei Personen. Der einfache Priester bringt es einmal, beim Antritt seines Dienstes. Der Hohepriester bringt es täglich.
+- **An einem Tag oder jeden Tag?** (be-jom … tamid, בְּיוֹם … תָּמִיד) „Am Tag der Salbung“ und „beständig“ scheinen sich zu widersprechen.
+  - *„Von diesem Tag an“:* So versteht eine Erklärung bei Ibn Esra das *be-*, ebenso Hoffmann und Milgrom.
+  - *Zwei Personen:* Nach Raschi bringt der einfache Priester es einmal, beim Antritt seines Dienstes, der Hohepriester täglich.
 - **Wer sind „Aharon und seine Söhne“?** (Aharon u-wanaw, אַהֲרֹן וּבָנָיו) Raschbam, Ibn Esra und Luzzatto: Aharon und der Sohn, der ihm als Hoherpriester folgt. „Ihn“ in der Einzahl passt dazu. Raschi: auch alle einfachen Priester. **Davon hängt ab, ob ein Amt gemeint ist oder die ganze Familie.**
 
 Schlagworte: Passiv · Zeitangabe
@@ -197,10 +203,14 @@ Schlagworte: Passiv · Zeitangabe
 
 **Für Fortgeschrittene**
 
-- **Wie wird der Teig zubereitet?** (murbechet, מֻרְבֶּכֶת) Ein Küchenwort. Es steht nur noch in 7,12 und 1 Chronik 23,29. Luzzatto bemerkt, dass diese Stellen nicht weiterhelfen. Raschi: mit kochendem Wasser überbrüht. Raschbam schließt aus dem Zusammenhang: in Öl weich gemacht. HALOT vergleicht ein akkadisches Verb für das Zubereiten eines Suds und versteht „gemischt“.
-- **Übersetzungen:** „Weichgesotten“: Hirsch. *Getränkt*: Hoffmann, NJPS. „Wohlvermengt“: Buber-Rosenzweig.
-- **Das rätselhafte Wort „tufine“** (tufine, תֻּפִינֵי): Es steht nur hier. HALOT nennt Bedeutung und Herkunft unsicher. Viele hören die Wurzel „backen“ (אפה). Dann fehlt ein Alef. Raschbam nennt dafür Beispiele, so Jesaja 13,20, wo *jahel* (יַהֵל) für *ja'ahel* steht, „er zeltet“. Raschi: mehrfach gebacken. Ibn Esra berichtet, dass die Alten zwei Wörter darin fanden, *te'afe na*: „halb gar gebacken“. Er selbst denkt an „Zubereitung“. Die Peschitta hört wohl ein Verb: „brich es in Stücke“. **Davon hängt ab, ob das Wort die Backart nennt oder das Zerteilen.**
-- **Übersetzungen:** „Vielfältig gebacken“: Hirsch. *Halb gebacken*: Hoffmann, Buber-Rosenzweig („Halbback“). *Gebacken*: NJPS.
+- **Wie wird der Teig zubereitet?** (murbechet, מֻרְבֶּכֶת) Das Wort steht nur noch in 7,12 und 1 Chronik 23,29. Luzzatto bemerkt, dass diese Stellen nicht weiterhelfen.
+  - *Gebrüht:* mit kochendem Wasser (Raschi), ähnlich Hirsch („weichgesotten“).
+  - *Getränkt:* in Öl weich gemacht (Raschbam), ähnlich Hoffmann und die NJPS.
+  - *Gemischt:* HALOT nach einem akkadischen Verb für das Zubereiten eines Suds, ähnlich Buber-Rosenzweig („wohlvermengt“).
+- **Das rätselhafte Wort „tufine“** (tufine, תֻּפִינֵי): Es steht nur hier. HALOT nennt Bedeutung und Herkunft unsicher.
+  - *Von „backen“* (אפה): Dann fehlt ein Alef. Raschbam nennt dafür Beispiele, so Jesaja 13,20, wo *jahel* (יַהֵל) für *ja'ahel* steht, „er zeltet“. Raschi und Hirsch: mehrfach gebacken. Hoffmann und Buber-Rosenzweig: halb gebacken. So lasen nach Ibn Esra die Alten, die zwei Wörter darin fanden, *te'afe na*.
+  - *Von „zerteilen“:* Die Peschitta hört wohl ein Verb: „brich es in Stücke“.
+  - **Davon hängt ab, ob das Wort die Backart nennt oder das Zerteilen.**
 - **„Du“** (tewi'enna … takriw, תְּבִיאֶנָּה … תַּקְרִיב): „*Du* bringst es“. Angeredet ist Aharon (Ibn Esra).
 
 **Für Profis**
@@ -221,8 +231,7 @@ Schlagworte: Seltene Wörter · Speisen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Der Gesalbte an seiner Stelle von seinen Söhnen“** (ha-maschiach tachtaw mi-banaw, הַמָּשִׁיחַ תַּחְתָּיו מִבָּנָיו): Raschi stellt um: „der *aus seinen Söhnen* an seiner Stelle Gesalbte“. *Tachat* heißt „unter“, aber auch „anstelle von“. Zum Titel siehe 4,3.
-- **Gesetz oder Anteil?** (chok olam, חָק־עוֹלָם) Dieselben Worte wie in Vers 11, dort für die Priester, hier „für den EWIGEN“. Milgrom versteht einen dauernden *Anteil*, der Gott gehört. Daʿat Mikra versteht ein ewiges *Gesetz*.
-- **Übersetzungen:** *Anteil, Abgabe*: Hirsch („Tribut“), Hoffmann („Gebühr“). *Gesetz*: NJPS.
+- **Gesetz oder Anteil?** (chok olam, חָק־עוֹלָם) Dieselben Worte wie in Vers 11, dort für die Priester, hier „für den EWIGEN“. Ein dauernder *Anteil*, der Gott gehört: Milgrom, ähnlich Hirsch und Hoffmann. Ein ewiges *Gesetz*: Daʿat Mikra, NJPS.
 
 Schlagworte: Übersetzungsfrage
 
@@ -230,7 +239,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Ein Ganzes soll es sein“** (kalil tihje, כָּלִיל תִּהְיֶה): In Vers 15 sagte *kalil*, *wie* das Opfer verbrannt wird. Hier ist es das Prädikat: Das Opfer *ist* ein Ganzes. Buber-Rosenzweig sagt „eine Gänze“, Hoffmann „Ganz-Opfer“. Ibn Esra nennt den Grund: Wie könnte der Priester seine eigene Gabe essen?
+- **„Ein Ganzes soll es sein“** (kalil tihje, כָּלִיל תִּהְיֶה): In Vers 15 sagte *kalil*, *wie* das Opfer verbrannt wird. Hier *ist* das Opfer selbst ein Ganzes, bei Buber-Rosenzweig „eine Gänze“. Ibn Esra nennt den Grund: Wie könnte der Priester seine eigene Gabe essen?
 
 ## Levitikus 6,17
 
@@ -242,7 +251,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Wird geschlachtet“** (tischachet, תִּשָּׁחֵט): Nifal von „schlachten“, zweimal in einem Vers. Erst steht es für das Ganzopfer, dann für das Sündopfer.
+- **„Wird geschlachtet“** (tischachet, תִּשָּׁחֵט): Zweimal in einem Vers. Erst steht es für das Ganzopfer, dann für das Sündopfer.
 
 **Für Fortgeschrittene**
 
@@ -256,7 +265,11 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Der Priester, der „chattat macht“** (ha-mechatte otah, הַמְחַטֵּא אֹתָהּ): Partizip Piel von חטא. Im Qal heißt die Wurzel „sündigen“, hier fast das Gegenteil. Waltke leitet das Verb vom Nomen ab: „den *chattat* darbringen“ (Waltke S. 412). Raschi ähnlich: durch dessen Dienst es zum *chattat* wird. Targum Onkelos denkt an das Blut: „der mit ihrem Blut Sühne schafft“. Ibn Esra kennt „der die Sünde entfernt“ und berichtet, dass viele „reinigen“ verstehen, wie in Psalm 51,9. Zum Streit um den Namen siehe 4,3.
+- **Der Priester, der „chattat macht“** (ha-mechatte otah, הַמְחַטֵּא אֹתָהּ): In der einfachen Form heißt die Wurzel חטא „sündigen“, hier im Piel fast das Gegenteil.
+  - *Den chattat darbringen:* Waltke leitet das Verb vom Nomen ab (S. 412). Raschi ähnlich: durch dessen Dienst es zum *chattat* wird.
+  - *Sühne schaffen:* Targum Onkelos denkt an das Blut.
+  - *Reinigen:* So verstehen nach Ibn Esra viele, wie in Psalm 51,9.
+  - Zum Streit um den Namen siehe 4,3.
 - **Isst nur dieser eine?** (jochalenna, יֹאכֲלֶנָּה) Vers 22 erlaubt es jedem Mann unter den Priestern. Raschi versteht darum: jeder, der zu diesem Dienst *fähig* ist. Wer beim Sprengen des Blutes unrein war, erhält nichts.
 
 Schlagworte: Opfer · Wortbedeutung
@@ -265,14 +278,12 @@ Schlagworte: Opfer · Wortbedeutung
 
 **Für Anfänger**
 
-- **„Du sollst waschen“** (techabbes, תְּכַבֵּס): Piel von כבס. So heißt das Waschen von *Kleidern*. Für den Körper gibt es ein anderes Verb, *rachaz*.
+- **„Du sollst waschen“** (techabbes, תְּכַבֵּס): So heißt das Waschen von *Kleidern*. Für den Körper gibt es ein anderes Verb, *rachaz*.
 
 **Für Fortgeschrittene**
 
-- **„Es spritzt“, nicht „er sprengt“** (jisse, יִזֶּה): Bisher stand diese Wurzel im Hifil: *hisa*, „spritzen *lassen*“ (4,6). Hier ist es Qal: Das Blut spritzt von selbst. Der erste Vokal zeigt den Unterschied: *jisse* mit *i*, im Hifil *jasse* mit *a*, wie in 16,14 (יַזֶּה). Ibn Esra vergleicht 2 Könige 9,33, wo Blut an die Wand spritzt. Luzzatto umschreibt „springen“.
-- **Was wird gewaschen?** (ascher jisse aleha, אֲשֶׁר יִזֶּה עָלֶיהָ) *Aleha*, „auf ihr“, ist weiblich. *Beged*, „Kleid“, gilt sonst als männlich. Ibn Esra erwägt deshalb drei Wege: „Kleid“ könne beide Geschlechter haben; es fehle das Wort „Ort“, also „die Stelle, auf die es spritzt“; oder „ihr“ meine das Fleisch. Raschi versteht ebenfalls die *Stelle* des Flecks. **Davon hängt ab, ob das ganze Kleid zu waschen ist oder nur der Fleck.**
-- **Übersetzungen:** „Das, worauf es spritzt“: Hirsch, Hoffmann, ähnlich Buber-Rosenzweig. *Die bespritzte Stelle*: NJPS.
-- **„Alles, was berührt“** (kol ascher jigga, כֹּל אֲשֶׁר־יִגַּע): Siehe Vers 11.
+- **„Es spritzt“, nicht „er sprengt“** (jisse, יִזֶּה): Bisher hieß diese Wurzel „spritzen *lassen*“ (4,6). Hier spritzt das Blut von selbst. Der erste Vokal zeigt es: *jisse* mit *i* (Qal), nicht *jasse* mit *a* (Hifil), wie in 16,14 (יַזֶּה). Ibn Esra vergleicht 2 Könige 9,33, wo Blut an die Wand spritzt.
+- **Was wird gewaschen?** (ascher jisse aleha, אֲשֶׁר יִזֶּה עָלֶיהָ) *Aleha*, „auf ihr“, ist weiblich. *Beged*, „Kleid“, gilt sonst als männlich. Ibn Esra erwägt drei Wege: „Kleid“ könne beide Geschlechter haben; es fehle das Wort „Ort“, also „die Stelle, auf die es spritzt“; oder „ihr“ meine das Fleisch. Auch Raschi und die NJPS verstehen die *Stelle* des Flecks. **Davon hängt ab, ob das ganze Kleid zu waschen ist oder nur der Fleck.**
 
 **Für Profis**
 
@@ -288,7 +299,7 @@ Schlagworte: Verbstämme · Geschlecht der Wörter · Textvarianten
 **Für Anfänger**
 
 - **„Tongefäß“** (cheli cheres, כְלִי־חֶרֶשׂ): *Cheres* ist gebrannter Ton. Ton saugt sich voll, Kupfer nicht. Darum wird das eine zerbrochen, das andere gereinigt. Raschi: Aus Ton geht das Aufgesogene nie mehr heraus.
-- **„Gekocht wird … gekocht wurde“** (tewuschal … buschala, תְּבֻשַּׁל … בֻּשָּׁלָה): Zweimal Pual, das Passiv zum Piel. Erst steht das Imperfekt, dann das Perfekt.
+- **„Gekocht wird … gekocht wurde“** (tewuschal … buschala, תְּבֻשַּׁל … בֻּשָּׁלָה): Dasselbe Verb in zwei Formen. Kupfer wird gereinigt, *nachdem* darin gekocht wurde.
 
 **Für Fortgeschrittene**
 
@@ -308,11 +319,12 @@ Schlagworte: Passiv · Masora · Haushalt
 
 **Für Anfänger**
 
-- **„Von dessen Blut hineingebracht wird“** (juwa mi-damah, יוּבָא מִדָּמָהּ): Hofal von „kommen“ (בוא): „gebracht werden“. Das Subjekt ist „*etwas von* ihrem Blut“. *Min*, „von“, genügt dafür.
+- **„Von dessen Blut hineingebracht wird“** (juwa mi-damah, יוּבָא מִדָּמָהּ): In dem Verb steckt „kommen“ (בוא), hier „gebracht werden“. Das kleine *mi-*, „von“, genügt für „*etwas von* ihrem Blut“.
 
 **Für Fortgeschrittene**
 
-- **„Im Heiligtum“** (ba-kodesch, בַּקֹּדֶשׁ): *Kodesch* ist hier ein Ort. Ibn Esra bemerkt, dass das Wort mitwandert: Der Hof ist heilig gegenüber dem Lager, der Raum vor dem Vorhang ist es gegenüber dem Hof. Hier ist dieser Raum gemeint.
-- **Welche Opfer?** (kol chattat, כָל־חַטָּאת) Raschbam: die, bei denen das Blut nach drinnen kommt, wie beim Hohepriester (4,5) und beim ganzen Volk (4,16). Sie werden verbrannt, wie 4,12 sagt. Das Verb ist *saraf*, das gewöhnliche „verbrennen“, nicht *hiktir*. „Im *Feuer*“ steht betont vor dem Verb (ba-esch tissaref, בָּאֵשׁ תִּשָּׂרֵף).
+- **„Im Heiligtum“** (ba-kodesch, בַּקֹּדֶשׁ): *Kodesch* ist hier ein Ort. Nach Ibn Esra wandert das Wort mit: Der Hof ist heilig gegenüber dem Lager, der Raum vor dem Vorhang gegenüber dem Hof. Hier ist dieser Raum gemeint.
+- **Welche Opfer?** (kol chattat, כָל־חַטָּאת) Raschbam: die, deren Blut nach drinnen kommt, wie beim Hohepriester (4,5) und beim ganzen Volk (4,16). Sie werden verbrannt, wie 4,12 sagt. Das Verb ist *saraf*, das gewöhnliche „verbrennen“, nicht *hiktir* wie am Altar. „Im *Feuer*“ steht betont vor dem Verb (ba-esch tissaref, בָּאֵשׁ תִּשָּׂרֵף).
 
 Schlagworte: Opfer · Heiligkeit
+

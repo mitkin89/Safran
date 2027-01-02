@@ -9,8 +9,7 @@
 
 - **„Und der Mensch hatte erkannt“:** Subjekt vor dem Verb. So beginnt ein neuer Abschnitt mit einem Hintergrund (Waltke S. 129, Merwe S. 190). Hirsch übersetzt deshalb mit „hatte“. Raschi zur Stelle folgert: Kajin wurde noch vor der Vertreibung aus dem Garten gezeugt.
 - **„Einen Mann *mit* dem EWIGEN“** (et, אֶת־יְהוָה): *Et* ist hier nicht das Objektzeichen, sondern „mit“: „mit Hilfe des EWIGEN“ (Waltke S. 195). HALOT nennt die Stelle unsicher und stellt zwei Deutungen vor: mit Gottes Hilfe einen Mann „bekommen“ oder zusammen mit Gott einen Mann „hervorgebracht“. Für die erste sprechen auch die alten Übersetzungen. Für die zweite verweist Cassuto auf 14,19, wo dasselbe Verb vom Schöpfer steht. Hendel nennt den Namen Elkana, „Gott hat hervorgebracht“.
-- **Übersetzungen:** „*Mit* dem Ewigen“: Hirsch, Buber-Rosenzweig, Alter, „mit seiner *Hilfe*“: Wenham und die jüdische NJPS. „*Von* dem EWIGEN“: Hamilton, ähnlich Targum Onkelos. Hamilton stützt sich auf 49,25, wo *et* neben „von“ steht, und auf einen akkadischen Namen, der „Ich habe ihn von Gott gekauft“ bedeutet. *Für* den Ewigen, also als Gabe an ihn: Peschitta. **Davon hängt ab, ob Gott hier Helfer, Geber oder Empfänger ist.**
-- **„Erworben“ oder „hervorgebracht“?** Für „erworben, gewonnen“ entscheiden sich Wenham, Hamilton und die NJPS, für „hervorgebracht“ die NRSV und die REB.
+- **Übersetzungen:** „*Mit* dem EWIGEN“, als Helfer: Hirsch, Alter, Wenham. „*Von* dem EWIGEN“, als Geber: Hamilton, ähnlich Targum Onkelos. In 49,25 steht *et* neben „von“. „*Für* den EWIGEN“, als Gabe an ihn: Peschitta. **Davon hängt ab, ob Gott hier Helfer, Geber oder Empfänger ist.**
 
 Schlagworte: Namen · Wortspiel · et
 
@@ -24,7 +23,6 @@ Schlagworte: Namen · Wortspiel · et
 **Für Fortgeschrittene**
 
 - **Über Kreuz gebaut:** „Es wurde Hewel Hirte, und Kajin war Ackerbauer.“ Die Verse 2 bis 5 wechseln immer wieder: Kajin, Hewel, Hewel, Kajin. Es geht um den Gegensatz, nicht um die Reihenfolge (Joüon S. 362).
-- **„Seinen Bruder, *den* Hewel“:** „Et“ steht vor beiden Wörtern (Joüon § 131i, Waltke S. 232).
 
 ## Genesis 4,3
 
@@ -36,7 +34,7 @@ Schlagworte: Namen · Wortspiel · et
 **Für Fortgeschrittene**
 
 - **Was fehlt:** Bei Kajin steht nur „von der Frucht“. Bei Hewel folgen „von den Erstlingen“ und „von ihrem Fett“.
-- **Übersetzungen:** Wenham übersetzt „nach einem *Jahr*“. *Jamim*, „Tage“, kann ein volles Jahr meinen, so in Levitikus 25,29. Die Brüder kämen dann am Ende des Erntejahres. Die anderen bleiben bei „nach einiger Zeit“.
+- **„Nach einiger Zeit“ oder „nach einem Jahr“?** Wenham übersetzt „nach einem *Jahr*“. *Jamim*, „Tage“, kann ein volles Jahr meinen, so in Levitikus 25,29. Die Brüder kämen dann am Ende des Erntejahres.
 
 ## Genesis 4,4
 
@@ -60,18 +58,13 @@ Schlagworte: Namen · Wortspiel · et
 
 **Für Fortgeschrittene**
 
-- **Unpersönlich:** Subjekt von „es wurde heiß“ ist kein Wort im Satz. So redet das Hebräische gern von Gefühlen (Joüon S. 523).
-- **Übersetzungen:** Hamilton sagt nicht „zornig“, sondern „niedergeschlagen“ (*depressed*), die NJPS „bekümmert“ (*distressed*). Ihr Grund: „Es wurde ihm heiß“ steht hier ohne „Nase“ (af), und erst die „heiße Nase“ meint sicher den Zorn. Mathews hält das für zu modern gedacht. Wenham und Alter bleiben beim Zorn.
+- **Übersetzungen:** Zornig: Wenham, Alter. „*Niedergeschlagen*“ oder „*bekümmert*“: Hamilton, die NJPS. Ihr Grund: „Es wurde ihm heiß“ steht hier ohne „Nase“ (af), und erst die „heiße Nase“ meint sicher den Zorn.
 
 ## Genesis 4,6
 
 **Für Anfänger**
 
-- **„Warum?“** (lamma, לָמָּה): „Zu was?“, aus *le-* und *ma*.
-
-**Für Fortgeschrittene**
-
-- **„Ist gefallen“:** Das Perfekt meint einen Zustand, der noch andauert (Joüon § 112e, Waltke S. 484).
+- **„Warum?“** (lamma, לָמָּה): Wörtlich „zu was?“, aus *le-* und *ma*. Gott fragt zweimal „warum“ und nimmt dabei die Worte aus Vers 5 auf: das Heißwerden und das gefallene Gesicht.
 
 ## Genesis 4,7
 
@@ -82,16 +75,16 @@ Schlagworte: Namen · Wortspiel · et
 
 **Für Fortgeschrittene**
 
-- **„Erheben“** (se'et, שְׂאֵת): Ein einziges Wort ohne Ergänzung. Was wird erhoben? Das Gesicht, das gefallen ist? So versteht es HALOT. Oder die Schuld, also „Vergebung“?
+- **„Erheben“** (se'et, שְׂאֵת): Ein einziges Wort ohne Ergänzung. Was wird erhoben?
+  - *Das Gesicht,* das gefallen ist: So versteht es HALOT.
+  - *Die Schuld,* also „Vergebung“: Wenham, Targum Onkelos.
+  - *Das Opfer:* „ob du gut darbringst oder nicht“ (Alter).
+  - *Kajins eigener Vorzug,* den er gut gebrauchen soll: Hirsch.
 - **Ein anderer Satz in der Septuaginta:** „Wenn du richtig darbringst, aber nicht richtig teilst (διέλῃς), hast du nicht gesündigt? Sei ruhig!“ (ἡσύχασον) Sie deutet dieselben Buchstaben anders: *petach*, „Tür“, als „zerteilen“, „Sünde“ als „du hast gesündigt“, „lagernd“ als Befehl.
 - **„Sünde“ weiblich, „lagernd“ männlich** (rowez, רֹבֵץ): Gesenius versteht *rowez* als Nomen, „ein Lauerer“, wie ein Raubtier an der Tür (§ 145u, § 132h). Dann passen auch die männlichen Formen danach: „*sein* Verlangen“, „über *ihn* herrschen“. Cassuto vergleicht ein akkadisches Wort für einen Dämon. Hendel wendet ein: Das Hebräische kennt keinen solchen Dämon. Er vergleicht den Löwen in 49,9.
 - **Fast wörtlich 3,16:** Verlangen und Herrschen, jetzt zwischen der Sünde und Kajin. Das Wort „Verlangen“ (teschuka) steht sonst nur noch in Hoheslied 7,11. Die Masora verbindet beide Stellen: „sein Verlangen“ gibt es zweimal, hier und dort (Vatikan, hebr. Hs. 14).
-- **„Du wirst“, „du sollst“ oder „du kannst“ herrschen** (timschol, תִּמְשָׁל): Die Form lässt alle drei zu. **Davon hängt ab, ob der Satz Vorhersage, Gebot oder Ermutigung ist.**
-- **Übersetzungen:** „Du *sollst*“: ähnlich Buber-Rosenzweig („walte ihm ob“), Wenham („du musst“). „Du *kannst*“: die NJPS. „Du *wirst*“: Alter. Raschi zur Stelle: „Wenn du willst, wirst du sie überwinden.“
-- **Der ganze Vers:** Kaum einer wird so verschieden übersetzt.
-  - *Se'et:* „Vergebung“ (Wenham, ebenso Targum Onkelos), „Erhebung“ (NJPS: *uplift*), „Annahme“ (Hamilton), der eigene „Vorzug“, den Kajin gut gebrauchen soll (Hirsch). Alter zieht das Wort zum Opfer: „ob du gut darbringst oder nicht“.
-  - *Rowez:* „Sünde ist ein *Dämon*, der an der Tür kauert“ (REB). Hamilton sagt „ein Lauerer“.
-  - *Der Schluss:* Fast alle geben Kajin die Herrschaft über die Sünde. Die NEB dreht es um: Kajin wird von *ihr* beherrscht. Dafür muss sie aber den Text ändern; Hamilton zählt mindestens fünf Eingriffe.
+- **„Du wirst“, „du sollst“ oder „du kannst“ herrschen** (timschol, תִּמְשָׁל): Die Form lässt alle drei zu. „Du *wirst*“: Alter. „Du *musst*“: Wenham. „Du *kannst*“: die NJPS. Raschi zur Stelle: „Wenn du willst, wirst du sie überwinden.“ **Davon hängt ab, ob der Satz Vorhersage, Gebot oder Ermutigung ist.**
+- **Wer herrscht über wen?** Fast alle geben Kajin die Herrschaft über die Sünde. Die NEB dreht es um: Kajin wird von *ihr* beherrscht. Dafür muss sie aber den Text ändern; Hamilton zählt mindestens fünf Eingriffe.
 
 **Für Profis**
 
@@ -112,9 +105,7 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Bildsprache · Textvarianten
 **Für Fortgeschrittene**
 
 - **Was sagte Kajin?** Nach „Kajin sprach zu Hewel“ (wajomer, וַיֹּאמֶר) folgt im masoretischen Text keine Rede. Der samaritanische Text hat: „Lass uns aufs Feld gehen.“ Ebenso die Septuaginta (διέλθωμεν εἰς τὸ πεδίον) und ähnlich die Peschitta. HALOT urteilt: *Amar* heißt sonst nie „reden“, ohne dass der Inhalt folgt. Hier fehle also etwas.
-- **Übersetzungen:** Die Lücke bleibt: Buber-Rosenzweig („Kajin sprach zu Habel, seinem Bruder. Aber dann …“) und die NJPS, die drei Punkte setzt. Kajin „sagte *dies*“, nämlich Gottes Worte an ihn: Hirsch. „Lass uns aufs Feld gehen“ ergänzt Alter. Hamilton braucht keine Ergänzung: „Kajin *hielt Ausschau* nach Hewel.“ Er folgt M. Dahood. Im Akkadischen und Ugaritischen heißt das verwandte Verb „sehen“.
-- **„Als sie auf dem Feld waren“** (bihjotam, בִּהְיוֹתָם): *Be-* mit Infinitiv: während sie dort waren (Joüon S. 588, Waltke S. 604).
-- **„Hewel, sein Bruder“:** Der Name zuerst, dann der Bruder. In Vers 2 war es umgekehrt (Joüon § 131j).
+- **Übersetzungen:** Die Lücke bleibt: Buber-Rosenzweig, NJPS. Ergänzt wird „Lass uns aufs Feld gehen“: Alter. Kajin „sagte *dies*“, nämlich Gottes Worte an ihn: Hirsch. „Kajin *hielt Ausschau* nach Hewel“: Hamilton, denn im Akkadischen und Ugaritischen heißt das verwandte Verb „sehen“.
 
 **Für Profis**
 
@@ -123,18 +114,17 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Bildsprache · Textvarianten
   - *Wie kam es dazu?* Wenn er ausfiel, sprang wohl das Auge: „Feld“ steht am Ende beider Sätze (Wenham). Oder „Kajin … Hewel, sein Bruder“, das im Vers zweimal vorkommt, führte in die Irre (Hendel). Wenn er ergänzt wurde, füllte jemand eine Lücke, die jeden Leser stört.
   - *Urteil:* Umstritten. Hendel hält den Satz für ursprünglich, weil so viele Zeugen ihn kennen und nach „er sagte“ sonst immer eine Rede folgt. Cassuto hält ihn für ergänzt, weil die Fassungen im Wortlaut schwanken. Auch Wenham kann sich gut vorstellen, dass Kajins Worte nie dastanden: Die Erzählung eilt zur Tat.
 
-Schlagworte: Textvarianten · Infinitiv
+Schlagworte: Textvarianten
 
 ## Genesis 4,9
 
 **Für Anfänger**
 
 - **„Wo?“** (e, אֵי): Verwandt mit „Wo bist du?“ in 3,9.
-- **„Hüter“** (schomer, שֹׁמֵר): Partizip von „hüten“, wie in 2,15.
+- **„Hüter“** (schomer, שֹׁמֵר): Von „hüten“ (שׁמר). Mit demselben Verb bekam der Mensch in 2,15 den Auftrag, den Garten zu hüten.
 
 **Für Fortgeschrittene**
 
-- **„Ich weiß nicht“** (lo jadati, לֹא יָדַעְתִּי): Perfekt mit Gegenwartssinn (Gesenius § 106g).
 - **„Bin ich der Hüter meines Bruders?“** Eine Frage, die „nein“ meint (Gesenius § 150d). Das betonte „Hüter“ steht vorn, das „ich“ am Ende.
 - **Frage oder „der Hüter“?** (ha-schomer, הֲשֹׁמֵר): Das He am Anfang ist das Fragezeichen, nicht der Artikel. Der Artikel würde das Schin verdoppeln, wie in Psalm 146,6 („der Hüter“). Die Masora merkt die Form ohne Punkt eigens an: „einmalig“ (Vatikan, hebr. Hs. 14).
 
@@ -158,33 +148,34 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **„*Vom* Erdboden“** (min, מִן): „Weg vom Erdboden“ oder „vom Erdboden her“? Beides ist möglich. Cassuto hört Vers 10 als Spiegelbild: Vom Erdboden *her* kam die Klage, von dort kommt nun der Fluch. Raschi zur Stelle versteht einen Vergleich: „*mehr* als der Erdboden“.
-- **Übersetzungen:** *Weg* vom Boden: Buber-Rosenzweig, ebenso HALOT; Hamilton noch deutlicher: „*verbannt* vom Boden“. *Durch* den Boden: Alter, „verflucht durch den Boden, der seinen Mund aufriss“.
-- **„Der seinen Mund aufgetan hat“:** Ein Nebensatz, der nichts unterscheidet, sondern nur hinzufügt (Joüon S. 558).
+- **„*Vom* Erdboden“** (min, מִן): Das kleine Wort lässt mehrere Deutungen zu.
+  - *Weg vom Boden,* also verbannt: Buber-Rosenzweig, Hamilton, HALOT.
+  - *Vom Boden her:* Cassuto hört Vers 10 als Spiegelbild. Von dort kam die Klage, von dort kommt nun der Fluch. Ähnlich Alter: „verflucht *durch* den Boden“.
+  - *Mehr als der Boden:* Raschi zur Stelle versteht einen Vergleich.
 
 ## Genesis 4,12
 
 **Für Anfänger**
 
-- **„Unstet und flüchtig“** (na wanad, נָע וָנָד): Zwei Wörter, die sich fast reimen. Die Septuaginta denkt an den Zustand Kajins: „seufzend und zitternd“ (στένων καὶ τρέμων).
+- **„Unstet und flüchtig“** (na wanad, נָע וָנָד): Zwei Wörter, die sich fast reimen.
 
 **Für Fortgeschrittene**
 
-- **„Er wird nicht mehr geben“** (lo tosef tet, לֹא־תֹסֵף תֵּת): „Hinzufügen“ für „noch einmal“, wie in Vers 2. Die kurze Form *tosef* ist nach *lo* ungewöhnlich. Joüon hält sie für eine alte Kal-Form (S. 179), Gesenius denkt an einen Jussiv (§ 109h).
-- **„Du wirst … *sein*“:** „Sein“ mit Partizip drückt einen Dauerzustand aus (vgl. Joüon § 121e).
-- **Übersetzungen:** Buber-Rosenzweig ahmen den Klang nach: „schwank und schweifend“. Hamilton, Wenham und Alter machen aus den zwei Wörtern *einen* Begriff: „ein ruheloser Wanderer“, „ein umherirrender Flüchtling“. Zwei verbundene Wörter für eine Sache nennt man *Hendiadyoin*.
+- **Übersetzungen:** Zwei Wörter für *eine* Sache (*Hendiadyoin*): „ein ruheloser Wanderer“, so Hamilton, ähnlich Wenham und Alter. Die Septuaginta denkt nicht ans Wandern, sondern an Kajins Zustand: „seufzend und zitternd“ (στένων καὶ τρέμων).
 
 ## Genesis 4,13
 
 **Für Anfänger**
 
-- **„Zu groß, um sie zu tragen“** (gadol … mi-neso, גָּדוֹל … מִנְּשֹׂא): „Groß *von* tragen weg“. Der Vergleich mit *min* wie in 3,1.
+- **„Zu groß, um sie zu tragen“** (gadol … mi-neso, גָּדוֹל … מִנְּשֹׂא): Wörtlich „groß *von* tragen weg“. So sagt das Hebräische „zu groß“.
 
 **Für Fortgeschrittene**
 
-- **„Schuld“ oder „Strafe“?** (awon, עָוֹן): Das Wort meint beides, die Tat und ihre Folge. Joüon (S. 409) und Waltke (S. 266) übersetzen „Strafe“, ebenso HALOT an dieser Stelle. *Nasa* heißt „tragen“ und auch „vergeben“. Für „Strafe“ spricht nach Hendel Vers 14: Dort klagt Kajin nur über die Folgen. Für „Schuld“ spricht nach Cassuto der Sprachgebrauch: „Schuld tragen“, von Gott gesagt, heißt „vergeben“. **Kajin sagt also entweder „Meine Strafe ist nicht zu ertragen“ oder „Meine Schuld ist zu groß, um vergeben zu werden“.**
-- **Übersetzungen:** „Strafe“: Alter, die NJPS, Wenham, Hamilton. „Schuld“ oder „Sünde“: Hirsch, ähnlich Buber-Rosenzweig („Verfehlung“). Sie alle bleiben bei „tragen“. „Vergeben“ (ἀφεθῆναι): Targum Onkelos, Septuaginta, Peschitta. Raschi zur Stelle liest den Satz als Frage: Kann Gott, der die ganze Welt trägt, meine Schuld nicht tragen?
-- **Trägt ein Mensch oder Gott?** Wenham begründet „Strafe“ mit dem Sprachgebrauch: Trägt ein *Mensch* „Awon“, so büßt er. Nur wenn *Gott* ihn trägt, heißt es „vergeben“.
+- **„Schuld“ oder „Strafe“?** (awon, עָוֹן): Das Wort meint beides, die Tat und ihre Folge. Auch *nasa* hat zwei Bedeutungen: „tragen“ und „vergeben“.
+  - *Strafe:* Dafür spricht nach Hendel Vers 14. Dort klagt Kajin nur über die Folgen. Wenham ergänzt: Trägt ein *Mensch* „Awon“, so büßt er. Nur wenn *Gott* ihn trägt, heißt es „vergeben“.
+  - *Schuld:* Cassuto versteht den Satz von Gott, der „Schuld trägt“, also vergibt.
+  - **Kajin sagt also entweder „Meine Strafe ist nicht zu ertragen“ oder „Meine Schuld ist zu groß, um vergeben zu werden“.**
+- **Übersetzungen:** „Strafe“: Alter, Wenham, Hamilton. „Schuld“ oder „Sünde“, aber mit „tragen“: Hirsch, ähnlich Buber-Rosenzweig. „Vergeben“ (ἀφεθῆναι): Septuaginta, Targum Onkelos. Raschi zur Stelle liest eine Frage: Kann Gott, der die ganze Welt trägt, meine Schuld nicht tragen?
 
 Schlagworte: Übersetzungsfrage · Vergleich
 
@@ -192,28 +183,27 @@ Schlagworte: Übersetzungsfrage · Vergleich
 
 **Für Anfänger**
 
-- **„Heute“** (ha-jom, הַיּוֹם): Wörtlich „*der* Tag“.
-- **„Jeder, der mich findet“** (kol moz'i, כָל־מֹצְאִי): Partizip mit der Endung „mein“: „jeder mein Finder“.
+- **„Du vertreibst mich“** (geraschta, גֵּרַשְׁתָּ): Dasselbe Verb wie bei der Vertreibung aus dem Garten (3,24).
+- **„Jeder, der mich findet“** (kol moz'i, כָל־מֹצְאִי): Wörtlich „jeder mein Finder“. Das „mein“ steckt in der Endung *-i*.
 
 **Für Fortgeschrittene**
 
-- **„Du vertreibst mich“** (geraschta, גֵּרַשְׁתָּ): Der Form nach „du hast vertrieben“. Joüon versteht es als etwas, das eben jetzt geschieht (§ 112f). Dasselbe Verb wie in 3,24.
 - **Wer mich findet, tötet oder lebt:** „Mich findend“ (moz'i, מֹצְאִי) steht nach der Masora nur zweimal (Vatikan, hebr. Hs. 14). In Sprüche 8,35 spricht die Weisheit: Wer *mich* findet, hat Leben gefunden.
 
 ## Genesis 4,15
 
 **Für Anfänger**
 
-- **„Siebenfach“** (schiw'atajim, שִׁבְעָתַיִם): „Sieben“ mit einer Endung, die wie eine Zweizahl aussieht (Joüon § 100o).
-- **„Zeichen“** (ot, אוֹת): Der Text sagt nicht, welches.
+- **„Siebenfach“** (schiw'atajim, שִׁבְעָתַיִם): In dem Wort steckt „sieben“. Die Endung *-ajim* steht sonst bei Paaren.
+- **„Zeichen“** (ot, אוֹת): Der Text sagt nicht, welches. Es steht „*für* Kajin“, also zu seinem Schutz.
 
 **Für Fortgeschrittene**
 
 - **„Dass ihn nicht erschlage“** (hakkot oto, הַכּוֹת־אֹתוֹ): Das „ihn“ steht als eigenes Wort. Mit angehängter Endung hätte man auch „damit *er* nicht schlägt“ verstehen können (Gesenius § 117e, Joüon § 124g).
-- **„Darum“ oder „nicht so“?** (lachen, לָכֵן): Das Wort leitet die Antwort auf Kajins Klage ein. Septuaginta und Peschitta lasen es als zwei Wörter, *lo chen* (לא כן): „Nicht so!“ (οὐχ οὕτως) Dann widerspricht Gott der Angst Kajins.
-- **Übersetzungen:** Alter: „darum“. Wenham: „weil es so ist“. Hamilton hört Widerspruch: „im Gegenteil“.
-- **An wem wird gerächt?** (jukkam, יֻקָּם): Dieselben Buchstaben stehen nach der Masora dreimal (Vatikan, hebr. Hs. 14): hier, in Vers 24 und in Exodus 21,21. In Vers 24 wird *für* Kajin gerächt. In Exodus 21,21 geht es um den Täter, den die Strafe trifft. So versteht HALOT es auch hier: Die Rache trifft den, der Kajin erschlägt. Raschi zur Stelle versteht es anders: Kajin selbst wird bestraft, aber erst nach sieben Generationen. So wohl auch Hirsch.
-- **Ein schützendes Zeichen:** „*Für* Kajin“ (le-kajin): Es steht zu seinem Schutz.
+- **„Darum“ oder „nicht so“?** (lachen, לָכֵן): Das Wort leitet die Antwort auf Kajins Klage ein. Septuaginta und Peschitta lasen es als zwei Wörter, *lo chen* (לא כן): „Nicht so!“ (οὐχ οὕτως) Dann widerspricht Gott der Angst Kajins. So auch Hamilton: „im Gegenteil“. Alter bleibt bei „darum“.
+- **An wem wird gerächt?** (jukkam, יֻקָּם): Dieselben Buchstaben stehen nach der Masora dreimal (Vatikan, hebr. Hs. 14): hier, in Vers 24 und in Exodus 21,21.
+  - *Am Mörder Kajins:* so HALOT. Auch in Exodus 21,21 geht es um den Täter, den die Strafe trifft.
+  - *An Kajin selbst,* aber erst nach sieben Generationen: so Raschi zur Stelle, wohl auch Hirsch.
 
 **Für Profis**
 
@@ -229,33 +219,28 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Nod“** (נוֹד): Klingt an „flüchtig“ (nad) an: das Land der Heimatlosigkeit.
-
-**Für Fortgeschrittene**
-
-- **„Von vor dem Angesicht“** (mi-lifne, מִלִּפְנֵי): Drei Teile in einem Wort: „von“, „zu“, „Gesicht“.
-- **„Östlich von Eden“** (kidmat, קִדְמַת): Eine Ortsangabe ohne Präposition (Joüon S. 429).
+- **„Weg vom Angesicht“** (mi-lifne, מִלִּפְנֵי): Drei Teile in einem Wort: „von“, „zu“, „Gesicht“. Auch in Vers 14 sprach Kajin von Gottes Angesicht.
 
 ## Genesis 4,17
 
 **Für Anfänger**
 
-- **„Er war dabei, eine Stadt zu bauen“** (wajehi bone ir, וַיְהִי בֹּנֶה עִיר): „Sein“ mit Partizip für eine längere Tätigkeit.
+- **„Er war dabei, eine Stadt zu bauen“** (wajehi bone ir, וַיְהִי בֹּנֶה עִיר): Nicht einfach „er baute“, sondern wörtlich „er war bauend“. Das betont die Dauer. Der Unstete aus Vers 12 baut an etwas Bleibendem.
 
 **Für Fortgeschrittene**
 
-- **Warum nicht einfach „er baute“?** Die Umschreibung betont die Dauer (Joüon § 121f). Der Unstete aus Vers 12 baut an etwas Bleibendem.
-- **Übersetzungen:** Buber-Rosenzweig, Hamilton und Alter machen daraus einen Beruf: Kajin wurde „*Erbauer* einer Stadt“. Wenham widerspricht. Die Vokale zeigen eine Handlung an: „Er war dabei zu bauen.“
+- **Übersetzungen:** Ein Beruf, „*Erbauer* einer Stadt“: Buber-Rosenzweig, Hamilton, Alter. Eine Tätigkeit, „er war dabei zu bauen“: Wenham. Er beruft sich auf die Vokale.
 - **Wer baut?** Zuletzt genannt ist Chanoch. Erst die Fortsetzung „nach dem Namen *seines Sohnes*“ zeigt, dass Kajin gemeint ist.
 
 ## Genesis 4,18
 
 **Für Anfänger**
 
-- **„Es wurde geboren“** (wajiwaled, וַיִּוָּלֵד): Nifal von „gebären“.
+- **„Es wurde geboren“** (wajiwaled, וַיִּוָּלֵד): In dem Wort steckt „gebären“ (ילד). Genannt werden nur die Väter und die Söhne, keine Mutter.
 
 **Für Fortgeschrittene**
 
-- **Passiv mit „et“:** „Dem Chanoch wurde *den* Irad geboren.“ Trotz des Passivs steht das Objektzeichen (Gesenius § 121b, Joüon § 128b, Waltke S. 182).
+- **Passiv mit „et“:** „Dem Chanoch wurde *den* Irad geboren.“ Trotz des Passivs steht das Objektzeichen (Gesenius § 121b, Joüon § 128b).
 - **Ein Name, zwei Schreibungen im selben Vers:** *Mechujael* (מְחוּיָאֵל) und *Mechijael* (מְחִיּיָאֵל). Die Masora sichert den Unterschied: Jede Form ist einmalig, die erste ohne Punkt im Jod, die zweite mit Punkt (Berlin, Ms. or. quart. 9). Die Peschitta gleicht die zweite an die erste an.
 
 **Für Profis**
@@ -273,10 +258,6 @@ Schlagworte: Textvarianten
 
 - **„Zwei Frauen“** (schte naschim, שְׁתֵּי נָשִׁים): Zum ersten Mal in der Tora.
 
-**Für Fortgeschrittene**
-
-- **„Die eine … die zweite“** (ha-achat … ha-schenit): Wie bei den Flüssen in 2,11 steht „eins“ für „die erste“ (Joüon § 142m).
-
 ## Genesis 4,20
 
 **Für Anfänger**
@@ -292,23 +273,19 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Leier und Flöte“** (kinnor we'ugaw, כִּנּוֹר וְעוּגָב): Das erste Saiten- und das erste Blasinstrument der Tora.
-
-**Für Fortgeschrittene**
-
-- **„Jeder, der greift“** (kol tofes, כָּל־תֹּפֵשׂ): Partizip für alle, die einen Beruf ausüben.
+- **„Jeder, der spielt“** (kol tofes, כָּל־תֹּפֵשׂ): Wörtlich „jeder, der *greift*“. Der Spieler hält sein Instrument in der Hand.
 
 ## Genesis 4,22
 
 **Für Anfänger**
 
 - **„Schmied“** (lotesch, לֹטֵשׁ): Eigentlich „Schärfer, Hämmerer“.
+- **Drei ähnliche Namen:** Jawal, Juwal, Tuwal klingen zusammen.
 
 **Für Fortgeschrittene**
 
-- **„Jeder, der Erz bearbeitet“** (kol choresch, כָּל־חֹרֵשׁ): Ein Partizip. Gemeint ist das *Werkzeug*, das Erz schneidet, so Hirsch und Buber-Rosenzweig. Oder es ist der *Handwerker*, so HALOT. Raschi zur Stelle lehnt sich an das zweite an: Tuwal-Kajin verfeinerte das Handwerk in Erz und Eisen.
-- **Übersetzungen:** Wenham übersetzt „der *Vater* aller, die Kupfer und Eisen schärfen“, passend zu den Versen 20 und 21. Das Wort „Vater“ steht aber nicht im hebräischen Text (siehe unten).
-- **„Auch *sie*“** (gam hi, גַם־הִוא): Das Fürwort hebt Zilla hervor (Waltke S. 301).
-- **Drei ähnliche Namen:** Jawal, Juwal, Tuwal klingen zusammen.
+- **Werkzeug oder Handwerker?** (kol choresch, כָּל־חֹרֵשׁ): Gemeint ist das *Werkzeug*, das Erz schneidet, so Hirsch und Buber-Rosenzweig. Oder es ist der *Handwerker*, so HALOT. Raschi zur Stelle lehnt sich an das zweite an: Tuwal-Kajin verfeinerte das Handwerk in Erz und Eisen.
+- **Fehlt „Vater“?** Wenham übersetzt „der *Vater* aller, die Kupfer und Eisen schärfen“, passend zu den Versen 20 und 21. Das Wort steht aber nicht im hebräischen Text (siehe unten).
 
 **Für Profis**
 
@@ -327,10 +304,12 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Hört!“** (schemaan, שְׁמַעַן): Verkürzte weibliche Mehrzahl, zu erwarten wäre *schemaana* (Gesenius § 46f, Joüon S. 125).
-- **„Für meine Wunde“** (le-fiz'i, לְפִצְעִי): „*Meine*“ meint nicht die Wunde, die ich schlage, sondern die, die ich bekam: „weil er mich verwundete“ (Waltke S. 303).
-- **Übersetzungen:** Die Wunde ist der *Anlass*: Alter, ebenso HALOT. Die Tat wird Lemech selbst *zur* Wunde: wohl Hirsch. Noch ist nichts geschehen: Buber-Rosenzweig („einen Mann *töt* ich für eine Wunde“) und Hamilton („Ich *würde* einen Mann töten“). Hamilton bezieht das Perfekt auf einen gedachten Fall. Targum Onkelos verneint die Tat: „*Nicht* einen Mann habe ich getötet.“ **Davon hängt ab, ob Lemech prahlt, klagt, droht oder seine Unschuld beteuert.**
-- **„Ich habe erschlagen“ oder „ich erschlage“?** (haragti, הָרַגְתִּי): Waltke übersetzt „I kill“ (S. 482). Dann wäre es keine Beichte, sondern Prahlerei.
+- **„Für meine Wunde“** (le-fiz'i, לְפִצְעִי): „*Meine*“ meint nicht die Wunde, die ich schlage, sondern die, die ich bekam: „weil er mich verwundete“ (Waltke S. 303). So auch Alter und HALOT. Hirsch versteht wohl anders: Die Tat wird Lemech selbst *zur* Wunde.
+- **Ist es schon geschehen?** (haragti, הָרַגְתִּי):
+  - *Ja:* „Ich habe getötet.“ Waltke übersetzt „I kill“ (S. 482). Dann ist es keine Beichte, sondern Prahlerei.
+  - *Noch nicht:* „Ich *würde* einen Mann töten“ (Hamilton), ähnlich Buber-Rosenzweig.
+  - *Nein:* „*Nicht* einen Mann habe ich getötet“ (Targum Onkelos).
+  - **Davon hängt ab, ob Lemech prahlt, klagt, droht oder seine Unschuld beteuert.**
 - **„Einen Mann … einen Jungen“:** Nach dem Bau des Verses können beide derselbe sein.
 
 Schlagworte: Dichtung · Übersetzungsfrage
@@ -354,7 +333,6 @@ Schlagworte: Dichtung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Langes a vor dem Bindestrich** (schat-li, שָׁת־לִי): Ein kleiner Strich (Meteg) zeigt an, dass man *schat* liest und nicht *schot* (Gesenius § 16f, Joüon S. 56).
 - **„Adam“ ohne Artikel:** Hier ist es deutlich ein Name. In Vers 1 stand noch „*der* Mensch“.
 
 ## Genesis 4,26
@@ -362,14 +340,12 @@ Schlagworte: Dichtung · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Enosch“** (אֱנוֹשׁ): Bedeutet wie „adam“ „Mensch“.
-- **„Damals“** (as, אָז): Bezieht sich auf die Zeit davor.
 
 **Für Fortgeschrittene**
 
 - **„Man begann“** (huchal, הוּחַל): Passiv ohne Subjekt: „es wurde begonnen“ (Gesenius § 144k). Wer begann, bleibt offen. Der samaritanische Text sagt „*er* begann“, also Enosch. Die Septuaginta leitet das Wort von יחל, „hoffen“, ab und las wohl *se*, „dieser“, statt *as*, „damals“: „*Dieser hoffte*, den Namen anzurufen.“ (οὗτος ἤλπισεν ἐπικαλεῖσθαι)
 - **Beginn oder Abfall?** Raschi zur Stelle hört in *huchal* das Wort „entweihen“ (chullin): Man gab Menschen und Götzen den Namen Gottes. Auch Targum Onkelos spricht vom Niedergang: Die Menschen ließen vom Beten ab. **Davon hängt ab, ob der Vers den Anfang des Gebets erzählt oder den Anfang des Götzendienstes.**
-- **„Den Namen anrufen“** (likro beschem, לִקְרֹא בְּשֵׁם): *Kara be-schem* heißt „anrufen“ oder „mit dem Namen nennen“.
-- **Übersetzungen:** Zu Gott beten, ihn „anrufen“: Alter. Von Gott reden, „verkünden“ oder „ausrufen“: Hirsch, Buber-Rosenzweig.
+- **„Den Namen anrufen“** (likro beschem, לִקְרֹא בְּשֵׁם): Zu Gott beten, ihn „anrufen“: Alter. Von Gott reden, ihn „ausrufen“: Hirsch, Buber-Rosenzweig.
 
 **Für Profis**
 

@@ -2,8 +2,7 @@
 
 **Für Anfänger**
 
-- **„Mosches Schwiegervater“** (choten mosche, חֹתֵן מֹשֶׁה): Der Form nach ein Partizip, „einer, der einen Schwiegersohn hat“. Verwandt ist *chatan*, „Bräutigam, Schwiegersohn“, wie in 4,26. In diesem Kapitel steht *choten* dreizehnmal.
-- **„Dass der EWIGE herausgeführt hatte“** (ki hozi, כִּי־הוֹצִיא): Der Satz sagt, worin „alles, was Gott getan hatte“ besteht.
+- **„Mosches Schwiegervater“** (choten mosche, חֹתֵן מֹשֶׁה): Verwandt ist *chatan*, „Bräutigam, Schwiegersohn“, wie in 4,26. In diesem Kapitel steht *choten* dreizehnmal.
 
 **Für Fortgeschrittene**
 
@@ -26,10 +25,10 @@ Schlagworte: Verwandtschaft · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Nach ihrer Entlassung“** (achar schillucheha, אַחַר שִׁלּוּחֶיהָ): Ein Nomen in der Mehrzahl, von „wegschicken“ (שלח), mit der Endung „ihre“. Das Wort steht im Tanach nur dreimal. HALOT versteht hier das Wegschicken der Ehefrau. Nach Raschi hat Mosche sie auf dem Weg nach Mizrajim heimgeschickt, auf Aharons Rat. In 4,20 hatte er sie noch mitgenommen. Die Tora erzählt die Rückkehr erst hier, im Rückblick.
+- **„Nach ihrer Entlassung“** (achar schillucheha, אַחַר שִׁלּוּחֶיהָ): Ein Nomen zu „wegschicken“ (שלח), das im Tanach nur dreimal steht. Nach Raschi hat Mosche sie auf dem Weg nach Mizrajim heimgeschickt, auf Aharons Rat. In 4,20 hatte er sie noch mitgenommen. Die Tora erzählt die Rückkehr erst hier, im Rückblick.
 - **Eine Scheidung?** Dasselbe Verb steht in Genesis 21,14, als Awraham Hagar wegschickt. Sarna lehnt das hier ab: In Vers 6 sagt Jitro noch „deine *Frau*“.
 - **Oder „Mitgift“?** In 1 Könige 9,16 sind *schilluchim* die Gabe Pharaos an seine Tochter bei der Hochzeit. Raschbam nennt diese Deutung auch für unseren Vers. Alter und Sarna finden sie hier unpassend. **Davon hängt ab, ob der Vers von einer Trennung der Eheleute weiß.**
-- **Übersetzungen:** „Nachdem sie *heimgeschickt* worden war“: Hirsch, Buber-Rosenzweig, Alter, NJPS. „Seit ihrem *Brautgeschenk*“: Propp. Der Satz sei nicht als Rückblick gebaut, und das Wort habe mit „wegschicken“ wohl nichts zu tun. Es sage nur, seit wann Zippora Mosches Frau ist. Schon ein namenloser griechischer Übersetzer schrieb „nach der *Mitgift*“ (μετὰ τὴν προῖκα).
+- **Übersetzungen:** „Nachdem sie *heimgeschickt* worden war“: Hirsch, Alter, NJPS. „Seit ihrem *Brautgeschenk*“: Propp. Dann sagt der Satz nur, seit wann Zippora Mosches Frau ist. Schon ein namenloser griechischer Übersetzer schrieb „nach der *Mitgift*“ (μετὰ τὴν προῖκα).
 
 Schlagworte: Seltenes Wort · Ehe
 
@@ -41,8 +40,7 @@ Schlagworte: Seltenes Wort · Ehe
 
 **Für Fortgeschrittene**
 
-- **„Ich bin“ oder „ich war“?** (hajiti, הָיִיתִי) Das Perfekt lässt beides zu. Cassuto hört jetzt die Vergangenheit: Seit dem Auszug erweist sich auch Mizrajim als das fremde Land, in dem man *war*.
-- **Übersetzungen:** „Ich *war*“: Hirsch, Propp. „Ich bin *geworden*“: Buber-Rosenzweig. „Ich bin *gewesen*“: Alter, NJPS.
+- **„Ich bin“ oder „ich war“?** (hajiti, הָיִיתִי) Das Perfekt lässt beides zu. „Ich *war*“: Hirsch, Propp. „Ich bin *geworden*“: Buber-Rosenzweig. Cassuto hört jetzt die Vergangenheit: Seit dem Auszug erweist sich auch Mizrajim als das fremde Land, in dem man *war*.
 
 Schlagworte: Namen · Tempus
 
@@ -55,7 +53,7 @@ Schlagworte: Namen · Tempus
 
 **Für Fortgeschrittene**
 
-- **„Als meine Hilfe“** (be-esri, בְּעֶזְרִי): *Be-* heißt hier nicht „in“. Es führt ein, *was jemand ist*: „der Gott meines Vaters *war meine Hilfe*“ (Joüon S. 458, Merwe S. 342). Hirsch bildet die Präposition wörtlich nach: „*in* meiner Hilfe“.
+- **„Als meine Hilfe“** (be-esri, בְּעֶזְרִי): *Be-* heißt hier nicht „in“. Es führt ein, *was jemand ist*: „der Gott meines Vaters *war meine Hilfe*“ (Joüon S. 458, Merwe S. 342).
 - **„Er rettete mich“** (wajazzileni, וַיַּצִּלֵנִי): Das Leitwort der nächsten Verse. *Hizzil*, „retten“, steht in den Versen 4, 8, 9 und 10 zusammen fünfmal. Aus Mosches Rettung wird die Rettung des Volkes.
 
 Schlagworte: Namen · Leitwort
@@ -64,12 +62,14 @@ Schlagworte: Namen · Leitwort
 
 **Für Anfänger**
 
-- **„Jitro kam und seine Söhne und seine Frau“** (wajawo, וַיָּבֹא): Das Verb steht in der Einzahl und richtet sich nach dem ersten Namen (Joüon S. 507, Waltke S. 295). „Seine“ meint Mosche.
+- **„Jitro kam und seine Söhne und seine Frau“** (wajawo, וַיָּבֹא): Wörtlich „*er* kam“, in der Einzahl, nach dem ersten Namen. „Seine“ Söhne und „seine“ Frau sind die von Mosche.
 
 **Für Fortgeschrittene**
 
-- **„Zum Berg Gottes“ oder „am Berg Gottes“?** (har ha-elohim, הַר הָאֱלֹהִים) Vor „Berg“ steht keine Präposition. Man kann es zu „er *lagerte*“ ziehen: Mosches Lager steht schon *am* Berg. Man kann es auch zu „er *kam*“ ziehen: Jitro kam *an* den Berg. **Davon hängt ab, ob Jisrael schon am Berg lagert.** Erzählt wird die Ankunft dort erst in Kapitel 19.
-- **Übersetzungen:** „Lagerte *am* Berg“: NJPS. Jitro kam „*bis zum*“ oder „*an* den“ Berg: Hirsch, Buber-Rosenzweig, Propp. Alter macht den Berg zum Namen des Ortes: „in die Wüste, in der er lagerte, den Berg Gottes“.
+- **„Zum Berg Gottes“ oder „am Berg Gottes“?** (har ha-elohim, הַר הָאֱלֹהִים) Vor „Berg“ steht keine Präposition.
+  - *Mosche lagerte* schon *am* Berg: NJPS.
+  - *Jitro kam* *an* den Berg: Hirsch, Buber-Rosenzweig, Propp.
+  - **Davon hängt ab, ob Jisrael schon am Berg lagert.** Erzählt wird die Ankunft dort erst in Kapitel 19.
 
 Schlagworte: Satzbau · Übersetzungsfrage
 
@@ -77,12 +77,11 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ich, dein Schwiegervater Jitro, komme“** (ani … ba, אֲנִי … בָּא): *Ba* ist ein Partizip: „ich bin im Kommen“.
+- **„Ich, dein Schwiegervater Jitro, komme“** (ani … ba, אֲנִי … בָּא): Die Form beschreibt, was gerade geschieht: „ich bin im Kommen“.
 
 **Für Fortgeschrittene**
 
-- **„Er sagte“, obwohl er noch nicht da ist** (wajomer, וַיֹּאמֶר): Mosche geht ihm erst in Vers 7 entgegen. Raschi und Raschbam denken an einen Boten.
-- **Übersetzungen:** „Er *ließ* sagen“: Hirsch, Buber-Rosenzweig, NJPS. „Er *sagte*“: Alter, Propp. Auch sie denken an eine Botschaft, Propp an einen Boten oder einen Brief.
+- **„Er sagte“, obwohl er noch nicht da ist** (wajomer, וַיֹּאמֶר): Mosche geht ihm erst in Vers 7 entgegen. Raschi und Raschbam denken an einen Boten, Propp auch an einen Brief. Hirsch und die NJPS übersetzen darum: „Er *ließ* sagen“.
 - **Wer spricht?** (ani, אֲנִי) Mit „ich“ redet Jitro selbst, durch den Boten. Andere alte Texte haben „siehe“ (siehe unten).
 
 **Für Profis**
@@ -103,8 +102,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Wer verneigt sich vor wem?** Der Satz beginnt mit Mosche, also ist er wohl auch der, der sich verneigt und küsst. Raschi zur Stelle stellt die Frage ebenfalls und entscheidet für Mosche. Sein Beleg ist das Wort *isch*, „Mann“ (אִישׁ), das auch in Numeri 12 Mosche bezeichnet. Der samaritanische Text dreht es um (siehe unten). Buber-Rosenzweig verteilen es: Mosche „verneigte sich, *der* küßte ihn“. **Davon hängt ab, wer hier wem die Ehre gibt.**
-- **„Ins Zelt“** (ha-ohela, הָאֹהֱלָה): Siehe Karte „Die Richtungsendung -a“.
+- **Wer verneigt sich vor wem?** Der Satz beginnt mit Mosche, also ist er wohl auch der, der sich verneigt und küsst. Auch Raschi zur Stelle entscheidet für Mosche. Sein Beleg ist das Wort *isch*, „Mann“ (אִישׁ), das auch in Numeri 12 Mosche bezeichnet. Der samaritanische Text dreht es um (siehe unten). Buber-Rosenzweig verteilen es: Mosche „verneigte sich, *der* küßte ihn“. **Davon hängt ab, wer hier wem die Ehre gibt.**
 
 **Für Profis**
 
@@ -123,13 +121,12 @@ Schlagworte: Bezug · Textvarianten
 
 **Für Anfänger**
 
-- **„Er erzählte“** (wajesapper, וַיְסַפֵּר): Piel von ספר, eigentlich „aufzählen“. Verwandt ist *sefer*, „Buch“.
-- **„Wegen Jisrael“** (al odot, עַל אוֹדֹת): Eine längere Form von „wegen“.
+- **„Er erzählte“** (wajesapper, וַיְסַפֵּר): Eigentlich „aufzählen“. Verwandt ist *sefer*, „Buch“.
+- **„Die sie traf“** (mezaʾatam, מְצָאָתַם): Wörtlich „die sie *fand*“. Die Mühsal „findet“ die Menschen, nicht umgekehrt. Fast derselbe Satz steht in Numeri 20,14.
 
 **Für Fortgeschrittene**
 
 - **„Die Mühsal“** (telaʾa, תְּלָאָה): Raschi zur Stelle zerlegt das Wort: Das T vorn ist ein Vorsatz, die Wurzel beginnt mit L und Alef. HALOT leitet es ebenso von „müde sein“ (לאה) ab. Gemeint ist also, was müde macht.
-- **„Die sie traf“** (mezaʾatam, מְצָאָתַם): Wörtlich „die sie *fand*“. Die Mühsal ist das Subjekt, sie „findet“ die Menschen. Fast derselbe Satz steht in Numeri 20,14.
 
 Schlagworte: Wurzeln
 
@@ -137,11 +134,11 @@ Schlagworte: Wurzeln
 
 **Für Anfänger**
 
-- **„Jitro freute sich“** (wajichad, וַיִּחַדְּ): Von חדה, „sich freuen“. Dazu gehört *chedwa*, „Freude“, in 1 Chronik 16,27. Das Verb steht im Tanach nur dreimal.
+- **„Jitro freute sich“** (wajichad, וַיִּחַדְּ): Ein seltenes Verb, es steht im Tanach nur dreimal. Dazu gehört *chedwa*, „Freude“, in 1 Chronik 16,27.
 
 **Für Fortgeschrittene**
 
-- **Wie die Form entsteht:** Der letzte Buchstabe der Wurzel, das He, fällt weg. Am Ende stehen nur noch ch und d. Das zweite a ist nur ein Hilfsvokal, damit man ch und d sprechen kann. Darum hat das Dalet einen Punkt, obwohl ein Vokal davorsteht (Gesenius § 21f). Raschbam vergleicht *wajewk*, „er weinte“, das ebenso gekürzt ist.
+- **Wie die Form entsteht:** Der letzte Buchstabe der Wurzel (חדה), das He, fällt weg. Das zweite a ist nur ein Hilfsvokal, damit man ch und d sprechen kann. Darum hat das Dalet einen Punkt, obwohl ein Vokal davorsteht (Gesenius § 21f).
 - **Freude oder Erschrecken?** Die Septuaginta sagt: Jitro „geriet außer sich“ (ἐξέστη). Sie las wohl *wajecherad*, „er erschrak“, mit einem Resch mehr. Raschi zur Stelle nennt „er freute sich“ den einfachen Sinn. Daneben führt er einen Midrasch an: Jitros Haut wurde voller Stacheln, weil ihn der Untergang der Ägypter schmerzte. Er verbindet *wajichad* mit „scharf, spitz“ (chad). **Davon hängt ab, ob Jitro ungeteilt froh ist oder auch erschüttert.** Der Vers selbst nennt als Grund nur „das Gute“.
 
 Schlagworte: Seltene Formen · Textvarianten
@@ -150,13 +147,12 @@ Schlagworte: Seltene Formen · Textvarianten
 
 **Für Anfänger**
 
-- **„Gesegnet“** (baruch, בָּרוּךְ): Passives Partizip von „segnen“. Auf Gott bezogen heißt es „gepriesen“. „Gesegnet der EWIGE, der …“ ist eine feste Form des Dankes, ähnlich in Genesis 24,27.
+- **„Gesegnet“** (baruch, בָּרוּךְ): Auf Gott bezogen heißt es „gepriesen“. „Gesegnet der EWIGE, der …“ ist eine feste Form des Dankes, ähnlich in Genesis 24,27.
 - **„Unter der Hand hervor“** (mi-tachat jad, מִתַּחַת יַד): Aus *min*, „von“, und *tachat*, „unter“. Raschi zur Stelle hört die drückende Last der Arbeit.
 
 **Für Fortgeschrittene**
 
 - **Wer ist „euch“?** (etchem, אֶתְכֶם) Zuerst sagt Jitro „der *euch* gerettet hat“, dann „der *das Volk* gerettet hat“. Raschbam bezieht „euch“ auf Mosche und Aharon, denen Pharao selbst drohte. So auch Luzzatto und Cassuto. Daʿat Mikra denkt zuerst an ganz Jisrael. Dann wiederholt der zweite Satz den ersten aus Freude.
-- **Dreimal Mizrajim und Pharao:** Der Lobspruch wiederholt sich. Die Septuaginta ist kürzer (siehe unten).
 
 **Für Profis**
 
@@ -171,14 +167,14 @@ Schlagworte: Bezug · Leitwort · Textvarianten
 
 **Für Anfänger**
 
-- **„Jetzt weiß ich“** (atta jadati, עַתָּה יָדַעְתִּי): Das Perfekt meint die Gegenwart (siehe Karte „Perfekt mit Gegenwartssinn“). Dieselben zwei Worte stehen in Genesis 22,12.
-- **„Größer als alle Götter“** (gadol … mi-kol, גָדוֹל … מִכָּל): „Groß von allen weg“. So bildet das Hebräische die Steigerung.
+- **„Jetzt weiß ich“** (atta jadati, עַתָּה יָדַעְתִּי): Der Form nach Vergangenheit, gemeint ist die Gegenwart (siehe Karte „Perfekt mit Gegenwartssinn“). Dieselben zwei Worte stehen in Genesis 22,12.
+- **„Größer als alle Götter“** (gadol … mi-kol, גָדוֹל … מִכָּל): Wörtlich „groß von allen weg“. So bildet das Hebräische die Steigerung.
 
 **Für Fortgeschrittene**
 
 - **Ein Satz ohne Ende** (ki wa-dawar ascher sadu alehem, כִּי בַדָּבָר אֲשֶׁר זָדוּ עֲלֵיהֶם): „Denn in der Sache, in der sie gegen sie frevelten …“ Dann bricht der Satz ab. *Sid* heißt „vermessen handeln“.
-- **Was fehlt?** Raschi zur Stelle ergänzt mit Targum Onkelos die Strafe: Im Wasser wollten sie Jisrael töten, im Wasser kamen sie um. Auch Raschbam sagt: Für alles, worin sie frevelten, wurden sie bestraft. Cassuto schlägt zögernd vor, „sie“ seien die *Götter* der Ägypter. Dagegen spricht Nehemia 9,10: Dort steht fast derselbe Ausdruck von den Ägyptern selbst. HALOT braucht keine Ergänzung und liest *ba-dawar ascher* als „weil“. **Davon hängt ab, ob Jitro eine Strafe Maß für Maß erkennt oder nur den Anlass nennt.**
-- **Übersetzungen:** Ergänzt wird, dass es *über sie kam*: Targum Onkelos, ähnlich die NJPS („durch das *Ergebnis* ihrer eigenen Pläne“). Nichts über eine Strafe, nur *worin* Jitro Gottes Größe erkennt: Hirsch, Buber-Rosenzweig. Der Satz bricht ab, mit einem Strich am Ende: Alter, Propp. Beide vermuten, dass der Text beschädigt ist.
+- **Was fehlt?** Raschi zur Stelle ergänzt mit Targum Onkelos die Strafe: Im Wasser wollten sie Jisrael töten, im Wasser kamen sie um. Ähnlich Raschbam. Cassuto schlägt zögernd vor, „sie“ seien die *Götter* der Ägypter. Dagegen spricht Nehemia 9,10: Dort steht fast derselbe Ausdruck von den Ägyptern selbst. HALOT braucht keine Ergänzung und liest *ba-dawar ascher* als „weil“. **Davon hängt ab, ob Jitro eine Strafe Maß für Maß erkennt oder nur den Anlass nennt.**
+- **Übersetzungen:** Die Strafe wird ergänzt: Targum Onkelos, ähnlich die NJPS („durch das *Ergebnis* ihrer eigenen Pläne“). Nur *worin* Jitro Gottes Größe erkennt: Hirsch, Buber-Rosenzweig. Der Satz bricht ab: Alter, Propp. Beide vermuten, dass der Text beschädigt ist.
 - **Midrasch zum Verb:** *Sid* kann auch „kochen“ heißen, so in Genesis 25,29. Raschi führt an: Im Topf, in dem sie kochten, wurden sie selbst gekocht.
 
 Schlagworte: Satzbau · Übersetzungsfrage · Wortspiel
@@ -192,7 +188,6 @@ Schlagworte: Satzbau · Übersetzungsfrage · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Er nahm“** (wajikkach, וַיִּקַּח): Kein gewöhnliches Wort für das Darbringen. Wörtlich bleiben Alter und Propp („nahm“), ähnlich Buber-Rosenzweig („holte“). Freier: die NJPS („brachte“) und Hirsch („weihte“).
 - **Wo ist Mosche?** Aharon und die Ältesten kommen, Mosche wird nicht genannt. Raschi: Er stand dabei und bediente. Raschbam: Er brauchte nicht zu kommen, denn es war sein eigenes Zelt.
 
 Schlagworte: Opfer
@@ -202,7 +197,6 @@ Schlagworte: Opfer
 **Für Anfänger**
 
 - **„Am nächsten Tag“** (mi-mochorat, מִמָּחֳרָת): Verwandt mit *machar*, „morgen“.
-- **„Zu richten“** (lischpot, לִשְׁפֹּט): Infinitiv mit Lamed. *Schafat* heißt „Recht sprechen, entscheiden“.
 
 **Für Fortgeschrittene**
 
@@ -214,13 +208,12 @@ Schlagworte: Recht · Präpositionen
 
 **Für Anfänger**
 
-- **„Was ist diese Sache?“** (ma ha-dawar ha-se, מָה־הַדָּבָר הַזֶּה): Keine Frage nach einer Auskunft, sondern ein Vorhalt. *Maddua*, „warum“ (מַדּוּעַ), klingt ebenfalls nach Tadel (HALOT).
-- **„Du allein“** (lewaddecha, לְבַדֶּךָ): „Für dich abgesondert“. Darauf kommt es Jitro an. In Vers 18 wiederholt er das Wort.
+- **„Was ist diese Sache?“** (ma ha-dawar ha-se, מָה־הַדָּבָר הַזֶּה): Keine Frage nach einer Auskunft, sondern ein Vorhalt. Auch *maddua*, „warum“ (מַדּוּעַ), klingt nach Tadel.
+- **„Du allein“** (lewaddecha, לְבַדֶּךָ): Darauf kommt es Jitro an. In Vers 18 wiederholt er das Wort.
 
 **Für Fortgeschrittene**
 
 - **Leitwort *dawar*** (דָּבָר): „Wort, Sache, Rechtsfall“. In der Einzahl steht es in diesem Kapitel zehnmal, zuerst in Vers 11. Cassuto fragt, ob das schon auf die Zehn Worte in Kapitel 20 hinweist.
-- **„Von Morgen bis Abend“** (min boker ad arew, מִן־בֹּקֶר עַד־עָרֶב): Vers 13 sagte „von *dem* Morgen bis *zum* Abend“, mit Artikel. Hier fehlt er (Joüon S. 480). Die Masora hält *min boker* als einmalig fest (Berlin, Ms. or. quart. 9).
 
 Schlagworte: Leitwort · Artikel
 
@@ -233,7 +226,7 @@ Schlagworte: Leitwort · Artikel
 **Für Fortgeschrittene**
 
 - **Vom Orakel zum Gericht:** In Genesis 25,22 ging Riwka, „den EWIGEN zu befragen“. Hier geht es um Streitfälle. Nach Sarna ist die Wendung zu einem Ausdruck des Rechts geworden: eine Entscheidung einholen. Ähnlich übersetzt die Septuaginta: „um *Recht* bei Gott zu suchen“ (ἐκζητῆσαι κρίσιν).
-- **„Weil“ oder „wenn“?** (ki, כִּי) Mosche begründet, was Jitro nicht versteht: „*Weil* das Volk zu mir kommt.“ So Alter, Propp und die NJPS. Propp bemerkt: Damit antwortet er an der Frage vorbei. Jitro wollte wissen, warum Mosche keine Helfer hat. „*Wenn*“, verbunden mit Vers 16: Buber-Rosenzweig.
+- **„Weil“ oder „wenn“?** (ki, כִּי) Mosche begründet, was Jitro nicht versteht: „*Weil* das Volk zu mir kommt.“ So Alter, Propp und die NJPS. „*Wenn*“, verbunden mit Vers 16: Buber-Rosenzweig. Propp bemerkt: Mosche antwortet an der Frage vorbei. Jitro wollte wissen, warum er keine Helfer hat.
 
 Schlagworte: Recht
 
@@ -246,8 +239,7 @@ Schlagworte: Recht
 
 **Für Fortgeschrittene**
 
-- **Wer kommt?** (ba elaj, בָּא אֵלַי) Das Verb steht in der Einzahl. Hirsch, Buber-Rosenzweig, Alter, Propp und die NJPS lassen die *Sache* zu Mosche kommen. Raschi zur Stelle versteht: *der*, der die Sache hat. Der samaritanische Text hat „*sie* kommen“.
-- **Was regelmäßig geschieht** (we-schafatti, וְשָׁפַטְתִּי; we-hodati, וְהוֹדַעְתִּי): Perfekt mit „und“ beschreibt hier die Gewohnheit: „dann richte ich … und mache bekannt“ (Waltke S. 526).
+- **Wer kommt?** (ba elaj, בָּא אֵלַי) Das Verb steht in der Einzahl. Die *Sache* kommt zu Mosche: Hirsch, Alter, NJPS. Raschi zur Stelle versteht: *der*, der die Sache hat. Der samaritanische Text hat „*sie* kommen“.
 
 Schlagworte: Tempus · Recht
 
@@ -255,21 +247,18 @@ Schlagworte: Tempus · Recht
 
 **Für Anfänger**
 
-- **„Nicht gut ist die Sache“** (lo tow ha-dawar, לֹא־טוֹב הַדָּבָר): Ein Satz ohne „ist“. Das Urteil steht vorn und trägt den Ton. Buber-Rosenzweig behalten diese Folge: „Nicht gut ist die Sache“.
+- **„Nicht gut ist die Sache“** (lo tow ha-dawar, לֹא־טוֹב הַדָּבָר): Das Urteil steht vorn und trägt den Ton.
 
 ## Exodus 18,18
 
 **Für Anfänger**
 
 - **„Ganz erschlaffen wirst du“** (nawol tibbol, נָבֹל תִּבֹּל): *Nawal* heißt „welken“, von Blättern und Blumen. Das doppelte Verb verstärkt (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
-- **„Sowohl du als auch das Volk“** (gam … gam, גַּם … גַּם): Zweimal „auch“.
-- **„Zu schwer für dich“** (kawed mimmecha, כָבֵד מִמְּךָ): *Min* kann „mehr als“ heißen, hier „zu sehr für“ (Joüon S. 490).
+- **„Zu schwer für dich“** (kawed mimmecha, כָבֵד מִמְּךָ): Wörtlich „schwer von dir weg“. So sagt das Hebräische „zu schwer“.
 
 **Für Fortgeschrittene**
 
 - **Welken oder verwirren?** Raschi zur Stelle bleibt beim Blatt, das in Hitze und Frost seine Kraft verliert. Raschbam denkt an eine andere Wurzel, die in Genesis 11,7 die *Verwirrung* der Sprachen bezeichnet: Alle reden zugleich, und Mosche kann nicht mehr der Reihe nach antworten.
-- **Übersetzungen:** „*Welken*“, das Bild bleibt: Propp. „Erschlaffen“: Buber-Rosenzweig. „Ermüden“ oder „sich aufreiben“: Hirsch, Alter, NJPS.
-- **Eine seltsame Form** (asohu, עֲשֹׂהוּ): „Es zu tun“. Man erwartet *asoto*, und so steht es im samaritanischen Text. Gesenius nennt die Form sehr auffällig (§ 75n).
 
 Schlagworte: Verdoppeltes Verb · Seltene Formen
 
@@ -278,27 +267,25 @@ Schlagworte: Verdoppeltes Verb · Seltene Formen
 **Für Anfänger**
 
 - **„Höre auf meine Stimme!“** (schema be-koli, שְׁמַע בְּקֹלִי): „Folge meinem Rat“.
-- **„Sei du!“** (heje atta, הֱיֵה אַתָּה): Befehl von „sein“. Das „du“ ist eigens gesetzt: Diese Aufgabe behält Mosche selbst.
+- **„Sei du!“** (heje atta, הֱיֵה אַתָּה): Im Befehl „sei!“ steckt das „du“ schon. Trotzdem steht es noch eigens da: Diese Aufgabe behält Mosche selbst.
 
 **Für Fortgeschrittene**
 
-- **„Gott *sei* mit dir“ oder „Gott *wird* mit dir sein“?** (wihi elohim immach, וִיהִי אֱלֹהִים עִמָּךְ) Die kurze Form *jehi* ist ein Wunsch (Waltke S. 569). So Luzzatto. Nach „ich will dir raten, *und* …“ kann sie auch die Folge nennen: Dann wird Gott dir beistehen. Das nennt Daʿat Mikra zuerst. **Davon hängt ab, ob Jitro segnet oder verspricht.**
-- **Übersetzungen:** Wunsch: Alter, Propp, NJPS. Folge: Septuaginta (ἔσται), Hirsch, Buber-Rosenzweig.
+- **„Gott *sei* mit dir“ oder „Gott *wird* mit dir sein“?** (wihi elohim immach, וִיהִי אֱלֹהִים עִמָּךְ) Die kurze Form *jehi* ist ein Wunsch (Waltke S. 569). So Luzzatto, Alter und die NJPS. Nach „ich will dir raten, *und* …“ kann sie auch die Folge nennen: Dann wird Gott dir beistehen. So die Septuaginta (ἔσται) und Hirsch, zuerst auch Daʿat Mikra. **Davon hängt ab, ob Jitro segnet oder verspricht.**
 - **„Gott gegenüber“** (mul ha-elohim, מוּל הָאֱלֹהִים): Mosche steht dem Volk zugewandt *und* Gott gegenüber. Raschi erklärt: Bote und Fürsprecher zwischen beiden. Die NJPS deutet ähnlich: „*Vertritt* du das Volk vor Gott.“
 
-Schlagworte: Jussiv · Übersetzungsfrage
+Schlagworte: Übersetzungsfrage
 
 ## Exodus 18,20
 
 **Für Anfänger**
 
-- **„Du sollst einschärfen“** (we-hishartah, וְהִזְהַרְתָּה): Hifil von זהר, sonst „warnen“. Die Endung ist mit He voll ausgeschrieben, was in dieser Form nur hier vorkommt.
-- **„Den Weg, den sie gehen sollen“** (jelechu wah, יֵלְכוּ בָהּ): Wörtlich „den Weg, sie gehen auf *ihr*“. *Derech*, „Weg“, ist hier weiblich. Das Wort „den“ (ascher) fehlt. Der samaritanische Text ergänzt es.
+- **„Den Weg, den sie gehen sollen“** (jelechu wah, יֵלְכוּ בָהּ): Wörtlich „den Weg, sie gehen auf *ihr*“. *Derech*, „Weg“, ist hier weiblich.
 
 **Für Fortgeschrittene**
 
-- **„Warnen“ oder „hell machen“?** HALOT übersetzt „ermahnen“ und vermutet dahinter die Wurzel „leuchten“, wie in *sohar*, „Glanz“. Ermahnen heißt dann: etwas klar vor Augen stellen.
-- **Übersetzungen:** „Warnen“: Alter. „Zur Pflicht machen“: NJPS. „Erklären“: Buber-Rosenzweig, Propp. „Beleuchten“, nach dem Bild: Hirsch. Auch Propp geht vom „Leuchten“ aus. Er hört hier schon die mündliche Lehre anklingen, die das Geschriebene erklärt.
+- **„Warnen“ oder „hell machen“?** (we-hishartah, וְהִזְהַרְתָּה) Das Verb heißt sonst „warnen“. HALOT übersetzt „ermahnen“ und vermutet dahinter die Wurzel „leuchten“, wie in *sohar*, „Glanz“. Ermahnen heißt dann: etwas klar vor Augen stellen.
+- **Übersetzungen:** „Warnen“: Alter. „Zur Pflicht machen“: NJPS. „Beleuchten“, nach dem Bild: Hirsch. „Erklären“: Propp. Er hört hier schon die mündliche Lehre anklingen, die das Geschriebene erklärt.
 
 Schlagworte: Wortwahl · Schreibung
 
@@ -312,11 +299,8 @@ Schlagworte: Wortwahl · Schreibung
 **Für Fortgeschrittene**
 
 - **„Tüchtige Männer“** (ansche chajil, אַנְשֵׁי־חַיִל): *Chajil* ist Kraft, Vermögen, Heer und Tüchtigkeit. HALOT versteht hier „fähig“. Raschi: *reiche* Männer, die niemandem schmeicheln müssen. Raschbam: Männer mit Vermögen *und* Kraft, die sich vor niemandem fürchten.
-- **„Gottesfürchtige“** (jirʾe elohim, יִרְאֵי אֱלֹהִים): „Fürchtende“ regiert „Gott“ wie ein Verb sein Objekt (Joüon S. 386).
-- **„Männer der Wahrheit“** (ansche emet, אַנְשֵׁי אֱמֶת): *Emet* ist auch „Verlässlichkeit“. Raschi: Leute, auf deren Wort man bauen kann. Daʿat Mikra: Leute, die forschen, bis der Fall geklärt ist.
-- **„Die Gewinn hassen“** (soneʾe waza, שֹׂנְאֵי בָצַע): HALOT leitet *beza* von „abschneiden“ ab. Es ist der „Schnitt“, den einer macht, meist unrecht. Raschbam: Bestechung und Raub.
-- **Übersetzungen:** Männer der „*Wahrheit*“: Hirsch, Alter. Der „*Treue*“ oder „Verlässlichkeit“: Buber-Rosenzweig, Propp, NJPS.
-- **Übersetzungen:** Was hassen sie? „*Gewinn*“: Hirsch, Propp. „*Unrechten* Gewinn“: NJPS. „*Bestechung*“: Alter, ähnlich Buber-Rosenzweig („Feilheit“). „*Hochmut*“ (ὑπερηφανίαν): Septuaginta.
+- **„Männer der Wahrheit“** (ansche emet, אַנְשֵׁי אֱמֶת): *Emet* ist auch „Verlässlichkeit“. So die NJPS und Raschi: Leute, auf deren Wort man bauen kann. Daʿat Mikra hört die Wahrheit: Leute, die forschen, bis der Fall geklärt ist.
+- **„Die Gewinn hassen“** (soneʾe waza, שֹׂנְאֵי בָצַע): HALOT leitet *beza* von „abschneiden“ ab. Es ist der „Schnitt“, den einer macht, meist unrecht. Raschbam und Alter denken an Bestechung. Die Septuaginta hat „*Hochmut*“ (ὑπερηφανίαν).
 
 Schlagworte: Recht · Übersetzungsfrage
 
@@ -325,12 +309,11 @@ Schlagworte: Recht · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Jede große Sache“** (kol ha-dawar ha-gadol, כָּל־הַדָּבָר הַגָּדֹל): „Groß“ heißt hier „schwierig“. In Vers 26 steht dafür *kasche*, „schwer“.
-- **„Sie selbst“** (hem, הֵם): Das Fürwort am Ende ist betont. Die kleinen Fälle entscheiden *sie*.
+- **„Sie selbst“** (hem, הֵם): Das „sie“ am Ende ist betont. Die kleinen Fälle entscheiden *sie*.
 
 **Für Fortgeschrittene**
 
-- **„Mach es dir leichter!“** (we-hakel, וְהָקֵל): Hifil von „leicht sein“ (קלל). Die Form kann Befehl oder Infinitiv sein. Raschi zur Stelle erklärt sie als Infinitiv: Das dient dazu, dir Last abzunehmen. „Von auf dir weg“ (me-alecha, מֵעָלֶיךָ) zeigt das Bild: Die Last liegt *auf* Mosche.
-- **Übersetzungen:** Befehl: Hirsch, Buber-Rosenzweig, NJPS. Folge, „so *wird* es dir leichter“: Alter, Propp, ähnlich die Septuaginta („sie werden dich entlasten“, κουφιοῦσιν).
+- **„Mach es dir leichter!“** (we-hakel, וְהָקֵל): Die Form kann Befehl oder Infinitiv sein. Befehl: Hirsch, NJPS. Folge, „so *wird* es dir leichter“: Alter, Propp, ähnlich Raschi zur Stelle. „Von auf dir weg“ (me-alecha, מֵעָלֶיךָ) zeigt das Bild: Die Last liegt *auf* Mosche.
 - **„Sie tragen mit dir“** (we-naseʾu ittach, וְנָשְׂאוּ אִתָּךְ): Ohne Objekt. In Numeri 11,17 steht es ausdrücklich: „die *Last* des Volkes“.
 
 Schlagworte: Übersetzungsfrage
@@ -339,14 +322,13 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Du wirst bestehen können“** (we-jacholta amod, וְיָכָלְתָּ עֲמֹד): „Können“ mit Infinitiv „stehen“. Das Zeichen unter dem Kaf wird als kurzes o gelesen, nicht als a (Gesenius § 44e).
+- **„Du wirst bestehen können“** (we-jacholta amod, וְיָכָלְתָּ עֲמֹד): Wörtlich „du kannst *stehen*“. In Vers 14 stand noch das ganze Volk vor Mosche.
 - **„In Frieden“** (be-schalom, בְשָׁלוֹם): Das letzte Wort von Jitros Rat.
 
 **Für Fortgeschrittene**
 
-- **„Und Gott gebietet es dir“** (we-ziwwecha, וְצִוְּךָ): Gehört das noch zum „wenn“? Dann stellt Jitro seinen Rat unter Gottes Zustimmung. So Raschi zur Stelle: Frage erst Gott. Ebenso Cassuto. Oder beginnt hier schon das „dann“? So Luzzatto: *Dann* hast du Kraft für alles, was Gott dir künftig gebietet. **Davon hängt ab, ob Gott den Rat erst billigen muss.**
-- **Übersetzungen:** Bedingung: Propp, NJPS. Folge: Hirsch, Buber-Rosenzweig, Alter. Aus „gebieten“ macht die Septuaginta „*stärken*“ (κατισχύσει): „Gott wird dich stärken.“
-- **„An seinen Ort“** (al mekomo, עַל־מְקֹמוֹ): Raschbam: nach Hause, und zwar rasch, statt bis zum Abend zu stehen. Ebenso Alter und die NJPS. Hirsch versteht „auf die ihm gebührende Stelle“. Propp denkt an ein größeres Ziel: Das ganze Volk kommt in Frieden nach Kenaan.
+- **„Und Gott gebietet es dir“** (we-ziwwecha, וְצִוְּךָ): Gehört das noch zum „wenn“? Dann stellt Jitro seinen Rat unter Gottes Zustimmung. So Raschi zur Stelle, Cassuto, Propp und die NJPS. Oder beginnt hier schon das „dann“? So Luzzatto, Hirsch und Alter: *Dann* hast du Kraft für alles, was Gott dir künftig gebietet. **Davon hängt ab, ob Gott den Rat erst billigen muss.**
+- **„An seinen Ort“** (al mekomo, עַל־מְקֹמוֹ): Raschbam: nach Hause, und zwar rasch, statt bis zum Abend zu stehen. Hirsch versteht „auf die ihm gebührende Stelle“. Propp denkt an ein größeres Ziel: Das ganze Volk kommt in Frieden nach Kenaan.
 
 Schlagworte: Satzbau · Übersetzungsfrage
 
@@ -374,7 +356,7 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Mosche wählte“** (wajiwchar, וַיִּבְחַר): Dasselbe Verb wie in 17,9. Dort ging es um Männer für den Kampf, hier um Männer für das Recht. Auf diese Nähe achtet Cassuto.
-- **„Er setzte sie ein als Häupter“** (wajitten otam raschim, וַיִּתֵּן אֹתָם רָאשִׁים): „Geben“ mit zwei Objekten heißt „zu etwas machen“.
+- **„Er setzte sie ein als Häupter“** (wajitten otam raschim, וַיִּתֵּן אֹתָם רָאשִׁים): Wörtlich „er *gab* sie Häupter“. So sagt man „zu etwas machen“.
 
 **Für Fortgeschrittene**
 
@@ -389,7 +371,6 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **Vom Auftrag zur Gewohnheit** (we-schafetu, וְשָׁפְטוּ): Die Form ist dieselbe wie in Vers 22. Dort hieß sie „sie *sollen* richten“. Hier, nach einer Erzählform, heißt sie „sie *pflegten* zu richten“ (Joüon S. 373). Schon Raschi zur Stelle hebt den Unterschied hervor.
-- **Ein auffälliges U** (jischputu, יִשְׁפּוּטוּ): Erwartet wird *jischpetu* oder in der Pause *jischpotu*. Gesenius nennt die Form ganz regelwidrig (§ 47g). Raschi und Raschbam vergleichen *taawuri* in Rut 2,8. Die Masora sichert die Schreibung: „einmalig und voll geschrieben“ (Valmadonna, Hs. 1).
 
 **Für Profis**
 
@@ -404,12 +385,12 @@ Schlagworte: Tempus · Seltene Formen · Textvarianten
 
 **Für Anfänger**
 
-- **„Mosche ließ ihn ziehen“** (wajeschallach, וַיְשַׁלַּח): Piel von „schicken“, hier „verabschieden, geleiten“.
+- **„Mosche ließ ihn ziehen“** (wajeschallach, וַיְשַׁלַּח): In dem Wort steckt „schicken“ (שלח). Hier ist es ein freundliches Verabschieden.
 - **„Er ging“** (wajelech lo, וַיֵּלֶךְ לוֹ): Wörtlich „er ging sich“ (siehe Karte „Das Lamed bei „geh dir““).
 
 **Für Fortgeschrittene**
 
 - **Ein Rahmen:** Dieselbe Wurzel stand in Vers 2 in „ihre Entlassung“. Mit einem Wegschicken beginnt die Erzählung, mit einem Geleit endet sie. Darauf achten Cassuto und Alter.
-- **Übersetzungen:** „Entließ“: Hirsch, Propp. „Schickte fort“: Alter, der einen feierlichen, freundlichen Abschied hört. „Sagte Lebewohl“: NJPS. „Geleitete“: Buber-Rosenzweig.
 
 Schlagworte: Leitwort
+

@@ -2,19 +2,19 @@
 
 **Für Anfänger**
 
-- **„Er redete … und sagte“** (wajedabber … lemor, וַיְדַבֵּר … לֵּאמֹר): *Lemor* ist wörtlich „um zu sagen“. Es leitet die Rede ein und wirkt wie ein Doppelpunkt.
+- **„Er redete … und sagte“** (wajedabber … lemor, וַיְדַבֵּר … לֵּאמֹר): *Lemor* heißt wörtlich „um zu sagen“ und wirkt wie ein Doppelpunkt.
 
 ## Exodus 13,2
 
 **Für Anfänger**
 
-- **„Heilige mir!“** (kaddesch li, קַדֶּשׁ־לִי): Befehl im Piel. Der Kal heißt „heilig sein“, der Piel „heilig machen, weihen“ (Waltke S. 401). Vor dem kleinen Wort *li* wird das lange e kurz (Gesenius § 52n).
+- **„Heilige mir!“** (kaddesch li, קַדֶּשׁ־לִי): In dem Wort steckt „heilig“ (kadosch). Hier heißt es „*mach* heilig“, also „weihe“.
 - **„Mein ist er“** (li hu, לִי הוּא): *Li* heißt „mir“, mit „sein“ zusammen „gehört mir“. Es steht vorn und ist damit betont.
 
 **Für Fortgeschrittene**
 
 - **„Was den Schoß öffnet“** (peter kol rechem, פֶּטֶר כָּל־רֶחֶם): *Peter* kommt von „öffnen, freien Lauf lassen“. Raschi und Raschbam vergleichen Sprüche 17,14, wo dieselbe Wurzel beim Wasser steht. Es zählt also die erste Geburt der *Mutter*, nicht das erste Kind des Vaters.
-- **Übersetzungen:** Das Kind *öffnet* den Schoß: Hirsch („Eröffnung“). Es *bricht* ihn auf: Buber-Rosenzweig („Bruch“) und Alter. Alter hält *peter* für verwandt mit *perez*, „Durchbruch“, nur mit vertauschten Buchstaben. Es *löst* ihn: Propp. Die NJPS lässt das Bild weg: „das Erste aus jedem Schoß“.
+- **Übersetzungen:** Das Kind *öffnet* den Schoß: Hirsch („Eröffnung“). Es *bricht* ihn auf: Buber-Rosenzweig („Bruch“) und Alter. Alter hält *peter* für verwandt mit *perez*, „Durchbruch“, nur mit vertauschten Buchstaben.
 
 Schlagworte: Recht
 
@@ -22,13 +22,13 @@ Schlagworte: Recht
 
 **Für Anfänger**
 
-- **„Gedenkt!“** (sachor, זָכוֹר): Die Grundform des Verbs (Infinitivus absolutus) steht für einen feierlichen Befehl (Gesenius § 113bb). Der samaritanische Text hat den gewöhnlichen Befehl in der Mehrzahl.
+- **„Gedenkt!“** (sachor, זָכוֹר): Wörtlich nur „gedenken!“. Ohne „du“ oder „ihr“ klingt der Befehl feierlich.
 - **„Mit Stärke der Hand“** (be-chosek jad, בְּחֹזֶק יָד): Von „stark“ (chasak). Die Wendung steht in diesem Kapitel dreimal, sonst nirgends im Tanach.
 
 **Für Fortgeschrittene**
 
 - **„Sklavenhaus“** (bet awadim, בֵּית עֲבָדִים): So nennt der Tanach nur Mizrajim. Der Ausdruck steht ohne Artikel, vielleicht weil er wie ein Name gebraucht wird (Joüon S. 480). HALOT denkt an einen Bau, in dem man Sklaven festhielt.
-- **„Es werde nicht gegessen“** (lo je'achel, לֹא יֵאָכֵל): Nifal, also Passiv. Das „und“ davor verbindet: Man gedenkt des Tages, indem man nichts Gesäuertes isst. So erklärt es Daʿat Mikra.
+- **„Es werde nicht gegessen“** (lo je'achel, לֹא יֵאָכֵל): Das „und“ davor verbindet: Man gedenkt des Tages, indem man nichts Gesäuertes isst. So erklärt es Daʿat Mikra.
 
 Schlagworte: Recht
 
@@ -36,13 +36,13 @@ Schlagworte: Recht
 
 **Für Anfänger**
 
-- **„Heute zieht ihr aus“** (attem joze'im, אַתֶּם יֹצְאִים): Fürwort und Partizip schildern, was gerade geschieht.
-- **„Im Monat Awiw“** (be-chodesch ha-awiw, בְּחֹדֶשׁ הָאָבִיב): *Awiw* sind Getreideähren, die reif, aber noch weich sind. Nach ihnen heißt der Monat. Später bekam er den Namen Nisan (HALOT).
+- **„Heute zieht ihr aus“** (attem joze'im, אַתֶּם יֹצְאִים): Wörtlich „ihr seid ausziehend“. Es geschieht gerade jetzt.
+- **„Im Monat Awiw“** (be-chodesch ha-awiw, בְּחֹדֶשׁ הָאָבִיב): *Awiw* sind Getreideähren, die reif, aber noch weich sind. Nach ihnen heißt der Monat. Später bekam er den Namen Nisan.
 
 **Für Fortgeschrittene**
 
 - **Warum steht der Monat da?** Raschi zur Stelle fragt: Wussten sie das nicht selbst? Er hört eine Güte darin: Gott wählte einen Monat ohne Hitze, Kälte und Regen.
-- **Übersetzungen:** Ein *Name*, „Monat Abib“: die NJPS. Eine *Beschreibung*: „Halm-Monat“ (Hirsch), „Ährentreiben“ (Buber-Rosenzweig), „neues Getreide“ (Alter, Propp). Propp gibt zu bedenken: In kanaanäischen Texten ist dieser Monatsname bisher nicht belegt. Vielleicht sagt das Wort nur, wie weit das Getreide ist.
+- **Name oder Beschreibung?** Ein *Name*, „Monat Abib“: die NJPS. Eine *Beschreibung*: „Ährentreiben“ (Buber-Rosenzweig), „neues Getreide“ (Alter, Propp). Propp gibt zu bedenken: In kanaanäischen Texten ist dieser Monatsname bisher nicht belegt. Vielleicht sagt das Wort nur, wie weit das Getreide ist.
 
 Schlagworte: Kalender
 
@@ -50,7 +50,7 @@ Schlagworte: Kalender
 
 **Für Anfänger**
 
-- **„Wenn er dich bringt“** (jewi'acha, יְבִיאֲךָ): Hifil von „kommen“, „kommen lassen“.
+- **„Wenn er dich bringt“** (jewi'acha, יְבִיאֲךָ): In dem Wort steckt „kommen“, wörtlich „er lässt dich kommen“. Das „dich“ steckt in der Endung *-cha*.
 - **„Dir“** (lach, לָךְ): Das ist die männliche Form *lecha* mit gedehntem Vokal (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 **Für Fortgeschrittene**
@@ -64,7 +64,7 @@ Schlagworte: Wortwahl · Textvarianten
 
 **Für Anfänger**
 
-- **„Ein Fest dem EWIGEN“** (chag, חַג): Ein Nominalsatz ohne „ist“. Man ergänzt „*sei* ein Fest“ oder „*ist* ein Fest“.
+- **„Ein Fest dem EWIGEN“** (chag, חַג): Ein Satz ohne Verb. Man ergänzt „*sei* ein Fest“ oder „*ist* ein Fest“.
 
 **Für Fortgeschrittene**
 
@@ -83,12 +83,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Gesäuertes“ und „Sauerteig“** (chamez, חָמֵץ; se'or, שְׂאֹר): *Chamez* ist, was durch Säuerung aufgegangen ist. *Se'or* ist der alte Teig, der neuen Teig aufgehen lässt.
-- **„Es soll bei dir nicht gesehen werden“** (lo jera'e lecha, לֹא־יֵרָאֶה לְךָ): Nifal von „sehen“. *Lecha* heißt wörtlich „dir“ und meint hier „in deinem Besitz“.
-
-**Für Fortgeschrittene**
-
-- **„Die sieben Tage hindurch“** (et schiw'at ha-jamim, אֵת שִׁבְעַת הַיָּמִים): Hier steht das Objektzeichen vor einer Zeitangabe. Gemeint ist also nicht, *was* man isst, sondern *wie lange*. Der Artikel weist auf die Tage von Vers 6 zurück (Gesenius § 118k, Joüon S. 429).
+- **„Es soll bei dir nicht gesehen werden“** (lo jera'e lecha, לֹא־יֵרָאֶה לְךָ): *Lecha* heißt wörtlich „dir“ und meint hier „in deinem Besitz“.
 
 **Für Profis**
 
@@ -103,13 +98,15 @@ Schlagworte: Objektzeichen · Textvarianten
 
 **Für Anfänger**
 
-- **„Du sollst erzählen“** (we-higgadta, וְהִגַּדְתָּ): Hifil von נגד, „mitteilen“. Davon kommt das Wort *Haggada* für das Buch des Sederabends.
-- **„Als ich auszog“** (be-zeti, בְּצֵאתִי): Infinitiv mit *be-* und der Endung „mein“. Beim Auszug aus Mizrajim steht immer *be-*, denn er gilt als Vorgang von Dauer (Joüon S. 588).
+- **„Du sollst erzählen“** (we-higgadta, וְהִגַּדְתָּ): Davon kommt das Wort *Haggada* für das Buch des Sederabends.
+- **„Als ich auszog“** (be-zeti, בְּצֵאתִי): Wörtlich „bei meinem Ausziehen“. Das „mein“ steckt in der Endung *-i*.
 
 **Für Fortgeschrittene**
 
-- **„Deswegen“ oder „wegen dessen, was“?** (ba'awur se, בַּעֲבוּר זֶה) *Se* heißt gewöhnlich „dieses“. Dann lautet der Satz: „*Um dieses willen* hat der EWIGE für mich gehandelt.“ Raschi zur Stelle erklärt „dieses“: damit ich seine Gebote erfülle, etwa Pessach, Mazza und Bitterkraut. Raschbam dreht das Verhältnis um: „Wegen dessen, *was* er mir tat, tue ich diesen Dienst.“ Er vergleicht Psalm 118,24. *Se* steht dann wie *ascher*, „was“. So verstehen es auch Ramban und Luzzatto. Das kommt sonst vor allem in der Dichtung vor. Außerdem muss man „tue ich dies“ ergänzen. **Davon hängt ab, ob Gott befreite, damit Jisrael die Gebote hält, oder ob Jisrael sie hält, weil Gott befreite.**
-- **Übersetzungen:** „Um *dieses* willen“: Targum Onkelos, Hirsch. Ebenso die Septuaginta (διὰ τοῦτο). „Wegen dessen, *was*“: Buber-Rosenzweig, Alter, die NJPS, Propp. Propp fragt: Hat Gott Jisrael denn befreit, *weil* es keinen Sauerteig aß? Das könne nicht gemeint sein.
+- **„Deswegen“ oder „wegen dessen, was“?** (ba'awur se, בַּעֲבוּר זֶה): *Se* heißt gewöhnlich „dieses“.
+  - *„Um dieses willen“* hat der EWIGE für mich gehandelt: Raschi zur Stelle erklärt „dieses“: damit ich seine Gebote erfülle, etwa Pessach, Mazza und Bitterkraut. So auch Targum Onkelos, Septuaginta (διὰ τοῦτο), Hirsch.
+  - *„Wegen dessen, was“* er mir tat, tue ich diesen Dienst: Raschbam mit Psalm 118,24, Ramban, Luzzatto und die meisten neueren Übersetzungen. *Se* steht dann wie *ascher*, sonst vor allem in der Dichtung. Außerdem muss man „tue ich dies“ ergänzen. Propp fragt aber: Hat Gott Jisrael denn befreit, *weil* es keinen Sauerteig aß?
+  - **Davon hängt ab, ob Gott befreite, damit Jisrael die Gebote hält, oder ob Jisrael sie hält, weil Gott befreite.**
 - **„Mir“** (li, לִי): Der Vater spricht im Land so, als sei er selbst ausgezogen. Nach Raschi zur Stelle liegt darin eine Antwort an das Kind, das sich ausschließt: „mir“, nicht „dir“.
 
 Schlagworte: Übersetzungsfrage · Pessach
@@ -123,8 +120,11 @@ Schlagworte: Übersetzungsfrage · Pessach
 
 **Für Fortgeschrittene**
 
-- **Was soll das Zeichen sein?** (we-haja, וְהָיָה) Das Subjekt fehlt. Raschi zur Stelle ergänzt „der Auszug aus Mizrajim“ und denkt an die Tefillin: Man schreibt diese Abschnitte auf und bindet sie an Arm und Kopf. Raschbam nennt als tieferen einfachen Sinn ein Bild: Es sei dir stets gegenwärtig, *als wäre* es auf deine Hand geschrieben. Er vergleicht Hohelied 8,6, „lege mich wie ein Siegel auf dein Herz“. Luzzatto wendet ein: Ein Bild hieße „*wie* ein Zeichen“, wie dort „*wie* ein Siegel“. **Davon hängt ab, ob der Vers einen Gegenstand meint oder ein stetes Erinnern.**
-- **Übersetzungen:** Ein Zeichen auf der *Hand*: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Am *Arm*: Propp. *Jad* kann beides heißen. Für den Arm nennt Propp Hohelied 8,6, für die Hand Sprüche 7,3.
+- **Was soll das Zeichen sein?** (we-haja, וְהָיָה): Das Subjekt fehlt.
+  - *Ein Gegenstand:* Raschi zur Stelle ergänzt „der Auszug aus Mizrajim“ und denkt an die Tefillin: Man schreibt diese Abschnitte auf und bindet sie an Arm und Kopf.
+  - *Ein Bild:* Raschbam: Es sei dir stets gegenwärtig, *als wäre* es auf deine Hand geschrieben. Er vergleicht Hohelied 8,6, „lege mich wie ein Siegel auf dein Herz“. Luzzatto wendet ein: Ein Bild hieße „*wie* ein Zeichen“, wie dort „*wie* ein Siegel“.
+  - **Davon hängt ab, ob der Vers einen Gegenstand meint oder ein stetes Erinnern.**
+- **„Hand“ oder „Arm“?** *Jad* kann beides heißen. Propp übersetzt „Arm“ und nennt dafür Hohelied 8,6, für die Hand Sprüche 7,3.
 - **„Die Weisung des EWIGEN“** (torat, תּוֹרַת): In der ganzen Tora steht dieser Ausdruck nur hier. *Tora* ist zunächst „Unterweisung“. Sarna denkt an einen festen Wortlaut, den man auswendig kann, denn sie soll „in deinem Mund“ sein.
 
 **Für Profis**
@@ -172,13 +172,14 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Du sollst übergeben“** (we-ha'awarta, וְהַעֲבַרְתָּ): Hifil von „hinübergehen“ (עבר), also „hinübergehen lassen“. In Numeri 27,8 geht so ein Erbteil auf die Tochter über.
+- **„Du sollst übergeben“** (we-ha'awarta, וְהַעֲבַרְתָּ): In dem Wort steckt „hinübergehen“ (עבר), also „hinübergehen lassen“. In Numeri 27,8 geht so ein Erbteil auf die Tochter über.
 - **„Die männlichen“** (ha-secharim, הַזְּכָרִים): Das Wort kommt als Nachsatz und grenzt „alles“ ein.
 
 **Für Fortgeschrittene**
 
-- **„Absondern“ oder „übergeben“?** Raschi zur Stelle versteht: aus der Herde aussondern. Das Verb kann aber auch den neuen Besitzer betonen. Es steht sonst auch für das verbotene „Hinübergeben“ von Kindern an fremde Götter, so in Levitikus 18,21.
-- **Übersetzungen:** *Weg* aus dem Bestand: die NJPS („absondern“), ebenso die Peschitta. *Hin* zu Gott: Hirsch, Buber-Rosenzweig, Alter, Propp. Alter erklärt: Das Tier *wechselt den Besitzer*. Auch Sarna versteht das Verb so, anders als die NJPS, die er kommentiert.
+- **„Absondern“ oder „übergeben“?**
+  - *Weg aus der Herde:* Raschi zur Stelle, Peschitta, NJPS.
+  - *Hin zu Gott:* so die meisten. Alter erklärt: Das Tier *wechselt den Besitzer*. Ähnlich Sarna. Das Verb steht sonst auch für das verbotene „Hinübergeben“ von Kindern an fremde Götter, so in Levitikus 18,21.
 - **„Wurf des Viehs“** (scheger, שֶׁגֶר): Ein seltenes Wort. Alle anderen vier Belege stehen im Deuteronomium. Raschi und Raschbam erklären es von „schicken“: was der Leib hinausschickt. HALOT versteht ähnlich „das Geworfene“. Cassuto denkt an den Mutterschoß.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
@@ -208,7 +209,7 @@ Schlagworte: Recht · Textvarianten
 **Für Anfänger**
 
 - **„Morgen“** (machar, מָחָר): Hier „künftig, eines Tages“. Raschi zur Stelle bemerkt: Es gibt ein „morgen“, das bald ist, und eines nach langer Zeit. So steht es auch in Deuteronomium 6,20 und Josua 4,6 bei Fragen der Kinder.
-- **„Was ist das?“** (ma sot, מַה־זֹּאת): Das weibliche *sot* steht für „das“, denn ein sächliches Geschlecht gibt es im Hebräischen nicht.
+- **„Was ist das?“** (ma sot, מַה־זֹּאת): Wörtlich „was ist *diese*?“ Für „das“ nimmt das Hebräische die weibliche Form.
 
 **Für Fortgeschrittene**
 
@@ -220,11 +221,11 @@ Schlagworte: Pessach
 
 **Für Anfänger**
 
-- **„Darum opfere ich“** (al ken ani sowe'ach, עַל־כֵּן אֲנִי זֹבֵחַ): Das Partizip meint hier eine feste Gewohnheit. Ebenso das Imperfekt „ich löse aus“ (efde, אֶפְדֶּה; Joüon S. 380).
+- **„Darum opfere ich“** (al ken ani sowe'ach, עַל־כֵּן אֲנִי זֹבֵחַ): Wörtlich „ich bin opfernd“. Gemeint ist eine feste Gewohnheit, Jahr für Jahr.
 
 **Für Fortgeschrittene**
 
-- **„Pharao machte es schwer, uns zu entlassen“** (hikscha … leschallechenu, הִקְשָׁה … לְשַׁלְּחֵנוּ): Hifil von „hart sein“. Entweder ergänzt man „sein Herz“, wie es in 7,3 dasteht. So Cassuto und Daʿat Mikra. Oder das Verb gehört direkt zum Infinitiv: „er machte Schwierigkeiten beim Entlassen“. So HALOT, ähnlich Luzzatto. Ebenso ist 2 Könige 2,10 gebaut: „Du hast Schweres erbeten.“
+- **„Pharao machte es schwer, uns zu entlassen“** (hikscha … leschallechenu, הִקְשָׁה … לְשַׁלְּחֵנוּ): Von „hart sein“. Entweder ergänzt man „sein Herz“, wie es in 7,3 dasteht. So Cassuto und Daʿat Mikra. Oder man verbindet das Verb direkt: „er machte Schwierigkeiten beim Entlassen“. So HALOT, ähnlich Luzzatto. Ebenso ist 2 Könige 2,10 gebaut: „Du hast Schweres erbeten.“
 
 Schlagworte: Satzbau
 
@@ -238,7 +239,7 @@ Schlagworte: Satzbau
 
 - **„Totafot“** (טוֹטָפֹת): Das Wort steht nur dreimal im Tanach: hier und in Deuteronomium 6,8 und 11,18. Es vertritt das „Andenken“ aus Vers 9. Raschi zur Stelle nennt zwei Erklärungen. Der Talmud zerlegt es in zwei fremde Wörter für „zwei“, das ergibt die vier Kammern der Tefillin. Menachem hört ein Verb für „reden“: Wer sie sieht, spricht vom Wunder.
 - **Herkunft von „totafot“** (טוֹטָפֹת): Unsicher. HALOT vermutet ein verdoppeltes *taf-taf* und vergleicht ein arabisches Wort für „Besatz, Saum“. Daneben stehen „tropfen“, also ein hängender Schmuck, und „rund sein“. Im späteren Hebräisch ist *totefet* ein Kopfschmuck der Frauen.
-- **Übersetzungen:** Ein *Schmuck* oder Band: „Stirnschmuck“ (Hirsch), „Gebind“ (Buber-Rosenzweig), „Reif“ (Alter, Propp). Propp leitet das Wort von einer Wurzel für „umgeben“ ab und verweist auf ägyptische und assyrische Bilder, die Leute aus Kenaan mit Stirnbändern zeigen. Ein *Sinnbild*: die NJPS („Symbol“). „Gedächtnis“, wie in Vers 9: Peschitta. „Tefillin“: Targum Onkelos. „Etwas Unbewegliches“ (ἀσάλευτον): Septuaginta.
+- **Übersetzungen:** Ein *Schmuck* oder Band: „Stirnschmuck“ (Hirsch), „Reif“ (Alter, Propp). Propp verweist auf ägyptische und assyrische Bilder, die Leute aus Kenaan mit Stirnbändern zeigen. Ein *Sinnbild*: die NJPS („Symbol“). „Tefillin“: Targum Onkelos. „Etwas Unbewegliches“ (ἀσάλευτον): Septuaginta.
 - **„Er führte *uns* heraus“** (hozi'anu, הוֹצִיאָנוּ): In Vers 9 hieß es „dich“. Hier spricht also noch der Vater zum Kind (Raschbam, Daʿat Mikra). Andere Texte haben auch hier „dich“ (siehe unten).
 
 **Für Profis**
@@ -254,14 +255,16 @@ Schlagworte: Tefillin · Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Als Pharao ziehen ließ“** (be-schallach, בְּשַׁלַּח): Infinitiv mit *be-*. Nach diesem Wort heißt der Wochenabschnitt.
+- **„Als Pharao ziehen ließ“** (be-schallach, בְּשַׁלַּח): Noch einmal das Leitwort „schicken“. Nach ihm heißt der Wochenabschnitt.
 - **„Er führte sie nicht“** (lo nacham, לֹא־נָחָם): Von נחה, „leiten“. Das -am am Ende ist die Endung „sie“.
 
 **Für Fortgeschrittene**
 
 - **Zwei Verben, ein Klang** (nacham, נָחָם; jinnachem, יִנָּחֵם): „Er führte sie“ und „es könnte bereuen“ haben dieselben Buchstaben, aber verschiedene Wurzeln. Beim zweiten gehört das Mem zur Wurzel (נחם). Cassuto hört das Wortspiel. Die Masora schützt die Form vor Verwechslung: „einmalig, mit Kamaz“ (Vatikan, hebr. Hs. 14).
-- **„Weil“ oder „obwohl“ er nahe war?** (ki karow, כִּי קָרוֹב) Raschi zur Stelle versteht „weil“: Auf einem kurzen Weg kehrt man leicht um. Ibn Esra und Ramban lesen „obwohl“. Dann folgt der Grund erst mit dem zweiten *ki*, „denn Gott sprach“. **Davon hängt ab, ob die Nähe die Gefahr ist oder der Vorteil, auf den Gott verzichtet.**
-- **Übersetzungen:** „*Weil*“ er nahe ist: Hirsch. „*Obwohl*“ er nahe war: Buber-Rosenzweig („der doch nah ist“), Alter, die NJPS, Propp. Propp räumt ein, dass auch „weil“ möglich ist: Das Volk brauchte noch Zeit, um Mut zu sammeln.
+- **„Weil“ oder „obwohl“ er nahe war?** (ki karow, כִּי קָרוֹב):
+  - *„Weil“:* Raschi zur Stelle, Hirsch: Auf einem kurzen Weg kehrt man leicht um.
+  - *„Obwohl“:* Ibn Esra, Ramban und die meisten neueren Übersetzungen. Dann folgt der Grund erst mit dem zweiten *ki*, „denn Gott sprach“.
+  - **Davon hängt ab, ob die Nähe die Gefahr ist oder der Vorteil, auf den Gott verzichtet.**
 
 Schlagworte: Wortspiel · Übersetzungsfrage
 
@@ -269,14 +272,19 @@ Schlagworte: Wortspiel · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er ließ einen Umweg machen“** (wajassew, וַיַּסֵּב): Hifil von סבב, „herumgehen“. Das doppelte Samech gleicht aramäischen Formen, kommt bei diesem Verb aber häufig vor (Gesenius § 67y, Joüon S. 211).
+- **„Er ließ einen Umweg machen“** (wajassew, וַיַּסֵּב): In dem Wort steckt „herumgehen“ (סבב). Wörtlich „er ließ sie herumgehen“.
 - **„Schilfmeer“** (jam suf, יַם־סוּף): *Suf* ist das Schilf aus 2,3, ein ägyptisches Lehnwort. „Rotes Meer“ (ἐρυθρὰ θάλασσα) stammt aus der Septuaginta.
 
 **Für Fortgeschrittene**
 
-- **„Weg der Wüste, Schilfmeer“** (derech ha-midbar jam suf, דֶּרֶךְ הַמִּדְבָּר יַם־סוּף): Das Meer steht ohne Verbindung da. Raschi zur Stelle ergänzt „zum“: Es ist das Ziel. Man kann es auch als nähere Bestimmung der Wüste verstehen. Dazu passt der samaritanische Text, in dem „Wüste“ keinen Artikel hat: „Wüste *des* Schilfmeers“.
-- **Übersetzungen:** *Zum* Schilfmeer: Targum Onkelos, Hirsch. Die Wüste *des* oder *am* Schilfmeer: Buber-Rosenzweig, Alter, die NJPS. Propp lässt beides nebeneinander stehen. Auch „Schilf“ übersetzt er nicht, sondern schreibt „Suph-Meer“: Er ist sich der Bedeutung nicht sicher.
-- **„Gerüstet“** (chamuschim, חֲמֻשִׁים): Ein passives Partizip, das der Zahl „fünf“ (chamesch) gleicht. Es steht viermal im Tanach. In Josua 1,14 und 4,12 sind es Krieger, die den anderen voranziehen. HALOT denkt an Abteilungen zu fünfzig, zum Kampf geordnet. Raschi und Raschbam verstehen „bewaffnet“. Radak leitet es vom Körperteil *chomesch* ab, der Stelle unter den Rippen, wo das Schwert hängt. Raschi nennt auch einen Midrasch: Nur *einer von fünf* zog aus. Ebenfalls von der Zahl her versteht die Septuaginta: „im fünften Geschlecht“ (πέμπτη γενεά). **Davon hängt ab, ob das Wort die Ausrüstung meint oder eine Zahl.** Die Stellen in Josua sprechen für die Ausrüstung. So auch Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter und die NJPS. Propp wagt etwas Neues: „*entschlossen*“. Er vergleicht ein arabisches Verb für „eifrig, mutig sein“. Dann passt das Wort zu „mit erhobener Hand“ in 14,8.
+- **„Weg der Wüste, Schilfmeer“** (derech ha-midbar jam suf, דֶּרֶךְ הַמִּדְבָּר יַם־סוּף): Das Meer steht ohne Verbindung da.
+  - *„Zum Schilfmeer“:* Raschi zur Stelle, Targum Onkelos, Hirsch. Es ist das Ziel.
+  - *Die Wüste „des“ oder „am“ Schilfmeer:* Buber-Rosenzweig, Alter, NJPS. Dazu passt der samaritanische Text, in dem „Wüste“ keinen Artikel hat.
+- **„Gerüstet“** (chamuschim, חֲמֻשִׁים): Das Wort gleicht der Zahl „fünf“ (chamesch). Es steht viermal im Tanach.
+  - *Zum Kampf geordnet oder bewaffnet:* Raschi, Raschbam und die meisten Übersetzungen. HALOT denkt an Abteilungen zu fünfzig. Radak leitet es vom Körperteil *chomesch* ab, der Stelle unter den Rippen, wo das Schwert hängt. Dafür sprechen Josua 1,14 und 4,12: Dort sind es Krieger, die den anderen voranziehen.
+  - *Eine Zahl:* Raschi nennt auch einen Midrasch: Nur *einer von fünf* zog aus. Die Septuaginta: „im fünften Geschlecht“ (πέμπτη γενεά).
+  - *„Entschlossen“:* Propp, nach einem arabischen Verb. Dann passt das Wort zu „mit erhobener Hand“ in 14,8.
+  - **Davon hängt ab, ob das Wort die Ausrüstung meint oder eine Zahl.**
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage · Ortsnamen
 
@@ -284,7 +292,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Ortsnamen
 
 **Für Anfänger**
 
-- **„Er hatte schwören lassen“** (haschbea hischbia, הַשְׁבֵּעַ הִשְׁבִּיעַ): Doppeltes Verb im Hifil, „ausdrücklich schwören lassen“ (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Subjekt ist Josef. Der samaritanische Text nennt ihn eigens.
+- **„Er hatte schwören lassen“** (haschbea hischbia, הַשְׁבֵּעַ הִשְׁבִּיעַ): Das Verb steht doppelt: „*ausdrücklich* schwören lassen“ (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Gemeint ist Josef.
 - **„Gott wird sich gewiss euer annehmen“** (pakod jifkod, פָּקֹד יִפְקֹד): Die Losung aus 3,16.
 
 **Für Fortgeschrittene**
@@ -297,7 +305,7 @@ Schlagworte: Verdoppeltes Verb · Zitate
 
 **Für Anfänger**
 
-- **„Sie brachen auf“** (wajis'u, וַיִּסְעוּ): *Nasa* meint wörtlich das Herausziehen der Zeltpflöcke. Zusammen mit „sie lagerten“ (wajachanu, וַיַּחֲנוּ) bildet es das feste Paar der Reiseberichte.
+- **„Sie brachen auf“** (wajis'u, וַיִּסְעוּ): Mit „sie lagerten“ (wajachanu, וַיַּחֲנוּ) bildet es das feste Paar der Reiseberichte.
 - **„Am Rand der Wüste“** (bi-kze, בִּקְצֵה): *Kaze* ist das äußerste Ende. Nach Cassuto ist Etam (אֵתָם) die letzte Station im bewohnten Land. Die genaue Lage ist unbekannt.
 
 Schlagworte: Ortsnamen
@@ -306,13 +314,12 @@ Schlagworte: Ortsnamen
 
 **Für Anfänger**
 
-- **„Der EWIGE ging vor ihnen her“** (holech, הֹלֵךְ): Subjekt vorn, dann Partizip. Das beschreibt einen Zustand während der ganzen Reise.
+- **„Der EWIGE ging vor ihnen her“** (holech, הֹלֵךְ): Wörtlich „war gehend“. Das beschreibt, was während der ganzen Reise andauert.
 
 **Für Fortgeschrittene**
 
-- **„Um sie zu führen“** (lanchotam, לַנְחֹתָם): Dasselbe Verb wie „er führte sie“ in Vers 17. Die Form ist schwierig. Raschi zur Stelle und HALOT halten sie für einen Hifil, dem das He fehlt. In Nehemia 9,19 steht er ausgeschrieben. Joüon will lieber den Kal lesen, mit anderen Vokalen (S. 149). Raschi zieht aus dem Hifil einen Sinn: Gott lässt sie *durch die Säule* führen.
-- **„So dass sie gehen konnten“** (lalechet, לָלֶכֶת): Der dritte Infinitiv nennt das Ergebnis der beiden ersten, führen und leuchten.
-- **Übersetzungen:** Das *Volk* geht bei Tag und bei Nacht: Hirsch, die NJPS. Die *Säule* geht: Propp. Auch „für das Gehen“ des Volkes hält er für möglich.
+- **„Um sie zu führen“** (lanchotam, לַנְחֹתָם): Dasselbe Verb wie „er führte sie“ in Vers 17. Raschi zur Stelle und HALOT halten die Form für einen Hifil, dem das He fehlt. In Nehemia 9,19 steht er ausgeschrieben. Raschi zieht daraus einen Sinn: Gott lässt sie *durch die Säule* führen. Joüon will lieber den Kal lesen, mit anderen Vokalen (S. 149).
+- **„So dass sie gehen konnten“** (lalechet, לָלֶכֶת): Wer geht? Das *Volk*: Hirsch, die NJPS. Die *Säule*: Propp, der aber auch das Volk für möglich hält.
 
 **Für Profis**
 
@@ -327,10 +334,13 @@ Schlagworte: Seltene Formen · Textvarianten
 
 **Für Anfänger**
 
-- **„Nicht wich“** (lo jamisch, לֹא־יָמִישׁ): Imperfekt, obwohl es um Vergangenes geht. Es beschreibt die Dauer: „sie wich nie“ (Joüon S. 339 und S. 340).
+- **„Nicht wich“** (lo jamisch, לֹא־יָמִישׁ): Die Form beschreibt die Dauer: „sie wich *nie*“.
 
 **Für Fortgeschrittene**
 
-- **„Sie wich nicht“ oder „er ließ nicht weichen“?** (jamisch, יָמִישׁ) Die Form sieht wie ein Hifil aus, „weichen lassen“. Dann ist Gott aus Vers 21 das Subjekt. So Raschi und Raschbam. Raschbam stellt Josua 1,8 dagegen: Dort steht der Kal, „es soll nicht weichen“. Aber in 33,11 heißt dieselbe Form von Jehoschua einfach „er wich nicht“. Das stützt die Säule als Subjekt. Propp nennt Raschis Deutung grammatisch einwandfrei, aber nicht den einfachen Sinn. Keine alte Übersetzung versteht den Satz so.
+- **„Sie wich nicht“ oder „er ließ nicht weichen“?** (jamisch, יָמִישׁ): Die Form sieht wie ein Hifil aus, „weichen lassen“.
+  - *Gott ließ nicht weichen:* Raschi und Raschbam. Raschbam stellt Josua 1,8 dagegen: Dort steht der Kal, „es soll nicht weichen“.
+  - *Die Säule wich nicht:* In 33,11 heißt dieselbe Form von Jehoschua einfach „er wich nicht“. So auch alle alten Übersetzungen. Propp nennt Raschis Deutung grammatisch einwandfrei, aber nicht den einfachen Sinn.
 
 Schlagworte: Satzbau
+

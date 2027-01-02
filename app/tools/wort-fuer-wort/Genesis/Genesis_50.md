@@ -3,22 +3,18 @@
 **Für Anfänger**
 
 - **„Er fiel auf das Gesicht seines Vaters“** (wajippol al pene, וַיִּפֹּל … עַל־פְּנֵי): Er beugt sich über den Toten.
-- **„Er weinte“** (wajewk, וַיֵּבְךְּ): Kurzform von „weinen“ (בכה). Das He am Ende fällt in der Erzählform weg.
+- **„Er weinte“** (wajewk, וַיֵּבְךְּ): Von „weinen“ (בכה). Er fiel, er weinte, er küsste: drei Verben, kein Wort der Rede.
 
 **Für Fortgeschrittene**
 
-- **Drei Verben ohne ein Wort der Rede:** Er fiel, er weinte, er küsste. Von den übrigen Brüdern sagt der Vers nichts. In 46,4 war Jaakow versprochen, dass Josef ihm die Hand auf die Augen legen werde.
+- **Josef am Totenbett:** Von den übrigen Brüdern sagt der Vers nichts. In 46,4 war Jaakow versprochen, dass Josef ihm die Hand auf die Augen legen werde.
 
 ## Genesis 50,2
 
 **Für Anfänger**
 
-- **„Die Ärzte“** (ha-rofe'im, הָרֹפְאִים): Partizip von „heilen“: „die Heilenden“.
+- **„Die Ärzte“** (ha-rofe'im, הָרֹפְאִים): Wörtlich „die Heilenden“. Hier heilen sie nicht, sie balsamieren einen Toten.
 - **„Einbalsamieren“** (la-chanot, לַחֲנֹט): In dieser Bedeutung steht das Verb nur in diesem Kapitel.
-
-**Für Fortgeschrittene**
-
-- **Befehl und Ausführung:** „Er befahl … einzubalsamieren, und sie balsamierten ein.“ Beides wird vollständig gesagt (Joüon S. 612).
 - **„Seinen Vater“ und „Jisrael“:** Josef lässt seinen *Vater* einbalsamieren. In der Ausführung heißt der Tote *Jisrael*.
 
 ## Genesis 50,3
@@ -30,9 +26,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Die Einbalsamierung“** (ha-chanutim, הַחֲנֻטִים): Eine Mehrzahlform für einen Vorgang. Das Wort steht nur hier.
-- **Übersetzungen:** Der *Vorgang*: Buber-Rosenzweig („des Balsamens“), Alter, Wenham, Hamilton, HALOT. Die *Menschen*, die einbalsamiert werden: Hirsch („der Einzubalsamierenden“).
-- **„Sie beweinten ihn“** (oto, אֹתוֹ): „Weinen“ hat hier ein direktes Objekt. In Vers 1 stand „über ihm“.
+- **„Die Einbalsamierung“** (ha-chanutim, הַחֲנֻטִים): Das Wort steht nur hier. Die meisten verstehen den *Vorgang*: Alter, Wenham, HALOT. Hirsch denkt an die *Menschen* („der Einzubalsamierenden“).
 - **Vierzig und siebzig:** Kommen die siebzig Tage dazu, oder schließen sie die vierzig ein? Raschi zur Stelle rechnet vierzig für das Einbalsamieren und dreißig für das Weinen.
 
 ## Genesis 50,4
@@ -44,21 +38,22 @@
 
 **Für Fortgeschrittene**
 
-- **„Wenn ich doch Gunst gefunden habe, redet doch“** (dabberu na, דַּבְּרוּ־נָא): Vor dem Hauptsatz steht kein „und“. Das ist beim Befehl üblich (Joüon S. 609).
 - **Josef spricht nicht selbst mit Pharao:** Er bittet den Hof, für ihn zu reden. Den Grund nennt der Text nicht.
 
 ## Genesis 50,5
 
 **Für Anfänger**
 
-- **„Er ließ mich schwören“** (hischbi'ani, הִשְׁבִּיעַנִי): Hifil von „schwören“: jemanden dazu bringen. Verweist auf 47,31.
-- **„Siehe, ich sterbe“** (hinne anochi met, הִנֵּה אָנֹכִי מֵת): Partizip für etwas, das nahe bevorsteht. Darauf folgt die Bitte (Merwe S. 409).
+- **„Er ließ mich schwören“** (hischbi'ani, הִשְׁבִּיעַנִי): In dem Wort steckt „schwören“ (שׁבע). Verweist auf 47,31.
+- **„Siehe, ich sterbe“** (hinne anochi met, הִנֵּה אָנֹכִי מֵת): Gemeint ist: „Ich sterbe bald.“ Josef gibt die Worte des Vaters wieder.
 
 **Für Fortgeschrittene**
 
-- **„Das ich mir gegraben habe“** (kariti, כָּרִיתִי): *Kara* heißt „graben“. In Deuteronomium 2,6 heißt ein gleich geschriebenes Verb „kaufen“. Raschi zur Stelle nennt „graben“ als einfachen Sinn und „kaufen“ als Midrasch. Alter und Sarna verstehen allgemeiner „vorbereiten“. Sarna verweist auf 2 Chronik 16,14: Dort steht dasselbe Verb für ein Grab, das jemand im Voraus herrichtet. **Davon hängt ab, ob Jaakow sein Grab *aushob* oder *erwarb*.** Vom Graben erzählt die Tora vorher nichts. Gekauft hatte die Höhle schon Awraham.
-- **Übersetzungen:** *Graben* oder *aushauen*: Buber-Rosenzweig („aushob“), Wenham, Hamilton, HALOT. *Kaufen*: Peschitta. Allgemein „*bereiten*“: Targum Onkelos, Hirsch, Alter. Mathews nennt eine Erklärung für den Targum: Jaakow sollte nicht als Totengräber dastehen.
-- **„Ich möchte hinaufziehen“** (e'ele na, אֶעֱלֶה־נָּא): Eine Bitte um Erlaubnis: „Lass mich hinaufziehen“ (Joüon S. 347).
+- **„Das ich mir gegraben habe“** (kariti, כָּרִיתִי):
+  - *Graben:* Buber-Rosenzweig, Wenham, HALOT. Davon erzählt die Tora vorher nichts.
+  - *Kaufen:* Peschitta. Ein gleich geschriebenes Verb heißt so in Deuteronomium 2,6. Gekauft hatte die Höhle aber schon Awraham. Raschi zur Stelle nennt „graben“ als einfachen Sinn und „kaufen“ als Midrasch.
+  - *Vorbereiten:* Targum Onkelos, Alter, Sarna nach 2 Chronik 16,14.
+  - **Davon hängt ab, ob Jaakow sein Grab *aushob* oder *erwarb*.**
 - **„Ich will zurückkommen“** (we-aschuwa, וְאָשׁוּבָה): Josef sagt es, ohne gefragt zu sein.
 
 Schlagworte: Übersetzungsfrage · Kohortativ
@@ -71,8 +66,7 @@ Schlagworte: Übersetzungsfrage · Kohortativ
 
 **Für Fortgeschrittene**
 
-- **Befehl als Erlaubnis:** Auf die Bitte „lass mich“ antwortet die Befehlsform. Sie befiehlt nichts, sie erlaubt (Joüon S. 350).
-- **„Wie er dich schwören ließ“** (hischbi'echa, הִשְׁבִּיעֶךָ): Pharao nimmt Josefs eigenes Wort auf. Im Hifil hat das Verb eine Person als Objekt (Merwe S. 88).
+- **Befehl als Erlaubnis:** Josef bat „lass mich hinaufziehen“. Die Befehlsform erlaubt es ihm (Joüon S. 350). Mit „wie er dich schwören ließ“ nimmt Pharao Josefs eigenes Wort auf.
 
 ## Genesis 50,7
 
@@ -91,22 +85,17 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Nur“** (rak, רַק): Schränkt ein. Es steht direkt vor dem Wort, auf das es ankommt.
 - **„Ihre kleinen Kinder“** (tappam, טַפָּם): *Taf* ist eine Einzahl für die ganze Gruppe.
 
 **Für Fortgeschrittene**
 
-- **Objekt vor dem Verb:** „Nur ihre Kinder, ihre Schafe und Rinder ließen sie zurück.“ Die Umstellung unterstreicht die Ausnahme. Kinder und Herden bleiben in Goschen, also ist die Rückkehr sicher.
+- **Was zurückbleibt:** „Nur ihre Kinder, ihre Schafe und Rinder“ steht betont vor dem Verb. Kinder und Herden bleiben in Goschen, also ist die Rückkehr sicher.
 
 ## Genesis 50,9
 
 **Für Anfänger**
 
-- **„Sowohl … als auch“** (gam … gam, גַּם … גַּם): Zweimal „auch“ verbindet zwei gleiche Glieder.
 - **„Wagen“** (rechew, רֶכֶב): Einzahl für viele Wagen.
-
-**Für Fortgeschrittene**
-
 - **„Das Lager war sehr schwer“** (kawed me'od, כָּבֵד מְאֹד): *Kawed* heißt „schwer“, hier „zahlreich“. Dasselbe Wort beschreibt in Vers 10 und 11 die Trauer. In 41,31 beschreibt es den Hunger.
 
 Schlagworte: Leitwort
@@ -120,8 +109,11 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Jenseits des Jordans“** (be-ewer ha-jarden, בְּעֵבֶר הַיַּרְדֵּן): Welche Seite gemeint ist, hängt vom Standort des Sprechers ab. Das Ostufer wäre ein weiter Umweg nach Chewron. Der Text erklärt ihn nicht. HALOT lässt die Lage der Tenne offen und erwägt für diese Stelle auch: „in der Gegend *am* Jordan“.
-- **Übersetzungen:** „*Jenseits*“: Buber-Rosenzweig, Alter, Wenham. „*Diesseits*“: Hirsch. „In der *Gegend* des Jordans“: Hamilton, ähnlich NIV. Hamilton beruft sich auf eine Untersuchung von B. Gemser, nach der die Wendung beide Ufer meinen kann. **Davon hängt ab, ob der Zug das Land im Osten umgeht.**
+- **„Jenseits des Jordans“** (be-ewer ha-jarden, בְּעֵבֶר הַיַּרְדֵּן): Welche Seite gemeint ist, hängt vom Standort des Sprechers ab.
+  - „*Jenseits*“: Buber-Rosenzweig, Alter, Wenham. Das Ostufer wäre ein weiter Umweg nach Chewron, den der Text nicht erklärt.
+  - „*Diesseits*“: Hirsch.
+  - „In der *Gegend* des Jordans“: Hamilton, auch HALOT erwägt es.
+  - **Davon hängt ab, ob der Zug das Land im Osten umgeht.**
 - **Zwei Trauerwörter:** *Misped* ist die laute Klage, *ewel* (אֵבֶל) die Trauerzeit, hier sieben Tage.
 
 ## Genesis 50,11
@@ -132,10 +124,7 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **Was heißt der Name selbst?** *Awel* kommt in mehreren Ortsnamen vor, etwa Awel Bet-Maacha. Viele übersetzen dort „Aue“. Der Vers hört daraus „Trauer Ägyptens“. Nach der Form ist *Awel* nicht eng an „Mizrajim“ gebunden (Joüon S. 451).
-- **Übersetzungen:** „*Trauer*“ schon im Namen: Hirsch („Mizrajim in Trauer“), Buber-Rosenzweig („Ägyptens Trauer“). Nur als Name: Alter, Wenham, Hamilton.
-- **„Der Bewohner des Landes, der Kenaaniter“** (joschew, יוֹשֵׁב): Einzahl für alle. Das folgende „sie sagten“ steht in der Mehrzahl.
-- **„Man nannte“** (kara, קָרָא): Einzahl ohne genanntes Subjekt.
+- **Was heißt der Name selbst?** *Awel* kommt in mehreren Ortsnamen vor, etwa Awel Bet-Maacha. Viele übersetzen dort „Aue“. Der Vers hört daraus „Trauer Ägyptens“.
 
 Schlagworte: Namen · Wortspiel
 
@@ -153,12 +142,11 @@ Schlagworte: Namen · Wortspiel
 
 **Für Anfänger**
 
-- **„Nach Kenaan“** (arza kena'an, אַרְצָה כְּנַעַן): Das -a an „Land“ zeigt die Richtung (siehe Karte „Die Richtungsendung -a“).
+- **„Sie trugen ihn“** (wajis'u, וַיִּשְׂאוּ): In 47,30 bat Jaakow mit demselben Verb: „Trage mich aus Ägypten.“
 
 **Für Fortgeschrittene**
 
 - **„Welches Awraham kaufte, das Feld“:** Nach „welches“ steht noch einmal das Nomen statt eines Fürworts. Das ist selten und dient der Genauigkeit (Joüon S. 561). Fast wörtlich stand es in 49,30.
-- **„Sie trugen ihn“** (wajis'u, וַיִּשְׂאוּ): In 47,30 bat Jaakow: „Trage mich aus Ägypten.“ Dasselbe Verb.
 
 Schlagworte: Relativsatz
 
@@ -166,12 +154,7 @@ Schlagworte: Relativsatz
 
 **Für Anfänger**
 
-- **„Er kehrte zurück“** (wajaschow, וַיָּשָׁב): Von שׁוב. Josef hält, was er in Vers 5 zugesagt hat.
-
-**Für Fortgeschrittene**
-
-- **„Er und seine Brüder“** (hu, הוּא): Das Verb steht in der Einzahl und meint zuerst Josef. Das Fürwort „er“ nimmt ihn auf und schließt die anderen an.
-- **„Nachdem er begraben hatte“** (achare kowro, אַחֲרֵי קָבְרוֹ): Präposition mit Infinitiv. Die Endung „sein“ nennt den, der handelt: Josef.
+- **„Er kehrte zurück“** (wajaschow, וַיָּשָׁב): Josef hält, was er in Vers 5 zugesagt hat. Das Verb steht in der Einzahl und meint zuerst ihn. Dann folgt: „er und seine Brüder“.
 
 **Für Profis**
 
@@ -186,15 +169,17 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Sie sahen“** (wajir'u, וַיִּרְאוּ): Von ראה. Nur ein kleiner Unterschied trennt es von „sie fürchteten sich“ (ירא). In Vers 19 sagt Josef dann: „Fürchtet euch nicht!“
-- **„Er wird uns ganz sicher vergelten“** (haschew jaschiw, הָשֵׁב יָשִׁיב): Das doppelte Verb verstärkt (Merwe S. 165, siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Sie sahen“** (wajir'u, וַיִּרְאוּ): Es klingt fast wie „sie fürchteten sich“. In Vers 19 sagt Josef dann: „Fürchtet euch nicht!“
+- **„Er wird uns ganz sicher vergelten“** (haschew jaschiw, הָשֵׁב יָשִׁיב): Das doppelte Verb verstärkt (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Das Böse, das wir ihm antaten“** (gamalnu, גָּמַלְנוּ): *Gamal* kann Gutes und Böses meinen.
 
 **Für Fortgeschrittene**
 
-- **„Wenn uns Josef anfeindet!“** (lu, לוּ): *Lu* leitet sonst etwas Erwünschtes oder Unwirkliches ein: „wenn doch“. Hier fehlt außerdem der Hauptsatz. Joüon nennt den Gebrauch einzigartig (S. 593). Raschi zur Stelle versteht „vielleicht“ und sagt, ein zweites Beispiel gebe es nicht. HALOT gibt ebenfalls „vielleicht“ an, führt die Stelle aber auch unter „gewiss“ auf.
-- **Übersetzungen:** „*Vielleicht*“: Targum Onkelos. „*Wenn* nun“, „*Was, wenn*“: Buber-Rosenzweig, Alter, Wenham, NIV, ähnlich Hirsch. „*Ganz sicher* wird Josef uns hassen“: Hamilton. Er schließt es aus dem, was die Brüder gleich danach tun: Sie wollen etwas abwenden, das sie für unvermeidlich halten.
-- **Variante:** Der samaritanische Text hat die Buchstaben לא statt לו. Gewöhnlich heißt das „nicht“. Vielleicht ist es nur eine andere Schreibung. Ein Rest aus Qumran (4Q12a) hat לו wie der hebräische Text.
-- **„Das Böse, das wir ihm antaten“** (gamalnu, גָּמַלְנוּ): *Gamal* kann Gutes und Böses meinen.
+- **„Wenn uns Josef anfeindet!“** (lu, לוּ): *Lu* leitet sonst etwas Erwünschtes ein: „wenn doch“. Joüon nennt den Gebrauch hier einzigartig (S. 593).
+  - „*Vielleicht*“: Raschi zur Stelle, Targum Onkelos, HALOT.
+  - „*Was, wenn*“: Buber-Rosenzweig, Alter, Wenham.
+  - „*Ganz sicher*“: Hamilton. Er schließt es aus dem, was die Brüder gleich danach tun.
+- **Variante:** Der samaritanische Text hat לא statt לו. Gewöhnlich heißt das „nicht“. Vielleicht ist es nur eine andere Schreibung. Ein Rest aus Qumran (4Q12a) hat לו wie der hebräische Text.
 
 **Für Profis**
 
@@ -213,9 +198,9 @@ Schlagworte: Bedingungssatz · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zweimal „befehlen“:** Erst die Brüder, dann „dein Vater hat befohlen“ (ziwwa, צִוָּה). Ein solcher Auftrag Jaakows wird vorher nirgends erzählt. Raschi zur Stelle sagt, sie hätten um des Friedens willen etwas geändert.
+- **Zweimal „befehlen“:** Erst die Brüder, dann „dein Vater hat befohlen“ (ziwwa, צִוָּה). Ein solcher Auftrag Jaakows wird nirgends erzählt. Raschi zur Stelle sagt, sie hätten um des Friedens willen etwas geändert.
 - **„*Dein* Vater“:** Nicht „unser Vater“. So erinnern sie Josef an seine eigene Bindung.
-- **Übersetzungen:** Eine *Botschaft* oder ein Auftrag: Hirsch, Buber-Rosenzweig („entboten“), Alter, Wenham, Hamilton. „Sie *traten* zu Josef“: NRSV, NAB, nach der Septuaginta (siehe unten).
+- **Übersetzungen:** Eine *Botschaft*: Hirsch, Alter, Wenham. „Sie *traten* zu Josef“: NRSV, nach der Septuaginta (siehe unten).
 
 **Für Profis**
 
@@ -230,23 +215,21 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Ach bitte!“** (anna, אָנָּא): Ein flehender Ausruf vor einer Bitte (Gesenius § 105a, Waltke S. 684, Merwe S. 484).
+- **„Ach bitte!“** (anna, אָנָּא): Ein flehender Ausruf vor einer Bitte.
 - **„Vergib!“** (sa, שָׂא): Wörtlich „heb auf, trag weg“, von „tragen“ (נשׂא). Es steht zweimal im Vers.
 
 **Für Fortgeschrittene**
 
 - **Zwei Bitten, zwei Stimmen:** Zuerst zitieren sie den Vater: „die Schuld *deiner Brüder*“. Dann reden sie selbst: „die Schuld *der Diener des Gottes deines Vaters*“. Sie nennen sich nicht mehr Brüder.
-- **Übersetzungen zu „Schuld“** (pescha, פֶּשַׁע): „Verbrechen“: Hirsch, Alter, Wenham, Hamilton. „Abtrünnigkeit“: Buber-Rosenzweig. Hamilton erklärt, woher das Wort kommt: So nannte man es, wenn ein Untergebener sich gegen seinen Herrn auflehnte (2 Könige 1,1).
-- **Einmal mit, einmal ohne „le-“:** „Vergib *die* Schuld“ (pescha, פֶּשַׁע) und „vergib *der* Schuld“ (le-fescha, לְפֶשַׁע). Beide Verbindungen kommen vor, der Sinn ist gleich.
-- **„Als sie zu ihm redeten“** (be-dabberam, בְּדַבְּרָם): *Be-* mit Infinitiv: Josef weint, während sie sprechen.
+- **„Schuld“** (pescha, פֶּשַׁע): Hamilton erklärt, woher das Wort kommt: So nannte man es, wenn ein Untergebener sich gegen seinen Herrn auflehnte (2 Könige 1,1).
 
-Schlagworte: Infinitiv · Übersetzungsfrage
+Schlagworte: Übersetzungsfrage
 
 ## Genesis 50,18
 
 **Für Anfänger**
 
-- **„Da sind wir, deine Knechte“** (hinnennu, הִנֶּנּוּ): „Siehe“ mit der Endung „wir“. Wörtlich: „Da sind wir dir zu Knechten.“
+- **„Da sind wir, deine Knechte“** (hinnennu, הִנֶּנּוּ): Wörtlich: „Siehe, wir sind dir zu Knechten.“ Das „wir“ steckt in der Endung *-ennu*.
 
 **Für Fortgeschrittene**
 
@@ -257,12 +240,12 @@ Schlagworte: Infinitiv · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Fürchtet euch nicht!“** (al tira'u, אַל־תִּירָאוּ): *Al* verneint eine Aufforderung für den Augenblick: „Habt jetzt keine Angst.“
+- **„Fürchtet euch nicht!“** (al tira'u, אַל־תִּירָאוּ): Gemeint ist der Augenblick: „Habt jetzt keine Angst.“
 
 **Für Fortgeschrittene**
 
 - **„Bin ich denn an Gottes Stelle?“** (ha-tachat elohim, הֲתַחַת אֱלֹהִים): Eine Frage, die „nein“ erwartet. Richten steht nur Gott zu. Fast denselben Satz sagt Jaakow in 30,2 zu Rachel, dort im Zorn. Hier ist er ein Trost.
-- **Frage oder Aussage?** Einige alte Übersetzungen hören keine Frage. Josef sagt dann, wem er selbst untersteht. Targum Onkelos: „denn ich *fürchte* Gott“. Septuaginta: „denn ich *gehöre* Gott“ (τοῦ γὰρ θεοῦ εἰμι ἐγώ). Peschitta: „denn ich stehe *unter* Gott“. Die Peschitta nimmt *tachat* also als „unter“, nicht als „anstelle von“.
+- **Frage oder Aussage?** Einige alte Übersetzungen hören keine Frage. Josef sagt dann, wem er selbst untersteht. Targum Onkelos: „denn ich *fürchte* Gott“. Septuaginta: „denn ich *gehöre* Gott“ (τοῦ γὰρ θεοῦ εἰμι ἐγώ). Peschitta: „denn ich stehe *unter* Gott“. Sie nimmt *tachat* als „unter“.
 
 Schlagworte: Rhetorische Frage
 
@@ -274,35 +257,30 @@ Schlagworte: Rhetorische Frage
 
 **Für Fortgeschrittene**
 
-- **„Es“ ist weiblich:** Die Endung -ah bezieht sich auf „Böses“ (ra'a, רָעָה). Das weibliche Adjektiv steht oft für eine Sache: „etwas Böses“ (Joüon S. 524). Gott plant also *dieselbe* Sache, nur mit anderem Ziel.
-- **„Zu tun, wie es heute ist“** (aso, עֲשֹׂה): Eine seltene Infinitivform, sonst *asot* (Gesenius § 75n). Bei „wie dieser Tag“ (ka-jom ha-se, כַּיּוֹם הַזֶּה) ergänzt man „es ist“ (Joüon S. 604).
-- **Ein He mit Bedeutung:** Mit He am Ende sieht „zu tun“ aus wie „*er* hat getan“ (asa, עָשָׂה). Die Masora begründet damit die Schreibung: Josef habe seinen Brüdern gesagt, dass *Gott* es getan hat und nicht er selbst (Berlin, Ms. or. quart. 9).
-- **„Um ein großes Volk am Leben zu erhalten“** (le-hachajot, לְהַחֲיֹת): Hifil von „leben“. So sprach Josef schon in 45,7. „Volk“ kann Ägypten meinen, die eigene Familie oder beide.
-- **Übersetzungen:** „Ein großes *Volk*“: Buber-Rosenzweig, ähnlich Hirsch („ein zahlreiches Volk“). „Viele *Menschen*“: Alter, Wenham, Hamilton, NIV. Hamilton denkt an die Familie und vielleicht auch an die Ägypter, Mathews dazu an andere Völker, die in Ägypten Brot fanden.
+- **„Es“ ist weiblich:** Die Endung -ah bezieht sich auf „Böses“ (ra'a, רָעָה). Gott plant also *dieselbe* Sache, nur mit anderem Ziel.
+- **Ein He mit Bedeutung** (aso, עֲשֹׂה): Gewöhnlich heißt „zu tun“ *asot*. Mit He am Ende sieht es aus wie „*er* hat getan“ (asa, עָשָׂה). Die Masora begründet damit die Schreibung: Josef habe seinen Brüdern gesagt, dass *Gott* es getan hat und nicht er selbst (Berlin, Ms. or. quart. 9).
+- **„Um ein großes Volk am Leben zu erhalten“** (le-hachajot, לְהַחֲיֹת): So sprach Josef schon in 45,7.
+  - Ein großes *Volk*: Hirsch, Buber-Rosenzweig.
+  - Viele *Menschen*: Alter, Wenham, Hamilton. Hamilton denkt an die Familie und vielleicht auch an die Ägypter.
 
-Schlagworte: Wortwahl · Infinitiv · Übersetzungsfrage
+Schlagworte: Wortwahl · Übersetzungsfrage
 
 ## Genesis 50,21
 
 **Für Anfänger**
 
-- **„Ich werde euch versorgen“** (achalkel, אֲכַלְכֵּל): Von כול. Die beiden festen Laute der Wurzel sind verdoppelt: k-l-k-l. So sprach Josef auch in 45,11.
+- **„Ich werde euch versorgen“** (achalkel, אֲכַלְכֵּל): So sprach Josef auch in 45,11. Davor steht ein betontes „ich“ (anochi, אָנֹכִי): Er verbürgt sich persönlich.
 - **„Er redete zu ihrem Herzen“** (al libbam, עַל־לִבָּם): Das heißt: Er redete freundlich und tröstend.
 
 **Für Fortgeschrittene**
 
-- **„*Ich*“** (anochi, אָנֹכִי): Das Fürwort wäre nicht nötig. Josef verbürgt sich persönlich.
 - **„Fürchtet euch nicht“ zum zweiten Mal:** Es rahmt Josefs Antwort: am Anfang in Vers 19 und hier mit „und jetzt“ (we-atta, וְעַתָּה), das die Folge zieht.
 
 ## Genesis 50,22
 
 **Für Anfänger**
 
-- **„Hundertzehn Jahre“** (me'a wa-eser, מֵאָה וָעֶשֶׂר): „Hundert und zehn“. Nach der Zehn steht „Jahre“ in der Mehrzahl.
-
-**Für Fortgeschrittene**
-
-- **„Er lebte“** (wajechi, וַיְחִי): So beginnt in der Tora oft die Angabe der ganzen Lebenszeit. Der Vers leitet also schon den Schluss ein. Auch Jehoschua wird 110 Jahre alt (Josua 24,29).
+- **„Hundertzehn Jahre“** (me'a wa-eser, מֵאָה וָעֶשֶׂר): Wörtlich „hundert und zehn“. Auch Jehoschua wird 110 Jahre alt (Josua 24,29).
 
 ## Genesis 50,23
 
@@ -312,8 +290,12 @@ Schlagworte: Wortwahl · Infinitiv · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Enkel oder Urenkel?** Zählt man Efrajim mit, oder beginnt man nach ihm? HALOT versteht hier Enkel. Auch Wenham übersetzt „Efrajims Enkel“, das sind Josefs *Urenkel*. Zur anderen Lesart siehe unten. Luzzatto zählt bei Efrajim eine Generation mehr als bei Menasche. Das passt zu 48,19. **Davon hängt ab, ob Josef drei oder vier Generationen sah.**
-- **„Auf Josefs Knien geboren“** (al birke, עַל־בִּרְכֵּי): Eine Wendung wie in 30,3. Dort nimmt Rachel das Kind Bilhas als ihr eigenes an. An eine solche Anerkennung denkt auch Alter. Luzzatto versteht: Josef nahm die Neugeborenen in Empfang. Sarna hört nur ein Bild. Hier versteht Targum Onkelos: Josef zog sie groß. Ihm folgt Raschi zur Stelle.
+- **Enkel oder Urenkel?** Zählt man Efrajim mit, oder beginnt man nach ihm? HALOT versteht Enkel, Wenham „Efrajims Enkel“, also Josefs *Urenkel*. Luzzatto zählt bei Efrajim eine Generation mehr als bei Menasche. Das passt zu 48,19. Zur anderen Lesart siehe unten. **Davon hängt ab, ob Josef drei oder vier Generationen sah.**
+- **„Auf Josefs Knien geboren“** (al birke, עַל־בִּרְכֵּי): Eine Wendung wie in 30,3.
+  - *Als eigen annehmen:* Alter, wie dort Rachel das Kind Bilhas.
+  - *In Empfang nehmen:* Luzzatto.
+  - *Großziehen:* Targum Onkelos, ihm folgt Raschi zur Stelle.
+  - *Nur ein Bild:* Sarna.
 
 **Für Profis**
 
@@ -333,13 +315,12 @@ Schlagworte: Textvarianten · Redewendung
 **Für Anfänger**
 
 - **„Er wird sich gewiss euer annehmen“** (pakod jifkod, פָּקֹד יִפְקֹד): Das doppelte Verb verstärkt. *Pakad* stand auch in 21,1, als Gott sich Saras annahm.
-- **„Er wird euch hinaufführen“** (we-he'ela, וְהֶעֱלָה): Hifil von „hinaufziehen“, dem Verb der Verse 5 bis 14.
+- **„Er wird euch hinaufführen“** (we-he'ela, וְהֶעֱלָה): In dem Wort steckt „hinaufziehen“, das Verb der Verse 5 bis 14.
 
 **Für Fortgeschrittene**
 
-- **„*Ich* sterbe, *Gott* aber …“** (anochi met, אָנֹכִי מֵת): Dieselben Worte wie bei Jaakow in Vers 5 und in 48,21. „Gott“ steht vor dem Verb und bildet den Gegensatz. Joüon vermutet im vorangestellten „ich“, dass Josef sich seiner Lage bewusst ist (S. 533).
-- **Übersetzungen zu „annehmen“** (pakod, פָּקֹד): „*Besuchen*“: Wenham. „Zu *Hilfe* kommen“: Hamilton, NIV. „Bedenken“: Hirsch. „Euch *auswählen*“: Alter. „*Zuordnen*“: Buber-Rosenzweig. Kaum ein deutsches Wort deckt alles ab, was das Verb kann: hinsehen, mustern, sich kümmern.
-- **Drei Väter in einer Reihe:** Awraham, Jizchak und Jaakow. Der Schwur an sie trägt die Hoffnung auf die Rückkehr.
+- **„*Ich* sterbe, *Gott* aber …“** (anochi met, אָנֹכִי מֵת): Dieselben Worte wie bei Jaakow in Vers 5 und in 48,21. „Gott“ steht vor dem Verb und bildet den Gegensatz.
+- **Übersetzungen zu „annehmen“** (pakod, פָּקֹד): „Zu *Hilfe* kommen“: Hamilton, NIV. „Bedenken“: Hirsch. „Euch *auswählen*“: Alter. Kaum ein deutsches Wort deckt alles ab, was das Verb kann: hinsehen, mustern, sich kümmern.
 
 Schlagworte: Leitwort · Infinitivus absolutus · Übersetzungsfrage
 
@@ -347,8 +328,7 @@ Schlagworte: Leitwort · Infinitivus absolutus · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er ließ schwören“** (wajaschba, וַיַּשְׁבַּע): Hifil wie in Vers 5. Jaakow ließ Josef schwören, nun lässt Josef schwören.
-- **„Meine Gebeine“** (azmotaj, עַצְמֹתַי): Mehrzahl von „Knochen“ (ezem).
+- **„Er ließ schwören“** (wajaschba, וַיַּשְׁבַּע): Jaakow ließ in Vers 5 Josef schwören, nun lässt Josef schwören.
 
 **Für Fortgeschrittene**
 
@@ -368,15 +348,13 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Hundertzehn Jahre alt“** (ben me'a, בֶּן־מֵאָה): Wörtlich „ein Sohn von hundert und zehn Jahren“.
 - **„In den Sarg“** (ba-aron, בָּאָרוֹן): *Aron* ist ein Kasten. Später heißt so die Lade mit den Tafeln.
 
 **Für Fortgeschrittene**
 
-- **„Er wurde gelegt“ oder „man legte“** (wajisem, וַיִּישֶׂם): Eine ungewöhnliche Form, Einzahl ohne genanntes Subjekt. In 24,33 stehen dieselben Buchstaben, dort wird aber das Passiv *wajussam* gelesen, „es wurde hingestellt“. Die Masora hält für hier fest: „einmalig, so geschrieben und so gelesen“ (Codex Parma 3289).
-- **Übersetzungen:** „In einen *Sarg*“: Hirsch, Alter, Wenham, Hamilton. „In den *Schrein*“: Buber-Rosenzweig. So bleibt hörbar, dass *aron* sonst kein Sarg ist. Hirsch fügt „nach seinem Willen“ hinzu. Im Hebräischen steht das nicht.
+- **„Er wurde gelegt“ oder „man legte“** (wajisem, וַיִּישֶׂם): Eine ungewöhnliche Form, Einzahl ohne genanntes Subjekt. In 24,33 stehen dieselben Buchstaben, dort wird aber *wajussam* gelesen. Die Masora hält für hier fest: „einmalig, so geschrieben und so gelesen“ (Codex Parma 3289).
+- **„In den *Schrein*“:** So Buber-Rosenzweig. Man hört, dass *aron* sonst kein Sarg ist. Hirsch fügt „nach seinem Willen“ hinzu. Im Hebräischen steht das nicht.
 - **Letztes Wort: „in Ägypten“** (be-mizrajim, בְּמִצְרָיִם): Das Buch endet außerhalb des Landes, mit einem Sarg, der noch hinaufgebracht werden soll.
-- **Artikel in „*dem* Sarg“:** Er wurde vorher nicht erwähnt. Das Hebräische sagt so auch, wenn die Sache sich aus der Lage ergibt (siehe Karte „Der Artikel“).
 
 **Für Profis**
 

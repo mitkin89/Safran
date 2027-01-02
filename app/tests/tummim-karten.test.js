@@ -28,4 +28,5 @@ test('Stichproben: Wort und Vers gehören zusammen', () => {
   assert.ok(at('7886', 49010).length, 'שילה in Genesis 49,10');
   assert.ok(at('2176', 1015002).some(x => x[1] === 1), 'זמרת in Exodus 15,2 als Deutungsfrage');
   assert.ok(at('5799', 2016008).length, 'עזאזל in Levitikus 16,8');
+  assert.ok(at('5139', 4033016).length, 'נזיר in Deuteronomium 33,16');
 });

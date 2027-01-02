@@ -2,7 +2,7 @@
 
 **Für Anfänger**
 
-- **„Rede zu ihm“** (we-dibbarta, וְדִבַּרְתָּ): Perfekt mit „und“ nach dem Befehl „komm!“ (bo, בֹּא). Es ist ein zweiter Auftrag. In 7,26 stand dafür *we-amarta*, „sag“.
+- **„Rede zu ihm“** (we-dibbarta, וְדִבַּרְתָּ): Nach „komm!“ (bo, בֹּא) ein zweiter Auftrag. In 7,26 stand dafür *we-amarta*, „sag“.
 
 **Für Fortgeschrittene**
 
@@ -13,11 +13,11 @@
 **Für Anfänger**
 
 - **„Du weigerst dich“** (ma'en atta, מָאֵן אַתָּה): Dieselbe seltene Form wie in 7,27.
-- **„Du hältst sie noch fest“** (odecha machasik, עוֹדְךָ מַחֲזִיק): *Od*, „noch“, mit der Endung „du“. Das Partizip zeigt, dass es andauert.
+- **„Du hältst sie noch fest“** (odecha machasik, עוֹדְךָ מַחֲזִיק): In *odecha* stecken „noch“ und „du“. Die Form beschreibt, was andauert: Er hält und hält.
 
 **Für Fortgeschrittene**
 
-- **Dieselbe Wurzel wie das „starke“ Herz:** *Machasik* ist Hifil von חזק. In 7,13 *war* Pharaos Herz „stark“, hier *greift* er stark zu. Daʿat Mikra sieht eine Hand, die Jisrael gepackt hat. Cassuto ergänzt: Darauf antwortet in Vers 3 die Hand des EWIGEN.
+- **Dieselbe Wurzel wie das „starke“ Herz:** In 7,13 *war* Pharaos Herz „stark“ (חזק), hier *greift* er stark zu. Daʿat Mikra sieht eine Hand, die Jisrael gepackt hat. Cassuto ergänzt: Darauf antwortet in Vers 3 die Hand des EWIGEN.
 
 Schlagworte: Leitwort
 
@@ -31,8 +31,6 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **Ein Partizip von „sein“** (hoja, הוֹיָה): „Ist gerade dabei zu sein“. Diese Form steht nur hier im Tanach. Gewöhnlich lässt das Hebräische „ist“ einfach weg. Raschi zur Stelle ordnet sie ein: *hajta* für die Vergangenheit, *tihje* für die Zukunft, *hoja* für die Gegenwart. Alter und Cassuto hören darin den vierbuchstabigen Namen, der im selben Satz steht. *Hoja* hat dieselben vier Buchstaben, anders geordnet. Daʿat Mikra und Propp erwägen daneben „herabfallen“, von einer gleichlautenden Wurzel.
-- **Fünfmal „an“:** *Be-* wird vor jeder Tierart wiederholt (Joüon S. 455). So wird die Liste langsam und schwer.
-- **Übersetzungen:** Hirsch gibt *mikne* (מִקְנֶה) nicht mit „Vieh“ wieder, sondern mit „Eigentum“. Das Wort kommt von „erwerben“ (קנה). „Hand“ bleibt bei Hirsch, Buber-Rosenzweig und Alter stehen, Propp sagt „Arm“. Die NJPS löst das Bild auf: Die Hand wird das Vieh „schlagen“.
 
 Schlagworte: Seltene Formen · Wortspiel
 
@@ -46,7 +44,6 @@ Schlagworte: Seltene Formen · Wortspiel
 **Für Fortgeschrittene**
 
 - ***Dewer* und *dawar*:** „Pest“ (דֶּבֶר) und „Sache“ (דָּבָר) haben dieselben Buchstaben. Von der Pest stirbt bei Jisrael keine „Sache“. In Vers 5 und 6 tut der EWIGE diese „Sache“. Cassuto hat auf das Wortspiel hingewiesen.
-- **„Von allem *den Söhnen Jisraels*“** (mi-kol li-wne, מִכָּל־לִבְנֵי): „Was gehört“ fehlt. *Kol* steht direkt vor dem ganzen Ausdruck: „von allem, was den Söhnen Jisraels gehört“ (Joüon S. 443).
 
 **Für Profis**
 
@@ -93,12 +90,12 @@ Schlagworte: Übertreibung
 
 **Für Anfänger**
 
-- **„Es war schwer“** (wajichbad, וַיִּכְבַּד): Kal von כבד. Das Herz ist Subjekt. Waltke übersetzt entsprechend mit „war schwer“ (S. 364). In 8,28 hatte Pharao es selbst schwer *gemacht*, im Hifil.
+- **„Es war schwer“** (wajichbad, וַיִּכְבַּד): In 8,28 hatte Pharao sein Herz selbst schwer *gemacht*. Hier heißt es nur, dass es schwer *war*.
 - **„Nicht einmal eines“** (ad echad, עַד־אֶחָד): Wörtlich „bis zu einem“.
 
 **Für Fortgeschrittene**
 
-- **Er schickt und schickt nicht** (wajischlach, וַיִּשְׁלַח; schillach, שִׁלַּח): Pharao „schickt“ Boten zum Nachsehen, aber er „schickt“ das Volk nicht weg. Kal und Piel derselben Wurzel. Das beobachtet Cassuto. Der Satz mit *hinne*, „siehe“, zeigt, was die Boten fanden. Der Beweis liegt vor, und gerade danach ist das Herz schwer.
+- **Er schickt und schickt nicht** (wajischlach, וַיִּשְׁלַח; schillach, שִׁלַּח): Pharao „schickt“ Boten zum Nachsehen, aber er „schickt“ das Volk nicht weg. Das beobachtet Cassuto. Der Satz mit *hinne*, „siehe“, zeigt, was die Boten fanden. Der Beweis liegt vor, und gerade danach ist das Herz schwer.
 
 **Für Profis**
 
@@ -120,7 +117,7 @@ Schlagworte: Wortspiel · Leitwort · Textvarianten
 
 - **Von „ihr“ zu „Mosche“** (u-srako, וּזְרָקוֹ): Beide sollen nehmen, nur Mosche soll werfen. Bei den ersten drei Plagen hatte Aharon den Stab geführt. Die Endung *-o*, „ihn“, meint den Ruß.
 - **Herkunft von „Ruß“** (piach, פִּיחַ): Raschi und Raschbam hören „blasen“ (puach) heraus: ein feiner Staub, den der Wind verweht. HALOT hält das Wort eher für ein Grundwort ohne Verb dahinter. Es steht nur hier und in Vers 10.
-- **Übersetzungen:** „Ruß“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „*Asche*“: Propp. Er sucht den Zusammenhang mit dem Geschwür: Asche ist grauweiß und flockig wie kranke Haut. Ein akkadisches Wort bezeichnet beides, Asche und eine schuppende Hautkrankheit.
+- **Übersetzungen:** „Ruß“: so die meisten. „*Asche*“: Propp. Er sucht den Zusammenhang mit dem Geschwür. Ein akkadisches Wort bezeichnet beides, Asche und eine schuppende Hautkrankheit.
 
 Schlagworte: Seltenes Wort · Herkunft
 
@@ -128,16 +125,15 @@ Schlagworte: Seltenes Wort · Herkunft
 
 **Für Anfänger**
 
-- **„Er wird zu Staub“** (we-haja le-awak, וְהָיָה לְאָבָק): Subjekt ist der Ruß. „Sein“ mit *le-* heißt „werden zu“. Der Vers gebraucht es zweimal: erst zu *Staub*, dann zu *Geschwür*.
+- **„Er wird zu Staub“** (we-haja le-awak, וְהָיָה לְאָבָק): Gemeint ist der Ruß. „Sein“ mit *le-* heißt „werden zu“. Der Vers gebraucht es zweimal: erst zu *Staub*, dann zu *Geschwür*.
 - **„Geschwür“** (schechin, שְׁחִין): Eine entzündete Stelle der Haut.
+- **Herkunft von „Blasen“** (awa'bu'ot, אֲבַעְבֻּעֹת): Von einer Wurzel mit verdoppelten Lauten. Sie malt das Aufwallen wie „blubbern“. Das Wort steht nur hier und in Vers 10.
 
 **Für Fortgeschrittene**
 
-- **„Ein Geschwür, das Blasen treibt“** (schechin poreach awa'bu'ot, שְׁחִין פֹּרֵחַ אֲבַעְבֻּעֹת): *Parach* heißt sonst „blühen, sprossen“. Bei Hautkrankheiten heißt es „ausbrechen“. „Blasen“ steht ohne Präposition da. Es nennt, was beim Aufblühen herauskommt (Joüon S. 420). Buber-Rosenzweig bewahren das Bild: „aufsprossend in Blattern“.
+- **„Ein Geschwür, das Blasen treibt“** (schechin poreach awa'bu'ot, שְׁחִין פֹּרֵחַ אֲבַעְבֻּעֹת): *Parach* heißt sonst „blühen, sprossen“, bei Hautkrankheiten „ausbrechen“. Buber-Rosenzweig bewahren das Bild: „aufsprossend in Blattern“.
 - **Herkunft von „schechin“** (שְׁחִין): Die Wurzel bedeutet „heiß sein“. So erklärt schon Raschi zur Stelle mit einem Wort der Mischna, und verwandte Sprachen bestätigen es (HALOT). Ruß aus dem Ofen wird also zu Hitze auf der Haut.
-- **Herkunft von „Blasen“** (awa'bu'ot, אֲבַעְבֻּעֹת): Von einer Wurzel mit verdoppelten Lauten. Sie malt das Aufwallen wie „blubbern“. Das Wort steht nur hier und in Vers 10.
 - **Welche Krankheit?** Das Wort selbst sagt es nicht. Cassuto denkt an Pocken, Sarna an Milzbrand, Alter lässt es offen. Deuteronomium 28,27 kennt das „*schechin* Mizrajims“ als Schrecken.
-- **Übersetzungen:** Ein *Geschwür*: Buber-Rosenzweig. Eine *Entzündung*: die NJPS, ähnlich Hirsch („Entzündungsaussatz“). Ein „*brennender* Ausschlag“: Alter. Er will die Wurzel „heiß sein“ hörbar machen. Propp lässt *schechin* unübersetzt, weil die Krankheit nicht sicher zu bestimmen ist.
 
 Schlagworte: Herkunft · Seltenes Wort
 
@@ -149,7 +145,7 @@ Schlagworte: Herkunft · Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **Andere Wortfolge:** In Vers 9 hieß es „Geschwür, ausbrechend in Blasen“, hier „Geschwür, Blasen, ausbrechend“ (schechin awa'bu'ot poreach, שְׁחִין אֲבַעְבֻּעֹת פֹּרֵחַ). *Poreach* ist männliche Einzahl. Es gehört also auch hier zu *schechin*, nicht zu „Blasen“. Hirsch zieht die beiden Nomen zusammen: „Blasenentzündungsaussatz“.
+- **Andere Wortfolge:** In Vers 9 hieß es „Geschwür, ausbrechend in Blasen“, hier „Geschwür, Blasen, ausbrechend“ (schechin awa'bu'ot poreach, שְׁחִין אֲבַעְבֻּעֹת פֹּרֵחַ). *Poreach* ist männliche Einzahl. Es gehört also auch hier zu *schechin*, nicht zu „Blasen“.
 - **Zweimal „stehen vor“:** Mosche und Aharon „stellten sich vor Pharao“. Im nächsten Vers können die Zauberer nicht mehr „vor Mosche stehen“.
 
 Schlagworte: Wortstellung
@@ -162,7 +158,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Stehen vor“** (la'amod li-fne, לַעֲמֹד לִפְנֵי): Die Wendung heißt wörtlich „aufrecht stehen vor“. Sie kann auch „jemandem dienen“ und „jemandem standhalten“ bedeuten. Alter und Propp hören das mit: Die Zauberer sind Mosche nicht mehr gewachsen. Buber-Rosenzweig übersetzen so: „zu bestehn“. Es ist ihr letzter Auftritt in der Tora.
+- **„Stehen vor“** (la'amod li-fne, לַעֲמֹד לִפְנֵי): Die Wendung kann auch „jemandem dienen“ und „jemandem standhalten“ bedeuten. Alter und Propp hören das mit: Die Zauberer sind Mosche nicht mehr gewachsen. Buber-Rosenzweig übersetzen so: „zu bestehn“. Es ist ihr letzter Auftritt in der Tora.
 
 Schlagworte: Redewendung
 
@@ -170,12 +166,11 @@ Schlagworte: Redewendung
 
 **Für Anfänger**
 
-- **„Der EWIGE machte stark“** (wajechassek, וַיְחַזֵּק): Piel von חזק. Der Kal in 7,13 hieß „das Herz *war* stark“. Der Piel heißt „stark *machen*“.
+- **„Der EWIGE machte stark“** (wajechassek, וַיְחַזֵּק): In 7,13 hieß es „das Herz *war* stark“. Hier wird es stark *gemacht*.
 
 **Für Fortgeschrittene**
 
 - **Ein neues Subjekt:** Hier wird zum ersten Mal erzählt, was in 4,21 angekündigt war: Gott selbst handelt an Pharaos Herz. Bis zur fünften Plage war es das Herz oder Pharao selbst. Der Schluss passt dazu. Zum gewohnten „wie der EWIGE geredet hatte“ kommt „*zu Mosche*“ hinzu. Alter bemerkt die Stelle: Eben sind die Zauberer ausgefallen, auf die sich Pharao stützte.
-- **Übersetzungen:** „Stärkte“: Buber-Rosenzweig, Propp. „*Ließ* … stark sein“: Hirsch. „Machte zäh“: Alter. „Machte steif“: die NJPS.
 
 Schlagworte: Leitwort · Stammformen
 
@@ -183,7 +178,7 @@ Schlagworte: Leitwort · Stammformen
 
 **Für Anfänger**
 
-- **„Damit sie mir dienen“** (we-jaawduni, וְיַעַבְדֻנִי): Nach dem Befehl „schick weg!“ drückt „und“ den Zweck aus (Joüon S. 354).
+- **„Damit sie mir dienen“** (we-jaawduni, וְיַעַבְדֻנִי): Das „mir“ steckt in der Endung *-ni*. Dasselbe Verb steht für die Arbeit der Sklaven.
 
 **Für Fortgeschrittene**
 
@@ -194,13 +189,11 @@ Schlagworte: Leitwort · Stammformen
 **Für Anfänger**
 
 - **„Meine Schläge“** (maggefotaj, מַגֵּפֹתַי): Von נגף, „schlagen“, wie das Verb in 7,27.
-- **„Damit du erkennst“** (ba'awur teda, בַּעֲבוּר תֵּדַע): *Ba'awur* mit Imperfekt nennt den Zweck (Merwe S. 400).
 
 **Für Fortgeschrittene**
 
-- **„*In* dein Herz“** (el libbecha, אֶל־לִבְּךָ): Bei den Dienern und dem Volk steht *be-*, „an“, beim König *el*, „zu, in“. Die Schläge sollen dorthin, wo bisher nichts ankam. HALOT versteht die Wendung als „zur Kenntnis bringen“.
+- **„*In* dein Herz“** (el libbecha, אֶל־לִבְּךָ): Bei den Dienern und dem Volk steht *be-*, „an“, beim König *el*, „zu, in“. Die Schläge sollen dorthin, wo bisher nichts ankam. Propp liest statt „in dein Herz“ (אל לבך) „*diese* … gegen dich“ (אלה בך), was fast gleich klingt. Er zögert aber: So geht gerade das störrische Herz verloren.
 - **„*Alle* meine Schläge“:** Gemeint sein kann der Hagel selbst mit seinen Folgen. So Luzzatto und Hoffmann. Raschi zur Stelle denkt in den gedruckten Ausgaben an den Tod der Erstgeborenen (bechorot), der alle Plagen aufwiege. Luzzatto hält eine andere Lesart für richtig: *bazzoret*, „Hungersnot“.
-- **Übersetzungen:** Eine *Ankündigung*: Hirsch, Alter, die NJPS, Propp. Nur *gedacht*, wie Vers 15: Buber-Rosenzweig („wollte ich“). „In dein *Herz*“ sagen Hirsch und Alter wörtlich, die NJPS sagt „über deine Person“. Propp liest statt „in dein Herz“ (אל לבך) „*diese* … gegen dich“ (אלה בך), was fast gleich klingt. Er zögert dabei: So geht verloren, dass die Schläge gerade das störrische Herz treffen.
 
 Schlagworte: Übersetzungsfrage
 
@@ -208,13 +201,13 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ich hätte geschlagen“** (wa'ach, וָאַךְ): Kurze Erzählform von נכה, erste Person.
-- **„Du wärst getilgt worden“** (wattikkached, וַתִּכָּחֵד): Nifal von כחד, „verschwinden“.
+- **„Ich hätte geschlagen“** (wa'ach, וָאַךְ): Ein sehr kurzes Wort. Von der Wurzel „schlagen“ (נכה) ist nur das Kaf übrig, davor steht „und ich“.
+- **„Du wärst getilgt worden“** (wattikkached, וַתִּכָּחֵד): In dem Wort steckt „verschwinden“ (כחד).
 
 **Für Fortgeschrittene**
 
-- **Es ist nicht geschehen:** Der Form nach steht da: „Jetzt *habe* ich meine Hand ausgestreckt.“ Das Perfekt kann aber auch eine Handlung nennen, die nur möglich war (Gesenius § 106p). Den Sinn sichert das „jedoch“ in Vers 16. Raschi zur Stelle umschreibt: Hätte ich gewollt, als meine Hand dein Vieh traf, so hätte ich auch dich getroffen.
-- **Übersetzungen:** Es ist *nicht* geschehen: Hirsch („hätte“), Buber-Rosenzweig, Alter, die NJPS, Propp. Ähnlich Targum Onkelos: „Es war mir nahe, dass ich …“. Als Ankündigung, „ich *werde* schlagen“: die Septuaginta (πατάξω), wohl auch die Peschitta. Propp erwägt daneben, dass alles schon geschehen ist: Mit dem Schlag wäre dann das Geschwür der Verse 8 bis 12 gemeint. Er hält das für weniger wahrscheinlich.
+- **Es ist nicht geschehen:** Der Form nach steht da: „Jetzt *habe* ich meine Hand ausgestreckt.“ Das Perfekt kann aber auch nennen, was nur möglich war (Gesenius § 106p). Den Sinn sichert das „jedoch“ in Vers 16. Raschi zur Stelle umschreibt: Hätte ich gewollt, als meine Hand dein Vieh traf, so hätte ich auch dich getroffen.
+- **Übersetzungen:** Es ist *nicht* geschehen: so die meisten. Als Ankündigung, „ich *werde* schlagen“: die Septuaginta (πατάξω), wohl auch die Peschitta. Propp erwägt daneben, dass das Geschwür der Verse 8 bis 12 gemeint ist. Dann wäre alles schon geschehen.
 
 Schlagworte: Zeitformen · Übersetzungsfrage
 
@@ -222,14 +215,13 @@ Schlagworte: Zeitformen · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Jedoch“** (we-ulam, וְאוּלָם): Ein seltenes, starkes „aber“ (Joüon S. 603). Es kehrt den Gedanken aus Vers 15 um.
-- **„Ich habe dich stehen lassen“** (he'emadticha, הֶעֱמַדְתִּיךָ): Hifil von „stehen“ (עמד).
+- **„Jedoch“** (we-ulam, וְאוּלָם): Ein seltenes, starkes „aber“. Es kehrt den Gedanken aus Vers 15 um.
+- **„Ich habe dich stehen lassen“** (he'emadticha, הֶעֱמַדְתִּיךָ): In dem Wort steckt „stehen“ (עמד). Im vorigen Vers war vom Verschwinden die Rede.
 
 **Für Fortgeschrittene**
 
-- **„Stehen lassen“ oder „hinstellen“?** Der Hifil kann beides heißen. Der Zusammenhang spricht für „bestehen lassen“: Vers 15 sagte, dass Pharao schon tot sein könnte. So versteht es HALOT und vergleicht 1 Könige 15,4, wo Gott Jerusalem „bestehen lässt“. Pharao lebt also nicht, weil er stark ist, sondern weil er noch etwas sehen soll. So auch Hirsch, Buber-Rosenzweig, Alter und Propp. Die NJPS sagt deutlicher: „Ich habe dich *verschont*.“
-- **„Um dich sehen zu lassen“** (har'otecha, הַרְאֹתְךָ): Infinitiv Hifil von „sehen“ mit zwei Objekten, „dich“ und „meine Kraft“ (Waltke S. 610). Wer zeigt, wird nicht genannt, gemeint ist Gott: „damit *ich* dir zeige“ (Waltke S. 603).
-- **„Damit *man* erzählt“** (sapper, סַפֵּר): Auch dieser Infinitiv hat kein Subjekt. Es ist ein allgemeines „man“ (Joüon S. 409). So wechselt der Blick vom König zu allen, die davon hören.
+- **„Stehen lassen“ oder „hinstellen“?** Das Verb kann beides heißen. Der Zusammenhang spricht für „bestehen lassen“: Vers 15 sagte, dass Pharao schon tot sein könnte. So HALOT mit 1 Könige 15,4, wo Gott Jerusalem „bestehen lässt“, und die meisten Übersetzungen. Pharao lebt also nicht, weil er stark ist, sondern weil er noch etwas sehen soll.
+- **Wer zeigt, wer erzählt?** (har'otecha, הַרְאֹתְךָ; sapper, סַפֵּר): Beide Infinitive nennen kein Subjekt. Beim ersten ist Gott gemeint: „damit *ich* dir zeige“ (Waltke S. 603). Beim zweiten ist es ein allgemeines „man“ (Joüon S. 409). So wechselt der Blick vom König zu allen, die davon hören.
 - **„Auf der ganzen Erde“** (be-chol ha-arez, בְּכָל־הָאָרֶץ): *Arez* könnte auch „Land“ heißen. Alter und Propp verstehen hier die Erde. In 5,2 kannte Pharao den Namen nicht. Am Ende sollen ihn alle kennen.
 
 **Für Profis**
@@ -245,15 +237,16 @@ Schlagworte: Infinitiv · Wortwahl · Textvarianten
 
 **Für Anfänger**
 
-- **„Du … noch immer“** (odecha, עוֹדְךָ): Wie in Vers 2. Beide Male folgt ein Partizip.
+- **„Du … noch immer“** (odecha, עוֹדְךָ): Wie in Vers 2. Was er tut, dauert noch an.
 
 **Für Fortgeschrittene**
 
-- **Ein Wort, das nur hier steht** (mistolel, מִסְתּוֹלֵל): Ein reflexiver Stamm von סלל, „aufschütten“. Das t der Vorsilbe tauscht mit dem s den Platz: *mistolel* statt *mitsolel* (Waltke S. 425). Raschi und Raschbam erklären die Regel ausführlich. Offen ist die Bedeutung.
-- **Erste Deutung, „niedertreten“:** Raschi denkt an *mesilla*, die festgetretene Straße: Du trittst mein Volk nieder. Er beruft sich auf Targum Onkelos. Propp widerspricht: Der Targum meine „festhalten“.
-- **Zweite Deutung, „sich erheben“:** Man schüttet *sich selbst* auf. HALOT: „sich anmaßend verhalten gegen“.
-- **Dritte Deutung, „versperren“:** Alter denkt an einen Wall: Du stellst dich ihnen in den Weg. Sarna hält das Wort für unsicher. **Davon hängt ab, ob der Vorwurf Gewalt meint, Hochmut oder Widerstand.**
-- **Übersetzungen:** „Sich erheben“: Hirsch, Propp. „Den Weg versperren“: Alter, ähnlich Buber-Rosenzweig („dämmst du dich“) und die NJPS („hindern“). „Du hältst es fest“, wie in Vers 2: Peschitta.
+- **Ein Wort, das nur hier steht** (mistolel, מִסְתּוֹלֵל): Ein reflexiver Stamm von סלל, „aufschütten“. Das t der Vorsilbe tauscht mit dem s den Platz: *mistolel* statt *mitsolel* (Waltke S. 425). Offen ist die Bedeutung.
+  - *„Niedertreten“:* Raschi denkt an *mesilla*, die festgetretene Straße: Du trittst mein Volk nieder.
+  - *„Sich erheben“:* Man schüttet *sich selbst* auf. So HALOT („sich anmaßend verhalten gegen“), Hirsch, Propp.
+  - *„Versperren“:* Alter denkt an einen Wall: Du stellst dich ihnen in den Weg. Ähnlich Buber-Rosenzweig („dämmst du dich“) und die NJPS.
+  - *„Festhalten“,* wie in Vers 2: Peschitta, nach Propp auch Targum Onkelos. Raschi beruft sich auf den Targum für „niedertreten“.
+  - **Davon hängt ab, ob der Vorwurf Gewalt meint, Hochmut oder Widerstand.**
 - **Mit Samech oder mit Schin:** Die Masora stellt unser Wort neben *mischtolel* (London, Add. Ms. 15282). Das steht einmal in Jesaja 59,15 und heißt etwas anderes: „beraubt“.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
@@ -262,7 +255,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ich lasse regnen“** (mamtir, מַמְטִיר): Partizip Hifil von „Regen“ (matar). Mit „siehe, ich“ kündigt es Nahes an.
+- **„Ich lasse regnen“** (mamtir, מַמְטִיר): In dem Wort steckt „Regen“ (matar). Regnen wird es aber Hagel.
 - **„Morgen um diese Zeit“** (ka-et machar, כָּעֵת מָחָר): Raschi zur Stelle malt es aus: Mosche ritzte einen Strich in die Wand. Wenn die Sonne morgen hierher kommt, fällt der Hagel.
 
 **Für Fortgeschrittene**
@@ -276,7 +269,7 @@ Schlagworte: Schreibung · Ägypten
 
 **Für Anfänger**
 
-- **„Bring in Sicherheit!“** (ha'es, הָעֵז): Hifil von עוז, „Zuflucht suchen“, nicht von „stark sein“ (עזז). Das Verb steht im Hifil nur viermal, sonst bei Jesaja und Jeremia.
+- **„Bring in Sicherheit!“** (ha'es, הָעֵז): In dem Wort steckt „Zuflucht suchen“ (עוז), nicht das ähnliche „stark sein“ (עזז).
 - **„Ins Haus“** (ha-bajta, הַבַּיְתָה): „Haus“ mit Richtungsendung.
 
 **Für Fortgeschrittene**
@@ -290,8 +283,8 @@ Schlagworte: Seltenes Wort · Satzbau
 
 **Für Anfänger**
 
-- **„Wer fürchtete“** (ha-jare, הַיָּרֵא): „Der Fürchtende“, ein Partizip mit Artikel. Einzahl für jeden, der so dachte.
-- **„Er ließ fliehen“** (henis, הֵנִיס): Hifil von „fliehen“ (נוס).
+- **„Wer fürchtete“** (ha-jare, הַיָּרֵא): Wörtlich „der Fürchtende“. Die Einzahl steht für jeden, der so dachte.
+- **„Er ließ fliehen“** (henis, הֵנִיס): In dem Wort steckt „fliehen“ (נוס). Die Knechte und das Vieh werden in die Häuser gejagt.
 
 **Für Fortgeschrittene**
 
@@ -312,10 +305,6 @@ Schlagworte: Wortwahl · Textvarianten
 
 - **„Er richtete sein Herz nicht auf“** (lo sam libbo el, לֹא־שָׂם לִבּוֹ אֶל): „Nicht beachten“. In 7,23 stand für Pharao fast dieselbe Wendung, mit einem anderen Verb für „setzen“.
 
-**Für Fortgeschrittene**
-
-- **Zwei Gruppen, zwei Sätze:** Die Verse 20 und 21 sind gleich gebaut: „wer …, der …“. Nur im zweiten steht vor dem Hauptsatz ein „und“ (wajaasow, וַיַּעֲזֹב): „wer nicht achtete, *und* er ließ zurück“ (Joüon S. 609). Im Deutschen fällt es weg.
-
 Schlagworte: Satzbau
 
 ## Exodus 9,22
@@ -326,8 +315,7 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Zum Himmel“ oder „über den Himmel“?** (al ha-schamajim, עַל־הַשָּׁמַיִם) *Al* heißt meist „auf, über“. Raschi zur Stelle: „in Richtung Himmel“. Daneben nennt er einen Midrasch, der *al* wörtlich nimmt: Gott hob Mosche über den Himmel hinaus.
-- **Übersetzungen:** „*Zum*“ Himmel: die NJPS, Propp. „*Über*“ den Himmel: Hirsch, Buber-Rosenzweig, Alter.
+- **„Zum Himmel“ oder „über den Himmel“?** (al ha-schamajim, עַל־הַשָּׁמַיִם): *Al* heißt meist „auf, über“. Raschi zur Stelle: „in Richtung Himmel“, so auch die NJPS und Propp. „*Über*“: Hirsch, Buber-Rosenzweig, Alter. Raschi nennt dazu einen Midrasch, der *al* wörtlich nimmt: Gott hob Mosche über den Himmel hinaus.
 
 Schlagworte: Präposition
 
@@ -341,7 +329,7 @@ Schlagworte: Präposition
 **Für Fortgeschrittene**
 
 - **„Der EWIGE aber gab“** (wa-JHWH natan, וַיהוָה נָתַן): Subjekt vor dem Verb. Das stellt zwei Handelnde nebeneinander: Mosche streckt den Stab aus, *Gott* gibt den Donner (Joüon S. 363). Mosches Geste ist kein Zauber.
-- **Eine ungewöhnliche Form** (wattihalach, וַתִּהֲלַךְ): Man erwartet *wattelech*, „sie ging“. Joüon vermutet, dass hier zwei Lesungen in einem Wort verbunden sind (S. 180). Dieselbe Form steht nur noch in Psalm 73,9.
+- **Eine ungewöhnliche Form** (wattihalach, וַתִּהֲלַךְ): Man erwartet *wattelech*, „sie ging“. Joüon vermutet, dass hier zwei Lesungen in einem Wort verbunden sind (S. 180). Eine solche Form steht nur noch in Psalm 73,9.
 - **Hand oder Stab?** Befohlen war in Vers 22 die Hand, ausgestreckt wird der Stab. Gemeint ist wohl die Hand mit dem Stab (siehe unten).
 
 **Für Profis**
@@ -362,8 +350,7 @@ Schlagworte: Seltene Formen · Wortstellung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Sich selbst ergreifend“** (mitlakkachat, מִתְלַקַּחַת): Hitpael von „nehmen“ (לקח). Er steht nur noch in Ezechiel 1,4, wieder von Feuer. HALOT versteht: „in Abständen aufzuckend“. Sarna: ein Feuer, das sich selbst nährt und nichts zum Brennen braucht.
-- **Übersetzungen:** Ein Feuer, das *in sich* greift: Hirsch, Buber-Rosenzweig. „Aufblitzend“: Alter, die NJPS. „Flammend“: Targum Onkelos, die Septuaginta (φλογίζον). „*Gefangen* im Hagel“: Propp. Er erwägt sogar, dass der Hagel selbst brannte, wie der Feuerregen in Genesis 19,24.
+- **„Sich selbst ergreifend“** (mitlakkachat, מִתְלַקַּחַת): Hitpael von „nehmen“ (לקח). Er steht nur noch in Ezechiel 1,4, wieder von Feuer. HALOT versteht: „in Abständen aufzuckend“. Sarna: ein Feuer, das sich selbst nährt und nichts zum Brennen braucht. Propp: „*gefangen* im Hagel“. Er erwägt sogar, dass der Hagel selbst brannte, wie der Feuerregen in Genesis 19,24.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -372,7 +359,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Vom Menschen bis zum Vieh“** (me-adam we-ad behema, מֵאָדָם וְעַד־בְּהֵמָה): „Von … bis“ fasst alles dazwischen zusammen.
-- **„Er zerbrach“** (schibber, שִׁבֵּר): Piel von שבר. Der Piel steigert: in Stücke brechen.
+- **„Er zerbrach“** (schibber, שִׁבֵּר): Das Verdoppeln des mittleren Lautes steigert: in Stücke brechen.
 
 **Für Fortgeschrittene**
 
@@ -394,14 +381,13 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Ich habe gesündigt“** (chatati, חָטָאתִי): Kal von חטא, „verfehlen“. Das Verb steht in den Plagen hier zum ersten Mal. In Vers 34 kehrt es zurück.
-- **„Diesmal“** (ha-pa'am, הַפָּעַם): Der Artikel hat hier noch seine alte zeigende Kraft: „*dieses* Mal“ (Joüon S. 475, Waltke S. 246).
+- **„Ich habe gesündigt“** (chatati, חָטָאתִי): Eigentlich „verfehlen“ (חטא). Das Wort steht in den Plagen hier zum ersten Mal. In Vers 34 kehrt es zurück.
+- **„Diesmal“** (ha-pa'am, הַפָּעַם): Wörtlich „*das* Mal“. Der Artikel heißt hier „dieses“.
 
 **Für Fortgeschrittene**
 
-- **„Der EWIGE ist *der* Gerechte“** (ha-zaddik, הַצַּדִּיק): Nicht „ist gerecht“. Mit Artikel heißt es: *Er* ist es, der recht hat, und *wir* sind es, die unrecht haben (Joüon S. 478 und 540, Waltke S. 128).
-- **Worte aus dem Gericht:** *Zaddik* ist, wer im Streit recht hat, *rascha* (הָרְשָׁעִים), wer schuldig ist. So steht *rascha* auch in 2,13 beim Streit der beiden Hebräer. **Davon hängt ab, ob Pharao nur den Prozess verloren gibt oder seine Bosheit bekennt.**
-- **Übersetzungen:** „Frevler“: Buber-Rosenzweig. „Schuldig“ oder „im Unrecht“, als Wort aus dem Gericht: Targum Onkelos, Hirsch, Alter, die NJPS, Propp.
+- **„Der EWIGE ist *der* Gerechte“** (ha-zaddik, הַצַּדִּיק): Nicht „ist gerecht“. Mit Artikel heißt es: *Er* ist es, der recht hat, und *wir* sind es, die unrecht haben (Joüon S. 478, Waltke S. 128).
+- **Worte aus dem Gericht:** *Zaddik* ist, wer im Streit recht hat, *rascha* (הָרְשָׁעִים), wer schuldig ist. So steht *rascha* auch in 2,13 beim Streit der beiden Hebräer, und so übersetzen hier die meisten. „Frevler“ sagen Buber-Rosenzweig. **Davon hängt ab, ob Pharao nur den Prozess verloren gibt oder seine Bosheit bekennt.**
 
 Schlagworte: Recht · Artikel
 
@@ -409,13 +395,12 @@ Schlagworte: Recht · Artikel
 
 **Für Anfänger**
 
-- **„Ihr sollt nicht länger bleiben“** (lo tosifun la'amod, לֹא תֹסִפוּן לַעֲמֹד): Wörtlich „ihr werdet nicht hinzufügen zu stehen“. Die Endung *-un* ist eine volltönende Nebenform von *-u*.
+- **„Ihr sollt nicht länger bleiben“** (lo tosifun la'amod, לֹא תֹסִפוּן לַעֲמֹד): Wörtlich „ihr werdet nicht hinzufügen zu stehen“. Die Endung *-un* klingt voller als das gewöhnliche *-u*.
 
 **Für Fortgeschrittene**
 
-- **„Genug“** (we-raw mihjot, וְרַב מִהְיֹת): *Raw* heißt „viel“. *Min* mit Infinitiv: „viel, weg vom Sein“, also „zu viel, als dass es weitergehen dürfte“. Raschi zur Stelle: „Er hat genug heruntergebracht.“
-- **Übersetzungen:** „*Genug*“, es soll aufhören: Alter, die NJPS, Propp. „*Allzuviel*“: Buber-Rosenzweig. „Er ist *Meister*“, es enden zu lassen: Hirsch. „*Viel steht in seiner Macht*“: wohl die Peschitta.
-- **„Donner Gottes“** (kolot elohim, קֹלֹת אֱלֹהִים): HALOT und Olam ha-Tanach verstehen einfach „gewaltiger Donner“. Die meisten Übersetzer lassen „Gott“ stehen. Propp sagt „göttliche *Stimmen*“ und bewahrt so das hebräische Wort. Hirsch versteht Donner, die Gott „verkünden“. Cassuto achtet darauf, dass Pharao beim Donner „Gott“ sagt und nicht „der EWIGE“.
+- **„Genug“** (we-raw mihjot, וְרַב מִהְיֹת): *Raw* heißt „viel“, dann folgt „weg vom Sein“, also „zu viel, als dass es weitergehen dürfte“. So die meisten, auch Raschi zur Stelle. Hirsch versteht *raw* als „Meister“: Gott ist mächtig genug, es enden zu lassen. Ähnlich wohl die Peschitta.
+- **„Donner Gottes“** (kolot elohim, קֹלֹת אֱלֹהִים): HALOT und Olam ha-Tanach verstehen einfach „gewaltiger Donner“. Hirsch versteht Donner, die Gott „verkünden“. Cassuto achtet darauf, dass Pharao beim Donner „Gott“ sagt und nicht „der EWIGE“.
 
 **Für Profis**
 
@@ -430,13 +415,13 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Sobald ich hinausgehe“** (ke-zeti, כְּצֵאתִי): Infinitiv von „hinausgehen“ (יצא) mit *ke-* und „ich“ (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“).
+- **„Sobald ich hinausgehe“** (ke-zeti, כְּצֵאתִי): Wörtlich „wie mein Hinausgehen“. Das „mein“ steckt in der Endung *-i* (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“).
 - **„Ich breite meine Hände aus“** (efros kappaj, אֶפְרֹשׂ אֶת־כַּפַּי): *Kaf* ist die Handfläche. Es ist die Haltung beim Gebet.
 
 **Für Fortgeschrittene**
 
-- **„Hinausgehen *die Stadt*“** (et ha-ir, אֶת־הָעִיר): Ohne „aus“, mit Objektzeichen, ähnlich wie „die Stadt verlassen“ (Joüon S. 420). Raschi zur Stelle: Mosche betete nicht in der Stadt, weil sie voller Götterbilder war. Hirsch übersetzt anders: „die Stadt *durchgegangen*“.
-- **„Dem EWIGEN gehört die Erde“** (la-JHWH ha-arez, לַיהוָה הָאָרֶץ): *Le-* drückt Besitz aus. „Dem EWIGEN“ steht betont voran: *ihm*, nicht dir.
+- **„Hinausgehen *die Stadt*“** (et ha-ir, אֶת־הָעִיר): Ohne „aus“, wie im Deutschen „die Stadt verlassen“ (Joüon S. 420). Raschi zur Stelle: Mosche betete nicht in der Stadt, weil sie voller Götterbilder war. Hirsch übersetzt anders: „die Stadt *durchgegangen*“.
+- **„Dem EWIGEN gehört die Erde“** (la-JHWH ha-arez, לַיהוָה הָאָרֶץ): „Dem EWIGEN“ steht betont voran: *ihm*, nicht dir.
 
 Schlagworte: Objektzeichen
 
@@ -444,12 +429,12 @@ Schlagworte: Objektzeichen
 
 **Für Anfänger**
 
-- **„Noch nicht“** (terem, טֶרֶם): Das Wort kann „bevor“ und „noch nicht“ heißen. Raschi zur Stelle entscheidet: hier „noch nicht“. Das Imperfekt danach meint die Gegenwart (Gesenius § 107c, Joüon S. 572).
+- **„Noch nicht“** (terem, טֶרֶם): Das Wort kann „bevor“ und „noch nicht“ heißen. Raschi zur Stelle entscheidet: hier „noch nicht“.
 
 **Für Fortgeschrittene**
 
 - **„*Du* aber und deine Diener“** (we-atta, וְאַתָּה): Sie stehen frei voran, vor „ich weiß“. Der Satz holt sie erst mit „*ihr* fürchtet“ ein (tir'un, תִּירְאוּן).
-- **Zwei Gottesnamen zusammen** (JHWH elohim, יְהוָה אֱלֹהִים): In der Tora findet sich diese Verbindung ohne weiteren Zusatz sonst nur in Genesis 2 und 3. Pharao hatte eben „Donner *elohims*“ gesagt. Mosche verbindet das Wort mit dem Namen. Andere Zeugen lesen anders (siehe unten).
+- **Zwei Gottesnamen zusammen** (adonaj elohim, יְהוָה אֱלֹהִים): In der Tora findet sich diese Verbindung ohne weiteren Zusatz sonst nur in Genesis 2 und 3. Pharao hatte eben „Donner *elohims*“ gesagt. Mosche verbindet das Wort mit dem Namen. Andere Zeugen lesen anders (siehe unten).
 
 **Für Profis**
 
@@ -465,13 +450,12 @@ Schlagworte: Gottesname · Textvarianten
 **Für Anfänger**
 
 - **„Flachs“** (pischta, פִּשְׁתָּה) und **„Gerste“** (se'ora, שְׂעֹרָה): Aus Flachs wird Leinen, aus Gerste einfaches Brot.
-- **„Wurde zerschlagen“** (nukkata, נֻכָּתָה): Pual von נכה, das Passiv des Piel. Es steht im Tanach nur hier und in Vers 32. Zwei Pflanzen, aber ein Verb in der Einzahl.
+- **„Wurde zerschlagen“** (nukkata, נֻכָּתָה): Dasselbe Verb „schlagen“ (נכה) wie beim Hagel in Vers 25. Das u zeigt, dass es den Pflanzen *angetan* wird. Zwei Pflanzen, aber ein Verb in der Einzahl.
 
 **Für Fortgeschrittene**
 
-- **„Die Gerste *war* Ähre“** (awiw, אָבִיב): Kein Verb, nur zwei Nomen. Das Hebräische setzt gleich, wo wir sagen: „stand in Ähren“ (Waltke S. 228). *Awiw* ist die Ähre, deren Korn schon reif, aber noch weich ist. Nach ihr heißt der Monat des Auszugs in 13,4. Erst später bedeutet *awiw* „Frühling“.
-- **Herkunft von „giw'ol“** (גִּבְעֹל): Das Wort steht nur hier. HALOT verbindet es mit *gawia*, „Kelch, Becher“, und einer Verkleinerungsendung. Gemeint wäre die Blütenknospe. Olam ha-Tanach denkt an die runde Samenkapsel. Heute heißt *giw'ol* „Stängel“, und so scheint schon Raschi es zu verstehen. **Davon hängt ab, wie weit der Flachs war, also in welchem Monat es hagelte.**
-- **Übersetzungen:** Der Flachs stand in „Knospen“: Buber-Rosenzweig, die NJPS, Propp, HALOT. Im „Stengel“: Hirsch. Bei Alter ist es umgekehrt: die Gerste in Knospen, der Flachs in Ähren.
+- **„Die Gerste *war* Ähre“** (awiw, אָבִיב): Das Hebräische setzt gleich, wo wir sagen: „stand in Ähren“ (Waltke S. 228). *Awiw* ist die Ähre, deren Korn schon reif, aber noch weich ist. Nach ihr heißt der Monat des Auszugs in 13,4. Erst später bedeutet *awiw* „Frühling“.
+- **Herkunft von „giw'ol“** (גִּבְעֹל): Das Wort steht nur hier. HALOT verbindet es mit *gawia*, „Kelch, Becher“: Gemeint wäre die Blütenknospe. So auch die meisten Übersetzungen. Olam ha-Tanach denkt an die runde Samenkapsel. Heute heißt *giw'ol* „Stängel“, und so versteht es Hirsch, wohl auch schon Raschi. **Davon hängt ab, wie weit der Flachs war, also in welchem Monat es hagelte.**
 - **Warum gerade diese beiden?** Raschi: Sie standen schon hart und brachen darum. Er leitet auch das Verb nicht von „schlagen“ ab, sondern von einer Wurzel mit festem Nun, „zerbrechen“. HALOT bleibt bei „schlagen“.
 - **Über Kreuz:** Flachs, Gerste, Gerste, Flachs. Sarna weist auf diese Ordnung hin.
 
@@ -486,8 +470,8 @@ Schlagworte: Seltenes Wort · Pflanzen · Herkunft
 **Für Fortgeschrittene**
 
 - **„Spätreif“** (afilot, אֲפִילֹת): Das Wort steht nur hier. Raschi zur Stelle erklärt: Weizen und Emmer waren noch weich und bogen sich. Er führt auch einen Midrasch an, der *pele*, „Wunder“, heraushört: Es war ein Wunder, dass sie verschont blieben. Raschbam sieht, wozu der Vers dient: Was der Hagel übrig ließ, fressen dann die Heuschrecken.
-- **Welches Getreide ist „kussemet“?** (כֻּסֶּמֶת) „Spelt“, ein anderer Name für Dinkel: Hirsch, Buber-Rosenzweig, HALOT. „Emmer“: die NJPS, Alter, Propp. Sarna begründet es: Dinkel wuchs in Mizrajim nicht.
-- **Übersetzungen:** *Afilot* als „spät reifend“: die Septuaginta (ὄψιμα), Peschitta, Hirsch, Buber-Rosenzweig, die NJPS. „Noch unreif“: Alter. „*Dunkel*“: Propp. Er folgt Ibn Esra, der an „Finsternis“ (afela) denkt: Die Saat lag noch unter der Erde. Propp findet das selbst gezwungen, kennt aber keine bessere Erklärung.
+- **Welches Getreide ist „kussemet“?** (כֻּסֶּמֶת): „Spelt“, ein anderer Name für Dinkel: Hirsch, Buber-Rosenzweig, HALOT. „Emmer“: die NJPS, Alter, Propp. Sarna begründet es: Dinkel wuchs in Mizrajim nicht.
+- **Übersetzungen:** *Afilot* als „spät reifend“: die Septuaginta (ὄψιμα) und die meisten. „*Dunkel*“: Propp. Er folgt Ibn Esra, der an „Finsternis“ (afela) denkt: Die Saat lag noch unter der Erde. Propp findet das selbst gezwungen, kennt aber keine bessere Erklärung.
 
 Schlagworte: Seltenes Wort · Pflanzen
 
@@ -496,11 +480,10 @@ Schlagworte: Seltenes Wort · Pflanzen
 **Für Anfänger**
 
 - **„Er breitete seine Hände aus“** (wajifros kappaw, וַיִּפְרֹשׂ כַּפָּיו): Die Ankündigung aus Vers 29, nun ausgeführt.
-- **„Sie hörten auf“** (wajachdelu, וַיַּחְדְּלוּ): Von חדל. Das Verb steht vor beiden Subjekten in der Mehrzahl.
 
 **Für Fortgeschrittene**
 
-- **„Regen *ergoss* sich nicht“** (nittach, נִתַּךְ): Nifal von נתך. Raschi zur Stelle dachte zuerst an „ankommen“: Selbst die Tropfen in der Luft erreichten die Erde nicht mehr. Dann nennt er Menachem ben Saruk, der an das Gießen von Metall denkt, und gibt ihm recht. So auch Raschbam und HALOT. „Regen“ kommt in der Erzählung hier zum ersten Mal vor, gleichsam nachgetragen.
+- **„Regen *ergoss* sich nicht“** (nittach, נִתַּךְ): Von נתך. Raschi zur Stelle dachte zuerst an „ankommen“: Selbst die Tropfen in der Luft erreichten die Erde nicht mehr. Dann nennt er Menachem ben Saruk, der an das Gießen von Metall denkt, und gibt ihm recht. So auch Raschbam und HALOT. „Regen“ kommt in der Erzählung hier zum ersten Mal vor, gleichsam nachgetragen.
 
 ## Exodus 9,34
 
@@ -511,7 +494,6 @@ Schlagworte: Seltenes Wort · Pflanzen
 **Für Fortgeschrittene**
 
 - **Dasselbe Verb wie im Geständnis:** Eben sagte er „ich habe *gesündigt*“. Raschbam folgert: Bis dahin wusste er es nicht besser. Nach dem Geständnis sündigt er mit Absicht.
-- **„Er und seine Diener“** (hu wa'awadaw, הוּא וַעֲבָדָיו): „Er machte sein Herz schwer“ steht in der Einzahl. Die Diener kommen als Nachtrag hinzu (Merwe S. 289).
 
 Schlagworte: Leitwort
 
@@ -524,6 +506,6 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **Zwei Verben in zwei Versen** (wajachbed, וַיַּכְבֵּד; wajechesak, וַיֶּחֱזַק): In Vers 34 *macht* Pharao sein Herz „schwer“, hier *ist* es „stark“. Hoffmann unterscheidet: Das schwere Herz hört das Gewissen nicht, darum vergisst er sein Versprechen. Das starke fürchtet keine neue Strafe. Daʿat Mikra sieht eine Folge: Wer sein Herz absichtlich beschwert, dessen Herz ist am Ende fest.
-- **Übersetzungen:** „*Blieb*“ fest: Hirsch. „*Wurde*“ stark, steif oder zäh: Buber-Rosenzweig („stärkte sich“), die NJPS, Alter. „*War*“ stark: Propp.
 
 Schlagworte: Leitwort
+

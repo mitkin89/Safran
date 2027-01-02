@@ -1246,7 +1246,6 @@
 1:4	Tosefta Chagigah (Lieberman) 2:4	reference	Tosefta
 1:13	Tosefta Yoma (Lieberman) 2:15	reference	Tosefta
 5:2	Urim (KI-Entwurf) on Genesis 8:8	reference	Commentary
-7:14	Tummim (KI-Entwurf) on Genesis 30:14	reference	Commentary
 7:11	Urim (KI-Entwurf) on Genesis 3:16	reference	Commentary
 6:9	Urim (KI-Entwurf) on Genesis 8:8	reference	Commentary
 7:13-14	Urim (KI-Entwurf) on Genesis 30:14	reference	Commentary
@@ -1254,7 +1253,6 @@
 1:14	Urim (KI-Entwurf) on Joshua 15:61	reference	Commentary
 6:4	Urim (KI-Entwurf) on Joshua 17:3	reference	Commentary
 8:6	Urim (KI-Entwurf) on Joshua 24:19	reference	Commentary
-7:11	Tummim (KI-Entwurf) on Genesis 4:7	reference	Commentary
 3:8	Urim (KI-Entwurf) on Judges 3:1	reference	Commentary
 2:15	Urim (KI-Entwurf) on Judges 15:4	reference	Commentary
 7:6	Urim (KI-Entwurf) on Judges 16:4	reference	Commentary
@@ -1269,10 +1267,6 @@
 4:9	Urim (KI-Entwurf) on II Samuel 13:6	reference	Commentary
 5:2	Urim (KI-Entwurf) on II Samuel 13:11	reference	Commentary
 2:10	Urim (KI-Entwurf) on II Samuel 13:15	reference	Commentary
-8:6	Tummim (KI-Entwurf) on Exodus 13:9	reference	Commentary
-8:6	Tummim (KI-Entwurf) on Exodus 28:29	reference	Commentary
-2:9	Tummim (KI-Entwurf) on Exodus 28:36	reference	Commentary
-4:14	Tummim (KI-Entwurf) on Exodus 30:23	reference	Commentary
 3:11	Urim (KI-Entwurf) on I Kings 8:66	reference	Commentary
 6:8	Urim (KI-Entwurf) on I Kings 11:3	reference	Commentary
 6:4	Urim (KI-Entwurf) on I Kings 14:17	reference	Commentary
@@ -1280,7 +1274,6 @@
 8:6	Urim (KI-Entwurf) on I Kings 19:10	reference	Commentary
 1:5	Urim (KI-Entwurf) on II Kings 6:30	reference	Commentary
 8:6	Urim (KI-Entwurf) on II Kings 19:31	reference	Commentary
-7:11	Tummim (KI-Entwurf) on Genesis 3:16	reference	Commentary
 5:7	Urim (KI-Entwurf) on Isaiah 3:22	reference	Commentary
 1:6	Urim (KI-Entwurf) on Isaiah 5:1	reference	Commentary
 2:1	Urim (KI-Entwurf) on Isaiah 35:1	reference	Commentary
@@ -1289,10 +1282,20 @@
 4:1-3	Urim (KI-Entwurf) on Isaiah 47:2	reference	Commentary
 8:6	Urim (KI-Entwurf) on Isaiah 49:16	reference	Commentary
 5:6	Urim (KI-Entwurf) on Isaiah 61:10	reference	Commentary
-3:10	Tummim (KI-Entwurf) on Leviticus 15:9	reference	Commentary
 1:9	Urim (KI-Entwurf) on Jeremiah 6:2	reference	Commentary
 2:12	Urim (KI-Entwurf) on Jeremiah 8:7	reference	Commentary
 7:14	Urim (KI-Entwurf) on Jeremiah 24:1	reference	Commentary
 4:3	Urim (KI-Entwurf) on Jeremiah 31:2	reference	Commentary
 3:2	Urim (KI-Entwurf) on Jeremiah 31:22	reference	Commentary
 6:3	Urim (KI-Entwurf) on Jeremiah 51:15	reference	Commentary
+7:11	Tummim (KI-Entwurf) on Genesis 3:16	reference	Commentary
+7:11	Tummim (KI-Entwurf) on Genesis 4:7	reference	Commentary
+7:14	Tummim (KI-Entwurf) on Genesis 30:14	reference	Commentary
+8:6	Tummim (KI-Entwurf) on Exodus 13:9	reference	Commentary
+8:6	Tummim (KI-Entwurf) on Exodus 28:29	reference	Commentary
+2:9	Tummim (KI-Entwurf) on Exodus 28:36	reference	Commentary
+4:14	Tummim (KI-Entwurf) on Exodus 30:23	reference	Commentary
+3:10	Tummim (KI-Entwurf) on Leviticus 15:9	reference	Commentary
+7:10	Tummim (KI-Entwurf) on Numbers 14:36	reference	Commentary
+2:9	Tummim (KI-Entwurf) on Numbers 15:38	reference	Commentary
+4:10	Tummim (KI-Entwurf) on Numbers 24:5	reference	Commentary

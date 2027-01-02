@@ -2,12 +2,11 @@
 
 **Für Anfänger**
 
-- **„Nach ihren Zügen“** (le-masʿehem, לְמַסְעֵיהֶם): Von „aufbrechen“ (נסע), demselben Verb wie am Anfang des Verses. Ein *massa* ist das Stück Weg zwischen zwei Lagern. Es gab also Zwischenhalte. Numeri 33 nennt sie.
-- **„Auf Befehl des EWIGEN“** (al pi JHWH, עַל־פִּי יְהוָה): Wörtlich „auf den Mund des EWIGEN hin“.
+- **„Nach ihren Zügen“** (le-masʿehem, לְמַסְעֵיהֶם): In dem Wort steckt „aufbrechen“ (נסע), das Verb vom Anfang des Verses. Ein *massa* ist das Stück Weg zwischen zwei Lagern. Es gab also Zwischenhalte. Numeri 33 nennt sie.
+- **„Auf Befehl des EWIGEN“** (al pi adonaj, עַל־פִּי יְהוָה): Wörtlich „auf den Mund des EWIGEN hin“.
 
 **Für Fortgeschrittene**
 
-- **„Kein Wasser zum Trinken des Volkes“** (lischtot ha-am, לִשְׁתֹּת הָעָם): Nach dem Infinitiv „trinken“ folgt gleich, *wer* trinkt (Gesenius § 115f). Wir sagen: „für das Volk zu trinken“.
 - **Sin mit Jod** (סִין): Die Masora merkt an: *Sin* ist immer mit Jod geschrieben, *Zin* immer ohne (Vatikan, hebr. Hs. 14). So verwechselt man die beiden Wüsten nicht.
 
 Schlagworte: Ortsnamen · Schreibung
@@ -16,8 +15,8 @@ Schlagworte: Ortsnamen · Schreibung
 
 **Für Anfänger**
 
-- **„Das Volk stritt“** (wajarew, וַיָּרֶב): Von ריב, „streiten“, auch vor Gericht. In Vers 7 wird daraus der Name Meriwa.
-- **„Gebt uns Wasser, dass wir trinken!“** (we-nischte, וְנִשְׁתֶּה): „Und wir wollen trinken“. Nach einem Befehl nennt das den Zweck.
+- **„Das Volk stritt“** (wajarew, וַיָּרֶב): Das Verb „streiten“ (ריב) sagt man auch vor Gericht. In Vers 7 wird daraus der Name Meriwa.
+- **„Gebt uns Wasser, dass wir trinken!“** (we-nischte, וְנִשְׁתֶּה): Wörtlich „und wir wollen trinken“. Das „und“ nennt hier den Zweck.
 
 **Für Fortgeschrittene**
 
@@ -38,14 +37,13 @@ Schlagworte: Leitwort · Textvarianten
 
 **Für Anfänger**
 
-- **„Es dürstete nach Wasser“** (wajizma, וַיִּצְמָא): Von צמא. Am Versende steht dazu das Nomen, „durch den Durst“ (ba-zama, בַּצָּמָא).
-- **„Warum denn“** (lamma se, לָמָּה זֶּה): „Dies“ (se) verstärkt die Frage. Es ist kein eigener Satzteil.
+- **„Es dürstete nach Wasser“** (wajizma, וַיִּצְמָא): Am Versende kehrt das Wort als „Durst“ wieder: „durch den Durst“ (ba-zama, בַּצָּמָא).
+- **„Warum denn“** (lamma se, לָמָּה זֶּה): Wörtlich „warum dies“. Das „dies“ verstärkt nur die Frage.
 
 **Für Fortgeschrittene**
 
-- **Von „uns“ zu „mich“:** „Warum hast du *uns* heraufgeführt, *mich* sterben zu lassen, *meine* Kinder und *mein* Vieh?“ (oti, אֹתִי; banaj, בָּנַי; miknaj, מִקְנַי) Das Volk redet plötzlich wie ein einzelner Mensch. Alter hört darin die Stimme eines Vaters. Cassuto bemerkt: Bei „uns“ wären die Kinder schon mitgemeint, so aber tritt ihr Leid hervor. Septuaginta und Peschitta gleichen aus: „uns, unsere Kinder“ (ἡμᾶς καὶ τὰ τέκνα ἡμῶν).
-- **Übersetzungen:** „Mich, meine Kinder, mein Vieh“: Hirsch, Buber-Rosenzweig, Alter, Propp. Propp hört heraus, dass jeder nur an die eigene Familie denkt. „*Uns* und *unsere* Kinder“: NJPS.
-- **„Heraufführen“** (heʿelitanu, הֶעֱלִיתָנוּ): Hifil von „hinaufgehen“. In 3,17 war dieses Verb Gottes Versprechen. Jetzt wird es zum Vorwurf. Das bemerkt Daʿat Mikra.
+- **Von „uns“ zu „mich“:** „Warum hast du *uns* heraufgeführt, *mich* sterben zu lassen, *meine* Kinder und *mein* Vieh?“ (oti, אֹתִי; banaj, בָּנַי; miknaj, מִקְנַי) Das Volk redet plötzlich wie ein einzelner Mensch. Alter hört darin die Stimme eines Vaters. Cassuto bemerkt: Bei „uns“ wären die Kinder schon mitgemeint, so aber tritt ihr Leid hervor. Propp hört heraus, dass jeder nur an die eigene Familie denkt. Septuaginta, Peschitta und NJPS gleichen aus: „uns, unsere Kinder“ (ἡμᾶς καὶ τὰ τέκνα ἡμῶν).
+- **„Heraufführen“** (heʿelitanu, הֶעֱלִיתָנוּ): In 3,17 war dieses Verb Gottes Versprechen. Jetzt wird es zum Vorwurf. Das bemerkt Daʿat Mikra.
 
 Schlagworte: Redewechsel
 
@@ -54,12 +52,11 @@ Schlagworte: Redewechsel
 **Für Anfänger**
 
 - **„Er schrie“** (wajizʿak, וַיִּצְעַק): Dasselbe Verb steht in 14,10, als Jisrael am Meer zu Gott schreit. Es ist der Ruf aus der Not.
-- **„Noch ein wenig, und sie steinigen mich“** (od meʿat u-sekaluni, עוֹד מְעַט וּסְקָלֻנִי): Zu „noch ein wenig“ gehört kein Verb. „Und“ eröffnet, was dann geschieht. *Sakal* heißt „steinigen“.
+- **„Noch ein wenig, und sie steinigen mich“** (od meʿat u-sekaluni, עוֹד מְעַט וּסְקָלֻנִי): Raschi zur Stelle versteht es von der Zeit: „Wenn ich noch ein wenig *warte*.“ Das „mich“ steckt in der Endung *-ni*.
 
 **Für Fortgeschrittene**
 
 - **„Diesem Volk“** (la-am ha-se, לָעָם הַזֶּה): Mosche sagt nicht „deinem“ und nicht „meinem Volk“. Cassuto und Daʿat Mikra hören darin Gereiztheit.
-- **„Ein wenig“ wovon?** Raschi zur Stelle versteht es von der Zeit: „Wenn ich noch ein wenig *warte*.“ So auch die NJPS: „*Bald* werden sie mich steinigen.“
 
 Schlagworte: Wortstellung
 
@@ -67,13 +64,12 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Einige von den Ältesten“** (mi-sikne, מִזִּקְנֵי): *Min* heißt „von“ und kann allein schon „einige von“ bedeuten, wie „vom Volk“ in 16,27.
+- **„Einige von den Ältesten“** (mi-sikne, מִזִּקְנֵי): Wörtlich nur „von den Ältesten“. „Einige“ muss man mithören, wie bei „vom Volk“ in 16,27.
 - **„Den Nil“** (ha-jeor, הַיְאֹר): Das gewöhnliche Wort für den großen Strom Ägyptens, wie in 1,22.
 
 **Für Fortgeschrittene**
 
-- **„Und du sollst gehen“** (we-halachta, וְהָלָכְתָּ): Nach drei Befehlen steht ein Perfekt mit „und“. Es führt den Auftrag weiter. Nach „nimm!“ ist das häufig (Joüon S. 371).
-- **Der Stab steht vorn** (u-mattecha, וּמַטְּךָ): Das Objekt kommt vor dem Befehl „nimm!“ und wird durch einen Nebensatz erläutert: „mit dem du den Nil geschlagen hast“. Raschi zur Stelle fragt, wozu das gesagt wird. Bisher brachte der Stab nur Strafe. Nun soll man sehen, dass er auch Gutes bewirkt.
+- **Der Stab steht vorn** (u-mattecha, וּמַטְּךָ): Das Objekt kommt vor dem Befehl „nimm!“ und wird erläutert: „mit dem du den Nil geschlagen hast“. Raschi zur Stelle fragt, wozu das gesagt wird. Bisher brachte der Stab nur Strafe. Nun soll man sehen, dass er auch Gutes bewirkt.
 
 Schlagworte: Wortstellung
 
@@ -81,14 +77,13 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Siehe, ich stehe“** (hineni omed, הִנְנִי עֹמֵד): Partizip nach *hinneni*, wie „ich lasse regnen“ in 16,4 (siehe Karte „Partizip für die nahe Zukunft“).
+- **„Siehe, ich stehe“** (hineni omed, הִנְנִי עֹמֵד): Derselbe Anfang wie „ich lasse regnen“ in 16,4. Auch hier geschieht es gleich (siehe Karte „Partizip für die nahe Zukunft“).
 - **„Der Fels“** (ha-zur, הַצּוּר): *Zur* ist das große Gestein, die Felswand. Ein einzelner Stein heißt *ewen*, wie in Vers 12.
 
 **Für Fortgeschrittene**
 
 - **„An“, „auf“ oder „in“ den Felsen?** (wa-zur, בַצּוּר) „Schlagen“ mit *be-* heißt einfach „auf etwas schlagen“ (HALOT). Raschi zur Stelle nimmt das Bet genau: Es heißt nicht „*auf* den Felsen“ (al), sondern „*in* den Felsen“. Der Stab war also so hart, dass er den Felsen spaltete.
-- **Übersetzungen:** „Fels“: Hirsch, Buber-Rosenzweig, Alter, NJPS. „*Berg*“: Propp. *Zur* sei mehr als ein Felsblock, nämlich eine große Gesteinsmasse. Dann schlägt Mosche den Berg Chorew selbst oder einen Teil davon.
-- **„Und es wird herauskommen … und trinken“** (we-jazeʾu, וְיָצְאוּ; we-schata, וְשָׁתָה): „Wasser“ (majim) hat im Hebräischen nur eine Mehrzahl. Darum heißt es wörtlich „*sie* werden herauskommen“. Der samaritanische Text hat die Einzahl.
+- **Übersetzungen:** „Fels“: Hirsch, Alter, NJPS. „*Berg*“: Propp. *Zur* sei eine große Gesteinsmasse. Dann schlägt Mosche den Berg Chorew selbst oder einen Teil davon.
 
 **Für Profis**
 
@@ -104,12 +99,12 @@ Schlagworte: Präpositionen · Textvarianten
 **Für Anfänger**
 
 - **„Massa und Meriwa“** (מַסָּה וּמְרִיבָה): „Prüfung“ und „Streit“. Der Vers erklärt beide Namen selbst: *Massa* kommt von „prüfen“ (נסה), *Meriwa* von „streiten“ (ריב).
-- **„Ist der EWIGE in unserer Mitte oder nicht?“** (ha-jesch … im ajin, הֲיֵשׁ … אִם־אָיִן): *Jesch* heißt „es gibt, er ist da“, *ajin* „es gibt nicht“. *Ha-* und *im* bilden die Doppelfrage „ob … oder“ (Joüon S. 570).
+- **„Ist der EWIGE in unserer Mitte oder nicht?“** (ha-jesch … im ajin, הֲיֵשׁ … אִם־אָיִן): *Jesch* heißt „es gibt, er ist da“, *ajin* „es gibt nicht“.
 
 **Für Fortgeschrittene**
 
-- **Über Kreuz gestellt:** Prüfung, Streit, dann „wegen des Streitens“ (al riw, עַל־רִיב), „weil sie prüften“ (al nassotam, עַל נַסֹּתָם; Joüon S. 600). In Vers 2 kam der Streit zuerst. Die Prüfung Gottes ist die schwerere Verfehlung und steht hier voran. In Deuteronomium 6,16 bleibt nur noch der Name Massa.
-- **Wer gibt den Namen?** (wajikra, וַיִּקְרָא) „Er nannte“, ohne Subjekt. „Er“, also Mosche: Hirsch, Buber-Rosenzweig, Alter, Propp. „Der Ort *wurde* genannt“: NJPS. Beides ist im Hebräischen möglich, wie auch Propp anmerkt.
+- **Über Kreuz gestellt:** Prüfung, Streit, dann „wegen des Streitens“ (al riw, עַל־רִיב), „weil sie prüften“ (al nassotam, עַל נַסֹּתָם). In Vers 2 kam der Streit zuerst. Die Prüfung Gottes ist die schwerere Verfehlung und steht hier voran. In Deuteronomium 6,16 bleibt nur noch der Name Massa.
+- **Wer gibt den Namen?** (wajikra, וַיִּקְרָא) „Er nannte“, also Mosche: Hirsch, Alter, Propp. „Der Ort *wurde* genannt“: NJPS. Beides ist im Hebräischen möglich, wie auch Propp anmerkt.
 - **Was bezweifeln sie?** Das Volk fragt nicht, ob es Gott gibt, sondern ob er *bei ihnen* ist (be-kirbenu, בְּקִרְבֵּנוּ). Raschbam ergänzt: ob er uns Wasser gibt.
 
 Schlagworte: Ortsnamen · Wortspiel
@@ -118,7 +113,7 @@ Schlagworte: Ortsnamen · Wortspiel
 
 **Für Anfänger**
 
-- **„Er kämpfte“** (wajillachem, וַיִּלָּחֶם): Nifal von לחם. In diesem Stamm heißt das Verb „miteinander kämpfen“. Das Wort *milchama*, „Krieg“, in Vers 16 gehört dazu.
+- **„Er kämpfte“** (wajillachem, וַיִּלָּחֶם): Das Wort *milchama*, „Krieg“, in Vers 16 gehört dazu.
 - **„Amalek“** (עֲמָלֵק): Name eines Volkes. Er steht wie eine Person in der Einzahl.
 
 **Für Fortgeschrittene**
@@ -129,12 +124,12 @@ Schlagworte: Ortsnamen · Wortspiel
 
 **Für Anfänger**
 
-- **„Wähle uns Männer!“** (bechar lanu, בְּחַר־לָנוּ): Befehl von „wählen“. Jehoschua wird hier zum ersten Mal genannt.
-- **„Zieh aus, kämpfe!“** (ze hillachem, צֵא הִלָּחֵם): Zwei Befehle ohne „und“. Solche Paare sind häufig (Joüon S. 611).
+- **„Wähle uns Männer!“** (bechar lanu, בְּחַר־לָנוּ): Der Befehl gilt Jehoschua. Er wird hier zum ersten Mal genannt.
+- **„Zieh aus, kämpfe!“** (ze hillachem, צֵא הִלָּחֵם): Zwei Befehle ohne „und“.
 
 **Für Fortgeschrittene**
 
-- **Wohin gehört „morgen“?** (machar, מָחָר) Man kann lesen: „Kämpfe gegen Amalek *morgen*!“ Oder: „*Morgen* stehe ich auf dem Hügel.“ Die Akzente trennen vor „morgen“ und ziehen es zu Mosche. So auch Raschi, Luzzatto, Hirsch, Buber-Rosenzweig und die NJPS. Zum Kampf ziehen es die Septuaginta, Alter und Propp. Propp fragt: Warum sollte Jehoschua sofort kämpfen und Mosche erst am nächsten Tag hinaufsteigen? Daʿat Mikra zieht es zu beidem. **Davon hängt ab, ob Jehoschua sofort aufbricht oder erst am nächsten Tag kämpfen soll.**
+- **Wohin gehört „morgen“?** (machar, מָחָר) Man kann lesen: „Kämpfe gegen Amalek *morgen*!“ Oder: „*Morgen* stehe ich auf dem Hügel.“ Die Akzente trennen vor „morgen“ und ziehen es zu Mosche. So auch Raschi, Luzzatto, Hirsch und die NJPS. Zum Kampf ziehen es die Septuaginta, Alter und Propp. Propp fragt: Warum sollte Jehoschua sofort kämpfen und Mosche erst am nächsten Tag hinaufsteigen? Daʿat Mikra zieht es zu beidem. **Davon hängt ab, ob Jehoschua sofort aufbricht oder erst am nächsten Tag kämpfen soll.**
 - **„Uns“** (lanu, לָנוּ): Raschi legt Gewicht auf das Wort: Mosche stellt den Schüler neben sich. Andere alte Texte sagen „dir“ (siehe unten).
 - **„Der Stab Gottes“** (matte ha-elohim, מַטֵּה הָאֱלֹהִים): So hieß er schon in 4,20.
 
@@ -155,9 +150,8 @@ Schlagworte: Akzente · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Mosche, Aharon und Chur“** (mosche aharon we-chur, מֹשֶׁה אַהֲרֹן וְחוּר): Zwischen den ersten Namen fehlt „und“. Der samaritanische Text ergänzt es. Weil es drei sind, steht das Verb in der Mehrzahl (Joüon S. 520).
 - **Zwei Schauplätze:** Bei Jehoschua steht das Verb vorn, bei Mosche das Subjekt (siehe Karte „Das Subjekt vor dem Verb“). So wechselt der Erzähler vom Schlachtfeld auf den Hügel. Hirsch versteht es zudem als Vorzeitigkeit: Sie „*waren* hinangegangen“.
-- **Übersetzungen:** „Hügel“: Hirsch, Buber-Rosenzweig, Alter, NJPS. „*Berg*“: Propp. *Giwʿa* stehe in Gedichten neben *har*, „Berg“, und nichts zeige, dass es kleiner sei. Er denkt an den Chorew.
+- **Hügel oder Berg?** Propp übersetzt „*Berg*“: *Giwʿa* stehe in Gedichten neben *har*, „Berg“, und nichts zeige, dass es kleiner sei. Er denkt an den Chorew. Die anderen bleiben bei „Hügel“.
 
 Schlagworte: Wortstellung
 
@@ -165,12 +159,12 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Sooft er erhob …, siegte“** (ka-ascher jarim … we-gawar, כַּאֲשֶׁר יָרִים … וְגָבַר): Imperfekt und Perfekt mit „und“ erzählen hier, was sich *wiederholte* (Joüon S. 373).
+- **„Sooft er erhob …, siegte“** (ka-ascher jarim … we-gawar, כַּאֲשֶׁר יָרִים … וְגָבַר): Die Verben erzählen hier, was sich *wiederholte*: immer wieder hob und senkte sich die Hand.
 - **„Stark sein“** (gawar, גָּבַר): „Überlegen sein, die Oberhand haben“. Verwandt ist *gibbor*, „Held“.
 
 **Für Fortgeschrittene**
 
-- **„Er ließ ruhen“** (janiach, יָנִיחַ): Hifil von „ruhen“ (נוח), „zur Ruhe kommen lassen“. In 16,24 hatte dasselbe Verb ein verdoppeltes Nun und hieß „hinlegen“. Der Punkt im Nun unterscheidet beide Bedeutungen.
+- **„Er ließ ruhen“** (janiach, יָנִיחַ): In 16,24 hatte dasselbe Verb ein verdoppeltes Nun und hieß „hinlegen“. Der Punkt im Nun unterscheidet beide Bedeutungen.
 - **„Seine Hand“** (jado, יָדוֹ): Hier Einzahl, in Vers 12 „Hände“. Andere alte Texte haben schon hier die Mehrzahl (siehe unten). Raschbam erklärt die Einzahl aus der Sache: die Hand *mit dem Stab*. Er wirkte wie ein Feldzeichen. Solange Kämpfer es oben sehen, halten sie stand.
 
 **Für Profis**
@@ -191,9 +185,8 @@ Schlagworte: Tempus · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Männliches Beiwort zu „Hand“** (kewedim, כְּבֵדִים): Körperteile, die es paarweise gibt, sind meist weiblich. „Schwer“ steht hier trotzdem in der männlichen Form, eine seltene Ausnahme (Gesenius § 145n, Joüon S. 515).
 - **„Seine Hände waren Emuna“** (wajehi jadaw emuna, וַיְהִי יָדָיו אֱמוּנָה): *Emuna* heißt sonst „Treue, Verlässlichkeit“. Es ist verwandt mit *amen*. Hier ist es ein Nomen, wo man ein Beiwort erwartet: „seine Hände waren Festigkeit“. Nach Sarna ist das Wort nur hier körperlich gemeint. Raschbam sagt ebenso „fest, kräftig“ und vergleicht den „festen Ort“ für einen Pflock in Jesaja 22,23. Raschi versteht: Mosche hielt die Hände *in Treue* zum Himmel, im Gebet. **Davon hängt ab, ob der Vers nur sagt, dass die Arme nicht sanken, oder auch, was Mosche mit ihnen tat.**
-- **Übersetzungen:** Fest oder ruhig: Alter, NJPS, HALOT. „*Festigkeit*“, das Nomen bleibt: Propp. „In Treuen“: Buber-Rosenzweig. „Ausdruck des Vertrauens“: Hirsch. „Ausgebreitet im Gebet“: Targum Onkelos.
+- **Übersetzungen:** Fest oder ruhig: Alter, NJPS, HALOT. „In Treuen“: Buber-Rosenzweig, ähnlich Hirsch („Ausdruck des Vertrauens“). „Ausgebreitet im Gebet“: Targum Onkelos.
 
 Schlagworte: Übersetzungsfrage · Wortgeschlecht
 
@@ -201,12 +194,12 @@ Schlagworte: Übersetzungsfrage · Wortgeschlecht
 
 **Für Anfänger**
 
-- **„Mit der Schärfe des Schwertes“** (le-fi charew, לְפִי־חָרֶב): Wörtlich „nach dem *Mund* des Schwertes“ (Merwe S. 357). Das Schwert „frisst“.
+- **„Mit der Schärfe des Schwertes“** (le-fi charew, לְפִי־חָרֶב): Wörtlich „nach dem *Mund* des Schwertes“. Das Schwert „frisst“.
 
 **Für Fortgeschrittene**
 
 - **„Schwächen“ oder „besiegen“?** (wajachalosch, וַיַּחֲלֹשׁ) Das Verb steht im Tanach nur dreimal. In Ijob 14,10 heißt es „kraftlos werden“, vom sterbenden Menschen. Hier hat es ein Objekt: „kraftlos *machen*“. So Luzzatto, Cassuto und Daʿat Mikra. HALOT übersetzt „besiegen“, ebenso Raschbam. Er vergleicht *chaluscha*, „Niederlage“, in 32,18. Raschi zur Stelle verbindet beides: Jehoschua tötete die Helden und ließ nur die *Schwachen* übrig. **Davon hängt ab, ob Amalek vernichtend geschlagen oder nur zurückgeworfen ist.** Vers 14 rechnet jedenfalls noch mit ihm.
-- **Übersetzungen:** „Schwächte“: Hirsch, Buber-Rosenzweig, ähnlich Alter („machte kampfunfähig“). „Überwältigte“: NJPS. Sarna denkt an schwere Verluste, nicht an einen Sieg. „Hieb nieder“: Propp. Er folgt Bronznick, nach dem das Verb zuerst „schneiden“ hieß, besonders „den Kopf abschlagen“.
+- **Übersetzungen:** „Schwächte“: Hirsch, Buber-Rosenzweig. „Überwältigte“: NJPS. „Hieb nieder“: Propp. Er folgt Bronznick, nach dem das Verb zuerst „schneiden“ hieß, besonders „den Kopf abschlagen“.
 - **Klang:** Deuteronomium 25,18 nennt Amaleks Opfer *nechschalim*, „die Geschwächten“. Die Laute ch-l-sch und ch-sch-l sind nur vertauscht. Cassuto hört ein Wortspiel: Wer die Schwachen überfiel, wird selbst schwach.
 
 **Für Profis**
@@ -222,15 +215,13 @@ Schlagworte: Seltenes Wort · Wortspiel · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Auslöschen, ja auslöschen werde ich“** (macho emche, מָחֹה אֶמְחֶה): Von מחה, „abwischen“, zum Beispiel Schrift (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Auslöschen, ja auslöschen werde ich“** (macho emche, מָחֹה אֶמְחֶה): Das Verb heißt „abwischen“ (מחה), zum Beispiel Schrift. Die Verdopplung verstärkt (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 - **„Leg es in die Ohren Jehoschuas“** (sim be-osne, שִׂים בְּאָזְנֵי): „Präge es ihm ein“.
 
 **Für Fortgeschrittene**
 
-- **„In das Buch“ oder „in ein Buch“?** (ba-sefer, בַּסֵּפֶר) Das a zeigt den Artikel. Trotzdem heißt es oft nur „in ein Buch“. Bei Gegenständen, die man für einen Zweck benutzt, setzt das Hebräische gern den Artikel (Joüon S. 479). Luzzatto und Alter: „schreibe es nieder“. Cassuto denkt an eine eigene Gedenkschrift.
-- **Übersetzungen:** „In *das* Buch“: Hirsch, Buber-Rosenzweig („ins“), Propp. Propp warnt aber davor, viel auf den Artikel zu geben. „In *ein* Buch“ oder Schriftstück: Septuaginta (ἐν βιβλίῳ), Alter, NJPS.
-- **Aufschreiben und auslöschen** (sikkaron, זִכָּרוֹן; secher, זֵכֶר): Zwei Nomen von „gedenken“. Das erste ist die Notiz, die bleiben soll. Das zweite ist Amaleks „Gedächtnis“, das verschwinden soll. Alter und Daʿat Mikra erklären: *Secher* meint hier den Namen und damit das Fortleben in Nachkommen. So übersetzen Alter und Propp auch: „den *Namen* Amaleks“. Hirsch, Buber-Rosenzweig und die NJPS bleiben bei „Gedächtnis“ oder „Gedenken“.
-- **„Dass“ oder „ja“?** (ki, כִּי) „Dass“, also der Inhalt der Botschaft: Hirsch, Alter, Propp. „Ja“, als Bekräftigung: Buber-Rosenzweig.
+- **„In das Buch“ oder „in ein Buch“?** (ba-sefer, בַּסֵּפֶר) Das a zeigt den Artikel, darum „in *das* Buch“: Hirsch, Propp. Bei Gegenständen, die man für einen Zweck benutzt, setzt das Hebräische aber gern den Artikel (Joüon S. 479). Darum „in *ein* Buch“ oder „schreibe es nieder“: Septuaginta (ἐν βιβλίῳ), Luzzatto, Alter, NJPS. Cassuto denkt an eine eigene Gedenkschrift.
+- **Aufschreiben und auslöschen** (sikkaron, זִכָּרוֹן; secher, זֵכֶר): Zwei Nomen von „gedenken“. Das erste ist die Notiz, die bleiben soll. Das zweite ist Amaleks „Gedächtnis“, das verschwinden soll. Alter und Daʿat Mikra erklären: *Secher* meint hier den Namen und damit das Fortleben in Nachkommen.
 
 Schlagworte: Verdoppeltes Verb · Artikel
 
@@ -238,12 +229,12 @@ Schlagworte: Verdoppeltes Verb · Artikel
 
 **Für Anfänger**
 
-- **„Der EWIGE ist mein Feldzeichen“** (JHWH nissi, יְהוָה נִסִּי): Ein Satz ohne Verb als Name. *Nes* ist die Stange mit einem Zeichen, um die sich ein Heer sammelt. *Nissi* heißt „mein *Nes*“.
+- **„Der EWIGE ist mein Feldzeichen“** (adonaj nissi, יְהוָה נִסִּי): Ein ganzer Satz als Name. *Nes* ist die Stange mit einem Zeichen, um die sich ein Heer sammelt. Das „mein“ steckt in der Endung *-i*.
 
 **Für Fortgeschrittene**
 
 - **„Feldzeichen“ oder „Wunder“?** (nissi, נִסִּי) Im späteren Hebräisch heißt *nes* „Wunder“. So hört es Raschi zur Stelle: Wer den Altar nennt, denkt an das Wunder. Im Tanach ist *nes* aber ein sichtbares Zeichen. Daʿat Mikra und HALOT verstehen es hier so. Raschbam verbindet den Namen mit der Erzählung: Gottes Stab war auf dem Hügel das Feldzeichen. **Davon hängt ab, ob der Name für die Rettung dankt oder sagt, unter wessen Zeichen Jisrael kämpft.**
-- **Übersetzungen:** „Panier“ oder „Banner“: Hirsch, Buber-Rosenzweig, Alter. „Fahne“ und zugleich „Fahnen*stange*“: Propp. Er denkt an Mosches Stab. „Wunder“: Targum Onkelos. Die NJPS lässt den Namen hebräisch stehen.
+- **Übersetzungen:** „Panier“ oder „Banner“: Hirsch, Buber-Rosenzweig, Alter. „Fahne“ und zugleich „Fahnen*stange*“: Propp. Er denkt an Mosches Stab. „Wunder“: Targum Onkelos.
 - **Andere Wurzeln:** Die Septuaginta übersetzt „meine *Zuflucht*“ (μου καταφυγή). Sie dachte wohl an *nus*, „fliehen“. Die Peschitta hört *nissa*, „er hat geprüft“, das Verb aus Vers 2.
 - **Zwei Stellen:** Die Masora notiert, dass *nissi* zweimal steht, in zwei Bedeutungen (München, Cod. hebr. 2). In Jesaja 49,22 hebt Gott selbst „mein Feldzeichen“ für die Völker.
 
@@ -260,8 +251,8 @@ Schlagworte: Namen · Übersetzungsfrage
 
 - **Zwei verkürzte Wörter** (kes jah, כֵּס יָהּ): *Jah* ist die Kurzform des Gottesnamens, wie in 15,2. *Kes* steht nur hier. Meist versteht man es als *kisse*, „Thron“ (siehe unten). Raschi zur Stelle hört in der Kürzung eine Aussage: Thron und Name sind nicht ganz, bis Amaleks Name ausgelöscht ist.
 - **Wessen Hand?** (jad, יָד) Der Satz lautet nur: „Denn Hand auf Thron Jahs.“ Raschi und Raschbam ergänzen *Gottes* Hand. Er erhebt sie zum Schwur, wie in Deuteronomium 32,40. Dann folgt der Inhalt: ewiger Krieg gegen Amalek. Raschbam verwirft eine andere Deutung: Erst *wenn* Jisraels König auf dem „Thron Jahs“ sitzt, beginnt der Krieg. Cassuto versteht *jad* als „Denkmal“, wie in 1 Samuel 15,12. Dann spricht der Satz vom Altar. **Davon hängt ab, ob hier Gott schwört, Jisrael einen Auftrag erhält oder Mosche den Altar erklärt.**
-- **Übersetzungen:** Ein Schwur: Targum Onkelos, ähnlich Alter und Sarna in ihren Erklärungen. „Hand an den Hochsitz“, ohne Erklärung: Buber-Rosenzweig, ähnlich die NJPS. Gottes „Waltung“: Hirsch. „Ein Arm auf Jahs *kes*“, das Wort bleibt unübersetzt: Propp. „Mit verborgener Hand“ (ἐν χειρὶ κρυφαίᾳ), wohl von *kasa*, „bedecken“: Septuaginta.
-- **Übersetzungen:** Wann ist dieser Krieg? *Künftig*, durch alle Geschlechter: NJPS. *Seit jeher*, denn *mi-* heißt „von … her“: Propp, ähnlich Alter. Für Propp spricht hier darum nicht mehr Mosche, sondern der Erzähler.
+- **Übersetzungen:** Ein Schwur: Targum Onkelos, ähnlich Alter und Sarna in ihren Erklärungen. „Hand an den Hochsitz“, ohne Erklärung: Buber-Rosenzweig. Gottes „Waltung“: Hirsch. „Mit verborgener Hand“ (ἐν χειρὶ κρυφαίᾳ), wohl von *kasa*, „bedecken“: Septuaginta.
+- **Wann ist dieser Krieg?** *Künftig*, durch alle Geschlechter: NJPS. *Seit jeher*, denn *mi-* heißt „von … her“: Propp, ähnlich Alter. Für Propp spricht hier darum nicht mehr Mosche, sondern der Erzähler.
 
 **Für Profis**
 

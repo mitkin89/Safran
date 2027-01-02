@@ -3,11 +3,10 @@
 **Für Anfänger**
 
 - **„Sie brachen auf“** (wajisʿu, וַיִּסְעוּ): Von נסע, „aufbrechen, weiterziehen“. Dieses Verb trägt die ganze Wanderung durch die Wüste.
-- **„Am fünfzehnten Tag“** (ba-chamischa asar jom, בַּחֲמִשָּׁה עָשָׂר יוֹם): Wörtlich „am fünf-zehn Tag“. Über zehn benutzt das Hebräische für das Datum die gewöhnliche Zahl (Waltke S. 285).
+- **„Am fünfzehnten Tag“** (ba-chamischa asar jom, בַּחֲמִשָּׁה עָשָׂר יוֹם): Wörtlich „am fünf-zehn Tag“. Über zehn benutzt das Hebräische für das Datum die gewöhnliche Zahl.
 
 **Für Fortgeschrittene**
 
-- **„Nach ihrem Ausziehen“** (le-zetam, לְצֵאתָם): Infinitiv von „hinausgehen“ mit der Endung „ihr“. Das Lamed nennt den Punkt, von dem an gezählt wird: der Auszug aus Mizrajim.
 - **„Sin“ ist nicht „Zin“** (sin, סִין): Die Wüste Sin liegt auf dem Weg zum Sinai. Eine andere Wüste heißt Zin (צִן), so in Numeri 13,21. Daʿat Mikra versteht darum auch den Zusatz „zwischen Elim und Sinai“ als Schutz vor Verwechslung.
 
 Schlagworte: Ortsnamen · Schreibung
@@ -16,8 +15,7 @@ Schlagworte: Ortsnamen · Schreibung
 
 **Für Anfänger**
 
-- **„Sie murrten“** (wajillonu, וַיִּלּוֹנוּ): Von לון, „murren“. Das Verb steht fast nur in den Erzählungen von der Wüste, hier in Exodus 15 bis 17 und in Numeri 14 bis 17. Es klingt wie *lin*, „übernachten“, ist aber ein anderes Wort (vgl. Gesenius § 72ee).
-- **„Gegen“** (al, עַל): Eigentlich „auf, über“. Nach „murren“ nennt es den, den der Zorn trifft.
+- **„Sie murrten“** (wajillonu, וַיִּלּוֹנוּ): Das Verb steht fast nur in den Erzählungen von der Wüste, hier in Exodus 15 bis 17 und in Numeri 14 bis 17. Es klingt wie *lin*, „übernachten“, ist aber ein anderes Wort.
 
 **Für Fortgeschrittene**
 
@@ -29,12 +27,12 @@ Schlagworte: Schreibung · Verbstämme
 
 **Für Anfänger**
 
-- **„Wären wir doch gestorben!“** (mi jitten mutenu, מִי־יִתֵּן מוּתֵנוּ): Wörtlich „wer gibt unser Sterben?“. „Wer gibt“ leitet einen sehnlichen Wunsch ein (Joüon S. 580). Raschi zur Stelle erklärt, dass *mutenu* kein Nomen „unser Tod“ ist, sondern ein Infinitiv mit Endung.
-- **„Als wir saßen … als wir aßen“** (be-schiwtenu, בְּשִׁבְתֵּנוּ; be-ochlenu, בְּאָכְלֵנוּ): Siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“.
+- **„Wären wir doch gestorben!“** (mi jitten mutenu, מִי־יִתֵּן מוּתֵנוּ): Wörtlich „wer gibt unser Sterben?“. Mit „wer gibt“ beginnt ein sehnlicher Wunsch.
+- **„Als wir saßen … als wir aßen“** (be-schiwtenu, בְּשִׁבְתֵּנוּ; be-ochlenu, בְּאָכְלֵנוּ): Wörtlich „in unserem Sitzen … in unserem Essen“. Das „unser“ steckt in der Endung *-enu* (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“).
 
 **Für Fortgeschrittene**
 
-- **„Durch die Hand des EWIGEN“** (be-jad, בְיַד): Raschbam denkt an einen natürlichen Tod im Alter, ohne Hunger. So auch Luzzatto, Cassuto und Sarna. Daʿat Mikra denkt eher an eine Plage. Die Septuaginta sagt wohl „geschlagen vom“ (πληγέντες ὑπό) Ewigen. **Davon hängt ab, ob sie sich einen ruhigen Tod wünschen oder lieber eine Plage als den Hunger.**
+- **„Durch die Hand des EWIGEN“** (be-jad, בְיַד): Raschbam denkt an einen natürlichen Tod im Alter, ohne Hunger. So auch Luzzatto, Cassuto und Sarna. Daʿat Mikra denkt eher an eine Plage, wohl auch die Septuaginta: „geschlagen vom“ (πληγέντες ὑπό) Ewigen. **Davon hängt ab, ob sie sich einen ruhigen Tod wünschen oder lieber eine Plage als den Hunger.**
 - **„Bis wir satt waren“** (la-sowa, לָשֹׂבַע): Wörtlich „zur Sättigung“. Dieselbe Wurzel kehrt in den Versen 8 und 12 in der Antwort wieder.
 
 Schlagworte: Wunsch · Übersetzungsfrage
@@ -43,15 +41,13 @@ Schlagworte: Wunsch · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ich lasse regnen“** (hineni mamtir, הִנְנִי מַמְטִיר): Partizip Hifil von „Regen“ (matar). Nach *hinneni* steht es für das, was gleich geschieht (siehe Karte „Partizip für die nahe Zukunft“).
+- **„Ich lasse regnen“** (hineni mamtir, הִנְנִי מַמְטִיר): In dem Wort steckt „Regen“ (matar). Nach *hineni*, „siehe, ich“, geht es um das, was gleich geschieht (siehe Karte „Partizip für die nahe Zukunft“).
 - **„Den Bedarf des Tages an seinem Tag“** (dewar jom be-jomo, דְּבַר־יוֹם בְּיוֹמוֹ): *Dawar*, „Sache“, meint hier die Tagesmenge. In 5,13 und 5,19 war es die Menge der Ziegel. Jetzt ist es das Brot.
 
 **Für Fortgeschrittene**
 
-- **„Ob es geht … oder nicht“** (ha-jelech … im lo, הֲיֵלֵךְ … אִם־לֹא): Eine abhängige Doppelfrage. *Ha-* leitet den ersten Teil ein, *im* den zweiten. So steht es nach „prüfen“ und „erkennen“ (Joüon S. 575).
 - **Worin besteht die Prüfung?** (anassennu, אֲנַסֶּנּוּ) Raschi zur Stelle: im Halten der Regeln für das Manna, also nichts übrig lassen und am Schabbat nicht sammeln. Raschbam: in der Abhängigkeit selbst. Weil sie jeden Tag auf Gott schauen müssen, lernen sie, ihm zu vertrauen.
-- **„Meine Weisung“** (torati, תוֹרָתִי): *Tora* ist hier noch kein Buchtitel, sondern „Weisung, Lehre“. Sarna lässt offen, ob nur die Regeln für das Manna gemeint sind oder Gottes Gesetze überhaupt.
-- **Übersetzungen:** „Weisung“: Buber-Rosenzweig, ähnlich Propp. „Lehre“: Hirsch, Alter. „Anweisungen“, in der Mehrzahl: NJPS.
+- **„Meine Weisung“** (torati, תוֹרָתִי): *Tora* ist hier noch kein Buchtitel, sondern „Weisung, Lehre“. Sarna lässt offen, ob nur die Regeln für das Manna gemeint sind oder Gottes Gesetze überhaupt. Die NJPS übersetzt in der Mehrzahl: „Anweisungen“.
 
 Schlagworte: Frage
 
@@ -59,13 +55,12 @@ Schlagworte: Frage
 
 **Für Anfänger**
 
-- **„Sie bereiten zu“** (we-hechinu, וְהֵכִינוּ): Hifil von כון, „bereit machen“.
-- **„Das Doppelte“** (mischne, מִשְׁנֶה): Von „zwei“. Eigentlich „die Wiederholung“ dessen, was sie sonst sammeln (Gesenius § 134r).
+- **„Das Doppelte“** (mischne, מִשְׁנֶה): In dem Wort steckt „zwei“. Eigentlich ist es „die Wiederholung“ dessen, was sie sonst sammeln.
 
 **Für Fortgeschrittene**
 
 - **Auftrag oder Wunder?** (we-haja mischne, וְהָיָה מִשְׁנֶה) Man kann hören: „es *soll* das Doppelte sein“. Dann sollen sie doppelt sammeln. Man kann auch hören: „es *wird* das Doppelte sein“. So Raschi zur Stelle: Sie sammeln wie immer, und erst beim Messen zu Hause zeigt sich die doppelte Menge. Sarna widerspricht: Der Satz sei verkürzt und verlange, doppelt zu sammeln und zuzubereiten. Für das Wunder müsste es *we-haja le-mischne* heißen. **Davon hängt ab, ob das Volk am sechsten Tag mehr sammelt oder mehr findet.**
-- **Übersetzungen:** Was tun sie am Freitag mit dem Manna? Sie „bereiten es zu“: Hirsch, Alter. Sie „richten es vor“: Buber-Rosenzweig, ähnlich Propp. Er betont, dass *hechin* nicht „kochen“ heißt, sondern „herrichten“. Sie „teilen es ein“: NJPS.
+- **Übersetzungen:** Was tun sie am Freitag mit dem Manna? Sie „bereiten es zu“: Hirsch, Alter. Propp betont, dass *hechin* nicht „kochen“ heißt, sondern „herrichten“. Sie „teilen es ein“: NJPS.
 
 Schlagworte: Übersetzungsfrage
 
@@ -77,8 +72,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Und“ nach einer Zeitangabe** (וִידַעְתֶּם): Das Waw verbindet hier nicht. Es eröffnet den Hauptsatz: „Abend (wird es), *und* (dann) werdet ihr erkennen“. Joüon nennt die Stelle bemerkenswert, weil die Zeitangabe nur ein Wort lang ist (S. 609). Vers 7 ist ebenso gebaut (Gesenius § 112oo).
-- **„Dass der EWIGE es war“** (ki JHWH hozi, כִּי יְהוָה הוֹצִיא): Der Gottesname steht vor dem Verb und trägt den Ton. In Vers 3 hatte das Volk zu Mosche und Aharon gesagt: „*Ihr* habt uns herausgeführt.“ Raschi und Raschbam hören hier die Antwort darauf.
+- **„Dass der EWIGE es war“** (ki adonaj hozi, כִּי יְהוָה הוֹצִיא): Der Gottesname steht vor dem Verb und trägt den Ton. In Vers 3 hatte das Volk zu Mosche und Aharon gesagt: „*Ihr* habt uns herausgeführt.“ Raschi und Raschbam hören hier die Antwort darauf.
 
 Schlagworte: Betonung · Wortstellung
 
@@ -86,16 +80,15 @@ Schlagworte: Betonung · Wortstellung
 
 **Für Anfänger**
 
-- **„Euer Murren“** (telunnotechem, תְּלֻנֹּתֵיכֶם): Nomen zu „murren“, immer in der Mehrzahl. Es steht in den Versen 7 bis 12 fünfmal.
-- **„Weil er gehört hat“** (be-schomʿo, בְּשָׁמְעוֹ): Wörtlich „in seinem Hören“. Hier nennt *be-* den Grund (Joüon S. 601).
-- **„Und wir, was sind wir?“** (we-nachnu ma, וְנַחְנוּ מָה): *Nachnu* ist eine kurze, seltene Form von *anachnu*, „wir“. Das Fragewort steht betont am Ende (Joüon S. 576).
+- **„Euer Murren“** (telunnotechem, תְּלֻנֹּתֵיכֶם): Das Wort zum Verb „murren“, immer in der Mehrzahl. Es steht in den Versen 7 bis 12 fünfmal.
+- **„Weil er gehört hat“** (be-schomʿo, בְּשָׁמְעוֹ): Wörtlich „in seinem Hören“. Das kleine *be-*, „in“, nennt hier den Grund.
+- **„Und wir, was sind wir?“** (we-nachnu ma, וְנַחְנוּ מָה): *Nachnu* ist eine kurze, seltene Form von *anachnu*, „wir“. Das Fragewort steht betont am Ende.
 
 **Für Fortgeschrittene**
 
-- **„Ihr murrt“ oder „ihr hetzt auf“?** Geschrieben steht תלונו, gelesen wird *tallinu* (תַלִּינוּ), Hifil. Raschi zur Stelle achtet auf den Unterschied. Der Hifil heiße: Ihr bringt *andere* zum Murren, eure Frauen und Kinder.
-- **Übersetzungen:** „Murrt“ oder „klagt“: Buber-Rosenzweig, Alter, Propp, NJPS. „Murren *anregt*“: Hirsch.
-- **„Die Herrlichkeit des EWIGEN“** (kewod JHWH, כְּבוֹד יְהוָה): *Kawod* kommt von „schwer sein“. Hier ist wohl noch nicht die Erscheinung in der Wolke von Vers 10 gemeint, sondern das Manna am Morgen. So Raschi, Raschbam und Luzzatto. Propp widerspricht: Dasselbe Wort könne in Vers 7 und Vers 10 kaum zweierlei meinen.
-- **Übersetzungen:** „Herrlichkeit“: Hirsch, Alter, Propp. „Erscheinung“: Buber-Rosenzweig. „Gegenwart“: NJPS. Sarna begründet das: Der Sinn von *kawod* hänge vom Zusammenhang ab. Hier zeige sich Gott darin, wie er sein Volk versorgt.
+- **„Ihr murrt“ oder „ihr hetzt auf“?** Geschrieben steht תלונו, gelesen wird *tallinu* (תַלִּינוּ), Hifil. Nach Raschi zur Stelle heißt das: Ihr bringt *andere* zum Murren, eure Frauen und Kinder. So auch Hirsch: „Murren *anregt*“. Die meisten bleiben bei „murrt“, so Alter und die NJPS.
+- **„Die Herrlichkeit des EWIGEN“** (kewod adonaj, כְּבוֹד יְהוָה): *Kawod* kommt von „schwer sein“. Hier ist wohl noch nicht die Erscheinung in der Wolke von Vers 10 gemeint, sondern das Manna am Morgen. So Raschi, Raschbam und Luzzatto. Propp widerspricht: Dasselbe Wort könne in Vers 7 und Vers 10 kaum zweierlei meinen.
+- **Übersetzungen:** „Herrlichkeit“: Hirsch, Alter, Propp. „Gegenwart“: NJPS. Sarna begründet das: Hier zeige sich Gott darin, wie er sein Volk versorgt.
 
 Schlagworte: Verbstämme · Schreibung
 
@@ -103,13 +96,12 @@ Schlagworte: Verbstämme · Schreibung
 
 **Für Anfänger**
 
-- **„Zum Essen … zum Sattwerden“** (le-echol, לֶאֱכֹל; lisboa, לִשְׂבֹּעַ): Zwei Infinitive mit Lamed. Nur beim Brot heißt es „satt werden“. Raschi zur Stelle lernt daraus: Fleisch isst man nicht, um sich vollzuessen.
+- **„Zum Essen … zum Sattwerden“** (le-echol, לֶאֱכֹל; lisboa, לִשְׂבֹּעַ): Nur beim Brot heißt es „satt werden“. Raschi zur Stelle lernt daraus: Fleisch isst man nicht, um sich vollzuessen.
 
 **Für Fortgeschrittene**
 
 - **Ein Satz ohne Hauptsatz:** Der Vers beginnt „wenn der EWIGE euch gibt“ (be-tet, בְּתֵת), aber es folgt kein „dann“. Alter hört darin Mosches Erregung und verweist auf Benno Jacob. Propp hält auch einen alten Schreibfehler für möglich.
-- **Übersetzungen:** „Was sind wir?“ wird der Hauptsatz: „*Wenn* Gott euch gibt …, was sind *da* wir“: Hirsch, ähnlich die NJPS. Der Satz bleibt zerrissen, wie im Hebräischen: Buber-Rosenzweig, Alter, Propp.
-- **„Nicht gegen uns … sondern gegen den EWIGEN“** (lo alenu … ki al, לֹא־עָלֵינוּ … כִּי עַל): *Ki* nach einer Verneinung heißt „sondern“.
+- **Übersetzungen:** „Was sind wir?“ wird der Hauptsatz: „*Wenn* Gott euch gibt …, was sind *da* wir“: Hirsch, ähnlich die NJPS. Andere lassen den Satz zerrissen: Buber-Rosenzweig, Alter.
 - **„Gegen ihn“** (alaw, עָלָיו): Schon hier sagt der hebräische Text, wen das Murren wirklich trifft. Die Septuaginta liest anders (siehe unten).
 
 **Für Profis**
@@ -125,11 +117,11 @@ Schlagworte: Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Kommt näher!“** (kirwu, קִרְבוּ): Befehl von קרב, „nahe kommen“, in der Mehrzahl.
+- **„Kommt näher!“** (kirwu, קִרְבוּ): Ein Befehl an viele. In dem Wort steckt „nahe“ (קרב).
 
 **Für Fortgeschrittene**
 
-- **„Vor den EWIGEN“** (lifne JHWH, לִפְנֵי יְהוָה): Wörtlich „vor das Gesicht“. Später meint die Wendung meist das Heiligtum. Das gibt es hier noch nicht. Raschi zur Stelle erklärt: an den Ort, zu dem die Wolke herabkommt.
+- **„Vor den EWIGEN“** (lifne adonaj, לִפְנֵי יְהוָה): Wörtlich „vor das Gesicht“. Später meint die Wendung meist das Heiligtum. Das gibt es hier noch nicht. Raschi zur Stelle erklärt: an den Ort, zu dem die Wolke herabkommt.
 - **„Er hat gehört“** (schama, שָׁמַע): Cassuto versteht: Gott nimmt die Bitte an. Alter hört daneben auch Unmut.
 
 Schlagworte: Wortwahl
@@ -138,14 +130,13 @@ Schlagworte: Wortwahl
 
 **Für Anfänger**
 
-- **„Während Aharon redete“** (ke-dabber, כְּדַבֵּר): *Ke-* mit Infinitiv heißt „als, sobald“.
+- **„Während Aharon redete“** (ke-dabber, כְּדַבֵּר): Wörtlich „wie das Reden Aharons“. Das kleine *ke-* heißt hier „als, sobald“.
 - **„Sie wandten sich“** (wajifnu, וַיִּפְנוּ): Von פנה. Mit diesem Verb hängt *panim*, „Gesicht“, zusammen.
 
 **Für Fortgeschrittene**
 
-- **„Und siehe“** (we-hinne, וְהִנֵּה): *Hinne* zeigt, was die Menschen jetzt sehen.
-- **„Sie erschien in der Wolke“** (nira be-anan, נִרְאָה בֶּעָנָן): Nifal von „sehen“, also „sie ließ sich sehen“. „Wolke“ hat hier den Artikel, zu erkennen am Vokal nach dem Bet. Es ist also eher die schon bekannte Wolke aus 13,21 als irgendeine.
-- **Übersetzungen:** „In *der* Wolke“: Hirsch, Buber-Rosenzweig, Alter, Propp. „In *einer* Wolke“: Septuaginta (ἐν νεφέλῃ), NJPS. Die Konsonanten erlauben beides, nur die Vokale entscheiden. Sarna verbessert in seinem Kommentar die NJPS: Es sei *die* leuchtende Wolke, die Jisrael begleitet. **Davon hängt ab, ob das Volk etwas Bekanntes sieht oder etwas Neues.**
+- **„Sie erschien in der Wolke“** (nira be-anan, נִרְאָה בֶּעָנָן): „Wolke“ hat hier den Artikel, zu erkennen am Vokal nach dem Bet. Es ist also eher die schon bekannte Wolke aus 13,21 als irgendeine.
+- **Übersetzungen:** „In *der* Wolke“: Hirsch, Alter, Propp. „In *einer* Wolke“: Septuaginta (ἐν νεφέλῃ), NJPS. Die Konsonanten erlauben beides, nur die Vokale entscheiden. Sarna verbessert die NJPS: Es sei *die* leuchtende Wolke, die Jisrael begleitet. **Davon hängt ab, ob das Volk etwas Bekanntes sieht oder etwas Neues.**
 
 Schlagworte: Artikel
 
@@ -159,12 +150,12 @@ Schlagworte: Artikel
 
 **Für Anfänger**
 
-- **„Ihr werdet satt an Brot“** (tisbeʿu lachem, תִּשְׂבְּעוּ־לָחֶם): „Brot“ steht als einfaches Objekt, ohne „an“ oder „von“. So ist es bei Verben des Füllens und Sattwerdens üblich (Joüon S. 413). *Lachem* statt *lechem* steht am Einschnitt des Verses (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
+- **„Ihr werdet satt an Brot“** (tisbeʿu lachem, תִּשְׂבְּעוּ־לָחֶם): Wörtlich „ihr werdet satt Brot“, ohne „an“ oder „von“. *Lachem* statt *lechem* steht am Einschnitt des Verses (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 **Für Fortgeschrittene**
 
 - **„Zwischen den beiden Abenden“** (ben ha-arbajim, בֵּין הָעַרְבַּיִם): *Arbajim* ist eine Zweizahl von „Abend“. Dieselbe Angabe steht in 12,6 beim Pessachopfer. Mosche hatte in Vers 8 einfach „am Abend“ gesagt.
-- **Übersetzungen:** „*Zwischen*“ den Abenden: Hirsch, Buber-Rosenzweig, Propp. „Zwischen den Sonnen“: Targum Onkelos. „In der *Dämmerung*“: Alter, ebenso Sarna. „Am Abend“: NJPS.
+- **Übersetzungen:** „*Zwischen*“ den Abenden: Hirsch, Buber-Rosenzweig, Propp. „Zwischen den Sonnen“: Targum Onkelos. „In der *Dämmerung*“: Alter, Sarna.
 
 Schlagworte: Zeitangaben
 
@@ -191,9 +182,9 @@ Schlagworte: Tiere · Wortwahl
 
 **Für Fortgeschrittene**
 
-- **Ein Wort, das nur hier steht** (mechuspas, מְחֻסְפָּס): Die Form ist ein passives Partizip. Der letzte Wurzelbuchstabe ist verdoppelt, ein sehr seltener Bau. Gesenius leitet es von „schälen, schuppen“ ab (§ 55k). Dann ist es „schuppig, flockig“. So auch Sarna und Alter. HALOT vergleicht ein arabisches Verb für das Knistern von gefrorenem Schnee: „knisternd“. Luzzatto versteht „körnig“.
+- **Ein Wort, das nur hier steht** (mechuspas, מְחֻסְפָּס): Der letzte Wurzelbuchstabe ist verdoppelt, ein sehr seltener Bau. Gesenius leitet es von „schälen, schuppen“ ab (§ 55k). Dann ist es „schuppig, flockig“. So auch Sarna und Alter. HALOT vergleicht ein arabisches Verb für das Knistern von gefrorenem Schnee: „knisternd“. Luzzatto versteht „körnig“.
 - **Oder kein Bild vom Aussehen?** Raschi zur Stelle erklärt zuerst „aufgedeckt“: Der Tau ist fort, und das Manna liegt frei. Ähnlich Cassuto. Raschi erwägt auch „wie in einer Dose“, zwischen zwei Schichten Tau. Raschbam schließt nur aus dem Zusammenhang: „verstreut“. Die Septuaginta sagt „wie Koriander, weiß“ (ὡσεὶ κόριον λευκόν), wohl nach Vers 31. **Davon hängt ab, ob das Wort beschreibt, wie das Manna *aussah*, oder nur, dass es *sichtbar wurde*.**
-- **Übersetzungen:** „Geschält“: Targum Onkelos. „Schuppig“ oder „flockig“: Buber-Rosenzweig, Alter, NJPS. „Völlig Enthülltes“: Hirsch. „Fein wie Raureif“: Propp. Er folgt einer Rolle aus Qumran (siehe unten).
+- **Übersetzungen:** „Schuppig“ oder „flockig“: Buber-Rosenzweig, Alter, NJPS. „Völlig Enthülltes“: Hirsch. „Fein wie Raureif“: Propp. Er folgt einer Rolle aus Qumran (siehe unten).
 
 **Für Profis**
 
@@ -219,7 +210,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 - **„Man hu“** (מָן הוּא): „Was“ heißt sonst *ma*, so auch wenige Wörter später: *ma hu* (מַה־הוּא). *Man* mit diesem Sinn steht im Tanach nur hier. Waltke hält es für eine Form der Volkssprache (S. 329). HALOT nennt ähnliche Fragewörter in verwandten Sprachen.
 - **Die Begründung entscheidet mit:** „*Denn* sie wussten nicht, was es war.“ Das passt gut zu einer Frage. Raschbam erklärt: Mosche schrieb das fremde Wort so auf, wie das Volk es sagte, damit man versteht, woher der Name kommt. Raschi zur Stelle versteht dagegen eine Aussage: „Es ist eine *zubereitete Speise*.“ Er verweist auf *wajeman*, „er teilte zu“, in Daniel 1,5. Dann heißt der Nachsatz: Sie wussten den Namen nicht. **Davon hängt ab, ob der Name „Manna“ aus einer Frage entstand oder „Zuteilung, Gabe“ bedeutet.**
-- **Übersetzungen:** Eine Frage: Buber-Rosenzweig, Alter, NJPS, HALOT. Eine Aussage: Hirsch („Eine Gabe“). Ein Scherz mit dem Fragewort: „Das ist *Was*“: Propp. Er vergleicht Odysseus, der sich „Niemand“ nennt.
+- **Übersetzungen:** Eine Frage: Buber-Rosenzweig, Alter, NJPS. Eine Aussage: Hirsch („Eine Gabe“). Ein Scherz mit dem Fragewort: „Das ist *Was*“: Propp. Er vergleicht Odysseus, der sich „Niemand“ nennt.
 - **Und die wirkliche Herkunft?** Alter und Propp halten den Gleichklang mit „was“ für ein Wortspiel. Das Wort selbst komme eher von einer Wurzel, die im Arabischen „nähren, versorgen“ heißt.
 
 Schlagworte: Wortspiel · Übersetzungsfrage
@@ -233,8 +224,8 @@ Schlagworte: Wortspiel · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Die Zahl eurer Seelen“** (mispar nafschotechem, מִסְפַּר נַפְשֹׁתֵיכֶם): „Zahl“ steht ohne Präposition und heißt doch „*nach* der Zahl“ (Joüon S. 424). *Nefesch* ist hier einfach die Person.
-- **„Für die in seinem Zelt“** (la-ascher be-oholo, לַאֲשֶׁר בְּאָהֳלוֹ): „Für, welcher in seinem Zelt“. Das Bezugswort fehlt, wir ergänzen „die Leute“. Einer sammelt also für alle Bewohner seines Zeltes.
+- **„Die Zahl eurer Seelen“** (mispar nafschotechem, מִסְפַּר נַפְשֹׁתֵיכֶם): „Zahl“ steht allein und heißt doch „*nach* der Zahl“ (Joüon S. 424). *Nefesch* ist hier einfach die Person.
+- **„Für die in seinem Zelt“** (la-ascher be-oholo, לַאֲשֶׁר בְּאָהֳלוֹ): Wörtlich „für, welcher in seinem Zelt“. Einer sammelt also für alle Bewohner seines Zeltes.
 
 Schlagworte: Zahlen und Maße
 
@@ -242,18 +233,17 @@ Schlagworte: Zahlen und Maße
 
 **Für Anfänger**
 
-- **„Der viel und der wenig“** (ha-marbe we-ha-mamʿit, הַמַּרְבֶּה וְהַמַּמְעִיט): Zwei Partizipien im Hifil: „der viel Machende“ von רבה und „der wenig Machende“ von מעט. Der Artikel macht sie zu Personen: „mancher viel, mancher wenig“.
+- **„Der viel und der wenig“** (ha-marbe we-ha-mamʿit, הַמַּרְבֶּה וְהַמַּמְעִיט): Wörtlich „der viel Machende und der wenig Machende“. In den Wörtern stecken „viel“ (רבה) und „wenig“ (מעט).
 
 **Für Fortgeschrittene**
 
-- **Subjekt nach dem Verb:** „Sie sammelten“ (wajilketu, וַיִּלְקְטוּ) steht in der Mehrzahl. Danach wird sie aufgeteilt: der eine, der andere. Raschbam ergänzt: Sie sammelten ohne Maß. Gemessen wird erst in Vers 18.
+- **Ohne Maß:** Raschbam ergänzt: Sie sammelten, ohne zu messen. Gemessen wird erst in Vers 18.
 
 ## Exodus 16,18
 
 **Für Anfänger**
 
-- **„Sie maßen“** (wajamoddu, וַיָּמֹדּוּ): Von מדד. Das doppelte Dalet erkennt man am Punkt im Buchstaben.
-- **„Er hatte zu viel … zu wenig“** (heʿdif, הֶעְדִּיף; hechsir, הֶחְסִיר): Zwei Verben im Hifil, „Überschuss haben“ und „Mangel haben“. Beide sind verneint.
+- **„Er hatte zu viel … zu wenig“** (heʿdif, הֶעְדִּיף; hechsir, הֶחְסִיר): Zwei Gegenstücke, „Überschuss haben“ und „Mangel haben“. Beide sind verneint: Es passt genau.
 
 **Für Fortgeschrittene**
 
@@ -265,19 +255,19 @@ Schlagworte: Verbstämme
 
 **Für Anfänger**
 
-- **„Niemand lasse übrig!“** (isch al joter, אִישׁ אַל־יוֹתֵר): Wörtlich „ein Mann, nicht lasse er übrig“. „Mann“ mit Verneinung heißt „niemand“. *Joter* ist Hifil von יתר, „übrig lassen“, in der kurzen Form des Verbots (siehe Karte „Jussiv: „es werde““).
+- **„Niemand lasse übrig!“** (isch al joter, אִישׁ אַל־יוֹתֵר): Wörtlich „ein Mann, nicht lasse er übrig“. „Mann“ mit Verneinung heißt „niemand“. Das Verb steht in der kurzen Form des Verbots (siehe Karte „Jussiv: „es werde““).
 
 ## Exodus 16,20
 
 **Für Anfänger**
 
-- **„Einige“** (anaschim, אֲנָשִׁים): Eigentlich „Männer, Leute“. Ohne Artikel heißt es hier „manche“ (Gesenius § 139h).
+- **„Einige“** (anaschim, אֲנָשִׁים): Eigentlich „Männer, Leute“. Ohne Artikel heißt es hier „manche“.
 - **„Es stank“** (wajiwasch, וַיִּבְאַשׁ): Von באש, „stinken“. So rochen in 8,10 die toten Frösche.
 
 **Für Fortgeschrittene**
 
-- **„Es wurde zu Würmern“** (wajarum tolaʿim, וַיָּרֻם תּוֹלָעִים): Die Form ist doppelt auffällig. Man könnte an *rum*, „sich erheben“, denken. HALOT nimmt aber eine eigene Wurzel רמם an, „verfaulen“. Das kurze u in der unbetonten Schlusssilbe gibt es bei solchen Verben sonst nicht (Gesenius § 67n). „Würmer“ steht ohne „von“ oder „zu“ daneben. Es nennt das Ergebnis: Das Manna verdarb, *so dass es Würmer wurde* (Gesenius § 121f). Raschi zur Stelle und Sarna hören *rimma*, „Made“, aus Vers 24.
-- **Übersetzungen:** Es „brachte Würmer hervor“: Alter, Propp, ähnlich Buber-Rosenzweig („es würmte Maden hervor“). Es „wurde von Maden befallen“: NJPS. „Da *erhob* es sich in Würmer“, also von *rum*: Hirsch. Es „kochte Würmer aus“ (ἐξέζεσεν): Septuaginta.
+- **„Es wurde zu Würmern“** (wajarum tolaʿim, וַיָּרֻם תּוֹלָעִים): Man könnte an *rum*, „sich erheben“, denken. HALOT nimmt aber eine eigene Wurzel רמם an, „verfaulen“. „Würmer“ nennt das Ergebnis: Das Manna verdarb, *so dass es Würmer wurde* (Gesenius § 121f). Raschi zur Stelle und Sarna hören *rimma*, „Made“, aus Vers 24.
+- **Übersetzungen:** Es „brachte Würmer hervor“: Alter, Propp. „Da *erhob* es sich in Würmer“, also von *rum*: Hirsch. Es „kochte Würmer aus“ (ἐξέζεσεν): Septuaginta.
 - **Verkehrte Reihenfolge:** Erst Würmer, dann Gestank. Raschi nennt das einen „umgekehrten Vers“, denn in Wirklichkeit stinkt es zuerst. Vers 24 hat die natürliche Folge.
 
 Schlagworte: Seltene Formen · Übersetzungsfrage
@@ -286,8 +276,8 @@ Schlagworte: Seltene Formen · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Morgen für Morgen“** (ba-boker ba-boker, בַּבֹּקֶר בַּבֹּקֶר): Die Verdopplung heißt „jeden Morgen“ (Gesenius § 123c, Waltke S. 116, Merwe S. 211).
-- **„Es schmolz“** (we-names, וְנָמָס): Nifal von מסס, „zerfließen“.
+- **„Morgen für Morgen“** (ba-boker ba-boker, בַּבֹּקֶר בַּבֹּקֶר): Wörtlich „am Morgen, am Morgen“. Die Verdopplung heißt „jeden Morgen“.
+- **„Es schmolz“** (we-names, וְנָמָס): In dem Wort steckt „zerfließen“ (מסס). Was liegen blieb, war bald verschwunden.
 
 **Für Fortgeschrittene**
 
@@ -312,9 +302,8 @@ Schlagworte: Tempus · Wortgeschlecht · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Zwei des Omer“** (schene ha-omer, שְׁנֵי הָעֹמֶר): Nach „zwei“ erwartet man die Mehrzahl. Gesenius umschreibt darum: „das Doppelte des Omer“ (§ 134e). Joüon hält die Wendung für wohl fehlerhaft (S. 492).
-- **Übersetzungen:** Zwei Omer „für den Einen“ (la-echad, לָאֶחָד): also je *Person*: Hirsch, Alter, NJPS. Für den einen *Tag*, also das Doppelte der Menge von gestern: Propp.
-- **Was melden die Fürsten?** Das Verb „sie meldeten“ (wajaggidu, וַיַּגִּידוּ) hat kein Objekt. Raschbam ergänzt: dass sie doppelt so viel *fanden*. Auch Raschi versteht „sie sammelten doppelt“ so: Erst beim Messen merkten sie es. Mosche hatte ihnen die Ankündigung aus Vers 5 nach beiden noch nicht weitergegeben.
+- **Übersetzungen:** Zwei Omer „für den Einen“ (la-echad, לָאֶחָד): je *Person*: Hirsch, Alter, NJPS. Für den einen *Tag*, also das Doppelte der Menge von gestern: Propp.
+- **Was melden die Fürsten?** Das Verb „sie meldeten“ (wajaggidu, וַיַּגִּידוּ) hat kein Objekt. Raschbam ergänzt: dass sie doppelt so viel *fanden*. Ähnlich Raschi: Erst beim Messen merkten sie es. Mosche hatte ihnen die Ankündigung aus Vers 5 nach beiden noch nicht weitergegeben.
 
 Schlagworte: Zahlen und Maße
 
@@ -322,14 +311,13 @@ Schlagworte: Zahlen und Maße
 
 **Für Anfänger**
 
-- **„Schabbat“** (schabbat, שַׁבָּת): Hier steht das Nomen zum ersten Mal in der Tora. In Genesis 2,2 gab es nur das Verb *schawat*, „aufhören, ruhen“.
-- **„Was ihr backen wollt, backt!“** (et ascher tofu efu, אֵת אֲשֶׁר־תֹּאפוּ אֵפוּ): Dasselbe Verb erst im Imperfekt, dann als Befehl. Ebenso bei „kochen“ (tewaschelu baschschelu, תְּבַשְּׁלוּ בַּשֵּׁלוּ).
+- **„Schabbat“** (schabbat, שַׁבָּת): Hier steht das Wort zum ersten Mal in der Tora. In Genesis 2,2 gab es nur das Verb *schawat*, „aufhören, ruhen“.
+- **„Was ihr backen wollt, backt!“** (et ascher tofu efu, אֵת אֲשֶׁר־תֹּאפוּ אֵפוּ): Dasselbe Verb zweimal, erst „ihr backt“, dann der Befehl „backt!“. Ebenso bei „kochen“ (tewaschelu baschschelu, תְּבַשְּׁלוּ בַּשֵּׁלוּ).
 
 **Für Fortgeschrittene**
 
 - **Schabbaton** (שַׁבָּתוֹן): Eine Ableitung von *schabbat*. HALOT versteht: ein besonders streng gehaltener oder festlich begangener Ruhetag. Sonst steht das Wortpaar umgekehrt: *schabbat schabbaton*, zum Beispiel in 31,15. Die Masora hält fest: Nur hier geht *schabbaton* voran (Berlin, Ms. or. quart. 9).
-- **Übersetzungen:** Zweimal derselbe Wortstamm: Buber-Rosenzweig („ein Feiern, Feier“), Propp. Zwei verschiedene Wörter: Alter und NJPS („Ruhetag“, „heiliger Schabbat“), Hirsch („Werkstillstand“, der einen Schabbat *begeht*).
-- **Ein ungewöhnlicher Befehl** (efu, אֵפוּ): Der erste Vokal ist länger als sonst (Gesenius § 76d). Raschbam erklärt das mit dem trennenden Akzent. Er vergleicht *hewu* in Hosea 4,18.
+- **Übersetzungen:** Zweimal derselbe Wortstamm: Buber-Rosenzweig („ein Feiern, Feier“), Propp. Zwei verschiedene Wörter: Alter und NJPS („Ruhetag“, „heiliger Schabbat“). Hirsch versteht einen „Werkstillstand“, der einen Schabbat *begeht*.
 
 Schlagworte: Schabbat · Seltene Formen
 
@@ -337,12 +325,12 @@ Schlagworte: Schabbat · Seltene Formen
 
 **Für Anfänger**
 
-- **„Sie ließen es liegen“** (wajannichu, וַיַּנִּיחוּ): Hifil von נוח, „ruhen“. In dieser Form mit verdoppeltem Nun heißt es „hinlegen, liegen lassen“.
-- **„Made“** (rimma, רִמָּה): Einzahl für das ganze Gewürm. In der Tora steht das Wort nur hier. Darum steht auch „war“ (hajeta, הָיְתָה) in der Einzahl.
+- **„Sie ließen es liegen“** (wajannichu, וַיַּנִּיחוּ): In dem Wort steckt „ruhen“ (נוח). Sie ließen das Manna gleichsam ruhen.
+- **„Made“** (rimma, רִמָּה): Einzahl für das ganze Gewürm. In der Tora steht das Wort nur hier.
 
 **Für Fortgeschrittene**
 
-- **Spiegelbild zu Vers 20:** Dort gehorchten sie nicht, und es verdarb. Hier gehorchen sie, und es bleibt frisch. „Stinken“ steht dort im Kal, hier im Hifil (hiwʾisch, הִבְאִישׁ): „Gestank *entwickeln*“. In der Sache ist es dasselbe.
+- **Spiegelbild zu Vers 20:** Dort gehorchten sie nicht, und es verdarb. Hier gehorchen sie, und es bleibt frisch.
 
 Schlagworte: Wortwahl
 
@@ -350,12 +338,11 @@ Schlagworte: Wortwahl
 
 **Für Anfänger**
 
-- **„Esst es!“** (ichluhu, אִכְלֻהוּ): Befehl in der Mehrzahl mit der Endung „es“. Ebenso gebaut ist „ihr werdet es finden“ (timzaʾuhu, תִמְצָאֻהוּ).
+- **„Esst es!“** (ichluhu, אִכְלֻהוּ): Das „es“ steckt in der Endung *-uhu*. Ebenso gebaut ist „ihr werdet es finden“ (timzaʾuhu, תִמְצָאֻהוּ).
 
 **Für Fortgeschrittene**
 
 - **Dreimal „heute“** (ha-jom, הַיּוֹם): Wörtlich „der Tag“. Raschi zur Stelle fragt, wozu das dritte „heute“ dient. Seine Antwort: Nur *heute* findet ihr nichts, morgen fällt das Manna wieder.
-- **„Schabbat ist heute für den EWIGEN“** (schabbat ha-jom la-, שַׁבָּת הַיּוֹם לַיהוָה): Ein Satz ohne Verb. „Schabbat“ steht vorn, denn das ist die Neuigkeit.
 
 **Für Profis**
 
@@ -382,7 +369,7 @@ Schlagworte: Schabbat
 
 **Für Anfänger**
 
-- **„Einige vom Volk“** (min ha-am, מִן־הָעָם): Wörtlich nur „vom Volk“. Das Hebräische braucht kein Wort für „einige“. „Aus dem Volk“ genügt als Subjekt, und das Verb steht in der Mehrzahl (Joüon S. 543, Waltke S. 214).
+- **„Einige vom Volk“** (min ha-am, מִן־הָעָם): Wörtlich nur „vom Volk“. Das Hebräische braucht kein Wort für „einige“.
 
 **Für Fortgeschrittene**
 
@@ -392,11 +379,11 @@ Schlagworte: Schabbat
 
 **Für Anfänger**
 
-- **„Wie lange noch?“** (ad ana, עַד־אָנָה): Eigentlich „bis wohin?“. Die Frage nach dem Ort ist zur Frage nach der Zeit geworden (Waltke S. 329, Merwe S. 478).
+- **„Wie lange noch?“** (ad ana, עַד־אָנָה): Eigentlich „bis wohin?“. Die Frage nach dem Ort ist zur Frage nach der Zeit geworden.
 
 **Für Fortgeschrittene**
 
-- **„Weigert ihr euch“** (meʾantem, מֵאַנְתֶּם): Perfekt: Ihr *habt* euch schon geweigert und tut es noch (Gesenius § 106h). So fragte Mosche in 10,3 den Pharao, mit demselben Verb. Nun muss sich Jisrael die Frage gefallen lassen.
+- **„Weigert ihr euch“** (meʾantem, מֵאַנְתֶּם): So fragte Mosche in 10,3 den Pharao, mit demselben Verb. Nun muss sich Jisrael die Frage gefallen lassen.
 - **„Ihr“ statt „du“:** Gott spricht zu Mosche, sagt aber „ihr“. Luzzatto und Cassuto verstehen: Mosche soll die Worte weitergeben. Raschi zur Stelle führt ein Sprichwort an: Mit dem Dorn leidet auch der Kohl. Wegen der Schuldigen werden also auch die Unschuldigen getadelt.
 - **„Gebote und Weisungen“** (mizwotaj, מִצְוֺתַי; we-torotaj, וְתוֹרֹתָי): Dieses Paar steht vor dem Sinai schon in Genesis 26,5, bei Awraham.
 
@@ -412,7 +399,6 @@ Schlagworte: Tempus
 **Für Fortgeschrittene**
 
 - **Klang:** *Schabbat*, *schewu*, „bleibt“, und *schewiʿi*, „siebter“, klingen aneinander an. Darauf achtet Cassuto. Die Wurzeln sind verschieden.
-- **„Niemand gehe hinaus“** (al jeze isch, אַל־יֵצֵא אִישׁ): Die Betonung rückt auf die erste Silbe, *jéze*, weil gleich danach wieder eine betonte Silbe kommt. Der lange Vokal bleibt trotzdem (Gesenius § 69p).
 - **„Von seinem Ort“** (mimmekomo, מִמְּקֹמוֹ): Raschi zur Stelle sagt: Dem Wortsinn nach geht es um die Mannasammler. Die Weisen knüpften daran die Regel, wie weit man am Schabbat gehen darf. Die Peschitta übersetzt eng: „aus der *Tür seines Hauses*“.
 
 Schlagworte: Klang · Schabbat
@@ -421,11 +407,11 @@ Schlagworte: Klang · Schabbat
 
 **Für Anfänger**
 
-- **„Das Volk ruhte“** (wajischbetu, וַיִּשְׁבְּתוּ): Von שבת, „aufhören, ruhen“. Dasselbe Verb steht in Genesis 2,2 von Gott. „Volk“ steht in der Einzahl, das Verb in der Mehrzahl: gemeint sind die vielen Menschen. Der samaritanische Text hat die Einzahl.
+- **„Das Volk ruhte“** (wajischbetu, וַיִּשְׁבְּתוּ): Dasselbe Verb „aufhören, ruhen“ (שבת) steht in Genesis 2,2 von Gott. Propp hört darin: Das Volk tut es Gott gleich.
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** „Feierte“: Buber-Rosenzweig. „Hielt mit aller Tätigkeit inne“: Hirsch. Nach dem Grundsinn „aufhören“ auch Alter und Propp. Propp hört den Anklang an Genesis 2,2: Das Volk tut es Gott gleich. „Blieb untätig“: NJPS.
+- **Einzahl und Mehrzahl:** „Volk“ steht in der Einzahl, das Verb in der Mehrzahl. Gemeint sind die vielen Menschen. Der samaritanische Text hat die Einzahl.
 
 Schlagworte: Schabbat
 
@@ -440,8 +426,7 @@ Schlagworte: Schabbat
 
 - **Was ist „weiß“?** (lawan, לָבָן) Das Wort steht direkt hinter „Koriandersamen“. Raschi und Raschbam wenden ein, dass dieser Samen nicht weiß ist. Verglichen werde nur die runde Form: Das Manna war rund wie Koriander, *und* es war weiß.
 - **Übersetzungen:** „Wie *weißer* Koriandersamen“: Propp. Koriander sei zwar nicht weiß, sähe aber wie Manna aus, wenn er es wäre. „Wie Koriandersamen, weiß“, mit Komma getrennt: Alter, NJPS.
-- **„Wie Zappichit in Honig“** (ke-zappichit bi-dwasch, כְּצַפִּיחִת בִּדְבָשׁ): Das Wort steht nur hier. HALOT, Luzzatto und Daʿat Mikra denken an einen dünnen, flachen Fladen. Raschi zur Stelle: Teig, in Honig gebraten. Sarna hält es für ungeklärt.
-- **Übersetzungen:** „Scheibenkuchen“: Buber-Rosenzweig. Eine dünne „Waffel“: Alter, Propp, NJPS. Propp denkt an eine Wurzel für „flach“. „Feinstes Mehl“: Hirsch.
+- **„Wie Zappichit in Honig“** (ke-zappichit bi-dwasch, כְּצַפִּיחִת בִּדְבָשׁ): Das Wort steht nur hier. HALOT, Luzzatto und Daʿat Mikra denken an einen dünnen, flachen Fladen, Alter und die NJPS an eine „Waffel“. Raschi zur Stelle: Teig, in Honig gebraten. Hirsch: „feinstes Mehl“. Sarna hält es für ungeklärt.
 - **„Haus Jisrael“** (bet jisrael, בֵית־יִשְׂרָאֵל): Sonst heißt es im Kapitel „*Söhne* Jisraels“ (siehe unten). Cassuto hört in „Haus“ auch die späteren Generationen.
 
 **Für Profis**
@@ -458,11 +443,11 @@ Schlagworte: Seltenes Wort · Pflanzen · Textvarianten
 **Für Anfänger**
 
 - **„Zur Aufbewahrung“** (le-mischmeret, לְמִשְׁמֶרֶת): Von „hüten“ (שמר). Das Wort stand schon in Vers 23. Dort hielt sich das Manna eine Nacht, hier hält es sich für alle Zeit.
-- **„Ich gab zu essen“** (heʾechalti, הֶאֱכַלְתִּי): Hifil von „essen“, „essen lassen“, mit zwei Objekten: wem und was.
+- **„Ich gab zu essen“** (heʾechalti, הֶאֱכַלְתִּי): Wörtlich „ich ließ essen“. In dem Wort steckt „essen“ (אכל).
 
 **Für Fortgeschrittene**
 
-- **„Ein Omer voll“** (melo ha-omer, מְלֹא הָעֹמֶר): „Die Fülle des Omer“, ein Nomen. Damit fehlt dem Satz ein Verb. Hirsch ergänzt „bleibe“, die NJPS „werde aufbewahrt“. Andere alte Texte haben einen Befehl (siehe unten).
+- **„Ein Omer voll“** (melo ha-omer, מְלֹא הָעֹמֶר): Wörtlich „die Fülle des Omer“. Dem Satz fehlt ein Verb. Hirsch ergänzt „bleibe“, die NJPS „werde aufbewahrt“. Andere alte Texte haben einen Befehl (siehe unten).
 - **Wer ist „ich“?** Mosche redet, aber „ich gab euch zu essen“ sagt Gott. Mosche führt den Befehl wörtlich an. Die Septuaginta lässt Mosche selbst sprechen (siehe unten).
 
 **Für Profis**
@@ -482,13 +467,12 @@ Schlagworte: Textvarianten · Redewechsel
 
 **Für Anfänger**
 
-- **„Tu dorthin“** (we-ten schamma, וְתֶן־שָׁמָּה): *Ten* ist der Befehl von „geben“. *Schamma* ist „dort“ mit der Richtungsendung.
-- **„Ein Gefäß“** (zinzenet achat, צִנְצֶנֶת אַחַת): „Eins“ heißt hier fast nur „ein“, wie unser unbestimmter Artikel (Waltke S. 251).
+- **„Ein Gefäß“** (zinzenet achat, צִנְצֶנֶת אַחַת): „Eins“ heißt hier fast nur „ein“, wie unser unbestimmter Artikel.
 
 **Für Fortgeschrittene**
 
 - **Was für ein Gefäß?** (zinzenet, צִנְצֶנֶת) Das Wort steht nur hier, seine Herkunft ist unsicher. HALOT nennt zwei Möglichkeiten: Korb oder Krug. Die alten Übersetzungen sprechen für den Krug. Raschi zur Stelle denkt an Ton, die Septuaginta sogar an Gold (στάμνον χρυσοῦν). Luzzatto wendet gegen den Korb ein, dass die Körnchen durchfallen würden.
-- **Übersetzungen:** „Flasche“: Targum Onkelos. „*Kühl*flasche“: Hirsch. Propp nennt den Anklang an „kühl sein“ ebenfalls, leitet das Wort aber von einem arabischen Verb für „aufbewahren“ ab und sagt „Behälter“. „Krug“: Alter, NJPS. „Kübel“: Buber-Rosenzweig.
+- **Übersetzungen:** „Krug“: Alter, NJPS. „*Kühl*flasche“: Hirsch. Propp nennt den Anklang an „kühl sein“ ebenfalls, leitet das Wort aber von einem arabischen Verb für „aufbewahren“ ab und sagt „Behälter“.
 - **Vorgriff:** „Vor den EWIGEN“ setzt das Heiligtum voraus. Raschi und Raschbam erklären: Gesagt wurde es erst, als das Zelt stand. Aufgeschrieben ist es hier, beim Manna.
 
 Schlagworte: Seltenes Wort
@@ -497,13 +481,12 @@ Schlagworte: Seltenes Wort
 
 **Für Anfänger**
 
-- **„Er legte es hin“** (wajannichehu, וַיַּנִּיחֵהוּ): Hifil von נוח mit der Endung „es“, wie „leg hin!“ in Vers 33.
+- **„Er legte es hin“** (wajannichehu, וַיַּנִּיחֵהוּ): Dasselbe Verb wie „leg hin!“ in Vers 33. Das „es“ steckt in der Endung *-ehu*.
 
 **Für Fortgeschrittene**
 
-- **„Wie …, *und* er legte“:** Nach „wie der EWIGE geboten hatte“ (ka-ascher, כַּאֲשֶׁר) beginnt der Hauptsatz mit „und“. Bei *ka-ascher* gibt es das sonst nur in Numeri 1,19 (Joüon S. 604).
 - **„Vor das Zeugnis“** (lifne ha-edut, לִפְנֵי הָעֵדֻת): *Edut* sind die Tafeln des Bundes. Nach Raschbam meint das Wort hier die Lade, in der sie liegen.
-- **Übersetzungen:** Vor den „*Schrein*“, die Lade wird ergänzt: Buber-Rosenzweig. Vor das „Zeugnis“: Hirsch. Vor den „*Bund*“: Alter, Propp, ähnlich die NJPS („Vertrag“). Sarna erklärt, *edut* bedeute dasselbe wie *berit*, „Bund“. Propp leitet es von einer Wurzel für „versprechen“ ab, nicht von „Zeuge“.
+- **Übersetzungen:** Vor das „Zeugnis“: Hirsch. Vor den „*Bund*“: Alter, Propp, ähnlich die NJPS („Vertrag“). Sarna erklärt, *edut* bedeute dasselbe wie *berit*, „Bund“. Propp leitet es von einer Wurzel für „versprechen“ ab, nicht von „Zeuge“.
 
 Schlagworte: Satzbau
 
@@ -511,12 +494,12 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Bewohntes Land“** (erez noschawet, אֶרֶץ נוֹשָׁבֶת): Partizip Nifal von „wohnen“ (ישב). „Land“ ist weiblich, darum die Endung -et.
-- **„Bis sie kamen“** (ad boʾam, עַד־בֹּאָם): „Bis zu ihrem Kommen“, Infinitiv mit Endung.
+- **„Bewohntes Land“** (erez noschawet, אֶרֶץ נוֹשָׁבֶת): In dem Wort steckt „wohnen“ (ישב). „Land“ ist weiblich, darum die Endung *-et*.
+- **„Bis sie kamen“** (ad boʾam, עַד־בֹּאָם): Wörtlich „bis zu ihrem Kommen“. Damit enden beide Hälften des Verses.
 
 **Für Fortgeschrittene**
 
-- **Über Kreuz gebaut:** Zuerst „sie aßen das Manna“, dann „das Manna aßen sie“. Beide Hälften enden mit „bis sie kamen“. Das Perfekt „aßen“ (achelu, אָכְלוּ) fasst vierzig Jahre in einen Blick zusammen (Waltke S. 480).
+- **Über Kreuz gebaut:** Zuerst „sie aßen das Manna“, dann „das Manna aßen sie“. Das Perfekt „aßen“ (achelu, אָכְלוּ) fasst vierzig Jahre in einen Blick zusammen (Waltke S. 480).
 - **Ein Ziel oder zwei?** Nach Daʿat Mikra erklärt die zweite Hälfte die erste: Das „bewohnte Land“ ist Kenaan. Raschi zur Stelle trennt: Das „bewohnte Land“ liegt *jenseits* des Jordan, der „Rand“ Kenaans (keze, קְצֵה) *davor*, in den Steppen Moaws. **Davon hängt ab, ob der Vers sagt, dass sie noch im Land vom Manna aßen.** Josua 5,12 lässt es erst dort aufhören.
 
 Schlagworte: Satzbau

@@ -2,59 +2,47 @@
 
 **Für Anfänger**
 
-- **„Mundschenk“** (maschke, מַשְׁקֵה): Partizip Hifil von „tränken“ (שׁקה): „der zu trinken gibt“.
-- **„Bäcker“** (ofe, אֹפֶה): Partizip von „backen“ (אפה).
-
-**Für Fortgeschrittene**
-
-- **„Der Mundschenk des Königs von Ägypten und der Bäcker“:** Der König gehört zu beiden, steht aber nur beim ersten. Häufiger wäre „und *sein* Bäcker“, so wie in 41,8 „die Magier Ägyptens und *seine* Weisen“ (Joüon S. 435).
-- **„Sie verfehlten sich“** (chat'u, חָטְאוּ): Mehrzahl, denn es sind zwei (Joüon S. 521). Dasselbe Verb braucht Josef in 39,9. Worin die Schuld bestand, sagt der Text nicht.
+- **„Mundschenk“** (maschke, מַשְׁקֵה): Wörtlich „der zu trinken gibt“. In dem Wort steckt „tränken“ (שׁקה).
+- **„Bäcker“** (ofe, אֹפֶה): Wörtlich „der Backende“. Zwei Diener also, die dem König Trank und Brot reichen.
+- **„Sie verfehlten sich“** (chat'u, חָטְאוּ): Dasselbe Verb braucht Josef in 39,9. Worin die Schuld bestand, sagt der Text nicht.
 
 ## Genesis 40,2
 
 **Für Anfänger**
 
-- **„Er zürnte“** (wajikzof, וַיִּקְצֹף): Von קצף. Mit „über“ (al) folgt die Person.
 - **„Oberster“** (sar, שַׂר): Vorsteher, Beamter. Erst hier werden die beiden mit ihrem Titel genannt.
-
-**Für Fortgeschrittene**
-
-- **„Über … über … und über“** (al, עַל): Die Präposition steht dreimal. Bei Aufzählungen wiederholt das Hebräische sie gern (Joüon S. 455). So wird jeder für sich genannt.
 
 ## Genesis 40,3
 
 **Für Anfänger**
 
-- **„In Gewahrsam“** (be-mischmar, בְּמִשְׁמַר): Von „bewachen“ (שׁמר).
+- **„In Gewahrsam“** (be-mischmar, בְּמִשְׁמַר): In dem Wort steckt „bewachen“ (שׁמר).
 
 **Für Fortgeschrittene**
 
-- **„Der Ort, wo Josef gefangen war“** (mekom ascher, מְקוֹם אֲשֶׁר): Dieselbe verbundene Form wie in 39,20 (Waltke S. 139, vgl. Gesenius § 130c). „Dort“ (scham) am Satzende nimmt „wo“ noch einmal auf.
 - **Welches Haus?** Der „Oberste der Leibwache“ ist der Titel Potifars aus 39,1. Sein Haus und das Gefängnis rücken in diesem Vers eng zusammen.
 
 ## Genesis 40,4
 
 **Für Anfänger**
 
-- **„Einige Zeit“** (jamim, יָמִים): Wörtlich „Tage“. Das Wort kann eine unbestimmte Zeit meinen.
-- **Übersetzungen:** Unbestimmt: Buber-Rosenzweig („manche Tage“), die NIV. Ausdrücklich eine *lange* Zeit: Alter, Wenham, Hamilton. „Zwölf Monate“: Raschi zur Stelle. „Einen Kreis von Tagen“: Hirsch. HALOT schwankt zwischen „einige Zeit“ und einer Frist von etwa vier Monaten.
+- **„Er bediente sie“** (wajescharet, וַיְשָׁרֶת): Dasselbe Verb wie in 39,4. Auch hier gewinnt er im Dienen Vertrauen.
 
 **Für Fortgeschrittene**
 
-- **„Er gab ihnen Josef bei“** (wajifkod … ittam, וַיִּפְקֹד … אִתָּם): Das Kal von פקד mit „mit“ (et) heißt „beiordnen“. In 39,4 stand das Hifil mit „über“ (al): Josef wurde *über* das Haus gesetzt. Jetzt ist er Diener der Gefangenen.
-- **„Er bediente sie“** (wajescharet, וַיְשָׁרֶת): Dasselbe Verb wie in 39,4. Auch hier gewinnt er im Dienen Vertrauen.
+- **„Er gab ihnen Josef bei“** (wajifkod … ittam, וַיִּפְקֹד … אִתָּם): In 39,4 wurde Josef mit demselben Verb *über* das Haus gesetzt. Hier folgt „mit“ (et), und der Sinn kehrt sich um: Er wird Diener der Gefangenen.
+- **„Einige Zeit“** (jamim, יָמִים): Wörtlich „Tage“. Unbestimmt lassen es Buber-Rosenzweig („manche Tage“) und die NIV. Eine *lange* Zeit verstehen Alter, Wenham, Hamilton. „Zwölf Monate“: Raschi zur Stelle. HALOT schwankt zwischen „einige Zeit“ und etwa vier Monaten.
 
 ## Genesis 40,5
 
 **Für Anfänger**
 
-- **„Sie träumten einen Traum“** (wajachalmu chalom, וַיַּחַלְמוּ חֲלוֹם): Siehe Karte „Gleiche Wurzel in Verb und Nomen“.
+- **„Sie träumten einen Traum“** (wajachalmu chalom, וַיַּחַלְמוּ חֲלוֹם): Wieder „träumen“ und „Traum“ beisammen, wie bei Josef in 37,5 (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
 - **„Jeder“** (isch, אִישׁ): „Mann“ steht hier für „jeder einzelne“.
 
 **Für Fortgeschrittene**
 
-- **„Nach der Deutung seines Traumes“** (ke-fitron, כְּפִתְרוֹן): *Pitaron* gibt es nur in den Kapiteln 40 und 41. Der Satz sagt: Jeder Traum hatte seinen eigenen Sinn. Die Träume sehen ähnlich aus, bedeuten aber Verschiedenes.
-- **„Der Mundschenk und der Bäcker, *die dem* König … gehörten“** (ascher le-, אֲשֶׁר לְמֶלֶךְ): Anders als in Vers 1 steht der König hinter beiden. Dann braucht es die Umschreibung mit *ascher le-* (Joüon S. 435 und 446).
+- **„Nach der Deutung seines Traumes“** (ke-fitron, כְּפִתְרוֹן): *Pitaron* gibt es nur in den Kapiteln 40 und 41. Der Satz sagt: Die Träume sehen ähnlich aus, bedeuten aber Verschiedenes.
 
 Schlagworte: Seltene Wörter · Status constructus
 
@@ -62,19 +50,17 @@ Schlagworte: Seltene Wörter · Status constructus
 
 **Für Anfänger**
 
-- **„Und siehe, sie waren“** (we-hinnam, וְהִנָּם): „Siehe“ mit der Endung „sie“.
+- **„Er sah … und siehe“** (we-hinnam, וְהִנָּם): Der Leser sieht die beiden mit Josefs Augen.
 
 **Für Fortgeschrittene**
 
-- **„Verstimmt“** (soafim, זֹעֲפִים): Von זעף. Meist denkt man an das Verb „zürnen“: Dann sehen die beiden mürrisch aus. HALOT trennt davon ein zweites Verb, das zu einem arabischen Wort für „schwach sein“ gehört: Dann sehen sie elend aus. Die Masora merkt an, dass die Form zweimal vorkommt (Vatikan, hebr. Hs. 14). Die andere Stelle ist Daniel 1,10. Dort geht es um schmale, schlecht genährte Gesichter.
-- **Übersetzungen:** Ärger: Buber-Rosenzweig („verdrossen“). Kummer oder Unruhe: Hirsch („betrübt“), Hamilton, die NJPS. Sie sehen *krank* aus: Wenham, wie in Daniel 1,10. Sie *runzeln die Stirn*: Alter. Sein Grund: Josef liest es ihnen vom Gesicht ab, also ist der Ausdruck gemeint und nicht die Stimmung.
-- **Josefs Blick:** „Er sah … und siehe“: Der Leser sieht die beiden mit Josefs Augen.
+- **„Verstimmt“** (soafim, זֹעֲפִים): Meist denkt man an das Verb „zürnen“: Dann sehen die beiden mürrisch aus. HALOT trennt davon ein zweites Verb, das zu einem arabischen Wort für „schwach sein“ gehört: Dann sehen sie elend aus. Die Masora kennt die Form nur zweimal (Vatikan, hebr. Hs. 14). Die andere Stelle ist Daniel 1,10. Dort geht es um schmale, schlecht genährte Gesichter.
+- **Übersetzungen:** Ärger: Buber-Rosenzweig („verdrossen“). Kummer: Hirsch („betrübt“), Hamilton. Sie sehen *krank* aus: Wenham. Sie *runzeln die Stirn*: Alter. Sein Grund: Josef liest es ihnen vom Gesicht ab, also ist der Ausdruck gemeint und nicht die Stimmung.
 
 ## Genesis 40,7
 
 **Für Anfänger**
 
-- **„Warum?“** (maddua, מַדּוּעַ): Fragt nach dem Grund.
 - **„Eure Gesichter sind schlecht“** (penechem raim, פְּנֵיכֶם רָעִים): „Schlecht“ heißt hier „traurig“. „Gesicht“ ist im Hebräischen immer Mehrzahl.
 
 **Für Fortgeschrittene**
@@ -85,13 +71,9 @@ Schlagworte: Seltene Wörter · Status constructus
 
 **Für Anfänger**
 
-- **„Einen Deuter“** (poter, פֹתֵר): Partizip von פתר. Das Verb steht nur in den Kapiteln 40 und 41, immer von Träumen. Alter übersetzt lieber „lösen“: Das Verb meine das Entschlüsseln.
-- **„Erzählt doch“** (sapperu na, סַפְּרוּ־נָא): Piel von „zählen“ (ספר).
-
-**Für Fortgeschrittene**
-
-- **„Einen Deuter gibt es nicht dafür“** (uphoter en oto, וּפֹתֵר אֵין אֹתוֹ): Gewöhnlich steht *en* vor dem, was fehlt. Hier ist „Deuter“ vorangestellt (Gesenius § 152o). Auch „*einen Traum* haben wir geträumt“ beginnt mit dem Objekt. Beide Stichwörter stehen vorn: Traum und Deuter.
-- **„Sind Deutungen nicht *Gottes Sache*?“** (ha-lo lelohim, הֲלוֹא לֵאלֹהִים): „Gehören sie nicht Gott?“ Die Frage meint: gewiss doch. In 41,16 sagt Josef Ähnliches zum Pharao.
+- **„Einen Deuter“** (poter, פֹתֵר): Das Verb „deuten“ (פתר) steht nur in den Kapiteln 40 und 41, immer von Träumen. Alter übersetzt lieber „lösen“: Das Verb meine das Entschlüsseln.
+- **„Erzählt doch“** (sapperu na, סַפְּרוּ־נָא): In dem Wort steckt „zählen“ (ספר), ähnlich wie im deutschen „erzählen“.
+- **„Sind Deutungen nicht *Gottes Sache*?“** (ha-lo lelohim, הֲלוֹא לֵאלֹהִים): Wörtlich „Gehören sie nicht Gott?“ Die Frage meint: gewiss doch. In 41,16 sagt Josef Ähnliches zum Pharao.
 
 Schlagworte: Wortstellung · Rhetorische Frage
 
@@ -99,11 +81,7 @@ Schlagworte: Wortstellung · Rhetorische Frage
 
 **Für Anfänger**
 
-- **„Weinstock“** (gefen, גֶפֶן): Die Pflanze, nicht die Traube.
-
-**Für Fortgeschrittene**
-
-- **„In meinem Traum, *und siehe*“** (ba-chalomi we-hinne, בַּחֲלוֹמִי וְהִנֵּה): Ein Verb wie „ich sah“ fehlt. „Und siehe“ führt mitten in das Bild. So beginnen beide Traumberichte des Kapitels, hier und in Vers 16 (Merwe S. 417). Schon Josef erzählte in 37,7 mit „und siehe“.
+- **„In meinem Traum, *und siehe*“** (ba-chalomi we-hinne, בַּחֲלוֹמִי וְהִנֵּה): Ein Verb wie „ich sah“ fehlt. „Und siehe“ führt mitten in das Bild. So beginnen beide Traumberichte des Kapitels, hier und in Vers 16. Schon Josef erzählte in 37,7 mit „und siehe“.
 
 Schlagworte: Stil
 
@@ -113,12 +91,12 @@ Schlagworte: Stil
 
 - **„Ranken“** (sarigim, שָׂרִיגִם): Nur hier, in Vers 12 und in Joel 1,7.
 - **„Trauben“ und „Beeren“** (aschkelot, anawim, אַשְׁכְּלֹתֶיהָ, עֲנָבִים): *Eschkol* ist die Traube, *enaw* die einzelne Beere.
+- **Ohne „und“** (alta, hiwschilu, עָלְתָה, הִבְשִׁילוּ): „Seine Blüte ging auf, seine Trauben brachten Beeren zur Reife.“ Im Traum geschieht in einem Augenblick, was sonst Monate braucht.
 
 **Für Fortgeschrittene**
 
-- **„Kaum trieb er aus“** (ke-forachat, כְפֹרַחַת): *Ke-* mit Partizip, wie „als er zurückzog“ in 38,29 (Gesenius § 164g). Man kann auch verstehen: „als ob er austriebe“. So Raschi zur Stelle.
-- **Ohne „und“:** „Seine Blüte ging auf, seine Trauben brachten Beeren zur Reife“ (alta, hiwschilu, עָלְתָה, הִבְשִׁילוּ). Im Traum geschieht in einem Augenblick, was sonst Monate braucht.
-- **„Seine Blüte“** (nizzah, נִצָּהּ): Die Endung ist auffällig kurz. Von *nizza* erwartet man *nizzatah*. Gesenius führt die Form als zweifelhaften Fall an (§ 91e). HALOT nimmt ein kürzeres Wort an, *nez*. Dann ist die Endung ganz regelmäßig. Die Masora schützt den Punkt im He, der „ihre“ anzeigt: „Einmalig mit Mappik“ (Vatikan, hebr. Hs. 14). In Jesaja 18,5 steht dasselbe Wort ohne ihn: „eine Blüte“.
+- **„Kaum trieb er aus“** (ke-forachat, כְפֹרַחַת): So gebaut wie „als er zurückzog“ in 38,29 (Gesenius § 164g). Man kann auch verstehen: „als ob er austriebe“. So Raschi zur Stelle.
+- **„Seine Blüte“** (nizzah, נִצָּהּ): Die Endung ist auffällig kurz. Von *nizza* erwartet man *nizzatah*. HALOT nimmt ein kürzeres Wort an, *nez*. Dann ist die Endung ganz regelmäßig. Die Masora schützt den Punkt im He, der „ihre“ anzeigt: „Einmalig mit Mappik“ (Vatikan, hebr. Hs. 14). In Jesaja 18,5 steht dasselbe Wort ohne ihn: „eine Blüte“.
 - **Stiel oder Traube?** (aschkelot, אַשְׁכְּלֹתֶיהָ): Nach HALOT meint *eschkol* zuerst den Stiel, an dem die Beeren wachsen, und erst dann die ganze Traube. Hier sei der Stiel gemeint.
 
 Schlagworte: Seltene Wörter · Stil
@@ -127,13 +105,8 @@ Schlagworte: Seltene Wörter · Stil
 
 **Für Anfänger**
 
-- **„Becher“** (kos, כוֹס): Im Hebräischen weiblich.
-- **„Ich presste aus“** (waes-chat, וָאֶשְׂחַט): Von שׂחט, mit Sin. Das Verb steht nur hier. Mit Schin heißt שׁחט „schlachten“.
-
-**Für Fortgeschrittene**
-
-- **„Auf die *Handfläche* des Pharao“** (al kaf, עַל־כַּף): *Jad* ist die Hand, *kaf* ihre Innenseite. „*Auf*“ passt dazu: Der Becher wird in die offene Hand gestellt (vgl. Merwe S. 372).
-- **Der Pharao dreimal:** „Becher des Pharao“ zweimal, dann „Hand des Pharao“. Der Mundschenk sieht sich im Traum in seinem Amt.
+- **„Ich presste aus“** (waes-chat, וָאֶשְׂחַט): Das Verb (שׂחט) steht nur hier. Mit dem Punkt auf der anderen Seite heißt es „schlachten“ (שׁחט).
+- **„Auf die *Handfläche* des Pharao“** (al kaf, עַל־כַּף): *Jad* ist die Hand, *kaf* ihre Innenseite. „*Auf*“ passt dazu: Der Becher wird in die offene Hand gestellt.
 
 Schlagworte: Seltene Wörter
 
@@ -141,25 +114,19 @@ Schlagworte: Seltene Wörter
 
 **Für Anfänger**
 
-- **„Dies ist seine Deutung“** (se pitrono, זֶה פִּתְרֹנוֹ): Ein Satz ohne „ist“. „Seine“ bezieht sich auf den Traum.
-
-**Für Fortgeschrittene**
-
-- **„Die drei Ranken, drei Tage *sind sie*“** (hem, הֵם): Zuerst das Bild, dann das Gemeinte, am Ende das Fürwort. So baut das Hebräische gern Traumdeutungen (Joüon S. 539).
-- **„Die“ steht nur einmal:** „Die drei Ranken“ sind bekannt, „drei Tage“ sind neu.
+- **„Die drei Ranken, drei Tage *sind sie*“** (hem, הֵם): Zuerst das Bild, dann das Gemeinte, am Ende „sie“. Ein Wort für „bedeuten“ braucht Josef nicht.
 
 ## Genesis 40,13
 
 **Für Anfänger**
 
-- **„In noch drei Tagen“** (be-od, בְּעוֹד): Zählt von jetzt an in die Zukunft.
-- **„Dein Amt“** (kannecha, כַּנֶּךָ): *Ken* heißt „Stelle, Gestell“. Es ist nicht das Wort *ken*, „so“.
+- **„Dein Amt“** (kannecha, כַּנֶּךָ): Das Wort heißt „Stelle, Gestell“.
+- **„Der Pharao wird deinen Kopf *erheben*“** (jissa … et roschecha, יִשָּׂא … אֶת־רֹאשֶׁךָ): Das heißt „ihn wieder in Gnaden annehmen“. In 2 Könige 25,27 wird damit ein König aus dem Gefängnis entlassen. **Vers 19 beginnt mit denselben Worten und meint das Gegenteil.**
+- **„Nach der früheren Ordnung“** (ka-mischpat ha-rischon, כַּמִּשְׁפָּט הָרִאשׁוֹן): *Mischpat*, sonst „Recht, Urteil“, heißt hier „Brauch“.
 
 **Für Fortgeschrittene**
 
-- **„Der Pharao wird deinen Kopf *erheben*“** (jissa … et roschecha, יִשָּׂא … אֶת־רֹאשֶׁךָ): „Den Kopf jemandes erheben“ heißt „ihn wieder in Gnaden annehmen“. HALOT denkt an die Zeit nach einem Freispruch. In 2 Könige 25,27 wird damit ein König aus dem Gefängnis entlassen. **Vers 19 beginnt mit denselben Worten und meint das Gegenteil.**
-- **Übersetzungen:** Das Bild bleibt stehen: Buber-Rosenzweig („erhöht“), Alter, Wenham. „Er wird deiner *gedenken*“: Targum Onkelos, ebenso die Peschitta. „Er wird dich *mitzählen*“: Hirsch. Auch in Numeri 1,2 heißt „den Kopf erheben“ zählen. „Er wird dich *begnadigen*“: Speiser, die NJPS. „Er wird dich *vorladen*“: Hamilton. Eine Vorladung kann gut oder schlecht ausgehen. Darum passt das Wort in den Versen 13, 19 und 20.
-- **„Nach der früheren Ordnung“** (ka-mischpat ha-rischon, כַּמִּשְׁפָּט הָרִאשׁוֹן): *Mischpat*, sonst „Recht, Urteil“, heißt hier „Brauch“.
+- **Übersetzungen:** „Er wird deiner *gedenken*“: Targum Onkelos, Peschitta. „Er wird dich *mitzählen*“: Hirsch, denn auch in Numeri 1,2 heißt „den Kopf erheben“ zählen. „Er wird dich *vorladen*“: Hamilton. Eine Vorladung kann gut oder schlecht ausgehen. Darum passt das Wort in den Versen 13, 19 und 20.
 
 Schlagworte: Wortspiel
 
@@ -167,14 +134,14 @@ Schlagworte: Wortspiel
 
 **Für Anfänger**
 
-- **„Erwähne mich“** (wehiskartani, וְהִזְכַּרְתַּנִי): Hifil von „gedenken“ (זכר). „Gedenken“ und „erwähnen“ haben also dieselbe Wurzel.
+- **„Erwähne mich“** (wehiskartani, וְהִזְכַּרְתַּנִי): In dem Wort steckt „gedenken“ (זכר): „in Erinnerung bringen“. Kurz davor steht „gedenke meiner“ vom selben Verb.
 - **„Wenn es dir gut geht“** (jitaw lach, יִיטַב לָךְ): *Lach* sieht weiblich aus. Es ist die Form für *lecha* am Satzeinschnitt (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 **Für Fortgeschrittene**
 
-- **„Nur gedenke meiner bei dir“** (ki im sechartani, כִּי אִם־זְכַרְתַּנִי): Ein Perfekt, wo man eine Bitte erwartet. *Ki im* hebt hier hervor: „nur“ oder „aber“. Gesenius denkt an ein Perfekt der Zuversicht: „Du wirst doch gewiss …“ (Gesenius § 106p). Joüon nennt die Form schwierig (S. 337).
-- **Übersetzungen:** Eine Bitte: Buber-Rosenzweig („Mögest du“), die NJPS; Wenham noch stärker: „*Versprich*, dass du an mich denkst“. Eine Bedingung, „*wenn* du dich erinnerst, so tu …“: Hirsch, Alter, Hamilton. Alter und Hamilton verstehen auch *ittecha* anders. Der Mundschenk soll sich nicht „bei sich“ erinnern, sondern daran, dass Josef *bei ihm war*.
-- **„Und tu doch“** (we-asita na, וְעָשִׂיתָ־נָּא): „Doch“ (na) macht aus der Aussage eine Bitte. Josef bittet um *chesed*, die Güte, die ihm in 39,21 der EWIGE gab.
+- **„Nur gedenke meiner bei dir“** (ki im sechartani, כִּי אִם־זְכַרְתַּנִי): Der Form nach „du hast meiner gedacht“, wo man eine Bitte erwartet. Gesenius hört Zuversicht: „Du wirst doch gewiss …“ (§ 106p). Joüon nennt die Form schwierig (S. 337).
+- **Übersetzungen:** Eine Bitte: Buber-Rosenzweig („Mögest du“), NJPS. Eine Bedingung, „*wenn* du dich erinnerst, so tu …“: Hirsch, Alter, Hamilton. Alter und Hamilton verstehen auch *ittecha* anders: Der Mundschenk soll sich nicht „bei sich“ erinnern, sondern daran, dass Josef *bei ihm war*.
+- **„Und tu doch“** (we-asita na, וְעָשִׂיתָ־נָּא): Josef bittet um *chesed*, die Güte, die ihm in 39,21 der EWIGE gab.
 
 Schlagworte: Perfekt · Übersetzungsfrage
 
@@ -182,13 +149,8 @@ Schlagworte: Perfekt · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Gestohlen, ja gestohlen wurde ich“** (gunnow gunnawti, גֻנֹּב גֻּנַּבְתִּי): Siehe Karte „Infinitivus absolutus“.
+- **„Gestohlen, ja gestohlen wurde ich“** (gunnow gunnawti, גֻנֹּב גֻּנַּבְתִּי): Das doppelte Verb gibt den Worten Nachdruck (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 - **„In die Grube“** (ba-bor, בַּבּוֹר): *Bor* ist eine Zisterne und auch ein Gefängnis. In 37,24 warfen die Brüder Josef in eine *bor*. Er benutzt für beide Orte dasselbe Wort.
-
-**Für Fortgeschrittene**
-
-- **Eine einmalige Form:** *Gunnow* ist der einzige Infinitivus absolutus im Pual, dem Passiv zum Piel (Joüon S. 153, vgl. Gesenius § 52r).
-- **„Nichts habe ich getan, *dass* sie mich …“** (ki samu, כִּי־שָׂמוּ): *Ki* nennt nach einer Verneinung die Folge: nichts, wofür man mich einsperren müsste (Joüon S. 598, Waltke S. 639).
 - **„Land der Hebräer“** (erez ha-iwrim, אֶרֶץ הָעִבְרִים): „Hebräer“ sagt man im Tanach vor allem im Gespräch mit Fremden. So reden auch Mosche und Aharon in Exodus 5,3 vor dem Pharao.
 
 Schlagworte: Infinitivus absolutus · Leitwort
@@ -197,14 +159,14 @@ Schlagworte: Infinitivus absolutus · Leitwort
 
 **Für Anfänger**
 
-- **„Dass er gut gedeutet hatte“** (ki tow patar, כִּי טוֹב פָּתָר): „Gut“ kann „zutreffend“ oder „günstig“ heißen. Für „günstig“ sind HALOT und Buber-Rosenzweig („zum Guten“). Der Bäcker hofft auf eine ebenso günstige Deutung. „Günstig“ versteht auch Luzzatto. Raschbam denkt an „zutreffend“: Wahre Worte erkennt man als solche.
+- **„Dass er gut gedeutet hatte“** (ki tow patar, כִּי טוֹב פָּתָר): „Gut“ kann „zutreffend“ oder „günstig“ heißen.
 - **„Körbe“** (salle, סַלֵּי): Mehrzahl von *sal*.
 
 **Für Fortgeschrittene**
 
-- **„Auch *ich*, in meinem Traum“** (af ani, אַף־אֲנִי): „Ich“ steht frei am Anfang, und der Satz geht mit „und siehe“ anders weiter (Joüon S. 552, Waltke S. 301). Der Bäcker schließt sich eilig an.
-- **Unsicheres Wort** (chori, חֹרִי): In dieser Bedeutung steht es nur hier. Meist leitet man es von „weiß“ ab. HALOT vergleicht ein arabisches Wort für weißes Mehl. Raschi zur Stelle denkt an *chor*, „Loch“: Körbe aus geschälten Ruten mit vielen Lücken, wie die Verkäufer von Gebäck sie benutzen. Luzzatto und Sarna nennen noch eine dritte Ableitung: Kuchen, auf Kohlen gebacken. **Davon hängt ab, ob das Wort sagt, was *in* den Körben liegt, oder wie die Körbe *aussehen*.**
-- **Übersetzungen:** Der Inhalt, *weißes* Brot: Buber-Rosenzweig, Wenham, Hamilton. Hamilton verweist auf einen Text aus Ebla in Syrien, der mit einem ähnlichen Wort „Bäcker von Weißbrot“ nennt. Der Inhalt, *Kuchen*: RSV. Der Korb, *geflochten* und durchbrochen: Alter, Speiser, die NJPS. Der Korb, „von *vornehmem* Ansehen“: Hirsch.
+- **Unsicheres Wort** (chori, חֹרִי): In dieser Bedeutung steht es nur hier. Meist leitet man es von „weiß“ ab. Raschi zur Stelle denkt an *chor*, „Loch“: Körbe aus geschälten Ruten mit vielen Lücken, wie die Verkäufer von Gebäck sie benutzen. Luzzatto und Sarna nennen noch eine dritte Ableitung: Kuchen, auf Kohlen gebacken. **Davon hängt ab, ob das Wort sagt, was *in* den Körben liegt, oder wie die Körbe *aussehen*.**
+- **Übersetzungen:** *Weißes* Brot: Buber-Rosenzweig, Wenham, Hamilton. Hamilton verweist auf einen Text aus Ebla in Syrien, der mit einem ähnlichen Wort „Bäcker von Weißbrot“ nennt. Ein *geflochtener*, durchbrochener Korb: Alter, NJPS. Ein Korb „von *vornehmem* Ansehen“: Hirsch.
+- **„Zutreffend“ oder „günstig“?** „Günstig“: HALOT, Buber-Rosenzweig, Luzzatto. Der Bäcker hofft dann auf eine ebenso günstige Deutung. „Zutreffend“: Raschbam. Wahre Worte erkennt man als solche.
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
 
@@ -213,12 +175,12 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Backwerk“** (maase ofe, מַעֲשֵׂה אֹפֶה): Wörtlich „Werk eines Bäckers“.
-- **„Die Vögel“** (ha-of, הָעוֹף): Einzahl für viele. Das Verb steht deshalb auch in der Einzahl.
+- **„Die Vögel“** (ha-of, הָעוֹף): Ein Wort in der Einzahl für viele.
 
 **Für Fortgeschrittene**
 
 - **„Von meinem Kopf herab“** (me-al roschi, מֵעַל רֹאשִׁי): Genau dieses „von … herab“ mit „Kopf“ wendet Josef in Vers 19 gegen ihn.
-- **Der Unterschied der Träume:** Der Mundschenk nimmt, presst und gibt. Der Bäcker tut in seinem Traum nichts. Nur die Vögel „fressen“ (ochel, אֹכֵל), ein Partizip für das, was andauert.
+- **Der Unterschied der Träume:** Der Mundschenk nimmt, presst und gibt. Der Bäcker tut in seinem Traum nichts. Nur die Vögel „fressen“ (ochel, אֹכֵל).
 
 ## Genesis 40,18
 
@@ -232,14 +194,13 @@ Schlagworte: Wiederholung
 
 **Für Anfänger**
 
-- **„Er wird dich hängen“** (wetala, וְתָלָה): Von תלה.
 - **„An ein Holz“** (al ez, עַל־עֵץ): *Ez* heißt „Baum“ und „Holz“.
-- **Übersetzungen:** Ein „Baum“: Hirsch, Wenham, die NIV. Ein „Galgen“: HALOT, NJB. „Ans Holz“: Buber-Rosenzweig. Ein *Pfahl*, auf den man den Toten spießt: Alter, die NJPS, Speiser. Alters Grund: Erhängen war im Alten Orient keine übliche Strafe. Speisers Grund: Wer keinen Kopf mehr hat, den hängt man nicht.
+- **„Er wird deinen Kopf erheben, *von dir herab*“** (me-alecha, מֵעָלֶיךָ): Bis „deinen Kopf“ stimmt der Satz mit Vers 13 überein. Erst das eine Wort „von dir weg“ macht aus der Ehrung eine Hinrichtung. *Nasa* heißt „erheben“ und auch „wegnehmen“.
 
 **Für Fortgeschrittene**
 
-- **„Er wird deinen Kopf erheben, *von dir herab*“** (me-alecha, מֵעָלֶיךָ): Bis „deinen Kopf“ stimmt der Satz mit Vers 13 überein. Erst das eine Wort „von dir weg“ macht aus der Ehrung eine Hinrichtung. *Nasa* heißt „erheben“ und auch „wegnehmen“. Das Wortspiel hört Buber-Rosenzweig mit: „erhöht“ steht dort in beiden Versen.
 - **„Von dir herab“ zweimal:** Zuerst wird der Kopf „von dir“ genommen, am Ende fressen die Vögel das Fleisch „von dir“.
+- **Übersetzungen:** Ein „Baum“: Hirsch, Wenham. Ein „Galgen“: HALOT. Ein *Pfahl*, auf den man den Toten spießt: Alter, NJPS, Speiser. Alters Grund: Erhängen war im Alten Orient keine übliche Strafe. Speisers Grund: Wer keinen Kopf mehr hat, den hängt man nicht.
 
 **Für Profis**
 
@@ -254,13 +215,13 @@ Schlagworte: Wortspiel · Textvarianten
 
 **Für Anfänger**
 
-- **„Gastmahl“** (mischte, מִשְׁתֶּה): Von „trinken“ (שׁתה).
+- **„Gastmahl“** (mischte, מִשְׁתֶּה): In dem Wort steckt „trinken“ (שׁתה).
 - **„Geburtstag“** (jom hulledet, יוֹם הֻלֶּדֶת): „Tag des Geborenwerdens“. Heute sagt man *jom huledet*.
 
 **Für Fortgeschrittene**
 
-- **„Den Pharao“ nach einem Passiv** (hulledet et paro, הֻלֶּדֶת אֶת־פַּרְעֹה): *Hulledet* ist ein Infinitiv Hofal von „gebären“ (Gesenius § 69w, Waltke S. 448). Der Geborene steht trotzdem mit dem Objektzeichen *et*. Die Masora zählt die Form dreimal (London, Add. Ms. 15282). Die beiden anderen Stellen sind Ezechiel 16,4 und 16,5. Dort ist es der „Tag der Geburt“ Jeruschalajims.
-- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen. Septuaginta, Peschitta und Targum Onkelos sagen: Er *gedachte* (ἐμνήσθη) ihrer. Raschi zur Stelle und Hirsch sagen: Er *zählte* sie unter seinen Dienern mit. Erst die Verse 21 und 22 trennen die Schicksale.
+- **Der Geborene steht mit *et*** (hulledet et paro, הֻלֶּדֶת אֶת־פַּרְעֹה): Nach „geboren werden“ überrascht das Objektzeichen (Gesenius § 69w). Die Masora zählt die Form *hulledet* dreimal (London, Add. Ms. 15282). Die beiden anderen Stellen sind Ezechiel 16,4 und 16,5. Dort ist es der „Tag der Geburt“ Jeruschalajims.
+- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen: Er *gedachte* ihrer (Septuaginta, Peschitta, Targum Onkelos), oder er *zählte* sie unter seinen Dienern mit (Raschi zur Stelle, Hirsch). Erst die Verse 21 und 22 trennen die Schicksale.
 
 Schlagworte: Wortspiel · Passiv
 
@@ -268,19 +229,17 @@ Schlagworte: Wortspiel · Passiv
 
 **Für Anfänger**
 
-- **„Er setzte wieder ein“** (wajaschew, וַיָּשֶׁב): Hifil von „zurückkehren“ (שׁוב): zurückkehren lassen.
+- **„Er setzte wieder ein“** (wajaschew, וַיָּשֶׁב): Wörtlich „er ließ zurückkehren“. In dem Wort steckt „zurückkehren“ (שׁוב).
 
 **Für Fortgeschrittene**
 
-- **„In sein Schenkenamt“** (al maschkehu, עַל־מַשְׁקֵהוּ): In Vers 13 bedeutete dieselbe Form „sein *Mundschenk*“. Hier ist die Aufgabe gemeint, das Amt des Mundschenks.
 - **Der Traum wird wahr:** „Er gab den Becher auf die Handfläche des Pharao“ wiederholt fast wörtlich Vers 11.
 
 ## Genesis 40,22
 
 **Für Fortgeschrittene**
 
-- **„Den Obersten der Bäcker *aber* hängte er“** (we-et … tala, וְאֵת … תָּלָה): Das Objekt steht vor dem Verb, und die Erzählform wird unterbrochen. So entsteht der Gegensatz zu Vers 21 (Waltke S. 651).
-- **„Wie Josef *ihnen* gedeutet hatte“** (lahem, לָהֶם): Die Mehrzahl zeigt: Beide Deutungen haben sich erfüllt.
+- **„Den Obersten der Bäcker *aber* hängte er“** (we-et … tala, וְאֵת … תָּלָה): Der Bäcker steht vor dem Verb. So entsteht der Gegensatz zu Vers 21.
 
 Schlagworte: Wortstellung · Gegenüberstellung
 
@@ -288,11 +247,11 @@ Schlagworte: Wortstellung · Gegenüberstellung
 
 **Für Anfänger**
 
-- **„Er vergaß ihn“** (wajischkachehu, וַיִּשְׁכָּחֵהוּ): Von שׁכח. Die Endung *-ehu* heißt „ihn“.
+- **„Er gedachte nicht“** (lo sachar, לֹא־זָכַר): Josef hatte in Vers 14 zweimal mit dem Verb „gedenken“ gebeten. Hier steht es mit „nicht“. In 41,9 kommt es wieder, wenn der Mundschenk seine Verfehlungen „erwähnt“.
 
 **Für Fortgeschrittene**
 
-- **„Er gedachte nicht … und vergaß“** (lo sachar, לֹא־זָכַר): Zweimal dasselbe, erst verneint, dann bejaht. Raschi zur Stelle unterscheidet die Zeiten: Er gedachte seiner nicht an jenem Tag, und danach vergaß er ihn.
-- **Antwort auf Vers 14:** Josef hatte zweimal mit dem Verb „gedenken“ gebeten. Hier steht es mit „nicht“. In 41,9 kommt es wieder, wenn der Mundschenk seine Verfehlungen „erwähnt“.
+- **Zweimal dasselbe?** (wajischkachehu, וַיִּשְׁכָּחֵהוּ): „Er gedachte nicht … und vergaß ihn.“ Raschi zur Stelle unterscheidet die Zeiten: Er gedachte seiner nicht an jenem Tag, und danach vergaß er ihn.
 
 Schlagworte: Leitwort · Verdopplung
+

@@ -2,24 +2,23 @@
 
 **Für Anfänger**
 
-- **„Der über sein Haus gesetzt war“** (ascher al beto, אֲשֶׁר עַל־בֵּיתוֹ): Der Hausverwalter, wie in 43,16.
-- **„So viel sie tragen können“** (ka'ascher juchlun se'et, כַּאֲשֶׁר יוּכְלוּן שְׂאֵת): *Se'et* ist der Infinitiv von „tragen“ (נשׂא).
+- **„Der über sein Haus gesetzt war“** (ascher al beto, אֲשֶׁר עַל־בֵּיתוֹ): Wörtlich „der über seinem Haus“. Das ist der Hausverwalter, wie in 43,16.
+- **„So viel sie tragen können“** (ka'ascher juchlun se'et, כַּאֲשֶׁר יוּכְלוּן שְׂאֵת): *Ka'ascher* heißt sonst „wie“, hier „so viel wie“. Die Säcke sollen ganz voll werden.
 
 **Für Fortgeschrittene**
 
-- **Ein Satz als Objekt:** Vor „der über seinem Haus“ steht das Objektzeichen *et*. Der ganze Nebensatz vertritt also ein Nomen (Joüon S. 557 und S. 562).
-- **„Wie“ als Maß** (ka'ascher, כַּאֲשֶׁר): Hier heißt es „so viel wie“ (Merwe S. 347).
+- **Ein Satz als Objekt:** Vor „der über seinem Haus“ steht das Objektzeichen *et*. Der ganze Nebensatz vertritt ein Nomen (Joüon S. 557 und S. 562).
 
 ## Genesis 44,2
 
 **Für Anfänger**
 
-- **„Kelch“** (gawia, גָּבִיעַ): Ein größeres Trinkgefäß. In Exodus 25,31 heißen so auch die Blütenkelche am Leuchter. Sarna vermutet ein ägyptisches Wort für ein Gefäß, aus dem man Trankopfer goss.
-- **„Der Kleine“** (ha-katon, הַקָּטֹן): Mit Artikel heißt das hier „der Jüngste“.
+- **„Kelch“** (gawia, גָּבִיעַ): Ein größeres Trinkgefäß. In Exodus 25,31 heißen so auch die Blütenkelche am Leuchter.
+- **„Der Jüngste“** (ha-katon, הַקָּטֹן): Wörtlich „der Kleine“.
 
 **Für Fortgeschrittene**
 
-- **„*Meinen Kelch*, den *Kelch von Silber*“** (gewi'i gewia ha-kessef, גְּבִיעִי גְּבִיעַ הַכֶּסֶף): Das Nomen steht zweimal, einmal mit „mein“, einmal mit „Silber“. Beides an einem einzigen Wort geht im Hebräischen kaum. Joüon nennt die Lösung eindeutig, aber schwerfällig (S. 486). Ebenso Waltke S. 304.
+- **„*Meinen Kelch*, den *Kelch von Silber*“** (gewi'i gewia ha-kessef, גְּבִיעִי גְּבִיעַ הַכֶּסֶף): Das Nomen steht zweimal, einmal mit „mein“, einmal mit „Silber“. Beides an einem einzigen Wort geht im Hebräischen kaum (Joüon S. 486, Waltke S. 304). Sarna vermutet in *gawia* ein ägyptisches Wort für ein Gefäß, aus dem man Trankopfer goss.
 - **„Das Silber“ und „das Geld“:** *Kessef* ist beides. Im selben Sack liegen nun der Silberkelch und das Geld.
 - **„Sein Getreidekauf“** (schiwro, שִׁבְרוֹ): Die Form steht nur noch in Richter 7,15. Dort heißt sie etwas ganz anderes: „seine *Deutung*“, die eines Traumes. Die Masora stellt beide Stellen zusammen (Vatikan, hebr. Hs. 14).
 
@@ -28,7 +27,7 @@
 **Für Anfänger**
 
 - **„Der Morgen wurde hell“** (ha-boker or, הַבֹּקֶר אוֹר): *Or* ist hier ein Verb, „hell sein“. Als Nomen heißt es „Licht“.
-- **„Sie wurden fortgeschickt“** (schullechu, שֻׁלְּחוּ): Pual, das Passiv zum Piel „fortschicken“.
+- **„Sie wurden fortgeschickt“** (schullechu, שֻׁלְּחוּ): In dem Wort steckt „schicken“ (שׁלח). Wer sie fortschickt, sagt der Satz nicht.
 
 **Für Fortgeschrittene**
 
@@ -38,27 +37,30 @@
 
 **Für Anfänger**
 
-- **„Sie verließen die Stadt“** (jaz'u et ha-ir, יָצְאוּ אֶת־הָעִיר): „Hinausgehen“ mit dem Objektzeichen *et*. Der Ort, den man verlässt, steht hier wie ein Objekt (Joüon S. 420, Waltke S. 170, Merwe S. 283).
-- **„Sie waren nicht weit gekommen“** (lo hirchiku, לֹא הִרְחִיקוּ): Hifil von „fern sein“ (רחק).
+- **„Sie verließen die Stadt“** (jaz'u et ha-ir, יָצְאוּ אֶת־הָעִיר): Wörtlich „sie gingen *die Stadt* hinaus“. Ein „aus“ steht nicht da.
+- **„Sie waren nicht weit gekommen“** (lo hirchiku, לֹא הִרְחִיקוּ): In dem Wort steckt „fern“ (רחק).
+- **„Böses statt Gutem“** (raa tachat towa, רָעָה תַּחַת טוֹבָה): *Tachat* heißt „anstelle von“, hier beim Vergelten.
 
 **Für Fortgeschrittene**
 
-- **Schnelle Schnitte:** „Sie verließen die Stadt, waren nicht weit, *und Josef* hatte schon gesagt.“ Vor „nicht weit“ fehlt das „und“. Erzählformen fehlen ganz.
+- **Schnelle Schnitte:** „Sie verließen die Stadt, waren nicht weit, *und Josef* hatte schon gesagt.“ Vor „nicht weit“ fehlt das „und“.
 - **„Hol sie ein und sag“** (we-hissagtam we-amarta, וְהִשַּׂגְתָּם וְאָמַרְתָּ): Zwei gleiche Formen hintereinander. Gemeint ist: „*Wenn* du sie eingeholt hast, sag ihnen“ (Joüon S. 585).
-- **„Böses statt Gutem“** (raa tachat towa, רָעָה תַּחַת טוֹבָה): *Tachat* heißt „anstelle von“, hier beim Vergelten.
 
 ## Genesis 44,5
 
 **Für Anfänger**
 
 - **„Daraus trinkt mein Herr“** (jischte bo, יִשְׁתֶּה … בּוֹ): Hebräisch trinkt man „*in*“ einem Gefäß.
-- **„Er deutet Zeichen“** (nachesch jenachesch, נַחֵשׁ יְנַחֵשׁ): Piel, „wahrsagen, Vorzeichen deuten“. Das doppelte Verb verstärkt. Lawan gebraucht das Verb in 30,27.
+- **„Er deutet Zeichen“** (nachesch jenachesch, נַחֵשׁ יְנַחֵשׁ): Das Verb heißt „wahrsagen, Vorzeichen deuten“. Es steht zweimal, das verstärkt: „er deutet *gewiss*“. Auch Lawan gebraucht es in 30,27.
 
 **Für Fortgeschrittene**
 
-- **„Dieser“** (se, זֶה): Der Verwalter soll vom Kelch reden, ohne ihn zu nennen. Er tut so, als wüssten die Brüder Bescheid. Die Septuaginta füllt die Lücke (siehe unten).
-- **„*Mit* ihm“ oder „*über* ihn“?** (bo, בּוֹ): Entweder wahrsagt er *mit Hilfe* des Kelches. Das zweite *bo* gleicht dann dem ersten. HALOT versteht es so und verweist auf das Wahrsagen aus Bechern in Babylonien. Sprachlich möglich ist auch „er würde *seinetwegen* Zeichen deuten“, also den Diebstahl herausfinden. Luzzatto sagt: Das Verb meint immer, ein *Ereignis* als Vorzeichen zu nehmen. Der Verlust des Kelches wäre also ein böses Zeichen. **Davon hängt ab, ob der Kelch als Werkzeug des Wahrsagens gilt.**
-- **Übersetzungen:** Der Kelch dient dem *Wahrsagen*: Alter, Wenham, Hamilton, Buber-Rosenzweig („Ahnung zu erahnen pflegt“), ähnlich Hirsch („Ahnungsglauben an ihn“). Josef *prüft* damit sorgfältig: Targum Onkelos. Der Targum will ihn nicht mit einem Brauch verbinden, den die Tora verbietet (Hamilton).
+- **„Dieser“** (se, זֶה): Der Verwalter soll vom Kelch reden, ohne ihn zu nennen, als wüssten die Brüder Bescheid. Die Septuaginta füllt die Lücke (siehe unten).
+- **„*Mit* ihm“ oder „*über* ihn“?** (bo, בּוֹ):
+  - *Mit Hilfe* des Kelches: Das zweite *bo* gleicht dann dem ersten. So HALOT mit Verweis auf das Wahrsagen aus Bechern in Babylonien.
+  - *Seinetwegen:* Josef würde den Diebstahl herausfinden. Luzzatto sagt: Das Verb meint immer, ein *Ereignis* als Vorzeichen zu nehmen. Der Verlust des Kelches wäre also ein böses Zeichen.
+  - **Davon hängt ab, ob der Kelch als Werkzeug des Wahrsagens gilt.**
+- **Übersetzungen:** Der Kelch dient dem *Wahrsagen*: Alter, Wenham, ähnlich Hirsch. Josef *prüft* damit sorgfältig: Targum Onkelos. Er will ihn nicht mit einem Brauch verbinden, den die Tora verbietet (Hamilton).
 - **„Ihr habt schlecht gemacht, was ihr getan habt“** (hare'otem, הֲרֵעֹתֶם): Dieselbe Form wie Jaakows Vorwurf in 43,6.
 
 **Für Profis**
@@ -74,7 +76,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Er holte sie ein“** (wajassigem, וַיַּשִּׂגֵם): Hifil von נשׂג. Die Endung *-em* heißt „sie“. Es ist das Verb aus Josefs Befehl in Vers 4.
+- **„Er holte sie ein“** (wajassigem, וַיַּשִּׂגֵם): Das „sie“ steckt in der Endung *-em*. Es ist das Verb aus Josefs Befehl in Vers 4.
 
 **Für Fortgeschrittene**
 
@@ -84,12 +86,12 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Fern sei es deinen Knechten“** (chalila la-awadecha, חָלִילָה לַעֲבָדֶיךָ): Ein Ausruf der Abwehr. Wer etwas weit von sich weist, steht nach *le-*, die Tat nach *min*. So redet auch Awraham in 18,25.
+- **„Fern sei es deinen Knechten“** (chalila la-awadecha, חָלִילָה לַעֲבָדֶיךָ): Ein Ausruf der Abwehr. So redet auch Awraham in 18,25.
 
 **Für Fortgeschrittene**
 
 - **„Warum redet *mein Herr*?“** Die höfliche Anrede steht in der dritten Person. Die Frage will keinen Grund wissen. Sie sagt: Dafür gibt es keinen Anlass (vgl. Joüon S. 573).
-- **„Solche Worte … solch eine Tat“** (ka-dewarim, ka-dawar, כַּדְּבָרִים, כַּדָּבָר): „Wie diese Worte“ ist die hebräische Art, „solche“ zu sagen (Joüon S. 513). *Dawar* heißt zuerst „Wort“ und dann „Sache“.
+- **„Solche Worte … solch eine Tat“** (ka-dewarim, ka-dawar, כַּדְּבָרִים, כַּדָּבָר): *Dawar* heißt zuerst „Wort“ und dann „Sache“. Der Vers gebraucht es in beiden Bedeutungen.
 - **Übersetzungen:** „*Fern* sei es“: Buber-Rosenzweig („weitab“), Alter. „*Entweihung* wäre es“: Hirsch, Hamilton. Hamilton folgt J. Milgrom: Das Wort leitet einen Schwur ein, und wer ihn bricht, entweiht etwas Heiliges.
 
 ## Genesis 44,8
@@ -101,7 +103,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Schluss vom Kleinen auf das Große:** Selbst gefundenes Geld brachten wir zurück, *wie* sollten wir da stehlen? Bereschit Rabba 92,7 zählt den Satz zu den zehn Schlüssen dieser Art (Kal wachomer) in der Tora.
+- **Schluss vom Kleinen auf das Große:** Selbst gefundenes Geld brachten wir zurück, *wie* sollten wir da stehlen? Bereschit Rabba 92,7 zählt den Satz zu den zehn Schlüssen dieser Art (Kal wachomer).
 - **„Silber oder Gold“:** Im Gesagten steckt unbemerkt schon das Richtige. Es geht um etwas aus Silber.
 
 Schlagworte: Stil
@@ -110,11 +112,11 @@ Schlagworte: Stil
 
 **Für Anfänger**
 
-- **„Er wird gefunden“** (jimmaze, יִמָּצֵא): Nifal von „finden“ (מצא). Das Verb steht achtmal in diesem Kapitel.
+- **„Er wird gefunden“** (jimmaze, יִמָּצֵא): In dem Wort steckt „finden“ (מצא). Das Verb steht achtmal in diesem Kapitel.
 
 **Für Fortgeschrittene**
 
-- **„Bei wem er gefunden wird“** (ascher … itto, אֲשֶׁר … אִתּוֹ): *Ascher* steht allein und heißt „derjenige, bei dem“ (Gesenius § 138f). Fast so sprach Jaakow in 31,32, als die Hausgötter gesucht wurden. Waltke nennt diese beiden Stellen als seltene Fälle (S. 334 Anm.).
+- **„Bei wem er gefunden wird“** (ascher … itto, אֲשֶׁר … אִתּוֹ): *Ascher* steht allein und heißt „derjenige, bei dem“ (Gesenius § 138f). Fast so sprach Jaakow in 31,32, als die Hausgötter gesucht wurden.
 - **„*Und* er stirbt“** (wa-met, וָמֵת): Das „und“ eröffnet den Hauptsatz: „*so* soll er sterben“ (Gesenius § 112ii). Eine andere Lesart steht unten.
 
 **Für Profis**
@@ -135,15 +137,14 @@ Schlagworte: Waw · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Gut, wie ihr sagt, so sei es“** (gam atta, גַּם־עַתָּה): Der Verwalter stimmt zu und mildert zugleich. Aus „er stirbt“ wird „er wird mein Knecht“. Aus „wir alle Knechte“ wird „ihr seid frei“.
-- **Übersetzungen:** Er *stimmt zu*, „so sei es“: Alter, Wenham, ähnlich Hamilton. Er *stellt fest*, was eigentlich gilt: Hirsch („ist es so, wie ihr sagt“). Raschi zur Stelle erklärt es ebenso: Nach dem Recht wären alle haftbar, er aber will milder verfahren.
-- **Ohne „und“:** Der Bedingungssatz ist fast derselbe wie in Vers 9. Vor „er wird mir Knecht sein“ steht aber kein Waw. Joüon erklärt es mit der Kürze des Vordersatzes (S. 609).
+- **Übersetzungen:** Er *stimmt zu*, „so sei es“: Alter, Wenham. Er *stellt fest*, was eigentlich gilt: Hirsch. So auch Raschi zur Stelle: Nach dem Recht wären alle haftbar, er aber will milder verfahren.
 
 ## Genesis 44,11
 
 **Für Anfänger**
 
 - **„Jeder“** (isch, אִישׁ): „Mann“ heißt neben einem Verb in der Mehrzahl oft „jeder“.
-- **„Zur Erde“** (arza, אָרְצָה): Mit der Richtungsendung (siehe Karte „Die Richtungsendung -a“).
+- **„Zur Erde“** (arza, אָרְצָה): Das „zur“ steckt in der Endung *-a* (siehe Karte „Die Richtungsendung -a“).
 
 **Für Fortgeschrittene**
 
@@ -153,13 +154,12 @@ Schlagworte: Waw · Textvarianten
 
 **Für Anfänger**
 
-- **„Er durchsuchte“** (wajechappes, וַיְחַפֵּשׂ): Piel. So suchte auch Lawan in 31,35.
+- **„Er durchsuchte“** (wajechappes, וַיְחַפֵּשׂ): Mit demselben Verb suchte Lawan in 31,35 nach seinen Hausgöttern.
 - **„Beim Ältesten … beim Jüngsten“** (ba-gadol, ba-katon, בַּגָּדוֹל, בַּקָּטֹן): Wörtlich „beim Großen“ und „beim Kleinen“.
 
 **Für Fortgeschrittene**
 
-- **Eine Einblendung:** „Beim Ältesten begann er, beim Jüngsten hörte er auf.“ Die beiden kurzen Sätze stehen ohne „und“ nach dem ersten Verb. Sie beschreiben, wie er suchte (Joüon S. 565).
-- **Erst suchen, dann finden:** Der Name Binjamin ist das letzte Wort des Verses.
+- **Eine Einblendung:** „Beim Ältesten begann er, beim Jüngsten hörte er auf.“ Die beiden kurzen Sätze beschreiben, wie er suchte (Joüon S. 565). Der Name Binjamin kommt erst als letztes Wort des Verses.
 
 ## Genesis 44,13
 
@@ -170,7 +170,7 @@ Schlagworte: Waw · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Mehrzahl, Einzahl, Mehrzahl:** „Sie zerrissen, *er belud*, jeder seinen Esel, und sie kehrten zurück.“ Nach *isch* („jeder“) ist die Einzahl eine Ausnahme (Joüon S. 512). Der samaritanische Text hat auch hier die Mehrzahl.
+- **Mehrzahl, Einzahl, Mehrzahl:** „Sie zerrissen, *er belud*, jeder seinen Esel, und sie kehrten zurück.“ Der samaritanische Text hat auch hier die Mehrzahl.
 - **„Zur Stadt“** (ha-ira, הָעִירָה): Dieselben Buchstaben können auch „wach auf!“ heißen. Die Masora zählt sie neunmal: achtmal „zur Stadt“ und einmal „wach auf!“ (London, Add. Ms. 21160). Dieses eine Mal steht in Psalm 35,23.
 
 Schlagworte: Kongruenz
@@ -179,7 +179,7 @@ Schlagworte: Kongruenz
 
 **Für Anfänger**
 
-- **„Er war noch dort“** (odennu scham, עוֹדֶנּוּ שָׁם): „Noch“ (od) mit der Endung „er“.
+- **„Er war noch dort“** (odennu scham, עוֹדֶנּוּ שָׁם): Das „er“ steckt in der Endung *-ennu*.
 
 **Für Fortgeschrittene**
 
@@ -194,36 +194,33 @@ Schlagworte: Kongruenz
 
 **Für Fortgeschrittene**
 
-- **„Ein Mann, der *wie ich* ist“** (isch ascher kamoni, אִישׁ אֲשֶׁר כָּמֹנִי): Das „welcher“ könnte fehlen. Es erklärt nur (Joüon S. 561). Josef sagt nicht „ich wahrsage“. Er spricht von „einem Mann wie mir“ und bleibt damit in seiner Rolle.
-- **Lautregel:** Nach „was“ (ma) wird der nächste Buchstabe meist verdoppelt. Vor dem Artikel *ha-* unterbleibt das (Joüon S. 106).
+- **„Ein Mann, der *wie ich* ist“** (isch ascher kamoni, אִישׁ אֲשֶׁר כָּמֹנִי): Josef sagt nicht „ich wahrsage“. Er spricht von „einem Mann wie mir“ und bleibt damit in seiner Rolle.
 
 ## Genesis 44,16
 
 **Für Anfänger**
 
-- **„Wie sollen wir uns rechtfertigen?“** (ma niztaddak, מַה־נִּצְטַדָּק): *Ma* heißt sonst „was“, hier „wie“ (Joüon S. 502, Waltke S. 326). Das Verb gehört zu „gerecht“ (zaddik).
+- **„Wie sollen wir uns rechtfertigen?“** (ma niztaddak, מַה־נִּצְטַדָּק): *Ma* heißt sonst „was“, hier „wie“. In dem Verb steckt „gerecht“ (zaddik).
 - **„Schuld“** (awon, עֲוֺן): Das Wort meint die Tat und ihre Folge, wie in 4,13.
 
 **Für Fortgeschrittene**
 
-- **Ein Buchstabentausch** (niztaddak, נִּצְטַדָּק): Hitpael von צדק. Das t der Vorsilbe rückt hinter das Zade und wird zu Tet (Waltke S. 425).
-- **„Gott hat die Schuld *gefunden*“** (maza, מָצָא): „Finden“ stand bisher vom Kelch. Welche Schuld meint Jehuda? Den Diebstahl hat keiner begangen. Der Satz kann auch an den Verkauf Josefs denken, wie die Brüder in 42,21. Raschi zur Stelle hört in „gefunden“ einen Gläubiger, der endlich Gelegenheit hat, seinen Schuldschein einzufordern. **Davon hängt ab, ob Jehuda ein Geständnis über den Kelch ablegt oder über etwas anderes.**
+- **„Gott hat die Schuld *gefunden*“** (maza, מָצָא): „Finden“ stand bisher vom Kelch. Welche Schuld meint Jehuda? Den Diebstahl hat keiner begangen. Der Satz kann auch an den Verkauf Josefs denken, wie in 42,21. Raschi zur Stelle hört in „gefunden“ einen Gläubiger, der endlich seinen Schuldschein einfordern kann. **Davon hängt ab, ob Jehuda ein Geständnis über den Kelch ablegt oder über etwas anderes.**
 - **„Sowohl wir als auch der, …“** (gam … gam, גַּם … גַּם): Jehuda stellt alle auf eine Stufe.
 
-Schlagworte: Übersetzungsfrage · Hitpael
+Schlagworte: Übersetzungsfrage
 
 ## Genesis 44,17
 
 **Für Anfänger**
 
-- **„Fern sei es mir“** (chalila li, חָלִילָה לִּי): Josef nimmt das Wort der Brüder aus Vers 7 auf (Joüon S. 584, Waltke S. 680, Merwe S. 485).
+- **„Fern sei es mir“** (chalila li, חָלִילָה לִּי): Josef nimmt das Wort der Brüder aus Vers 7 auf.
 - **„Zieht hinauf in Frieden“** (alu le-schalom, עֲלוּ לְשָׁלוֹם): Von Ägypten nach Kenaan geht man „hinauf“.
 
 **Für Fortgeschrittene**
 
 - **„*Der Mann*, bei dem …, *er* wird mein Knecht“:** Der Schuldige steht voran und wird mit „er“ (hu, הוּא) noch einmal aufgenommen. Ebenso betont folgt „*ihr* aber“ (we-attem, וְאַתֶּם). So trennt Josef, was Jehuda eben verbunden hat.
-- **„Zu eurem Vater“:** Das Wort „Vater“ kehrt in Jehudas Antwort immer wieder.
-- **Übersetzungen:** „In *Frieden*“: Buber-Rosenzweig, Alter, Wenham. „*Unbehelligt*“: Hamilton, ähnlich E. A. Speiser. „*Zum* Frieden“: Hirsch. Er bildet das *le-* genau nach.
+- **Übersetzungen:** „In *Frieden*“: Buber-Rosenzweig, Alter. „*Unbehelligt*“, also straffrei: Hamilton, ähnlich Speiser.
 
 ## Genesis 44,18
 
@@ -235,7 +232,7 @@ Schlagworte: Übersetzungsfrage · Hitpael
 
 **Für Fortgeschrittene**
 
-- **„Wie du, *so* der Pharao“** (kamocha ke-far'o, כָמוֹךָ כְּפַרְעֹה): Ein doppeltes „wie“ stellt zwei gleich: „Du und der Pharao, das ist eins“ (Joüon S. 528 und S. 605, Waltke S. 642). Raschi zur Stelle versteht es dem einfachen Sinn nach als Ehrung: „Du giltst mir so viel wie der König.“
+- **„Wie du, *so* der Pharao“** (kamocha ke-far'o, כָמוֹךָ כְּפַרְעֹה): Ein doppeltes „wie“ stellt zwei gleich: „Du und der Pharao, das ist eins“ (Joüon S. 528, Waltke S. 642). Raschi zur Stelle hört dem einfachen Sinn nach eine Ehrung: „Du giltst mir so viel wie der König.“
 - **Eine Bitte, die zurückkommt** (we-al jichar, וְאַל־יִחַר): „Und es entbrenne nicht“ steht nur zweimal im Tanach. Die Masora hält das fest (Vatikan, hebr. Hs. 14). Hier bittet Jehuda, dass *Josef* nicht zornig wird. In 45,5 bittet Josef mit denselben Worten, dass die *Brüder* nicht auf sich selbst zornig sind.
 
 Schlagworte: Höfliche Rede · Vergleich
@@ -244,7 +241,7 @@ Schlagworte: Höfliche Rede · Vergleich
 
 **Für Anfänger**
 
-- **„Habt ihr?“** (ha-jesch lachem, הֲיֵשׁ־לָכֶם): „Gibt es euch?“ Für „haben“ hat das Hebräische kein eigenes Verb.
+- **„Habt ihr?“** (ha-jesch lachem, הֲיֵשׁ־לָכֶם): Wörtlich „gibt es euch?“. Für „haben“ hat das Hebräische kein eigenes Verb.
 
 **Für Fortgeschrittene**
 
@@ -254,13 +251,12 @@ Schlagworte: Höfliche Rede · Vergleich
 
 **Für Anfänger**
 
-- **„Ein Kind des Alters“** (jeled sekunim, יֶלֶד זְקֻנִים): Ein spät geborener Sohn. Fast so heißt in 37,3 Josef selbst. *Sekunim* steht in dieser Form nur an diesen beiden Stellen. Die Masora verknüpft sie (London, Add. Ms. 21160).
-- **„Er liebt ihn“** (ahewo, אֲהֵבוֹ): Perfekt für einen Zustand, der andauert.
+- **„Ein Kind des Alters“** (jeled sekunim, יֶלֶד זְקֻנִים): Ein spät geborener Sohn. Fast so heißt in 37,3 Josef selbst. *Sekunim* steht in dieser Form nur an diesen beiden Stellen.
+- **„Sein Vater liebt ihn“** (ahewo, אֲהֵבוֹ): Das „ihn“ steckt in der Endung *-o*. So hieß es in 37,3 auch von Josef.
 
 **Für Fortgeschrittene**
 
 - **„Sein Bruder ist *tot*“** (met, מֵת): In 42,13 sagten die Brüder nur „der eine ist nicht mehr da“. Jehuda sagt es dem Totgeglaubten ins Gesicht.
-- **„Und er blieb übrig“** (wajiwwater, וַיִּוָּתֵר): Die Erzählform nennt hier die Folge aus dem Tod des Bruders (vgl. Merwe S. 438).
 - **Samaritanischer Text:** Statt „ein Kind des Alters“ steht dort „er zeugte“.
 
 Schlagworte: Textvarianten
@@ -269,24 +265,28 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Bringt ihn herab“** (horiduhu, הוֹרִדֻהוּ): Hifil-Befehl mit der Endung „ihn“.
+- **„Bringt ihn herab“** (horiduhu, הוֹרִדֻהוּ): Wörtlich „lasst ihn herabsteigen“. Das „ihn“ steckt in der Endung *-hu*.
 
 **Für Fortgeschrittene**
 
-- **„Ich will mein Auge auf ihn richten“** (we-asima eni alaw, וְאָשִׂימָה עֵינִי עָלָיו): HALOT versteht nur: den Blick auf ihn richten. In Jeremia 39,12 steht fast dieselbe Wendung für „sich um jemanden kümmern“. Hört man das hier mit, dann erinnert Jehuda Josef an ein Versprechen.
-- **Übersetzungen:** Den *Blick* auf ihn richten: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Sich um ihn *kümmern* (ἐπιμελοῦμαι): Wenham, wie schon die Septuaginta. Sein Grund: Die Wendung drückt sonst meist Wohlwollen aus.
+- **„Ich will mein Auge auf ihn richten“** (we-asima eni alaw, וְאָשִׂימָה עֵינִי עָלָיו):
+  - *Ihn ansehen:* HALOT, Hirsch, Alter.
+  - *Sich um ihn kümmern:* die Septuaginta (ἐπιμελοῦμαι) und Wenham, denn die Wendung drückt sonst meist Wohlwollen aus, so in Jeremia 39,12. Dann erinnert Jehuda Josef an ein Versprechen.
 
 ## Genesis 44,22
 
 **Für Anfänger**
 
-- **„Verlassen“** (asaw, עָזַב): Zweimal im Vers, erst als Infinitiv, dann als gebeugte Form.
+- **„Verlassen“** (asaw, עָזַב): Das Verb steht zweimal im Vers: Der Junge kann den Vater nicht verlassen. Verlässt er ihn doch, gibt es einen Toten.
 
 **Für Fortgeschrittene**
 
 - **Bedingung ohne „wenn“** (we-asaw … wa-met, וְעָזַב … וָמֵת): Wörtlich „und er verlässt seinen Vater, und er stirbt“. Zwei Sätze mit „und“ bilden zusammen ein „wenn, dann“ (Joüon S. 591).
-- **Wer stirbt?** Das Verb nennt kein Subjekt. Waltke versteht: der Vater (S. 531). Dafür spricht Vers 31. Raschi zur Stelle versteht: der Junge, denn auch seine Mutter starb unterwegs. **Davon hängt ab, um wessen Leben die Brüder damals fürchteten.**
-- **Übersetzungen:** Der *Vater*: Buber-Rosenzweig („der stürbe“), Wenham, Hamilton. „*Er*“, also offen: Hirsch, Alter. Alter hält das für Absicht: Jehuda überlässt es Josef, an wen er denkt.
+- **Wer stirbt?** Das Verb nennt kein Subjekt.
+  - *Der Vater:* Waltke (S. 531), Buber-Rosenzweig, Wenham. Dafür spricht Vers 31.
+  - *Der Junge:* Raschi zur Stelle, denn auch seine Mutter starb unterwegs.
+  - *Offen:* Alter hält das für Absicht: Jehuda überlässt es Josef, an wen er denkt.
+  - **Davon hängt ab, um wessen Leben die Brüder damals fürchteten.**
 
 Schlagworte: Übersetzungsfrage · Bedingungssatz
 
@@ -298,13 +298,9 @@ Schlagworte: Übersetzungsfrage · Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **Dieselbe Bedingung in dritter Fassung:** In 43,3 und 43,5 hieß es „außer euer Bruder ist bei euch“. Hier steht ein voller Wenn-Satz mit „hinabgehen“. Die Endung *-un* in *tosifun* ist die längere, vollere Form.
+- **Dieselbe Bedingung in dritter Fassung:** In 43,3 und 43,5 hieß es „außer euer Bruder ist bei euch“. Hier steht ein voller Wenn-Satz mit „hinabgehen“.
 
 ## Genesis 44,24
-
-**Für Anfänger**
-
-- **„Als wir hinaufzogen“** (wajehi ki alinu, וַיְהִי כִּי עָלִינוּ): *Ki* heißt hier „als“.
 
 **Für Fortgeschrittene**
 
@@ -320,18 +316,14 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Was Jehuda auslässt:** Wie heftig um Binjamin gestritten wurde (43,3 bis 43,10), erzählt er nicht. Er gibt nur den Auftrag und die Antwort wieder.
+- **Was Jehuda auslässt:** Wie heftig um Binjamin gestritten wurde (43,3 bis 43,10), erzählt er nicht.
 
 ## Genesis 44,26
 
 **Für Anfänger**
 
 - **„Wir können nicht“** (lo nuchal, לֹא נוּכַל): Zweimal im Vers. Beim ersten Mal folgt „hinabgehen“, beim zweiten Mal „das Gesicht des Mannes sehen“.
-
-**Für Fortgeschrittene**
-
-- **„*Wenn* unser Bruder da ist, *dann* gehen wir“** (we-jaradnu, וְיָרַדְנוּ): Das „und“ mit Perfekt leitet den Hauptsatz ein.
-- **„Er ist nicht da“** (enennu, אֵינֶנּוּ): „Es gibt nicht“ mit der Endung „er“. Das Wort kehrt in den Versen 30 und 34 wieder.
+- **„Er ist nicht bei uns“** (enennu, אֵינֶנּוּ): „Es gibt nicht“ mit der Endung „er“. Dieses Nein kehrt in den Versen 30 und 34 wieder.
 
 ## Genesis 44,27
 
@@ -341,8 +333,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„*Ihr* wisst ja“** (attem jedatem, אַתֶּם יְדַעְתֶּם): Das „ihr“ wäre nicht nötig. Es steht gern, wenn man jemanden an etwas Bekanntes erinnert (Joüon S. 506).
-- **„*Zwei* gebar mir meine Frau“:** Die Zahl steht vor dem Verb und ist damit betont.
+- **„*Ihr* wisst ja“** (attem jedatem, אַתֶּם יְדַעְתֶּם): Das „ihr“ wäre nicht nötig. Es steht gern, wenn man jemanden an etwas Bekanntes erinnert (Joüon S. 506). Auch „*zwei*“ ist betont: Die Zahl steht vor dem Verb.
 
 ## Genesis 44,28
 
@@ -353,22 +344,21 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„*Gewiss*“** (ach, אַךְ): Dieses Wort fehlte in 37,33. Zusammen mit dem doppelten Verb macht es die Aussage noch sicherer (Joüon S. 393). Trotzdem klingt sie offen: „Ich habe ihn bis jetzt nicht gesehen.“
-- **„Und *ich* sagte“** (wa-omar, וָאֹמַר): Der samaritanische Text hat „und er sagte“. Die Septuaginta hat wohl „und *ihr* sagtet“ (καὶ εἴπατε) gelesen. Dann schiebt Jaakow das Urteil den Söhnen zu. In 37,33 spricht er es selbst aus.
+- **„*Gewiss*“** (ach, אַךְ): Dieses Wort fehlte in 37,33. Es macht die Aussage noch sicherer (Joüon S. 393). Trotzdem klingt sie offen: „Ich habe ihn bis jetzt nicht gesehen.“
+- **„Und *ich* sagte“** (wa-omar, וָאֹמַר): Die Septuaginta hat „und *ihr* sagtet“ (καὶ εἴπατε). Dann schiebt Jaakow das Urteil den Söhnen zu. In 37,33 spricht er es selbst aus.
 
-Schlagworte: Infinitiv · Textvarianten
+Schlagworte: Textvarianten
 
 ## Genesis 44,29
 
 **Für Anfänger**
 
 - **„Unglück“** (ason, אָסוֹן): Fünfmal im Tanach, davon dreimal in Jaakows Sorge um Binjamin (42,4; 42,38 und hier).
-- **„Mein graues Haar“** (sewati, שֵׂיבָתִי): Steht für den alten Mann selbst.
-- **„Zum Scheol“** (scheola, שְׁאֹלָה): Das Totenreich, mit Richtungsendung.
+- **„Mein graues Haar“** (sewati, שֵׂיבָתִי): Steht für den alten Mann selbst. Ihn bringen sie „zum Scheol“ (scheola, שְׁאֹלָה), ins Totenreich.
 
 **Für Fortgeschrittene**
 
-- **Zwei Bedingungen, eine Folge:** „Nehmt ihr auch diesen, *und* stößt ihm etwas zu, *so* bringt ihr …“. Ein „wenn“ steht nicht da. Drei Verben mit „und“ genügen (Gesenius § 112kk, Joüon S. 592).
+- **Zwei Bedingungen, eine Folge:** „Nehmt ihr auch diesen, *und* stößt ihm etwas zu, *so* bringt ihr …“. Ein „wenn“ steht nicht da. Drei Verben mit „und“ genügen (Gesenius § 112kk).
 - **„Mit *Unheil*“** (be-raa, בְּרָעָה): In 42,38 stand „mit Kummer“ (be-jagon). Dieses Wort nimmt Jehuda in Vers 31 selbst.
 
 Schlagworte: Bedingungssatz
@@ -377,14 +367,11 @@ Schlagworte: Bedingungssatz
 
 **Für Anfänger**
 
-- **„Wenn ich komme“** (ke-wo'i, כְּבֹאִי): „Wie mein Kommen“: *ke-*, Infinitiv und die Endung „mein“.
-- **„Gebunden“** (keschura, קְשׁוּרָה): Von „binden, knüpfen“ (קשׁר).
+- **„Gebunden“** (keschura, קְשׁוּרָה): Von „binden, knüpfen“ (קשׁר). Das Leben des Vaters ist an das des Jungen geknotet.
 
 **Für Fortgeschrittene**
 
-- **„*Seine* Seele an *seine* Seele“** (nafscho … be-nafscho, נַפְשׁוֹ … בְנַפְשׁוֹ): Zweimal dasselbe „seine“. Wer an wem hängt, bleibt offen, und gerade so sagt der Satz die enge Verbindung aus. Targum Onkelos und Peschitta lösen das Bild auf: „Seine Seele ist ihm lieb wie seine eigene.“ Ähnlich heißt es in 1 Samuel 18,1 von Jehonatan und Dawid.
-- **Der Satz ist noch nicht zu Ende:** Vers 30 gibt nur die Umstände an. Die Folge kommt in Vers 31.
-- **Übersetzungen:** Verbunden sind zwei „*Seelen*“: Hirsch, Buber-Rosenzweig. Es sind zwei „*Leben*“: Alter, Wenham, Hamilton. *Nefesch* heißt beides.
+- **„*Seine* Seele an *seine* Seele“** (nafscho … be-nafscho, נַפְשׁוֹ … בְנַפְשׁוֹ): Zweimal dasselbe „seine“. Wer an wem hängt, bleibt offen, und gerade so sagt der Satz die enge Verbindung aus. Targum Onkelos löst das Bild auf: „Seine Seele ist ihm lieb wie seine eigene.“ Ähnlich heißt es in 1 Samuel 18,1 von Jehonatan und Dawid.
 
 Schlagworte: Bildsprache
 
@@ -392,8 +379,7 @@ Schlagworte: Bildsprache
 
 **Für Anfänger**
 
-- **„Sobald er sieht“** (kir'oto, כִּרְאוֹתוֹ): *Ke-* mit Infinitiv, wie „wenn ich komme“ in Vers 30.
-- **„Kummer“** (jagon, יָגוֹן): Das Wort aus 42,38.
+- **„Kummer“** (jagon, יָגוֹן): Das Wort aus 42,38. So endete Jaakows Weigerung, Binjamin ziehen zu lassen.
 
 **Für Fortgeschrittene**
 
@@ -417,20 +403,17 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„*Von* meinem Vater weg“** (me'im, מֵעִם): Die Bürgschaft holte den Jungen „von bei“ dem Vater. In einem Wort steckt also „nehmen“ mit.
 - **Das eigene Versprechen als Zitat:** „So bin ich schuldig alle Tage“ aus 43,9. Nur sagt Jehuda jetzt „vor *meinem Vater*“ statt „vor *dir*“.
 
 ## Genesis 44,33
 
 **Für Anfänger**
 
-- **„Dein Knecht bleibe doch“** (jeschew na, יֵשֶׁב־נָא): Eine Bitte in der Wunschform (siehe Karte „Jussiv: „es werde““).
+- **„Dein Knecht bleibe doch“** (jeschew na, יֵשֶׁב־נָא): Eine Bitte in der Wunschform (siehe Karte „Jussiv: „es werde““). Das kleine *na*, „doch“, macht sie demütig. Jehuda sagt nicht „ich“.
 - **„Anstelle“** (tachat, תַּחַת): Dasselbe Wort wie in „Böses *statt* Gutem“ in Vers 4.
 
 **Für Fortgeschrittene**
 
-- **Demütige Bitte:** Jehuda bittet für sich in der dritten Person (Gesenius § 109b, Joüon S. 348). Ein kleines „doch“ (na) begleitet sie.
-- **Kurzes e:** Man liest *jeschew* mit kurzem Vokal am Ende. Der Ton rückt vor dem betonten *na* nach vorn (Gesenius § 69p).
 - **Knecht … Knecht:** „Dein *Knecht*“ war bisher Höflichkeit. Mit „als *Knecht* meinem Herrn“ (ewed, עֶבֶד) meint er es wörtlich.
 
 Schlagworte: Jussiv · Höfliche Rede
@@ -443,9 +426,8 @@ Schlagworte: Jussiv · Höfliche Rede
 
 **Für Fortgeschrittene**
 
-- **„Und der Junge ist nicht bei mir“** (we-ha-naar, וְהַנַּעַר): Ein Umstandssatz: „*während* der Junge nicht bei mir ist“ (Joüon S. 566).
-- **„Dass ich nur nicht das Unheil ansehe!“** (pen er'e, פֶּן אֶרְאֶה): *Pen* braucht sonst einen Satz davor. Hier fehlt er. Das Wort nennt eine Folge, die der Sprecher fürchtet oder abwehrt.
-- **Übersetzungen:** *Abwehr*, „lass mich das Unheil nicht sehen“: Alter. *Folge*, „ich müsste es ansehen“: Buber-Rosenzweig. Als *Frage*: Hirsch, Wenham. „Ich *könnte* es nicht ansehen“: Hamilton.
+- **„Dass ich nur nicht das Unheil ansehe!“** (pen er'e, פֶּן אֶרְאֶה): *Pen* braucht sonst einen Satz davor. Hier fehlt er. Man hört *Abwehr*, „lass mich das nicht sehen“ (Alter), die gefürchtete *Folge*, „ich müsste es ansehen“ (Buber-Rosenzweig), oder eine *Frage* (Hirsch, Wenham).
 - **Das letzte Wort:** Die Rede endet mit „mein Vater“. In den Versen 19 bis 34 fällt das Wort „Vater“ vierzehnmal.
 
 Schlagworte: Stil
+

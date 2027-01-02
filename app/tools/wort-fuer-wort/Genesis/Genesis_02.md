@@ -2,7 +2,7 @@
 
 **Für Anfänger**
 
-- **„Sie wurden vollendet“** (wajechullu, וַיְכֻלּוּ): Passiv (Pual) von „vollenden“ (kala, כלה).
+- **„Sie wurden vollendet“** (wajechullu, וַיְכֻלּוּ): Wer sie vollendet hat, sagt dieser Vers nicht. Erst im nächsten steht dasselbe Verb mit „Gott“.
 - **„Ihr Heer“** (zewa'am, צְבָאָם): Sonst das Wort für eine Truppe. Hier alles, was Himmel und Erde füllt.
 
 **Für Fortgeschrittene**
@@ -13,7 +13,6 @@
 
 **Für Anfänger**
 
-- **„Er vollendete“** (wajechal, וַיְכַל): Dasselbe Verb wie in Vers 1, jetzt aktiv (Piel) und verkürzt.
 - **„Er ruhte“** (wajischbot, וַיִּשְׁבֹּת): Eigentlich „er hörte auf“. Daher das Wort „Schabbat“.
 - **„Werk“** (melacha, מְלָאכָה): Aufgabe, Arbeit. Dasselbe Wort steht später beim Arbeitsverbot am Schabbat.
 
@@ -36,8 +35,8 @@ Schlagworte: Textvarianten · Schabbat
 
 **Für Anfänger**
 
-- **„Er heiligte“** (wajekaddesch, וַיְקַדֵּשׁ): Piel von „heilig sein“. Das erste „heilig“ der Tora gilt einem Tag, nicht einem Ort.
-- **„Denn“** (ki, כִּי): Nennt den Grund.
+- **„Er heiligte“** (wajekaddesch, וַיְקַדֵּשׁ): In dem Wort steckt „heilig“ (kadosch, קָדוֹשׁ). Das erste „heilig“ der Tora gilt einem Tag, nicht einem Ort.
+- **„Denn“** (ki, כִּי): Dasselbe kleine Wort hieß in 1,4 „dass“. Hier nennt es den Grund.
 
 **Für Fortgeschrittene**
 
@@ -51,7 +50,7 @@ Schlagworte: Textvarianten · Schabbat
 
 - **„Dies sind“** (elle, אֵלֶּה): Mehrzahl von „dieser“.
 - **„Nachkommen, Geschichte“** (toledot, תּוֹלְדוֹת): Von „gebären, zeugen“ (jalad, ילד).
-- **„Am Tag, als …“** (be-jom, בְּיוֹם): Mit Infinitiv heißt es einfach „als“, nicht „an einem einzigen Tag“.
+- **„Am Tag, als …“** (be-jom, בְּיוֹם): Mit dem Verb, das folgt, heißt es einfach „als“, nicht „an einem einzigen Tag“.
 
 **Für Fortgeschrittene**
 
@@ -78,7 +77,7 @@ Schlagworte: Infinitiv · Schreibung · Textvarianten
 
 **Für Anfänger**
 
-- **„Noch nicht“** (terem, טֶרֶם): Steht mit dem Imperfekt, auch wenn von der Vergangenheit die Rede ist.
+- **„Noch nicht“** (terem, טֶרֶם): Zweimal in diesem Vers. Erst fehlen die Sträucher, dann das Kraut.
 - **„Es war nicht da“** (ajin, אַיִן): „Mensch war nicht da“. Das Wort steht hier hinter dem Nomen.
 - **„Mensch“ und „Erdboden“** (adam, אָדָם; adama, אֲדָמָה): Das Wortpaar trägt das ganze Kapitel.
 
@@ -107,7 +106,7 @@ Schlagworte: Infinitiv · Schreibung · Textvarianten
 **Für Anfänger**
 
 - **„Er formte“** (wajizer, וַיִּיצֶר): Das Verb des Töpfers.
-- **„Den Menschen … vom Erdboden“** (ha-adam … min ha-adama): Das Wortspiel aus Vers 5. Im Deutschen etwa: „Erdling von der Erde“.
+- **„Den Menschen … vom Erdboden“** (ha-adam … min ha-adama, הָאָדָם … מִן־הָאֲדָמָה): Das Wortspiel aus Vers 5. Im Deutschen etwa: „Erdling von der Erde“ (Hamilton).
 - **„Lebendiges Wesen“** (nefesch chaja, נֶפֶשׁ חַיָּה): Dasselbe wie bei den Tieren in 1,20. Der Mensch *hat* keine nefesch, er *wird* eine.
 
 **Für Fortgeschrittene**
@@ -115,8 +114,8 @@ Schlagworte: Infinitiv · Schreibung · Textvarianten
 - **„Er formte den Menschen Staub“:** Zwei Objekte, ohne „aus“. Das zweite nennt den Stoff (Gesenius § 117hh, Joüon § 125v, Waltke S. 174).
 - **Zwei Jod in „er formte“:** In Vers 19, bei den Tieren, steht dieselbe Form mit nur einem Jod (וַיִּצֶר). Grammatisch ist es dasselbe Wort. Die Masora hält den Unterschied fest: hier voll geschrieben, bei den Tieren nicht (London, Add. Ms. 15282). Raschi zur Stelle deutet die zwei Jod als zwei Bildungen des Menschen: für diese Welt und für die Auferstehung der Toten.
 - **„Lebensatem“** (nischmat chajim, נִשְׁמַת חַיִּים): *Neschama* ist der Atem.
-- **Übersetzungen zu „lebendiges Wesen“** (nefesch chaja, נֶפֶשׁ חַיָּה): Ein „lebendes Wesen“, wie die Tiere in 1,20: Buber-Rosenzweig, Alter, Wenham. Wenham betont: *Lebendig* steht im Gegensatz zu tot, mehr sagt der Ausdruck nicht. Etwas Eigenes: Hirsch („Persönlichkeit“), Hamilton („lebendige Person“). „*Redender* Geist“: Targum Onkelos. Auch Raschi zur Stelle nennt Wissen und Sprache als das, was den Menschen von den Tieren abhebt.
-- **Kann man das Wortspiel nachahmen?** Alter versucht es im Englischen mit *human* und *humus*, Hamilton erwägt „Erdling von der Erde“. Buber-Rosenzweig setzen in Vers 5 „Adam“ und „Adama“ neben die deutschen Wörter.
+- **Übersetzungen zu „lebendiges Wesen“** (nefesch chaja, נֶפֶשׁ חַיָּה): Ein „lebendes Wesen“: Buber-Rosenzweig, Alter, Wenham. Wenham betont: *Lebendig* steht im Gegensatz zu tot, mehr sagt der Ausdruck nicht. Etwas Eigenes: Hirsch („Persönlichkeit“), Hamilton („lebendige Person“). „*Redender* Geist“: Targum Onkelos. Auch Raschi zur Stelle nennt Wissen und Sprache als das, was den Menschen von den Tieren abhebt.
+- **Kann man das Wortspiel nachahmen?** Alter versucht es im Englischen mit *human* und *humus*. Buber-Rosenzweig setzen in Vers 5 „Adam“ und „Adama“ neben die deutschen Wörter.
 
 Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
 
@@ -124,7 +123,7 @@ Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
 
 **Für Anfänger**
 
-- **„Er pflanzte“** (wajitta, וַיִּטַּע): Von נטע. Das Nun verschwindet im nächsten Buchstaben und verdoppelt ihn.
+- **„Er pflanzte“** (wajitta, וַיִּטַּע): In Vers 7 arbeitet Gott wie ein Töpfer, hier wie ein Gärtner.
 - **„Im Osten“** (mi-kedem, מִקֶּדֶם): Wörtlich „von vorn“. Vorn ist, wo die Sonne aufgeht.
 
 **Für Fortgeschrittene**
@@ -132,13 +131,14 @@ Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
 - **„Von“ als Ortsangabe:** *Min* bezeichnet hier nicht die Herkunft, sondern die Seite: „im Osten“ (Merwe S. 363).
 - **Übersetzungen:** Ein *Ort*, „im Osten“ (κατὰ ἀνατολάς): Septuaginta, Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. Eine *Zeit*, „von früher her“: Targum Onkelos, Peschitta und die griechischen Übersetzer Aquila (ἀπὸ ἀρχῆθεν), Symmachus (ἐκ πρώτης) und Theodotion (ἐν πρώτοις). *Kedem* heißt nämlich auch „Vorzeit“. Für den Ort spricht nach Wenham 11,2, wo dasselbe Wort steht.
 - **„Eden“** (עֵדֶן): Hier noch eine Gegend, in der der Garten liegt. HALOT versteht den Namen wahrscheinlich als „Land der Wonne“. So übersetzt ihn die Septuaginta in 3,23 (τῆς τρυφῆς). Buber-Rosenzweig setzen „Üppigland“ hinzu.
+- **„Er pflanzte“ ohne Nun:** Die Wurzel ist נטע. Das Nun geht im Tet auf und verdoppelt es.
 
 ## Genesis 2,9
 
 **Für Anfänger**
 
 - **„Begehrenswert“** (nechmad, נֶחְמָד): Von „begehren“ (chamad, חמד). Es kehrt in 3,6 wieder und steht auch in den Zehn Geboten.
-- **„Allerlei Bäume“** (kol ez, כָּל־עֵץ): Ohne Artikel heißt *kol* hier „jede Art von“ (Gesenius § 127b).
+- **„Allerlei Bäume“** (kol ez, כָּל־עֵץ): *Kol* heißt „alle“ oder „jeder“, hier „jede Art von“.
 
 **Für Fortgeschrittene**
 
@@ -150,7 +150,6 @@ Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
 
 **Für Anfänger**
 
-- **„Er ging aus“** (joze, יֹצֵא): Partizip. Es malt ein Bild, das andauert.
 - **„Vier Arme“** (arba'a raschim, אַרְבָּעָה רָאשִׁים): Wörtlich „vier *Köpfe*“, also Anfänge von Flüssen.
 
 **Für Fortgeschrittene**
@@ -202,7 +201,7 @@ Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
 
 **Für Anfänger**
 
-- **„Er setzte ihn“** (wajannichehu, וַיַּנִּחֵהוּ): Hifil von „ruhen“ (נוח).
+- **„Er setzte ihn“** (wajannichehu, וַיַּנִּחֵהוּ): Wörtlich „er ließ ihn ruhen“. In dem Wort steckt „ruhen“ (נוח). In Vers 8 stand für dieselbe Handlung das gewöhnliche „er setzte“ (wajasem, וַיָּשֶׂם).
 - **„Zu bebauen und zu hüten“** (le'owda uleschomra, לְעָבְדָהּ וּלְשָׁמְרָהּ): *Awad* heißt auch „dienen“, *schamar* auch „einhalten“.
 
 **Für Fortgeschrittene**
@@ -223,7 +222,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Essen darfst du“** (achol tochel, אָכֹל תֹּאכֵל): Zweimal dasselbe Verb (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Essen darfst du“** (achol tochel, אָכֹל תֹּאכֵל): Zweimal dasselbe Verb, „essen, ja essen“ (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 - **„Er gebot“** (wajezaw, וַיְצַו): Von derselben Wurzel wie „Gebot“ (mizwa).
 
 **Für Fortgeschrittene**
@@ -235,11 +234,10 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Du sollst nicht essen“** (lo tochal, לֹא תֹאכַל): *Lo* für ein dauerndes Verbot, wie in den Zehn Geboten.
-- **„Sterben musst du“** (mot tamut, מוֹת תָּמוּת): Dieselbe Bauart wie „essen darfst du“ in Vers 16.
+- **„Sterben musst du“** (mot tamut, מוֹת תָּמוּת): Gebaut wie „essen darfst du“ in Vers 16. Dort heißt das doppelte Verb „nach Belieben“, hier „ganz gewiss“.
 
 **Für Fortgeschrittene**
 
-- **Dasselbe Muster, anderer Sinn:** In Vers 16 „dürfen“, hier „gewiss“ (Gesenius § 113n, Joüon § 123e). Was der Infinitiv betont, zeigt erst der Zusammenhang.
 - **„Am Tag, da du isst“** (be-jom acholcha, בְּיוֹם אֲכָלְךָ): Kann auch einfach „sobald“ oder „wenn“ heißen, wie in 2,4. Vgl. Waltke S. 511. Hendel vergleicht 1 Könige 2,37: Mit denselben Worten droht dort König Schlomo. Eine solche Warnung habe nur Sinn, wenn die Strafe schnell folgt. **Davon hängt ab, wie wörtlich man „am selben Tag sterben“ nimmt.** HALOT erwähnt daneben den Vorschlag, „sterben“ hier als „*sterblich* werden“ zu verstehen.
 - **Übersetzungen:** „An dem *Tag*“: Hirsch, Buber-Rosenzweig, Alter, Wenham. Wenham hört darin eine schnelle Folge. „*Sobald*“: die NJPS. „*So gewiss*“: Hamilton. Sein Grund ist 1 Könige 2,37.42: Schimi konnte gar nicht am selben Tag hingerichtet werden. Dem Satz gehe es um Gewissheit, nicht um den Zeitpunkt.
 - **„Du wirst sterben“ oder „du bist dem Tod *geweiht*“?** Das Zweite sagen Alter und E. A. Speiser. Alter erklärt: So spricht die Bibel Todesurteile aus. Wenham und Hamilton halten das für zu frei.

@@ -6,7 +6,6 @@
 
 **Für Fortgeschrittene**
 
-- **„Kleider, die Aharon gehören“** (ascher le-Aharon, אֲשֶׁר לְאַהֲרֹן): *Ascher le-* drückt den Besitz aus (Waltke S. 210).
 - **Kein Leinen:** Der Vers nennt nur drei Farben Wolle, das feine Leinen fehlt. Raschi zur Stelle folgert daraus, dass die *Serad*-Kleider (bigde serad, בִגְדֵי שְׂרָד) keine Priesterkleider sind, sondern Hüllen für die Geräte. Zum Streit darüber siehe 31,10.
 
 **Für Profis**
@@ -22,21 +21,19 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Er machte den Efod: Gold, blaue Wolle …“** (wajaas, וַיַּעַשׂ): Die Stoffe stehen ohne „aus“ einfach daneben. In 28,6 lautete der Befehl „*sie* sollen machen“, hier steht die Einzahl. Der samaritanische Text hat auch hier die Mehrzahl. „Arbeit eines Kunstwebers“ fehlt noch, es folgt in Vers 3.
+- **„Er machte den Efod: Gold, blaue Wolle …“** (wajaas, וַיַּעַשׂ): Die Stoffe stehen ohne „aus“ einfach daneben. In 28,6 lautete der Befehl „*sie* sollen machen“, hier steht die Einzahl.
 
 ## Exodus 39,3
 
 **Für Anfänger**
 
-- **„Sie hämmerten flach“** (wajerakke'u, וַיְרַקְּעוּ): Piel von רקע, „breit schlagen“. Raschi vergleicht Psalm 136,6, wo Gott die Erde über dem Wasser „ausbreitet“. Von derselben Wurzel kommt *rakia*, die „Wölbung“ des Himmels in Genesis 1,6.
+- **„Sie hämmerten flach“** (wajerakke'u, וַיְרַקְּעוּ): Von רקע, „breit schlagen“. Davon kommt *rakia*, die „Wölbung“ des Himmels in Genesis 1,6.
 - **„Bleche“** (pache, פַּחֵי): Einzahl *pach*. In dieser Bedeutung steht es nur noch in Numeri 17,3. Sonst heißt *pach* „Falle, Klappnetz“, so in Amos 3,5. Das ist wohl ein anderes Wort.
 
 **Für Fortgeschrittene**
 
-- **Wie Gold ins Gewebe kommt:** Kapitel 28 verlangt Gold im Stoff, sagt aber nicht, wie das geht. Dieser Vers ist also neu. Man schlägt Blech, schneidet Fäden (petilim, פְּתִילִם) und arbeitet sie „mitten in“ (be-toch, בְּתוֹךְ) jede Wolle ein. Das steht viermal, einmal für jeden Stoff. Raschi denkt an einen Goldfaden, der mit je sechs anderen zusammengedreht wird. Der Vers kann aber auch meinen, dass Goldfäden *neben* den anderen laufen. **Davon hängt ab, ob jeder Faden Gold enthält oder nur das Gewebe.**
-- **„*Er* schnitt“** (we-kizzez, וְקִצֵּץ): Zwischen „*sie* hämmerten“ und dem Rest steht eine Einzahl. Das Schneiden ist offenbar die Sache eines Einzelnen. Andere Zeugen haben die Mehrzahl (siehe unten). Die Masora findet diese Form nur noch in Psalm 46,10, wo Gott Speere „zerschlägt“ (Vatikan, hebr. Hs. 14).
-- **Übersetzungen:** „*Er* schnitt“: Hirsch. „*Sie* schnitten“: Targum Onkelos, Alter, Propp, die NJPS. „Riß *man*“: Buber-Rosenzweig.
-- **Herkunft von „pach“** (פַּח): Als „Blech“ ein Lehnwort aus dem Ägyptischen (HALOT).
+- **Wie Gold ins Gewebe kommt:** Kapitel 28 verlangt Gold im Stoff, sagt aber nicht, wie das geht. Hier schlägt man Blech, schneidet Fäden (petilim, פְּתִילִם) und arbeitet sie „mitten in“ (be-toch, בְּתוֹךְ) jede Wolle ein. Raschi denkt an einen Goldfaden, der mit je sechs anderen zusammengedreht wird. Der Vers kann aber auch meinen, dass Goldfäden *neben* den anderen laufen. **Davon hängt ab, ob jeder Faden Gold enthält oder nur das Gewebe.**
+- **„*Er* schnitt“** (we-kizzez, וְקִצֵּץ): Zwischen „*sie* hämmerten“ und dem Rest steht eine Einzahl. Das Schneiden ist offenbar die Sache eines Einzelnen. So Hirsch. Andere Zeugen haben die Mehrzahl (siehe unten), ebenso Alter, Propp und die NJPS.
 
 **Für Profis**
 
@@ -51,11 +48,11 @@ Schlagworte: Handwerk · Seltenes Wort · Lehnwörter · Textvarianten
 
 **Für Anfänger**
 
-- **„Er wurde verbunden“** (chubbar, חֻבָּר): Pual von חבר, wie am Ende von 28,7. Dort leitete es „und“ ein, hier steht es knapp am Schluss.
+- **„Er wurde verbunden“** (chubbar, חֻבָּר): Dasselbe Wort wie am Ende von 28,7. Dort leitete es „und“ ein, hier steht es knapp am Schluss.
 
 **Für Fortgeschrittene**
 
-- **Geschrieben und gelesen:** Im Text steht קצוותו, gelesen wird *kezotaw* (קְצוֹתָיו), „seine Enden“. Geschrieben ist die Bildung mit hörbarem Waw, die in 38,5 im Text steht. Gelesen wird die gewöhnliche. Ebenso ist es in 37,8 (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
+- **Geschrieben und gelesen:** Im Text steht קצוותו, gelesen wird *kezotaw* (קְצוֹתָיו), „seine Enden“, wie in 37,8 (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
 
 Schlagworte: Ketiv und Qere
 
@@ -63,32 +60,32 @@ Schlagworte: Ketiv und Qere
 
 **Für Anfänger**
 
-- **„Aus ihm ist er“** (mimmennu hu, מִמֶּנּוּ הוּא): Das Fürwort *hu* ersetzt das „ist“. In 28,8 stand das Verb „soll sein“. *Mimmennu* heißt wieder „aus einem Stück“.
+- **„Aus ihm ist er“** (mimmennu hu, מִמֶּנּוּ הוּא): Ein „ist“ steht nicht da. *Mimmennu* heißt wieder „aus einem Stück“. Zum „Band“ (cheschew, חֵשֶׁב) siehe 28,8.
 
 **Für Fortgeschrittene**
 
-- **„Wie der EWIGE dem Mosche geboten hatte“** (ka'ascher ziwwa, כַּאֲשֶׁר צִוָּה): Der Satz schließt in den Versen 1 bis 31 jedes Stück ab, siebenmal. Zum „Band“ (cheschew, חֵשֶׁב) siehe 28,8.
+- **„Wie der EWIGE dem Mosche geboten hatte“** (ka'ascher ziwwa, כַּאֲשֶׁר צִוָּה): Der Satz schließt in den Versen 1 bis 31 jedes Stück ab, siebenmal.
 
 ## Exodus 39,6
 
 **Für Anfänger**
 
-- **„Graviert mit Siegelgravur“** (mefuttachot pittuche chotam, מְפֻתָּחֹת פִּתּוּחֵי חוֹתָם): Verb und Nomen von einer Wurzel, פתח. In 28,11 war es ein Befehl, hier steht das Partizip Pual. Diese Form gibt es im Tanach nur an dieser Stelle.
+- **„Graviert mit Siegelgravur“** (mefuttachot pittuche chotam, מְפֻתָּחֹת פִּתּוּחֵי חוֹתָם): In beiden Wörtern steckt פתח (siehe Karte „Gleiche Wurzel in Verb und Nomen“). In 28,11 war es ein Befehl, hier ist es ausgeführt.
 
 **Für Fortgeschrittene**
 
-- **Was wegfällt:** Kapitel 28 verteilte die Namen auf zwei Steine zu je sechs, nach der Geburt. Davon sagt der Bericht nichts. Auch „zwei“ fehlt.
-- **Übersetzungen:** „Sie *machten* die Steine“: Hirsch, Buber-Rosenzweig, Alter, Propp. Propp erklärt dazu: Steine kann man nicht machen, gemeint ist die Fassung. Die NJPS übersetzt gleich so: Sie *fassten* die Steine mit Gold ein.
+- **Was wegfällt:** Kapitel 28 verteilte die Namen auf zwei Steine zu je sechs, nach der Geburt. Davon sagt der Bericht nichts.
+- **„Sie *machten* die Steine“:** Propp erklärt: Steine kann man nicht machen, gemeint ist die Fassung. Die NJPS übersetzt gleich so: Sie *fassten* die Steine mit Gold ein.
 
 ## Exodus 39,7
 
 **Für Anfänger**
 
-- **„Er setzte sie“** (wajassem, וַיָּשֶׂם): Von שׂים, in der Einzahl zwischen lauter Mehrzahlen. Der samaritanische Text hat „*sie* setzten“.
+- **„Er setzte sie“** (wajassem, וַיָּשֶׂם): Von שׂים, in der Einzahl zwischen lauter Mehrzahlen.
 
 **Für Fortgeschrittene**
 
-- **Eine halbe Vorlage:** „Steine der Erinnerung“ (awne sikkaron, אַבְנֵי זִכָּרוֹן) stammt aus 28,12. Dort folgte der Zweck: Aharon trägt die Namen vor den EWIGEN. Der Bericht erzählt nur die Herstellung. Vom Gebrauch schweigt er.
+- **Herstellung ohne Gebrauch:** „Steine der Erinnerung“ (awne sikkaron, אַבְנֵי זִכָּרוֹן) stammt aus 28,12. Dort folgte der Zweck: Aharon trägt die Namen vor den EWIGEN. Der Bericht schweigt davon.
 
 **Für Profis**
 
@@ -103,13 +100,13 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Den Brustschild“** (et ha-choschen, אֶת הַחֹשֶׁן): Mit Artikel, denn er ist bekannt. In 28,15 hieß er *choschen mischpat*, „Brustschild des Rechtsspruchs“. Der Zusatz fehlt hier. Propp erklärt: Er nennt die Aufgabe, und um die geht es beim Anfertigen nicht.
+- **„Den Brustschild“** (et ha-choschen, אֶת הַחֹשֶׁן): In 28,15 hieß er *choschen mischpat*, „Brustschild des Rechtsspruchs“. Der Zusatz fehlt hier. Propp erklärt: Er nennt die Aufgabe, und um die geht es beim Anfertigen nicht.
 
 ## Exodus 39,9
 
 **Für Anfänger**
 
-- **„Viereckig *war* er“** (rawua haja, רָבוּעַ הָיָה): Wie in 28,16, nur steht „sein“ jetzt im Perfekt. *Rawua* ist ein passives Partizip und gehört zu *arba*, „vier“.
+- **„Viereckig *war* er“** (rawua haja, רָבוּעַ הָיָה): In dem Wort steckt *arba*, „vier“.
 
 **Für Fortgeschrittene**
 
@@ -119,20 +116,20 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Sie besetzten ihn“** (wajemal'u, וַיְמַלְאוּ): Piel von „voll sein“ (מלא), „füllen“. Das Lamed müsste eigentlich verdoppelt sein. Vor dem flüchtigen Vokal fällt die Verdopplung weg.
-- **„Die erste Reihe“** (ha-tur ha-echad, הַטּוּר הָאֶחָד): Wörtlich „die *eine* Reihe“. Am Anfang einer Aufzählung steht „eins“ für „erster“ (Joüon S. 496, Waltke S. 274, Merwe S. 316). Ab Vers 11 folgen Ordnungszahlen.
+- **„Sie besetzten ihn“** (wajemal'u, וַיְמַלְאוּ): Wörtlich „sie *füllten* ihn“, von „voll sein“ (מלא). In Vers 13 sitzen die Steine in ihrer „Füllung“.
+- **„Die erste Reihe“** (ha-tur ha-echad, הַטּוּר הָאֶחָד): Wörtlich „die *eine* Reihe“. Erst ab Vers 11 folgen „zweite“, „dritte“. So zählt auch Genesis 1: „Tag *eins*“ (1,5), dann „*zweiter* Tag“ (1,8).
 
 ## Exodus 39,11
 
 **Für Anfänger**
 
-- **„Die zweite Reihe“** (ha-tur ha-scheni, הַטּוּר הַשֵּׁנִי): Jetzt eine echte Ordnungszahl. So zählt auch Genesis 1: „Tag *eins*“ (1,5), dann „*zweiter* Tag“ (1,8). Die drei Steinnamen stehen wörtlich wie in 28,18 und sind dort besprochen.
+- **„Die zweite Reihe“** (ha-tur ha-scheni, הַטּוּר הַשֵּׁנִי): Die drei Steinnamen stehen wörtlich wie in 28,18 und sind dort besprochen.
 
 ## Exodus 39,12
 
 **Für Anfänger**
 
-- **Eine Zeile ohne Verb:** „Die dritte Reihe: Leschem, Schewo und Achlama.“ Alle Reihen hängen noch an „sie besetzten ihn“ in Vers 10. Das „und“ (we-achlama, וְאַחְלָמָה) steht nur vor dem letzten Glied, wie im Deutschen. Zu den drei Namen siehe 28,19.
+- **Eine Zeile ohne Verb:** „Die dritte Reihe: Leschem, Schewo und Achlama.“ Alle Reihen hängen noch an „sie besetzten ihn“ in Vers 10. Zu den drei Namen siehe 28,19.
 
 ## Exodus 39,13
 
@@ -142,7 +139,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„In ihren Einsetzungen“** (be-millu'otam, בְּמִלֻּאֹתָם): Zu „füllen“ in Vers 10. Verb und Nomen rahmen die Liste: Man *füllt* den Schild, und die Steine sitzen in ihrer *Füllung*.
+- **„In ihren Einsetzungen“** (be-millu'otam, בְּמִלֻּאֹתָם): Zu „füllen“ in Vers 10. Verb und Nomen rahmen die Liste.
 
 ## Exodus 39,14
 
@@ -150,59 +147,50 @@ Schlagworte: Textvarianten
 
 - **„Zwölf sind sie“** (henna schtem esre, הֵנָּה שְׁתֵּים עֶשְׂרֵה): *Henna* ist „sie“, weiblich wie „Steine“. In 28,21 hieß es „sollen sein“.
 
-**Für Fortgeschrittene**
-
-- **Zwei Formen für „zwölf“:** Vor „Stamm“ steht hier *schnem asar* (שְׁנֵים עָשָׂר), in 28,21 *schne asar*. Beide sind richtig, der Sinn ist gleich. Die Form mit Mem steht auch in 24,4, wieder bei den zwölf Stämmen.
-
 ## Exodus 39,15
 
 **Für Anfänger**
 
-- **„Ketten“** (scharscherot, שַׁרְשְׁרֹת): In 28,22 stand an derselben Stelle die einmalige Kurzform *scharschot*. Hier steht die gewöhnliche Form, wie schon in 28,14. Das zeigt, dass beide dasselbe meinen. Zu *gawlut* (גַּבְלֻת) siehe 28,22.
+- **„Ketten“** (scharscherot, שַׁרְשְׁרֹת): In 28,22 stand an derselben Stelle die einmalige Kurzform *scharschot*. Beide meinen dasselbe. Zu *gawlut* (גַּבְלֻת) siehe dort.
 
 ## Exodus 39,16
 
 **Für Anfänger**
 
-- **„Zwei Fassungen und zwei Ringe“** (schte mischbezot, שְׁתֵּי מִשְׁבְּצֹת; schte tabbe'ot, שְׁתֵּי טַבְּעֹת): Der Auftrag nannte die Fassungen in 28,13 und die Ringe erst in 28,23. Der Bericht zieht beides zusammen. „Zwei“ ist hier weiblich, vor „Enden“ männlich (schne, שְׁנֵי).
+- **„Zwei Fassungen und zwei Ringe“** (schte mischbezot, שְׁתֵּי מִשְׁבְּצֹת; schte tabbe'ot, שְׁתֵּי טַבְּעֹת): Der Auftrag nannte die Fassungen in 28,13 und die Ringe erst in 28,23. Der Bericht zieht beides zusammen.
 
 ## Exodus 39,17
 
 **Für Fortgeschrittene**
 
-- **„Die Schnüre, *das* Gold“** (ha-awotot ha-sahaw, הָעֲבֹתֹת הַזָּהָב): In 28,24 stand der Status constructus, „Schnüre *des* Goldes“. Hier haben beide Nomen den Artikel und stehen gleichrangig nebeneinander. Das zweite nennt den Stoff. Diese Bauart ist selten (Joüon S. 449). Der samaritanische Text hat auch hier die übliche Verbindung.
+- **„Die Schnüre, *das* Gold“** (ha-awotot ha-sahaw, הָעֲבֹתֹת הַזָּהָב): In 28,24 hieß es „Schnüre *des* Goldes“. Hier haben beide Nomen den Artikel und stehen gleichrangig nebeneinander. Das zweite nennt den Stoff. Diese Bauart ist selten (Joüon S. 449).
 
 ## Exodus 39,18
 
 **Für Anfänger**
 
-- **„Sie gaben sie“** (wajittenum, וַיִּתְּנֻם): Das „sie“ ist ans Verb gewachsen. In 28,25 fehlte das Objekt, man musste es ergänzen.
-
-**Für Fortgeschrittene**
-
-- **Perfekt nach vorangestelltem Objekt** (natenu, נָתְנוּ): „Und die zwei Enden …“ steht vorn. Darum kann das Verb nicht in der Erzählform stehen, denn die braucht den Platz am Satzanfang.
+- **„Sie gaben sie“** (wajittenum, וַיִּתְּנֻם): Das zweite „sie“ steckt in der Endung *-um*. In 28,25 fehlte es, man musste es ergänzen.
 
 ## Exodus 39,19
 
 **Für Anfänger**
 
-- **„Und sie setzten“** (wajassimu, וַיָּשִׂימוּ): Ein Objekt fehlt. In 28,26 stand „setze *sie*“. Gemeint sind die beiden Ringe, die gerade genannt wurden. „Nach innen“ (baita, בָּיְתָה) ist dort erklärt.
+- **„Und sie setzten“** (wajassimu, וַיָּשִׂימוּ): Wen oder was, steht nicht da. Gemeint sind die beiden Ringe, die gerade genannt wurden. „Nach innen“ (baita, בָּיְתָה) ist in 28,26 erklärt.
 
 ## Exodus 39,20
 
 **Für Anfänger**
 
-- **„An seiner Vorderseite“** (mimmul panaw, מִמּוּל פָּנָיו): *Mul* heißt „gegenüber, vorn“, *panaw* „sein Gesicht“. In Vers 18 stand davor *el*, „*zu* seiner Vorderseite hin“. Hier steht *min*, wörtlich „von“, das nur den Ort angibt: „vorn“. Der Vers folgt sonst 28,27.
+- **„An seiner Vorderseite“** (mimmul panaw, מִמּוּל פָּנָיו): *Mul* heißt „gegenüber, vorn“, *panaw* „sein Gesicht“. Auch der Efod hat also ein „Gesicht“. Der Vers folgt sonst 28,27.
 
 ## Exodus 39,21
 
 **Für Anfänger**
 
-- **„Sie banden fest“** (wajirkesu, וַיִּרְכְּסוּ): In 28,28 stand *we-jirkesu*, „sie sollen festbinden“. Die Buchstaben sind dieselben. Nur die Vokale machen aus dem Auftrag eine Erzählung. Die Masora stellt beide Formen zusammen, jede kommt einmal vor (Berlin, Ms. or. quart. 9).
+- **„Sie banden fest“** (wajirkesu, וַיִּרְכְּסוּ): In 28,28 stand *we-jirkesu*, „sie sollen festbinden“. Die Buchstaben sind dieselben. Nur die Vokale machen aus dem Auftrag eine Erzählung.
 
 **Für Fortgeschrittene**
 
-- **„Damit er nicht verrutscht“** (we-lo jissach, וְלֹא יִזַּח): Dieses Verb bleibt im Imperfekt. Es erzählt nicht, es nennt den Zweck.
 - **Urim und Tummim:** Im hebräischen Text wird ihre Herstellung nie erwähnt (siehe 28,30). Andere Zeugen erzählen davon an dieser Stelle (siehe unten).
 
 **Für Profis**
@@ -218,7 +206,7 @@ Schlagworte: Wajjiqtol · Textvarianten
 
 **Für Anfänger**
 
-- **„Arbeit eines Webers“** (maase oreg, מַעֲשֵׂה אֹרֵג): Partizip von „weben“ (ארג). Es ist der schlichte Weber, nicht der *choschew* mit seinen Mustern. In 28,32 gehörte der Ausdruck zum Saum der Öffnung, hier gilt er dem ganzen Gewand. Zu *kelil* (כְּלִיל) siehe 28,31.
+- **„Arbeit eines Webers“** (maase oreg, מַעֲשֵׂה אֹרֵג): Es ist der schlichte Weber, nicht der *choschew* mit seinen Mustern. In 28,32 gehörte der Ausdruck zum Saum der Öffnung, hier gilt er dem ganzen Gewand. Zu *kelil* (כְּלִיל) siehe 28,31.
 
 ## Exodus 39,23
 
@@ -228,14 +216,13 @@ Schlagworte: Wajjiqtol · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Kein einziges „sein“:** 28,32 hatte dreimal „es soll sein“. Hier fehlt jedes Verb, bis auf das letzte: „es wird nicht einreißen“ (lo jikkarea, לֹא יִקָּרֵעַ). Zu *tachra* (תַחְרָא) und zur Frage, ob das ein Verbot ist, siehe dort.
+- **Kein einziges „sein“:** 28,32 hatte dreimal „es soll sein“. Hier bleibt nur das letzte Verb: „es wird nicht einreißen“ (lo jikkarea, לֹא יִקָּרֵעַ). Zu *tachra* (תַחְרָא) und zur Frage, ob das ein Verbot ist, siehe dort.
 
 ## Exodus 39,24
 
 **Für Fortgeschrittene**
 
-- **„Gezwirnt“, aber was?** (moschsar, מָשְׁזָר) Das Partizip steht 21-mal, sonst immer nach „feines Leinen“ (schesch). Hier fehlt dieses Wort. Daʿat Mikra nennt zwei Wege: Das Leinen ist gemeint und ausgelassen, oder auch die farbige Wolle war gezwirnt. Andere Zeugen nennen das Leinen (siehe unten). **Davon hängt ab, ob die Granatäpfel nur aus Wolle sind.**
-- **Übersetzungen:** Die *Wolle* ist gezwirnt: Hirsch, Buber-Rosenzweig, die NJPS. „Gezwirntes *Leinen*“: Alter. Propp lässt das Wort ganz weg.
+- **„Gezwirnt“, aber was?** (moschsar, מָשְׁזָר) Das Wort steht 21-mal, sonst immer nach „feines Leinen“ (schesch). Hier fehlt dieses Wort. Entweder ist auch die farbige *Wolle* gezwirnt. So Hirsch, Buber-Rosenzweig, die NJPS. Oder das *Leinen* ist gemeint und ausgelassen. So Alter; andere Zeugen nennen es (siehe unten). **Davon hängt ab, ob die Granatäpfel nur aus Wolle sind.**
 
 **Für Profis**
 
@@ -260,7 +247,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Glöckchen und Granatapfel, Glöckchen und Granatapfel“** (paamon we-rimmon, פַּעֲמֹן וְרִמֹּן): Die Wiederholung heißt „immer abwechselnd“, wie in 28,34. Dort stand „ein *goldenes* Glöckchen“. Hier genügt das Wort allein, denn Vers 25 hat den Stoff genannt.
+- **„Glöckchen und Granatapfel, Glöckchen und Granatapfel“** (paamon we-rimmon, פַּעֲמֹן וְרִמֹּן): Die Wiederholung heißt „immer abwechselnd“, wie in 28,34.
 
 **Für Fortgeschrittene**
 
@@ -270,7 +257,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Die Leibröcke“** (ha-kotnot, הַכָּתְנֹת): Mehrzahl von *kuttonet*, „Rock“. Der erste Vokal ist ein kurzes o. In 28,40 lautete die Mehrzahl *kuttonot*. Beide Formen bestehen nebeneinander.
+- **„Die Leibröcke“** (ha-kotnot, הַכָּתְנֹת): Mehrzahl von *kuttonet*, „Rock“. In 28,40 lautete die Mehrzahl *kuttonot*. Beide Formen bestehen nebeneinander.
 
 **Für Fortgeschrittene**
 
@@ -284,8 +271,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zweimal Leinen:** „Beinkleider aus *bad*, aus *schesch*“ (michnese ha-bad, מִכְנְסֵי הַבָּד; schesch, שֵׁשׁ). In 28,42 stand nur *bad*. Der Bericht fügt „feines, gezwirntes Leinen“ hinzu. *Bad* ist hier also schon fast ein Teil des Namens, und *schesch* sagt, wie gut der Stoff ist.
-- **Masora:** *Pa'are* steht nur noch in Ezechiel 44,18, wieder bei Priestern und wieder neben „Beinkleidern“ (Vatikan, hebr. Hs. 14).
+- **Zweimal Leinen:** „Beinkleider aus *bad*, aus *schesch*“ (michnese ha-bad, מִכְנְסֵי הַבָּד; schesch, שֵׁשׁ). In 28,42 stand nur *bad*. *Bad* ist hier schon fast ein Teil des Namens, und *schesch* sagt, wie gut der Stoff ist.
 
 Schlagworte: Seltenes Wort
 
@@ -304,16 +290,15 @@ Schlagworte: Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **„Sie *schrieben* darauf“** (wajichtewu, וַיִּכְתְּבוּ; michtaw, מִכְתַּב): In 28,36 hieß es „graviere“. Jetzt wird klar, dass es Buchstaben sind. Das Nomen *michtaw*, „Schrift“, steht in dieser Form nur noch in 32,16. Dort ist es „Gottes Schrift“ auf den Tafeln. Die Masora verbindet beide Stellen (London, Add. Ms. 21160).
+- **„Sie *schrieben* darauf“** (wajichtewu, וַיִּכְתְּבוּ; michtaw, מִכְתַּב): In 28,36 hieß es „graviere“. Jetzt wird klar, dass es Buchstaben sind. Das Nomen *michtaw*, „Schrift“, steht in dieser Form nur noch in 32,16. Dort ist es „Gottes Schrift“ auf den Tafeln.
 - **Übersetzungen:** „Das *Blatt* des Weihmals“: Buber-Rosenzweig. Das „Schauband“, nämlich das Diadem: Hirsch. „Die *Blüte* der heiligen Krone“: Propp, denn *ziz* (צִיץ) heißt auch „Blüte“.
 
-Schlagworte: Masora
 
 ## Exodus 39,31
 
 **Für Anfänger**
 
-- **„Um es anzubringen“** (latet, לָתֵת): Infinitiv von „geben“ (נתן). „Sie gaben“ und „zu geben“ kommen in einem Vers von derselben Wurzel.
+- **„Um es anzubringen“** (latet, לָתֵת): Wörtlich „zu geben“. Auch „sie gaben“ am Anfang des Verses kommt von נתן.
 
 **Für Fortgeschrittene**
 
@@ -324,7 +309,7 @@ Schlagworte: Masora
 
 **Für Anfänger**
 
-- **„Vollendet wurde“** (wattechel, וַתֵּכֶל): Kal von כלה, „zu Ende sein“. Die Form ist weiblich, denn das Subjekt ist „die ganze Arbeit“ (awoda). Das He am Ende ist weggefallen. Raschbam vergleicht *watterew* in Genesis 43,34, das ebenso gebildet ist.
+- **„Vollendet wurde“** (wattechel, וַתֵּכֶל): Von כלה, „zu Ende sein“. Was vollendet wurde, folgt danach: „die ganze Arbeit“ (awoda).
 
 **Für Fortgeschrittene**
 
@@ -343,7 +328,6 @@ Schlagworte: Schöpfung · Leitwort
 **Für Fortgeschrittene**
 
 - **Geschrieben und gelesen:** Geschrieben ist בריחו, der Form nach „sein Riegel“. Gelesen wird „seine Riegel“ (berichaw, בְּרִיחָיו). Es waren fünf an jeder Wand (26,26 und 26,27).
-- **„Die Wohnung … das Zelt“** (et ha-mischkan, אֶת הַמִּשְׁכָּן; et ha-ohel, אֶת הָאֹהֶל): „Wohnung“ steht vorn als Name für das Ganze. Dann folgen die Teile, und jeder bekommt ein eigenes *et*.
 
 Schlagworte: Ketiv und Qere
 
@@ -351,11 +335,7 @@ Schlagworte: Ketiv und Qere
 
 **Für Anfänger**
 
-- **„Vorhang der Abschirmung“** (parochet ha-masach, פָּרֹכֶת הַמָּסָךְ): Beide Wörter für „Vorhang“ in einem. *Masach* allein heißt der Vorhang am Eingang (26,36). Hier beschreibt es, was die *parochet* tut: Sie schirmt ab.
-
-**Für Fortgeschrittene**
-
-- **Zwei Schreibungen:** „Häute von“ steht im selben Vers einmal mit Waw (orot, עוֹרֹת) und einmal ohne (עֹרֹת). Am Sinn ändert das nichts. Zu *tachasch* siehe 25,5.
+- **„Vorhang der Abschirmung“** (parochet ha-masach, פָּרֹכֶת הַמָּסָךְ): Beide Wörter für „Vorhang“ in einem. *Masach* allein heißt der Vorhang am Eingang (26,36). Hier beschreibt es, was die *parochet* tut: Sie schirmt ab. Zu *tachasch* siehe 25,5.
 
 ## Exodus 39,35
 
@@ -367,7 +347,7 @@ Schlagworte: Ketiv und Qere
 
 **Für Anfänger**
 
-- **„Das Brot des Angesichts“** (lechem ha-panim, לֶחֶם הַפָּנִים): Mit Artikel. In 25,30 stand es ohne, *lechem panim*. Dort wurde das Brot eingeführt, jetzt ist es ein fester Begriff. „Alle seine Geräte“ folgt hier ohne „und“, der samaritanische Text setzt es dazu.
+- **„Das Brot des Angesichts“** (lechem ha-panim, לֶחֶם הַפָּנִים): Mit Artikel. In 25,30 stand es ohne, *lechem panim*. Dort wurde das Brot eingeführt, jetzt ist es ein fester Begriff.
 
 ## Exodus 39,37
 
@@ -377,8 +357,7 @@ Schlagworte: Ketiv und Qere
 
 **Für Fortgeschrittene**
 
-- **Warum gerade „Reihe“?** Luzzatto liest viel hinein: Die Lampen sollten nicht nur leuchten, sondern in festlicher Ordnung das Haus ehren. Propp erwägt einen anderen Sinn, „herrichten“, also Öl füllen und den Docht putzen.
-- **Übersetzungen:** „Lampen der Ordnung“ oder „der Reihe nach“: Hirsch, Alter, Propp, die NJPS. „Darrichtung“: Buber-Rosenzweig.
+- **Warum gerade „Reihe“?** Luzzatto liest viel hinein: Die Lampen sollten nicht nur leuchten, sondern in festlicher Ordnung das Haus ehren. Propp erwägt einen anderen Sinn, „herrichten“, also Öl füllen und den Docht putzen. Ähnlich wohl Buber-Rosenzweig („Darrichtung“).
 
 Schlagworte: Licht
 
@@ -386,13 +365,13 @@ Schlagworte: Licht
 
 **Für Anfänger**
 
-- **„Der goldene Altar“** (misbach ha-sahaw, מִזְבַּח הַזָּהָב): Wörtlich „Altar des Goldes“. Der Räucheraltar heißt hier zum ersten Mal nach seinem Stoff. In Vers 39 steht ihm der „kupferne Altar“ gegenüber. So unterscheidet man die beiden mit einem Wort. Die übrigen drei Stücke sind aus 25,6 und 26,36 bekannt.
+- **„Der goldene Altar“** (misbach ha-sahaw, מִזְבַּח הַזָּהָב): Wörtlich „Altar des Goldes“. Der Räucheraltar heißt hier zum ersten Mal nach seinem Stoff. In Vers 39 steht ihm der „kupferne Altar“ gegenüber.
 
 ## Exodus 39,39
 
 **Für Anfänger**
 
-- **„Das kupferne Gitter, das *er* hat“** (ascher lo, אֲשֶׁר לוֹ): Das Hebräische hat kein Verb für „haben“. „Das ihm“ heißt „das zu ihm gehört“. „Ihm“ meint den Altar, genau wie in 38,30. Mit „Becken und Gestell“ endet die Reihe der Geräte.
+- **„Das kupferne Gitter, das *er* hat“** (ascher lo, אֲשֶׁר לוֹ): Das Hebräische hat kein Verb für „haben“. „Das ihm“ heißt „das zu ihm gehört“. „Ihm“ meint den Altar.
 
 ## Exodus 39,40
 
@@ -402,13 +381,13 @@ Schlagworte: Licht
 
 **Für Fortgeschrittene**
 
-- **Einmal „ihre“, einmal „seine“:** „Ihre Säulen, ihre Sockel“ (ammudeha, עַמֻּדֶיהָ; adaneha, אֲדָנֶיהָ) haben weibliche Endungen, „seine Seile“ eine männliche, „ihre Pflöcke“ (jetedoteha, יְתֵדֹתֶיהָ) wieder eine weibliche. Alle meinen wohl den Hof, denn *chazer* kommt in beiden Geschlechtern vor. Der samaritanische Text hat überall die weibliche Form.
+- **Einmal „ihre“, einmal „seine“:** „Ihre Säulen, ihre Sockel“ (ammudeha, עַמֻּדֶיהָ; adaneha, אֲדָנֶיהָ) haben weibliche Endungen, „seine Seile“ eine männliche. Alle meinen wohl den Hof, denn *chazer* kommt in beiden Geschlechtern vor.
 
 ## Exodus 39,41
 
 **Für Anfänger**
 
-- **Zweimal „dienen“** (le-scharet, לְשָׁרֵת; le-chahen, לְכַהֵן): Beides Piel. Das erste gilt für jeden Dienst, auch bei Königen, das zweite nur für Priester. Es ist von *kohen*, „Priester“, gebildet. Der Vers steht Wort für Wort schon in 35,19, dort als Auftrag.
+- **Zweimal „dienen“** (le-scharet, לְשָׁרֵת; le-chahen, לְכַהֵן): Das erste gilt für jeden Dienst, auch bei Königen, das zweite nur für Priester. Es ist von *kohen*, „Priester“, gebildet. Der Vers steht Wort für Wort schon in 35,19, dort als Auftrag.
 
 ## Exodus 39,42
 
@@ -424,11 +403,12 @@ Schlagworte: Licht
 
 **Für Anfänger**
 
-- **„Mosche sah … und siehe“** (wajar, וַיַּרְא; we-hinne, וְהִנֵּה): *Hinne* zeigt, was er vor Augen hat: Sie haben es gemacht. „Sie hatten gemacht“ (asu, עָשׂוּ) steht zweimal, vor und nach dem Gebot.
+- **„Mosche sah … und siehe“** (wajar, וַיַּרְא; we-hinne, וְהִנֵּה): *Hinne* zeigt, was er vor Augen hat: Sie haben es gemacht.
 
 **Für Fortgeschrittene**
 
-- **Noch einmal die Schöpfung:** In Genesis 1,31 heißt es: „Gott *sah* alles, was er *gemacht* hatte, *und siehe*, es war sehr gut.“ Dieselben drei Wörter stehen hier, darauf achtet Cassuto. Dann folgt „er segnete sie“ (wajewarech otam, וַיְבָרֶךְ אֹתָם), genau wie in Genesis 1,22 und 1,28. Auch „Werk“ (melacha, מְלָאכָה) kommt dort vor, in 2,2. Ein Unterschied bleibt: Gott sieht sein eigenes Werk. Mosche sieht das der anderen und misst es am Gebot. An der Stelle von „sehr gut“ steht „wie der EWIGE geboten hatte“.
+- **Noch einmal die Schöpfung:** In Genesis 1,31 heißt es: „Gott *sah* alles, was er *gemacht* hatte, *und siehe*, es war sehr gut.“ Dieselben drei Wörter stehen hier, darauf achtet Cassuto. Dann folgt „er segnete sie“ (wajewarech otam, וַיְבָרֶךְ אֹתָם), genau wie in Genesis 1,22 und 1,28. Ein Unterschied bleibt: Gott sieht sein eigenes Werk. Mosche sieht das der anderen und misst es am Gebot. An der Stelle von „sehr gut“ steht „wie der EWIGE geboten hatte“.
 - **Was er sagte,** steht nicht im Vers. Raschi führt den Segen an: „Möge die Schechina auf dem Werk eurer Hände ruhen.“ A. B. Ehrlich (bei Propp) versteht „segnen“ hier als „danken“. Propp zieht den Segen vor.
 
 Schlagworte: Schöpfung · Segen
+

@@ -2,8 +2,7 @@
 
 **Für Anfänger**
 
-- **„Lass heraufsteigen!“** (haal, הַעַל): Hifil von „hinaufgehen“ (עלה), Befehl. Der Hifil heißt „machen, dass etwas heraufkommt“.
-- **„Mit deinem Stab“** (be-mattecha, בְּמַטֶּךָ): *Be-* nennt hier das Werkzeug.
+- **„Lass heraufsteigen!“** (haal, הַעַל): In dem Wort steckt „hinaufgehen“ (עלה). Hier heißt es „*mach*, dass etwas heraufkommt“.
 
 **Für Fortgeschrittene**
 
@@ -23,12 +22,10 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Der Frosch stieg herauf“** (wattaal ha-zefardea, וַתַּעַל הַצְּפַרְדֵּעַ): Einzahl. Gemeint sind alle zusammen. *Zefardea* ist weiblich, darum *wattaal* mit t-.
-- **„Er bedeckte“** (wattechas, וַתְּכַס): Piel von „bedecken“ (כסה), in der verkürzten Erzählform.
 
 **Für Fortgeschrittene**
 
 - **Ein Frosch oder viele?** Raschi zur Stelle bringt zuerst den Midrasch (Sanhedrin 67): Es war *ein* Frosch, und als man ihn schlug, sprühten Schwärme aus ihm. Dann gibt er den einfachen Sinn: Das Gewimmel wird in der Einzahl genannt, wie später bei den *kinnim*.
-- **Übersetzungen:** „Der Frosch“: Hirsch, Buber-Rosenzweig, Propp. „Die Frösche“: Alter, NJPS.
 - **Ein Punkt im Zade:** Nach dem Artikel wird der nächste Buchstabe gewöhnlich verdoppelt. Bei „die Frösche“ fehlt der Punkt dafür. Nur hier, in der Einzahl, steht er. Die Masora vermerkt: „einmalig, mit Dagesch“ (Berlin, Ms. or. quart. 9).
 
 Schlagworte: Einzahl für die Gattung
@@ -37,7 +34,7 @@ Schlagworte: Einzahl für die Gattung
 
 **Für Anfänger**
 
-- **„Sie ließen heraufsteigen“** (wajaalu, וַיַּעֲלוּ): Hifil, dieselbe Handlung wie im Befehl von Vers 1.
+- **„Sie ließen heraufsteigen“** (wajaalu, וַיַּעֲלוּ): Die Zauberer tun genau das, was Aharon in Vers 1 befohlen wurde.
 
 **Für Fortgeschrittene**
 
@@ -50,13 +47,12 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Fleht!“** (ha'tiru, הַעְתִּירוּ): Hifil von עתר, „inständig bitten“. Das Verb steht im Tanach zwanzigmal, acht davon in den Plagen.
-- **„Dass er wegnehme“** (we-jaser, וְיָסֵר): Hifil von „weichen“ (סור), also „weichen lassen“, in der Wunschform.
+- **„Fleht!“** (ha'tiru, הַעְתִּירוּ): Ein Wort für inständiges Bitten (עתר). Im Tanach steht es zwanzigmal, acht davon in den Plagen.
+- **„Dass er wegnehme“** (we-jaser, וְיָסֵר): Wörtlich „und er lasse weichen“. In dem Wort steckt „weichen“ (סור). Das „und“ gibt hier den Inhalt der Bitte an.
 
 **Für Fortgeschrittene**
 
-- **„Fleht, *und* er nehme weg“:** Nach einem Befehl gibt „und“ mit Wunschform oft den *Inhalt* der Bitte an: „fleht, *dass* er wegnimmt“ (Joüon S. 353 und 612, Waltke S. 577, Merwe S. 198).
-- **„So will ich ziehen lassen“** (wa'aschallecha, וַאֲשַׁלְּחָה): Mit der Endung *-a* drückt die Form einen Entschluss aus. In 5,2 sagte Pharao noch, er kenne den EWIGEN nicht. Jetzt nennt er selbst den Namen.
+- **„So will ich ziehen lassen“** (wa'aschallecha, וַאֲשַׁלְּחָה): Die Endung *-a* drückt einen Entschluss aus. In 5,2 sagte Pharao noch, er kenne den EWIGEN nicht. Jetzt nennt er selbst den Namen.
 
 Schlagworte: Satzbau
 
@@ -65,14 +61,15 @@ Schlagworte: Satzbau
 **Für Anfänger**
 
 - **„Auf wann?“** (le-mataj, לְמָתַי): *Mataj* heißt „wann“. Mit *le-* ist die Frist gemeint. Raschi zur Stelle erklärt: Mosche betet *sofort*. Pharao soll sagen, für welchen Tag die Bitte erfüllt werden soll.
-- **„Auszurotten“** (lehachrit, לְהַכְרִית): Hifil von „abschneiden“ (כרת).
+- **„Auszurotten“** (lehachrit, לְהַכְרִית): In dem Wort steckt „abschneiden“ (כרת).
 
 **Für Fortgeschrittene**
 
-- **„Rühme dich über mich“** (hitpa'er alaj, הִתְפָּאֵר עָלַי): Hitpael von פאר, „sich herrlich zeigen“. Mit *al* heißt es sonst „sich brüsten gegen“: Jisrael gegen Gott in Richter 7,2, die Axt gegen den, der sie führt, in Jesaja 10,15. Als Befehl an einen König klingt das seltsam.
-- **Erste Deutung, eine Herausforderung:** Raschi: Zeig dich klug und verlange etwas so Großes, dass ich es nicht kann.
-- **Zweite Deutung, eine Höflichkeit:** Cassuto und Alter: Dir gebührt der Vorrang, bestimme die Stunde. HALOT hält die Worte für eine feste Wendung der Hofsprache. Die Peschitta umschreibt: „Erbitte dir eine Zeit.“ Propp hört in der Höflichkeit gespielte Demut. **Davon hängt ab, ob Mosche den König reizt oder ihm Ehre erweist.**
-- **Übersetzungen:** Ruhm *über* mich: Hirsch, Alter, NJPS. Ruhm *an* mir: Buber-Rosenzweig. „Nimm dir die *Ehre*“ oder „übernimm die Führung“: Propp. Sarna umschreibt: „Ich füge mich dir.“ „Bestimme mir“ (τάξαι πρός με): Septuaginta. „Fordere eine Machttat, setze dir eine Zeit“: Targum Onkelos.
+- **„Rühme dich über mich“** (hitpa'er alaj, הִתְפָּאֵר עָלַי): Von פאר, „sich herrlich zeigen“. Mit *al* heißt es sonst „sich brüsten gegen“: Jisrael gegen Gott in Richter 7,2, die Axt gegen den, der sie führt, in Jesaja 10,15. Als Wort an einen König klingt das seltsam.
+  - *Eine Herausforderung:* Raschi: Zeig dich klug und verlange etwas so Großes, dass ich es nicht kann.
+  - *Eine Höflichkeit:* Cassuto und Alter: Dir gebührt der Vorrang, bestimme die Stunde. HALOT hält die Worte für eine Wendung der Hofsprache. Propp hört gespielte Demut.
+  - **Davon hängt ab, ob Mosche den König reizt oder ihm Ehre erweist.**
+- **Übersetzungen:** Ruhm *über* mich: Hirsch, Alter, NJPS. Ruhm *an* mir: Buber-Rosenzweig. Alte Übersetzer umschreiben: „Bestimme mir“ (τάξαι πρός με) in der Septuaginta, „Erbitte dir eine Zeit“ in der Peschitta, „Fordere eine Machttat“ im Targum Onkelos.
 
 Schlagworte: Übersetzungsfrage · Redewendung
 
@@ -101,12 +98,11 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Sie werden weichen“** (we-saru, וְסָרוּ): Kal von סור. In Vers 4 stand der Hifil „er lasse weichen“.
-- **„Sie werden übrig bleiben“** (tischa'arna, תִּשָּׁאַרְנָה): Nifal von שאר. Die Endung *-na* zeigt die weibliche Mehrzahl.
+- **„Sie werden weichen“** (we-saru, וְסָרוּ): Mosche nimmt Pharaos Wort aus Vers 4 auf: „er lasse *weichen*“.
 
 **Für Fortgeschrittene**
 
-- **„Nur im Nil“** (rak ba-je'or, רַק בַּיְאֹר): *Rak* schränkt die Zusage davor ein (Waltke S. 669). Mosche sagt „weichen“, nicht „sterben“. Alter bemerkt: Von den Haufen toter Tiere in Vers 10 erfährt Pharao erst, als sie daliegen.
+- **„Nur im Nil“** (rak ba-je'or, רַק בַּיְאֹר): *Rak* schränkt die Zusage ein. Mosche sagt „weichen“, nicht „sterben“. Alter bemerkt: Von den Haufen toter Tiere in Vers 10 erfährt Pharao erst, als sie daliegen.
 
 ## Exodus 8,8
 
@@ -117,8 +113,10 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„*Was* er Pharao gesetzt hatte“** (ascher sam le-par'o, אֲשֶׁר־שָׂם לְפַרְעֹה): Der Nebensatz kann an „Frösche“ hängen: die Frösche, die *Gott* über Pharao gebracht hatte. Er kann auch an *dawar* hängen: das Wort, das *Mosche* Pharao gegeben hatte. Hoffmann zieht das Zweite vor. Cassuto und Propp lassen beides zu. **Davon hängt ab, ob Mosche wegen der Plage schreit oder wegen seines Versprechens.**
-- **Übersetzungen:** Die *Frösche*, die Gott gebracht hatte: Alter, NJPS. Das *Wort* oder Versprechen: Hirsch. Offen: Buber-Rosenzweig („angesetzt“).
+- **„*Was* er Pharao gesetzt hatte“** (ascher sam le-par'o, אֲשֶׁר־שָׂם לְפַרְעֹה):
+  - *Die Frösche,* die *Gott* über Pharao gebracht hatte: Alter, NJPS.
+  - *Das Wort* (dawar), das *Mosche* Pharao gegeben hatte: Hirsch, Hoffmann.
+  - Cassuto und Propp lassen beides zu. **Davon hängt ab, ob Mosche wegen der Plage schreit oder wegen seines Versprechens.**
 
 Schlagworte: Übersetzungsfrage · Satzbau
 
@@ -139,12 +137,11 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Haufen um Haufen“** (chomarim chomarim, חֳמָרִם חֳמָרִם): Das verdoppelte Nomen bedeutet eine große Menge: „unzählige Haufen“ (Joüon S. 468, Waltke S. 119).
+- **„Haufen um Haufen“** (chomarim chomarim, חֳמָרִם חֳמָרִם): Das Wort steht doppelt. So malt das Hebräische eine große Menge: „unzählige Haufen“.
 - **„Es stank“** (wattiw'asch, וַתִּבְאַשׁ): Dasselbe Verb wie beim Nil in 7,21.
 
 **Für Fortgeschrittene**
 
-- **Wer häufte?** „*Sie* schichteten auf“ (wajizberu, וַיִּצְבְּרוּ) hat kein Subjekt. Gemeint sind die Leute, wie unser „man“. So übersetzen es Buber-Rosenzweig.
 - **Der Gestank kehrt zurück:** In 5,21 klagten die Aufseher Jisraels, Mosche habe sie bei Pharao „stinkend gemacht“, mit derselben Wurzel. Jetzt stinkt es in Mizrajim, bemerkt Cassuto.
 
 Schlagworte: Verdopplung · Leitwort
@@ -157,9 +154,9 @@ Schlagworte: Verdopplung · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Und schwer machen“** (we-hachbed, וְהַכְבֵּד): Man erwartet „und er machte schwer“. Hier steht der bloße Infinitiv. Er setzt das Verb davor fort (Joüon S. 401, Waltke S. 597). Raschi zur Stelle vergleicht Genesis 12,9. Der samaritanische Text hat die gewöhnliche Form (siehe unten).
+- **„Und schwer machen“** (we-hachbed, וְהַכְבֵּד): Man erwartet „und er machte schwer“. Hier steht der bloße Infinitiv. Er setzt das Verb davor fort (Joüon S. 401, Waltke S. 597). Der samaritanische Text hat die gewöhnliche Form (siehe unten).
 - **Jetzt handelt Pharao selbst:** Raschbam sieht hier einen Schritt. Bisher wurde das Herz von selbst fest. Nun, nach der Erleichterung, *macht* er es schwer.
-- **Übersetzungen:** Pharao *macht* sein Herz schwer: Targum Onkelos, Buber-Rosenzweig, Alter, Propp. Er *wurde* störrisch: NJPS. Er *sieht*, dass sein Herz wieder fest wird: Hirsch.
+- **Übersetzungen:** Pharao *macht* sein Herz schwer: so die meisten. Er *wurde* störrisch: NJPS. Er *sieht*, dass sein Herz wieder fest wird: Hirsch.
 
 **Für Profis**
 
@@ -174,14 +171,17 @@ Schlagworte: Infinitiv · Leitwort · Textvarianten
 
 **Für Anfänger**
 
-- **„Schlag!“** (hach, הַךְ): Kurzer Befehl von נכה, Hifil. Das Nun am Anfang und das He am Ende sind weggefallen.
+- **„Schlag!“** (hach, הַךְ): Ein ganz kurzer Befehl. Von der Wurzel „schlagen“ (נכה) ist nur das Kaf übrig.
 - **„Staub der Erde“** (afar ha-arez, עֲפַר הָאָרֶץ): In Genesis 13,16 ist er das Bild für das Unzählbare.
 
 **Für Fortgeschrittene**
 
-- **Läuse oder Mücken?** (kinnim, כִּנִּם) Das Wort steht im Tanach fast nur bei dieser Plage und in Psalm 105,31. Alte Zeugen gehen auseinander. Für *Läuse* stehen die Targume, die Peschitta und Josephus (φθεῖρες). Raschbam denkt an Läuse und Flöhe. Auch im späteren Hebräisch ist die *kinna* eine Laus. Für *Mücken* (σκνῖφες) stehen Septuaginta und Philo, und so entscheidet HALOT. Vers 13 sagt nur, dass sie „an Mensch und Vieh“ sitzen. Das passt auf beide. Luzzatto vermittelt: Zuerst meinte das Wort ein ägyptisches Insekt, später ging es auf die Laus über. **Davon hängt ab, ob sich die Plage an den Körper heftet oder durch die Luft kommt.**
-- **Übersetzungen:** „Laus“: Targum Onkelos, Alter, Propp, NJPS. „Mücken“: Buber-Rosenzweig, HALOT. „Ungeziefer“: Hirsch. Propp nennt noch einen Vorschlag von B. Jacob: *Sandflöhe*, denn sie kommen aus dem Staub.
-- **Herkunft von „kinnim“** (כִּנִּם): Unsicher. HALOT erwägt ein arabisches Wort für „summen“.
+- **Läuse oder Mücken?** (kinnim, כִּנִּם): Das Wort steht im Tanach fast nur bei dieser Plage und in Psalm 105,31.
+  - *Läuse:* Targume, Peschitta, Josephus (φθεῖρες). Raschbam denkt an Läuse und Flöhe. Auch im späteren Hebräisch ist die *kinna* eine Laus.
+  - *Mücken* (σκνῖφες): Septuaginta, Philo, HALOT. HALOT erwägt ein arabisches Wort für „summen“.
+  - Luzzatto vermittelt: Zuerst meinte das Wort ein ägyptisches Insekt, später ging es auf die Laus über. Vers 13 sagt nur, dass sie „an Mensch und Vieh“ sitzen. Das passt auf beide.
+  - **Davon hängt ab, ob sich die Plage an den Körper heftet oder durch die Luft kommt.**
+- **Übersetzungen:** „Laus“: Alter, Propp, NJPS. „Mücken“: Buber-Rosenzweig. „Ungeziefer“: Hirsch. Propp nennt noch einen Vorschlag von B. Jacob: *Sandflöhe*, denn sie kommen aus dem Staub.
 
 Schlagworte: Tiere · Übersetzungsfrage · Herkunft
 
@@ -189,11 +189,11 @@ Schlagworte: Tiere · Übersetzungsfrage · Herkunft
 
 **Für Anfänger**
 
-- **„An Mensch und Vieh“** (ba-adam u-wa-behema, בָּאָדָם וּבַבְּהֵמָה): Beide Wörter in der Einzahl mit Artikel. Sie nennen die ganze Gattung.
+- **„An Mensch und Vieh“** (ba-adam u-wa-behema, בָּאָדָם וּבַבְּהֵמָה): Beide Wörter stehen in der Einzahl. Gemeint sind alle Menschen und alle Tiere.
 
 **Für Fortgeschrittene**
 
-- **Zwei Formen für dieselben Tiere:** Erst *ha-kinnam* (הַכִּנָּם) mit weiblicher Einzahl *wattehi*, „*sie* war“, dann *kinnim* (כִנִּים) als Mehrzahl. *Kinnam* fasst sie als Masse zusammen: „das Ungeziefer“. Raschi zur Stelle erklärt: „das Gewimmel“. Raschbam vergleicht die Endung *-am* mit *rekam*, „leer“. HALOT lässt offen, ob das Mem Endung ist oder zur Wurzel gehört. Der samaritanische Text gleicht aus.
+- **Zwei Formen für dieselben Tiere:** Erst *ha-kinnam* (הַכִּנָּם) mit der Einzahl *wattehi*, „*sie* war“, dann *kinnim* (כִנִּים) als Mehrzahl. *Kinnam* fasst sie als Masse zusammen. Raschi zur Stelle: „das Gewimmel“. Raschbam vergleicht die Endung *-am* mit *rekam*, „leer“. HALOT lässt offen, ob das Mem Endung ist oder zur Wurzel gehört.
 - **„*Aller* Staub“** (kol afar, כָּל־עֲפַר): Luzzatto und Cassuto verstehen eine Übertreibung: Es waren so viele, dass es so aussah.
 
 **Für Profis**
@@ -209,12 +209,14 @@ Schlagworte: Seltene Formen · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie konnten nicht“** (we-lo jacholu, וְלֹא יָכֹלוּ): Kal von „können“ (יכל). Das lange o steht, weil hier ein Einschnitt im Vers ist (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
+- **„Sie konnten nicht“** (we-lo jacholu, וְלֹא יָכֹלוּ): Zum ersten Mal versagen die Zauberer. Das lange o steht, weil hier ein Einschnitt im Vers ist (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 **Für Fortgeschrittene**
 
-- **„Hervorbringen“ oder „fortschaffen“?** (lehozi, לְהוֹצִיא) Der Hifil von „hinausgehen“ heißt nur „herausbringen“. Für „hervorbringen“ spricht „sie taten *ebenso*“, denn so hieß es auch bei Blut und Fröschen. So verstehen Raschi zur Stelle, Ramban und Luzzatto. Ramban begründet: Aus Staub Leben zu schaffen, vermag nur der Schöpfer. Für „fortschaffen“ spricht der Schluss: „… und die *kinnim* waren an Mensch und Vieh“, sie blieben also. So Cassuto und Alter. **Davon hängt ab, ob die Zauberer am Nachmachen scheitern oder am Helfen.**
-- **Übersetzungen:** „Hervorbringen“: Propp, NJPS. „Fortschaffen“, „hinwegführen“: Hirsch, Buber-Rosenzweig, Alter. Alter findet das fast komisch: Erst meint man, sie ahmten die Plage wieder nach. Dann merkt man, dass sie sie loswerden wollen.
+- **„Hervorbringen“ oder „fortschaffen“?** (lehozi, לְהוֹצִיא): Das Wort heißt nur „herausbringen“.
+  - *„Hervorbringen“:* Raschi zur Stelle, Ramban, Luzzatto, Propp, NJPS. Dafür spricht „sie taten *ebenso*“, denn so hieß es auch bei Blut und Fröschen. Ramban: Aus Staub Leben zu schaffen, vermag nur der Schöpfer.
+  - *„Fortschaffen“:* Cassuto, Hirsch, Buber-Rosenzweig, Alter. Dafür spricht der Schluss: „… und die *kinnim* waren an Mensch und Vieh“, sie blieben also. Alter findet das fast komisch: Erst meint man, sie ahmten die Plage wieder nach.
+  - **Davon hängt ab, ob die Zauberer am Nachmachen scheitern oder am Helfen.**
 
 Schlagworte: Übersetzungsfrage
 
@@ -222,12 +224,12 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ein Finger Gottes ist das“** (ezba elohim hi, אֶצְבַּע אֱלֹהִים הִוא): Satz ohne Verb. Das Fürwort „sie“ steht am Ende. Geschrieben ist es wie *hu*, „er“, gelesen wird *hi*, „sie“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
+- **„Ein Finger Gottes ist das“** (ezba elohim hi, אֶצְבַּע אֱלֹהִים הִוא): Ein Satz ohne Verb, am Ende steht „sie“. Geschrieben ist es wie *hu*, „er“, gelesen wird *hi*, „sie“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
 
 **Für Fortgeschrittene**
 
 - **Wie viel geben sie zu?** Sie sagen *elohim*, nicht den Namen, und „Finger“, nicht „Hand“. Cassuto hört ein halbes Eingeständnis: Eine höhere Macht hat nachgeholfen. Raschbam versteht: eine Landplage von höherer Macht, keine Zauberei der beiden. Raschi zur Stelle hört das volle Bekenntnis: Es kommt von Gott. In 31,18 schreibt der „Finger Gottes“ die Tafeln.
-- **Übersetzungen:** „Finger *Gottes*“: Hirsch, Alter, NJPS. „Finger *eines* Gottes“: Buber-Rosenzweig. „Ein *göttlicher* Finger“, also irgendeine höhere Macht: Propp. „Ein Schlag vom EWIGEN“: Targum Onkelos.
+- **Übersetzungen:** „Finger *Gottes*“: Hirsch, Alter, NJPS. „Finger *eines* Gottes“, also irgendeine höhere Macht: Buber-Rosenzweig, ähnlich Propp. „Ein Schlag vom EWIGEN“: Targum Onkelos.
 - **„Er hörte nicht auf *sie*“:** Der Refrain meint Mosche und Aharon. Nach diesem Satz hört man auch: nicht einmal auf seine eigenen Leute.
 
 Schlagworte: Übersetzungsfrage
@@ -236,8 +238,8 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Mach dich früh auf“** (haschkem, הַשְׁכֵּם): Das Verb steht nur im Hifil. Zusammen mit „am Morgen“ heißt es „früh aufstehen“.
-- **„Stell dich hin“** (we-hitjazzew, וְהִתְיַצֵּב): Hitpael von יצב. In 7,15 stand an dieser Stelle das verwandte *nizzawta*.
+- **„Mach dich früh auf“** (haschkem, הַשְׁכֵּם): Zusammen mit „am Morgen“ heißt es „früh aufstehen“.
+- **„Stell dich hin“** (we-hitjazzew, וְהִתְיַצֵּב): In 7,15 stand an dieser Stelle das verwandte *nizzawta*. Wieder soll Mosche Pharao am Wasser abpassen.
 
 **Für Fortgeschrittene**
 
@@ -247,15 +249,16 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Schickst du nicht, so schicke ich“** (meschalleach, מְשַׁלֵּחַ; maschliach, מַשְׁלִיחַ): Zweimal dieselbe Wurzel. Erst Piel, „freilassen“, dann der seltene Hifil, „loslassen auf jemanden“. Raschi zur Stelle: „aufhetzen“. Im Deutschen bildet es Buber-Rosenzweig nach: „Schickst du … schicke nun ich“.
+- **„Schickst du nicht, so schicke ich“** (meschalleach, מְשַׁלֵּחַ; maschliach, מַשְׁלִיחַ): Zweimal steckt „schicken“ darin. Zuerst heißt es „freilassen“, dann „loslassen *auf* jemanden“. Raschi zur Stelle: „aufhetzen“.
 
 **Für Fortgeschrittene**
 
-- **Was ist der *arow*?** (ha-arow, הֶעָרֹב) Das Wort steht nur bei dieser Plage, hier und in zwei Psalmen, immer in der Einzahl. Meist leitet man es von ערב, „mischen“, ab: ein „Gemisch“, aber wovon?
-- **Wilde Tiere:** Raschi: Raubtiere, Schlangen und Skorpione durcheinander. Dafür spricht Psalm 78,45: Der *arow* „fraß sie“.
-- **Stechende Fliegen:** So die Septuaginta („Hundsfliege“ (κυνόμυιαν)). Dafür spricht, dass er in die Häuser dringt und in Vers 27 „nicht eines“ übrig bleibt. HALOT nennt die Grundbedeutung unsicher und schwankt zwischen Ungeziefer und einer Fliegenart.
-- **Wölfe:** Raschbam denkt an *erew*, „Abend“, die Zeit, in der sie jagen. **Davon hängt ab, ob die Plage lästig ist oder tödlich.**
-- **Übersetzungen:** „Wüstentier“: Hirsch. „Geziefer“: Buber-Rosenzweig. *Schwärme von Insekten*: NJPS. Eine *Horde*, die offenlässt, wovon: Alter. Unübersetzt: Propp. Er denkt an stechende Insekten: Auch sie können „fressen“, ohne zu töten. „Gemisch von allerlei Art“: Peschitta. „Raben“ (κόρακα), nach *orew*: eine griechische Übersetzung der Samaritaner. Propp meint, das passe nicht in die Erzählung.
+- **Was ist der *arow*?** (ha-arow, הֶעָרֹב): Das Wort steht nur bei dieser Plage, hier und in zwei Psalmen, immer in der Einzahl. Meist leitet man es von ערב, „mischen“, ab: ein „Gemisch“, aber wovon?
+  - *Wilde Tiere:* Raschi: Raubtiere, Schlangen und Skorpione durcheinander. Dafür spricht Psalm 78,45: Der *arow* „fraß sie“.
+  - *Stechende Fliegen:* So die Septuaginta („Hundsfliege“ (κυνόμυιαν)). Dafür spricht, dass er in die Häuser dringt und in Vers 27 „nicht eines“ übrig bleibt. HALOT schwankt zwischen Ungeziefer und einer Fliegenart.
+  - *Wölfe:* Raschbam denkt an *erew*, „Abend“, die Zeit, in der sie jagen.
+  - **Davon hängt ab, ob die Plage lästig ist oder tödlich.**
+- **Übersetzungen:** „Wüstentier“: Hirsch. „Geziefer“: Buber-Rosenzweig. *Schwärme von Insekten*: NJPS, ähnlich Propp: Auch Insekten können „fressen“, ohne zu töten. Eine *Horde*, die offenlässt, wovon: Alter. „Raben“ (κόρακα), nach *orew*: eine griechische Übersetzung der Samaritaner.
 
 Schlagworte: Tiere · Übersetzungsfrage · Wortspiel
 
@@ -263,13 +266,14 @@ Schlagworte: Tiere · Übersetzungsfrage · Wortspiel
 
 **Für Anfänger**
 
-- **„Ich werde aussondern“** (we-hifleti, וְהִפְלֵיתִי): Hifil von פלה, „besonders behandeln“. Raschi zur Stelle: „ich werde trennen“. Das Verb kehrt in 9,4 und 11,7 wieder.
-- **„Sodass dort kein *arow* ist“** (lewilti hejot, לְבִלְתִּי הֱיוֹת): Verneinter Infinitiv von „sein“.
+- **„Ich werde aussondern“** (we-hifleti, וְהִפְלֵיתִי): Raschi zur Stelle: „ich werde trennen“. Das Verb kehrt in 9,4 und 11,7 wieder.
 
 **Für Fortgeschrittene**
 
-- **„Mitten im *Land*“ oder „auf der *Erde*“?** (be-kerew ha-arez, בְּקֶרֶב הָאָרֶץ) *Arez* heißt beides. Raschi: Gott thront im Himmel, doch sein Beschluss gilt hier unten. Hoffmann hört auch das Land: Der EWIGE ist selbst in Mizrajim zugegen. **Davon hängt ab, ob der Satz Gottes Nähe meint oder seine Herrschaft über die Welt.**
-- **Übersetzungen:** „*Land*“: Buber-Rosenzweig, Alter, Propp, NJPS. „*Erde*“: Hirsch. „Herr der *ganzen* Erde“ (κύριος πάσης τῆς γῆς): Septuaginta. Propp vermutet, dass es die Übersetzer störte, Gott auf ein einziges Land zu begrenzen.
+- **„Mitten im *Land*“ oder „auf der *Erde*“?** (be-kerew ha-arez, בְּקֶרֶב הָאָרֶץ): *Arez* heißt beides.
+  - *„Erde“:* Hirsch, Raschi: Gott thront im Himmel, doch sein Beschluss gilt hier unten. Die Septuaginta sagt „Herr der *ganzen* Erde“ (κύριος πάσης τῆς γῆς). Propp vermutet, dass es sie störte, Gott auf ein Land zu begrenzen.
+  - *„Land“:* so die meisten. Hoffmann hört beides: Der EWIGE ist selbst in Mizrajim zugegen.
+  - **Davon hängt ab, ob der Satz Gottes Nähe meint oder seine Herrschaft über die Welt.**
 - **Herkunft von „Goschen“** (גֹּשֶׁן): Nach Sarna ist der Name in ägyptischen Texten nicht belegt. Er hält ihn für semitisch und denkt an *gusch*, „Erdklumpen“.
 
 Schlagworte: Übersetzungsfrage · Ortsnamen
@@ -282,9 +286,10 @@ Schlagworte: Übersetzungsfrage · Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Erlösung“ oder „Unterschied“?** (fedut, פְדֻת) *Pedut* kommt von „auslösen, freikaufen“ (פדה). An den drei anderen Stellen, Jesaja 50,2, Psalm 111,9 und 130,7, heißt es „Erlösung“. Der Zusammenhang verlangt aber „Trennung“, wie „ich werde aussondern“ in Vers 18. So geben es die Septuaginta (διαστολήν) und die Peschitta wieder. Ob sie ein anderes Wort vor sich hatten, ist umstritten (siehe unten). HALOT nennt den Text unsicher.
-- **Wie man das Wort retten kann:** Raschbam erklärt: Jede Rettung ist eine Trennung des einen vom anderen. Alter und Propp gehen den umgekehrten Weg: Das „zwischen“ sagt schon, dass getrennt wird. *Pedut* fügt hinzu, *wodurch*, nämlich durch Jisraels Verschonung. Sarna lässt die Frage ungelöst. **Davon hängt ab, ob der Vers nur eine Grenze zieht oder schon von der Erlösung spricht.**
-- **Übersetzungen:** „Erlösung“: Targum Onkelos, Hirsch, Propp. „Abgeltung“ oder *Lösegeld*: Buber-Rosenzweig, Alter. *Unterschied*: NJPS.
+- **„Erlösung“ oder „Unterschied“?** (fedut, פְדֻת): *Pedut* kommt von „auslösen, freikaufen“ (פדה). An den drei anderen Stellen, Jesaja 50,2, Psalm 111,9 und 130,7, heißt es „Erlösung“.
+  - *„Unterschied“:* Das verlangt der Zusammenhang, wie „ich werde aussondern“ in Vers 18. So Septuaginta (διαστολήν), Peschitta, NJPS. Ob sie ein anderes Wort vor sich hatten, ist umstritten (siehe unten).
+  - *„Erlösung“:* Targum Onkelos, Hirsch, Propp. Raschbam erklärt: Jede Rettung ist eine Trennung des einen vom anderen. Alter und Propp: Das „zwischen“ sagt schon, *dass* getrennt wird. *Pedut* fügt hinzu, *wodurch*, nämlich durch Jisraels Verschonung.
+  - **Davon hängt ab, ob der Vers nur eine Grenze zieht oder schon von der Erlösung spricht.**
 
 **Für Profis**
 
@@ -300,11 +305,10 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Ein schwerer *arow*“** (arow kawed, עָרֹב כָּבֵד): „Schwer“ heißt hier „zahlreich“. Es ist dasselbe Wort wie für Pharaos „schweres“ Herz in 7,14.
-- **„In das Haus Pharaos“** (beta far'o, בֵּיתָה פַרְעֹה): Die Richtungsendung *-a* steht am ersten Wort der Kette.
 
 **Für Fortgeschrittene**
 
-- **„Es verdarb“** (tischachet, תִּשָּׁחֵת): Nifal *Imperfekt*, mitten in der Erzählung. Raschi zur Stelle deutet es als Vergangenheit. Das Imperfekt kann zeigen, dass es andauerte: Das Land ging mehr und mehr zugrunde. Hirsch übersetzt: „*wollte* … zu Grunde gehen“. Der samaritanische Text hat die gewöhnliche Erzählform (siehe unten).
+- **„Es verdarb“** (tischachet, תִּשָּׁחֵת): Mitten in der Erzählung steht ein *Imperfekt*. Raschi zur Stelle deutet es als Vergangenheit. Das Imperfekt kann zeigen, dass es andauerte: Das Land ging mehr und mehr zugrunde. Der samaritanische Text hat die gewöhnliche Erzählform (siehe unten).
 
 **Für Profis**
 
@@ -320,23 +324,25 @@ Schlagworte: Zeitformen · Leitwort · Textvarianten
 **Für Anfänger**
 
 - **„Geht, opfert!“** (lechu siwchu, לְכוּ זִבְחוּ): Zwei Befehle ohne „und“. „Geht“ ist hier fast nur ein „nun denn“, denn weggehen sollen sie gerade nicht.
+- **Das letzte Wort zählt** (ba-arez, בָּאָרֶץ): „Im Land“. Cassuto: Es nimmt fast alles zurück, was davor zugestanden wird.
 
 **Für Fortgeschrittene**
 
-- **Das letzte Wort zählt** (ba-arez, בָּאָרֶץ): „Im Land“. Cassuto: Es nimmt fast alles zurück, was davor zugestanden wird.
 - **„Eurem Gott“** (lelohechem, לֵאלֹהֵיכֶם): In Vers 4 hatte Pharao noch den Namen ausgesprochen. In Vers 24 wird er ihn wieder nennen.
 
 ## Exodus 8,22
 
 **Für Anfänger**
 
-- **„Es ist nicht angebracht“** (lo nachon, לֹא נָכוֹן): Partizip Nifal von כון, „fest stehen“. Mit Infinitiv heißt es „zulässig, richtig“.
+- **„Es ist nicht angebracht“** (lo nachon, לֹא נָכוֹן): In dem Wort steckt „fest stehen“ (כון). Hier heißt es „zulässig, richtig“.
 - **„Werden sie uns nicht steinigen?“** (we-lo jiskelunu, וְלֹא יִסְקְלֻנוּ): Eine Frage ohne Fragewort. Raschi zur Stelle merkt an: „im Ton der Verwunderung“.
 
 **Für Fortgeschrittene**
 
-- **„Der Gräuel Mizrajims“** (to'awat mizrajim, תּוֹעֲבַת מִצְרַיִם): Die Verbindung zweier Nomen ist mehrdeutig. Erste Deutung: die *Götter* der Ägypter, von Mosche verächtlich so genannt. Raschi vergleicht „der Gräuel der Söhne Ammons“ in 2 Könige 23,13. Zweite Deutung: das, was die Ägypter *verabscheuen*, nämlich dieses Opfer. So Raschi an zweiter Stelle und Raschbam. So steht der Ausdruck in Genesis 46,34 von den Schafhirten. Sarna hält die Doppeldeutigkeit für gewollt. **Davon hängt ab, ob Mosche fürchtet, ihre Götter zu verletzen oder ihren Ekel zu wecken.**
-- **Übersetzungen:** Tiere, die sie *verehren*: Targum Onkelos. Was sie *verabscheuen*: Hirsch, Buber-Rosenzweig. Was für sie *unantastbar* ist: NJPS. Wörtlich „der Gräuel Mizrajims“: Alter, Propp. Alter denkt an Rinder oder andere Tiere, die den Ägyptern als Opfer verboten waren.
+- **„Der Gräuel Mizrajims“** (to'awat mizrajim, תּוֹעֲבַת מִצְרַיִם): Zwei Deutungen gibt es.
+  - *Was die Ägypter verehren:* ihre Götter, von Mosche verächtlich so genannt. So Targum Onkelos. Raschi vergleicht „der Gräuel der Söhne Ammons“ in 2 Könige 23,13.
+  - *Was sie verabscheuen:* nämlich dieses Opfer. So Raschi an zweiter Stelle, Raschbam, Hirsch, Buber-Rosenzweig. So steht der Ausdruck in Genesis 46,34 von den Schafhirten.
+  - Sarna hält die Doppeldeutigkeit für gewollt. **Davon hängt ab, ob Mosche fürchtet, ihre Götter zu verletzen oder ihren Ekel zu wecken.**
 
 Schlagworte: Status constructus · Übersetzungsfrage
 
@@ -344,12 +350,11 @@ Schlagworte: Status constructus · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Einen Weg von drei Tagen“** (derech scheloschet jamim, דֶּרֶךְ שְׁלֹשֶׁת יָמִים): Die Angabe steht ohne Präposition vorn im Satz. Sie betont, wie weit: nicht „im Land“.
-- **„Wir werden opfern“** (we-sawachnu, וְזָבַחְנוּ): Perfekt mit „und“, das die Zukunft fortsetzt (Waltke S. 528).
+- **„Einen Weg von drei Tagen“** (derech scheloschet jamim, דֶּרֶךְ שְׁלֹשֶׁת יָמִים): Die Angabe steht vorn im Satz. Sie betont, wie weit: nicht „im Land“.
 
 **Für Fortgeschrittene**
 
-- **„Wie er uns sagen wird“** (ka-ascher jomar, כַּאֲשֶׁר יֹאמַר): Imperfekt, also etwas, das noch aussteht. In 5,3 fehlte dieser Zusatz. Mosche deutet an: Was wir opfern, steht noch nicht fest. In 10,26 wird daraus ein Grund, alles Vieh mitzunehmen.
+- **„Wie er uns sagen wird“** (ka-ascher jomar, כַּאֲשֶׁר יֹאמַר): Das steht noch aus. In 5,3 fehlte dieser Zusatz. Mosche deutet an: Was wir opfern, steht noch nicht fest. In 10,26 wird daraus ein Grund, alles Vieh mitzunehmen.
 
 **Für Profis**
 
@@ -364,13 +369,12 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Entfernt euch ja nicht zu weit“** (harchek lo tarchiku, הַרְחֵק לֹא־תַרְחִיקוּ): Doppeltes Verb von „fern sein“ (רחק). „Nicht“ steht zwischen beiden, direkt vor dem gebeugten Verb. Das ist der gewöhnliche Platz (Joüon S. 395).
+- **„Entfernt euch ja nicht zu weit“** (harchek lo tarchiku, הַרְחֵק לֹא־תַרְחִיקוּ): Das Verb von „fern sein“ (רחק) steht doppelt. Das gibt dem Satz Nachdruck.
 - **„Für mich“** (baadi, בַּעֲדִי): *Baad* steht oft bei der Fürbitte.
 
 **Für Fortgeschrittene**
 
-- **„Nicht *zu* weit“ oder „auf *keinen* Fall weit“?** Verstärkt das doppelte Verb das „weit“ oder das „nicht“? Merwe wählt das Zweite: „keineswegs“ (S. 456). Dann widerspricht Pharao den drei Tagen aus Vers 23. Sonst setzt er nur eine Grenze. Propp lässt es offen.
-- **Übersetzungen:** „Nicht *zu* weit“: Hirsch, NJPS. *Gar nicht* weit: Buber-Rosenzweig. „Ihr dürft nicht weit weggehen“: Alter. Er versteht: nicht weiter als die drei Tage.
+- **„Nicht *zu* weit“ oder „auf *keinen* Fall weit“?** Verstärkt das doppelte Verb das „weit“ oder das „nicht“? „Nicht *zu* weit“: Hirsch, NJPS. Dann setzt Pharao nur eine Grenze. „Keineswegs“: Merwe (S. 456), Buber-Rosenzweig. Dann widerspricht er den drei Tagen aus Vers 23.
 - **Betontes „ich“** (anochi, אָנֹכִי): Pharao zeigt, wer entscheidet. Mosche gibt das „ich“ und das „nur“ im nächsten Vers zurück.
 
 Schlagworte: Verdoppeltes Verb · Übersetzungsfrage
@@ -379,14 +383,13 @@ Schlagworte: Verdoppeltes Verb · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er fahre nicht fort“** (al josef, אַל־יֹסֵף): *Al* mit Wunschform, von יסף, „hinzufügen, wieder tun“.
-- **„Zu täuschen“** (hatel, הָתֵל): Von תלל, „seinen Spott treiben, hintergehen“. Dasselbe Verb gebraucht Jaakow in Genesis 31,7 von Lawan.
+- **„Er fahre nicht fort“** (al josef, אַל־יֹסֵף): In dem Wort steckt „hinzufügen, wieder tun“ (יסף), wie im Namen Josef.
+- **„Zu täuschen“** (hatel, הָתֵל): Auch „seinen Spott treiben“. Dasselbe Verb gebraucht Jaakow in Genesis 31,7 von Lawan.
 
 **Für Fortgeschrittene**
 
 - **Von „dir“ zu „Pharao“:** Mosche beginnt mit „ich gehe von *dir*“ und spricht dann in der dritten Person: „nur möge *Pharao* nicht …“. Das wahrt die höfische Form, obwohl er ihm Betrug vorwirft.
-- **„Ich werde flehen“** (we-ha'tarti, וְהַעְתַּרְתִּי): Mit a in der ersten Silbe. Raschbam erklärt: Bei bestimmten Buchstaben am Anfang der Wurzel hat diese Form in der Zukunft ein a, in der Vergangenheit ein e. Bei anderen Verben klingt beides gleich.
-- **Übersetzungen:** *Täuschen*: NJPS. *Spotten*, „narren“ oder „necken“: Hirsch, Buber-Rosenzweig, Alter. *Sein Spiel treiben*: Propp. Alter zieht den Spott vor, weil das Verb auch an anderen Stellen so gebraucht wird.
+- **Übersetzungen:** *Täuschen*: NJPS. *Spotten* oder „necken“: Hirsch, Buber-Rosenzweig, Alter. Alter zieht den Spott vor, weil das Verb auch an anderen Stellen so gebraucht wird.
 
 Schlagworte: Anrede
 
@@ -394,7 +397,7 @@ Schlagworte: Anrede
 
 **Für Anfänger**
 
-- **„Er flehte“** (wajetar, וַיֶּעְתַּר): Kal. Pharao und Mosche hatten den Hifil gebraucht (ha'tiru, „fleht!“).
+- **„Er flehte“** (wajetar, וַיֶּעְתַּר): Dasselbe Verb, um das Pharao in Vers 24 bat und das Mosche in Vers 25 zusagte. Er hält Wort.
 
 **Für Fortgeschrittene**
 
@@ -408,8 +411,7 @@ Schlagworte: Anrede
 
 **Für Fortgeschrittene**
 
-- **„Er wich“ oder „er ließ weichen“?** (wajasar, וַיָּסַר) In dieser Form lauten Kal und Hifil gleich. Beim Kal ist der *arow* Subjekt, beim Hifil Gott, und *arow* ist Objekt. HALOT nimmt den Kal an.
-- **Übersetzungen:** Der *arow* *wich*: Alter. Gott *schaffte* ihn *weg*: Targum Onkelos, Hirsch, Buber-Rosenzweig, Propp, NJPS. Propp verweist darauf, dass alle alten Übersetzungen es so verstehen.
+- **„Er wich“ oder „er ließ weichen“?** (wajasar, וַיָּסַר): In dieser Form lauten Kal und Hifil gleich. Beim Kal weicht der *arow* selbst: HALOT, Alter. Beim Hifil *schafft Gott* ihn weg: so die meisten. Propp verweist darauf, dass alle alten Übersetzungen es so verstehen.
 - **Anders als die Frösche:** Diese starben und blieben liegen. Der *arow* verschwindet spurlos. Darauf weist auch Raschi hin.
 
 Schlagworte: Stammformen · Übersetzungsfrage
@@ -418,11 +420,12 @@ Schlagworte: Stammformen · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er machte schwer“** (wajachbed, וַיַּכְבֵּד): Hifil, Erzählform. In Vers 11 stand für dasselbe der Infinitiv.
-- **„Auch diesmal“** (gam ba-paam ha-sot, גַּם בַּפַּעַם הַזֹּאת): Mit Präposition braucht „dieses Mal“ das Zeigewort (Joüon S. 475). Raschbam: wie schon bei den Fröschen.
+- **„Er machte schwer“** (wajachbed, וַיַּכְבֵּד): In dem Wort steckt „schwer“ (כבד). Wie in Vers 11 tut Pharao es selbst.
+- **„Auch diesmal“** (gam ba-paam ha-sot, גַּם בַּפַּעַם הַזֹּאת): Raschbam erklärt: wie schon bei den Fröschen.
 
 **Für Fortgeschrittene**
 
 - **Ein anderer Schluss:** Der gewohnte Satz „er hörte nicht auf sie“ fehlt. Stattdessen heißt es: „Er *schickte* das Volk *nicht weg*.“ Das nimmt sein eigenes Wort aus Vers 24 auf: „*Ich* schicke euch weg.“ Er missachtet nicht nur eine Forderung, er bricht sein Versprechen. So Cassuto.
 
 Schlagworte: Leitwort
+

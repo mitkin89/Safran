@@ -23,13 +23,11 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Und siehe“** (wehinne, וְהִנֵּה): Steht hier zweimal. Wir sehen mit Jaakows Augen, erst den Brunnen, dann die Herden.
-- **„Lagernd“** (rowzim, רֹבְצִים): Partizip von „lagern“, für ruhende Tiere.
+- **„Lagernd“** (rowzim, רֹבְצִים): So sagt man es von ruhenden Tieren.
 
 **Für Fortgeschrittene**
 
-- **„Man tränkte gewöhnlich“** (jaschku, יַשְׁקוּ): Imperfekt mitten in der Erzählung. Es schildert eine Gewohnheit, keine einmalige Handlung (Joüon S. 339, Waltke S. 474).
-- **Wer ist „sie“?** Die dritte Person Mehrzahl steht hier für „man“ (Gesenius § 144f, Joüon S. 543). Die Hirten sind noch gar nicht genannt.
-- **„Der Stein war groß“** (weha-ewen gedola, וְהָאֶבֶן גְּדֹלָה): „Stein“ hat den Artikel, „groß“ nicht. Darum heißt es nicht „der große Stein“, sondern ist ein ganzer Satz.
+- **„Man tränkte gewöhnlich“** (jaschku, יַשְׁקוּ): Das Imperfekt schildert mitten in der Erzählung eine Gewohnheit, keine einmalige Handlung (Joüon S. 339). „Sie tränkten“ steht für „man“. Die Hirten sind noch gar nicht genannt.
 
 ## Genesis 29,3
 
@@ -40,8 +38,8 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Vier Verben, eine Gewohnheit:** „Versammelt werden, wälzen, tränken, zurücklegen“ stehen im Perfekt mit *we-*. Das setzt die Gewohnheit aus Vers 2 fort: „jedes Mal wälzten sie“ (Waltke S. 527). Für einmalige Taten stünde die Erzählform.
-- **Wer wälzt den Stein?** Genannt sind im Satz nur „alle Herden“. Gemeint sind die Hirten. Sie bleiben ungenannt wie das „man“ in Vers 2 (siehe unten).
+- **Vier Verben, eine Gewohnheit:** „Versammelt werden, wälzen, tränken, zurücklegen“ setzen die Gewohnheit aus Vers 2 fort: „*jedes Mal* wälzten sie“ (Waltke S. 527). Für einmalige Taten stünde die Erzählform.
+- **Wer wälzt den Stein?** Genannt sind im Satz nur „alle Herden“. Gemeint sind die Hirten (siehe unten).
 
 **Für Profis**
 
@@ -57,18 +55,14 @@ Schlagworte: Gewohnheit · Textvarianten
 **Für Anfänger**
 
 - **„Meine Brüder“** (achai, אַחַי): Freundliche Anrede an Fremde.
-- **„Woher?“** (me-ajin, מֵאַיִן): „Von wo?“
-
-**Für Fortgeschrittene**
-
-- **Die Antwort folgt der Frage:** Auf „Von wo *ihr*?“ folgt „Von Charan *wir*.“ Eine Antwort behält gewöhnlich die Wortfolge der Frage (Joüon S. 537). Ein Wort für „sein“ braucht keiner der beiden Sätze.
+- **„Woher?“** (me-ajin, מֵאַיִן): Auf „Von wo *ihr*?“ folgt „Von Charan *wir*.“ Ein Wort für „sein“ braucht keiner der beiden Sätze.
 
 ## Genesis 29,5
 
 **Für Anfänger**
 
-- **„Kennt ihr?“** (ha-jedatem, הַיְדַעְתֶּם): Das *ha-* am Anfang macht den Satz zur Frage. Das Perfekt von „kennen“ meint die Gegenwart (siehe Karte „Perfekt mit Gegenwartssinn“).
-- **„Wir kennen“** (jadanu, יָדָעְנוּ): So sagt das Hebräische „ja“: Es wiederholt das gefragte Wort (Joüon S. 577).
+- **„Kennt ihr?“** (ha-jedatem, הַיְדַעְתֶּם): Das *ha-* am Anfang macht den Satz zur Frage.
+- **„Wir kennen“** (jadanu, יָדָעְנוּ): So sagt das Hebräische „ja“: Es wiederholt das gefragte Wort.
 
 **Für Fortgeschrittene**
 
@@ -82,18 +76,17 @@ Schlagworte: Gewohnheit · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Sie kommt gerade“** (ba'a, בָּאָה): Partizip, betont auf der letzten Silbe. In Vers 9 stehen dieselben Buchstaben mit Betonung auf der ersten Silbe. Dort ist es das Perfekt: „Sie war da“. Aus dem Näherkommen wird die Ankunft (vgl. Joüon S. 586).
+- **„Sie kommt gerade“** (ba'a, בָּאָה): Partizip, betont auf der letzten Silbe. In Vers 9 sind dieselben Buchstaben vorn betont. Dort heißt es: „Sie war da“. Aus dem Näherkommen wird die Ankunft (vgl. Joüon S. 586).
 
 ## Genesis 29,7
 
 **Für Anfänger**
 
-- **„Der Tag ist noch groß“** (od ha-jom gadol, עוֹד הַיּוֹם גָּדוֹל): Es ist noch heller Tag. „Groß“ sagt etwas über den Tag aus und steht darum ohne Artikel (Gesenius § 126i).
+- **„Der Tag ist noch groß“** (od ha-jom gadol, עוֹד הַיּוֹם גָּדוֹל): Es ist noch heller Tag.
 - **Drei Befehle:** „Tränkt, geht, weidet!“
 
 **Für Fortgeschrittene**
 
-- **„Die Zeit, dass das Vieh gesammelt werde“** (et he'assef, עֵת הֵאָסֵף): „Zeit“ steht mit einem Infinitiv im Nifal, also passiv.
 - **Wovon spricht Jaakow?** „Sammeln“ heißt für ihn: das Vieh am Abend zusammentreiben. Für die Hirten in Vers 8 heißt es: an den Brunnen kommen. Dasselbe Verb steht auch in Vers 3.
 
 ## Genesis 29,8
@@ -104,20 +97,14 @@ Schlagworte: Gewohnheit · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Bis versammelt sein *werden*“** (ad ascher je'assefu, עַד אֲשֶׁר יֵאָסְפוּ): Das Imperfekt meint etwas, das in der Zukunft schon abgeschlossen ist (Gesenius § 107l).
 - **Können oder dürfen?** Der Text nennt keinen Grund. Ist der Stein zu schwer, oder verbietet es eine Abmachung? Beides ist möglich. **Davon hängt ab, ob Jaakow in Vers 10 vor allem Kraft zeigt oder auch eine Regel bricht.**
 
 ## Genesis 29,9
 
 **Für Anfänger**
 
-- **„Hirtin“** (ro'a, רֹעָה): Weibliches Partizip von „weiden“.
-- **„Noch redete er“** (odennu medabber, עוֹדֶנּוּ מְדַבֵּר): „Noch“ mit der Endung „er“ und einem Partizip.
-
-**Für Fortgeschrittene**
-
-- **Zwei Dinge zugleich:** Er redet noch, da ist Rachel schon da. Das Subjekt „Rachel“ steht vor dem Verb. Die Ankunft ist ein Augenblick, darum das Perfekt (Joüon S. 586).
-- **„Die Schafe, die ihrem Vater gehören“** (ascher le-awiha, אֲשֶׁר לְאָבִיהָ): Umschreibung des Besitzes statt „Schafe ihres Vaters“ (Gesenius § 129h, Joüon S. 446).
+- **„Hirtin“** (ro'a, רֹעָה): Die weibliche Form zu „Hirte“, von „weiden“.
+- **„Noch redete er“** (odennu medabber, עוֹדֶנּוּ מְדַבֵּר): Zwei Dinge zugleich: Er redet noch, da ist Rachel schon da.
 
 ## Genesis 29,10
 
@@ -128,7 +115,6 @@ Schlagworte: Gewohnheit · Textvarianten
 **Für Fortgeschrittene**
 
 - **Dreimal „Bruder seiner Mutter“:** bei Rachel, bei den Schafen und am Ende noch einmal. Der Satz erinnert mit jedem Mal an Riwka, die Jaakow hierher geschickt hat.
-- **Kal oder Hifil?** Der Form nach könnte *wajagel* ein Hifil sein. Gesenius rechnet es zum Kal, dem einfachen Stamm, denn ein Hifil mit diesem Sinn ist nicht belegt (§ 67p).
 - **Zwei gleiche Formen, zwei Verben:** *Wajagel* steht noch in Psalm 16,9. Dort heißt es „es jubelte“ und kommt von גיל. Die Masora vermerkt beide Stellen zusammen (Codex Parma 3289).
 
 Schlagworte: Wiederholung · Leitwort Stein
@@ -137,12 +123,7 @@ Schlagworte: Wiederholung · Leitwort Stein
 
 **Für Anfänger**
 
-- **„Er küsste“** (wajischak, וַיִּשַּׁק): Von נשׁק. Das Nun ist im nächsten Buchstaben aufgegangen.
-- **„Er erhob seine Stimme und weinte“:** Das Hebräische nennt gern beides, das Lautwerden und das Weinen.
-
-**Für Fortgeschrittene**
-
-- **Tränken und küssen:** In Vers 10 steht *wajaschk* (וישק), „er tränkte“, hier *wajischak* (וישק), „er küsste“. Ohne Vokalzeichen sehen beide Wörter gleich aus.
+- **„Er küsste“** (wajischak, וַיִּשַּׁק): In Vers 10 steht *wajaschk* (וישק), „er tränkte“. Ohne Vokalzeichen sehen beide Wörter gleich aus.
 
 Schlagworte: Wortspiel
 
@@ -154,20 +135,17 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Indirekte Rede:** „Er berichtete, *dass* er … sei“ (ki, כִּי). Das ist im Tanach recht selten. Meist folgt die Rede wörtlich (Joüon S. 556).
 - **„Sie lief“** (wattaraz, וַתָּרָץ): So lief auch Riwka vom Brunnen nach Hause (24,28). In Vers 13 läuft Lawan, wie er es in 24,29 tat.
 
 ## Genesis 29,13
 
 **Für Anfänger**
 
-- **„Die Kunde von Jaakow“** (schema, שֵׁמַע): Nomen von „hören“, neben dem Verb: „als er das Gehörte hörte“. Die Septuaginta las wohl *schem*, „den *Namen* Jaakows“ (τὸ ὄνομα Ἰακώβ).
-- **„Er umarmte ihn“** (wajechabbek lo, וַיְחַבֶּק לוֹ): Wörtlich „umarmte *zu* ihm“, mit *le-*.
+- **„Die Kunde von Jaakow“** (schema, שֵׁמַע): Wörtlich „als er das Gehörte hörte“. Die Septuaginta las wohl *schem*, „den *Namen* Jaakows“ (τὸ ὄνομα Ἰακώβ).
 
 **Für Fortgeschrittene**
 
-- **Zweierlei Küssen:** Jaakow küsst Rachel im Kal, dem einfachen Stamm. Lawan küsst Jaakow im Piel (wajenaschek, וַיְנַשֶּׁק). Der Piel kann ein stärkeres Küssen meinen. So hören es Buber-Rosenzweig: „küßte ihn ab“. HALOT macht keinen Unterschied.
-- **„*Er* erzählte Lawan“:** Das Subjekt wechselt ohne Hinweis. Erst „dem Lawan“ zeigt, dass jetzt Jaakow spricht.
+- **Zweierlei Küssen** (wajenaschek, וַיְנַשֶּׁק): Lawan küsst Jaakow in einer anderen Form (Piel) als Jaakow Rachel (Kal). Der Piel kann ein stärkeres Küssen meinen. So hören es Buber-Rosenzweig: „küßte ihn ab“. HALOT macht keinen Unterschied.
 
 ## Genesis 29,14
 
@@ -178,8 +156,11 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Ja, gewiss“ oder „nur“?** (ach, אַךְ): Das Wörtchen kann bekräftigen oder einschränken. **Davon hängt ab, ob Lawan herzlich redet oder schon einen Vorbehalt anmeldet.**
-- **Übersetzungen:** Bekräftigend: Buber-Rosenzweig („Freilich“), Alter, Wenham und Hamilton („wahrlich“, „in der Tat“), ebenso HALOT. Einschränkend, „dennoch“: Hirsch. Hamilton lehnt es ausdrücklich ab, hier Enttäuschung zu hören. Wenham lässt es offen: Jaakow verstand den Satz als herzlichen Willkommensgruß, Lawan kann ihn widerwillig gemeint haben.
+- **„Ja, gewiss“ oder „nur“?** (ach, אַךְ)
+  - *Bekräftigend:* HALOT, Buber-Rosenzweig („Freilich“), Alter, Hamilton. Hamilton lehnt es ausdrücklich ab, hier Enttäuschung zu hören.
+  - *Einschränkend,* „dennoch“: Hirsch.
+  - *Offen:* Jaakow verstand den Satz als herzlichen Gruß, Lawan kann ihn widerwillig gemeint haben (Wenham).
+  - **Davon hängt ab, ob Lawan herzlich redet oder schon einen Vorbehalt anmeldet.**
 
 ## Genesis 29,15
 
@@ -190,8 +171,11 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Was wird gefragt?** Wörtlich: „Bist du etwa mein Bruder und dienst mir umsonst?“ Die Frage betrifft nur den zweiten Teil: „Sollst du mir umsonst dienen, *weil* du mein Verwandter bist?“ (Joüon S. 576, Waltke S. 534, Gesenius § 112cc). Sarna erwägt noch: „Bist du *denn* mein Verwandter, dass du umsonst dienst?“ Dann stuft Lawan ihn zum Lohnarbeiter herab.
-- **Übersetzungen:** „*Weil* du mein Verwandter bist“: Buber-Rosenzweig, Alter, Hamilton, die NJPS, ähnlich Hirsch („wenn du auch … deshalb“). „*Obwohl* du mein Verwandter bist“: Wenham. Die Peschitta beginnt mit einer Feststellung: „*Wahrhaftig*, du bist mein Bruder.“ **Davon hängt ab, ob Verwandtschaft ein Grund ist, umsonst zu arbeiten, oder ein Grund dagegen.**
+- **Was wird gefragt?** Wörtlich: „Bist du etwa mein Bruder und dienst mir umsonst?“
+  - *„Weil“:* „Sollst du mir umsonst dienen, *weil* du mein Verwandter bist?“ (Joüon S. 576, Buber-Rosenzweig, Alter, Hamilton).
+  - *„Obwohl“:* „*Obwohl* du mein Verwandter bist“ (Wenham).
+  - *„Denn“:* „Bist du *denn* mein Verwandter, dass du umsonst dienst?“ Das erwägt Sarna. Dann stuft Lawan ihn zum Lohnarbeiter herab.
+  - **Davon hängt ab, ob Verwandtschaft ein Grund ist, umsonst zu arbeiten, oder ein Grund dagegen.**
 - **„Dienen“** (awad, עבד): Hier beginnt das Leitwort. In den Versen 15 bis 30 steht das Verb sechsmal.
 
 Schlagworte: Leitwort dienen · Frage
@@ -200,11 +184,10 @@ Schlagworte: Leitwort dienen · Frage
 
 **Für Anfänger**
 
-- **„Die Große … die Kleine“** (ha-gedola … ha-ketanna, הַגְּדֹלָה … הַקְּטַנָּה): Gemeint ist das Alter: „die Ältere, die Jüngere“ (Merwe S. 268). Eine eigene Form für „älter“ hat das Hebräische nicht.
+- **„Die Große … die Kleine“** (ha-gedola … ha-ketanna, הַגְּדֹלָה … הַקְּטַנָּה): Gemeint ist das Alter: „die Ältere, die Jüngere“. Auch Riwkas Söhne heißen in 27,15 und 27,42 so. Wieder wird die Reihenfolge zweier Geschwister zum Streitpunkt.
 
 **Für Fortgeschrittene**
 
-- **Wie bei Esaw und Jaakow:** „Groß“ und „klein“ heißen in 27,15 und 27,42 auch Riwkas Söhne. Wieder stehen zwei Geschwister nebeneinander, und die Reihenfolge wird zum Streitpunkt.
 - **„Rachel“** (רָחֵל): Als gewöhnliches Wort bedeutet *rachel* „Mutterschaf“, so in 31,38. Der Text erklärt den Namen nicht.
 
 ## Genesis 29,17
@@ -215,10 +198,13 @@ Schlagworte: Leitwort dienen · Frage
 
 **Für Fortgeschrittene**
 
-- **Leas Augen, „schwach“ oder „zart“?** (rakkot, רַכּוֹת): *Rach* heißt „weich, zart“, so beim Kalb in 18,7 und bei den Kindern in 33,13. Gesenius versteht „matt“ (§ 145n). Sarna denkt an fehlenden Glanz, nicht an schlechtes Sehen. Alter hält „glanzlos“ für geraten, da der Tanach das Wort sonst nie so gebraucht. **Davon hängt ab, ob der Satz einen Makel oder etwas Schönes nennt.** Raschi zur Stelle erklärt sie als weich vom Weinen: Lea fürchtete, Esaw heiraten zu müssen.
-- **Übersetzungen:** „Schwach“ oder „matt“: Buber-Rosenzweig, die NJPS, die NIV, die REB, HALOT, ebenso die Septuaginta (ἀσθενεῖς). „Zart“ oder „sanft“: Hirsch, Alter, Wenham, Hamilton, so schon die griechischen Übersetzer Aquila und Symmachus (ἁπαλοί). „Schön“: Targum Onkelos, die NRSV und die NAB. Hamilton begründet „zart“ damit, dass *rach* nur selten „schwach“ heißt: Lea habe die Augen einer viel jüngeren Frau. Mathews bleibt beim Makel, weil der Satz die Schwestern einander gegenüberstellt.
+- **Leas Augen, „schwach“ oder „zart“?** (rakkot, רַכּוֹת): *Rach* heißt „weich, zart“, so beim Kalb in 18,7 und bei den Kindern in 33,13.
+  - *Schwach, matt:* Septuaginta (ἀσθενεῖς), HALOT, Buber-Rosenzweig. Sarna denkt an fehlenden Glanz, nicht an schlechtes Sehen. Mathews bleibt beim Makel, weil der Satz die Schwestern einander gegenüberstellt.
+  - *Zart, sanft:* Aquila und Symmachus (ἁπαλοί), Hirsch, Alter. Hamilton: Lea habe die Augen einer viel jüngeren Frau.
+  - *Schön:* Targum Onkelos.
+  - *Weich vom Weinen:* Lea fürchtete, Esaw heiraten zu müssen (Raschi zur Stelle).
+  - **Davon hängt ab, ob der Satz einen Makel oder etwas Schönes nennt.**
 - **Die andere Stelle:** *Rakkot* steht nur zweimal im Tanach, so auch die Masora (Berlin, Ms. or. quart. 9). In Ijow (Hiob) 40,27 sind es „sanfte“ Worte. Das Wort selbst ist also kein Tadel.
-- **„Rachel *aber*“:** Der Name steht vor dem Verb. Das stellt die Schwestern einander gegenüber.
 
 Schlagworte: Übersetzungsfrage
 
@@ -226,7 +212,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er liebte“** (wajeehaw, וַיֶּאֱהַב): Von אהב. Von Jaakows Liebe zu Rachel spricht das Kapitel dreimal (Verse 18, 20 und 30).
+- **„Er liebte“** (wajeehaw, וַיֶּאֱהַב): Von Jaakows Liebe zu Rachel spricht das Kapitel dreimal (Verse 18, 20 und 30).
 
 **Für Fortgeschrittene**
 
@@ -237,37 +223,29 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Mein Geben“** (titti, תִּתִּי): Infinitiv von נתן, „geben“, mit der Endung „mein“: „dass ich gebe“.
+- **„Besser, ich gebe sie dir“** (tow titti, טוֹב תִּתִּי): Wörtlich „Gut ist mein Geben an dich, *weg von* meinem Geben an einen anderen“. So sagt das Hebräische „besser als“.
 
 **Für Fortgeschrittene**
 
-- **„Besser“:** Wörtlich „Gut ist mein Geben an dich, *weg von* meinem Geben an einen anderen“. *Min* (מִתִּתִּי) macht aus „gut“ ein „besser als“ (Joüon S. 489, Merwe S. 173).
 - **Eine unklare Zusage:** Lawan sagt nur „sie“ (otah, אֹתָהּ), nicht „Rachel“. Ein ausdrückliches Ja fehlt.
 
 ## Genesis 29,20
 
 **Für Anfänger**
 
-- **„Einige Tage“** (jamim achadim, יָמִים אֲחָדִים): „Eins“ in der Mehrzahl heißt „einige wenige“ (Waltke S. 275).
+- **„Einige Tage“** (jamim achadim, יָמִים אֲחָדִים): „Eins“ in der Mehrzahl heißt „einige wenige“. Mit denselben Worten hatte Riwka in 27,44 von Jaakows Zeit bei Lawan gesprochen. Nun sind es sieben Jahre.
 - **„In seinen Augen“** (be-enaw, בְעֵינָיו): Es kam ihm so vor.
-
-**Für Fortgeschrittene**
-
-- **Riwkas Worte:** „Einige Tage“ sollte Jaakow bei Lawan bleiben (27,44). Nun sind es sieben Jahre, und sie kommen ihm vor wie „einige Tage“.
-- **„In seiner Liebe zu ihr“** (be-ahawato otah, בְּאַהֲבָתוֹ אֹתָהּ): Das Nomen „Liebe“ hat hier wie ein Verb ein eigenes Objekt: „weil er *sie* liebte“.
 
 ## Genesis 29,21
 
 **Für Anfänger**
 
-- **„Gib her!“** (hawa, הָבָה): Von diesem Verb gibt es im Hebräischen nur den Befehl (Gesenius § 69o, Joüon S. 182).
+- **„Gib her!“** (hawa, הָבָה): Von diesem Verb gibt es im Hebräischen nur den Befehl.
 - **„Meine Tage sind voll“** (male'u jamai, מָלְאוּ יָמָי): Die vereinbarte Zeit ist um.
 
 **Für Fortgeschrittene**
 
-- **„Meine *Frau*“** (ischti, אִשְׁתִּי): Die Hochzeit steht noch aus. *Ischa* kann auch die Braut heißen.
-- **„Damit ich zu ihr komme“** (we'awo'a, וְאָבוֹאָה): Nach dem Befehl nennt „und“ mit der Absichtsform auf *-a* den Zweck.
-- **Kein Name:** Jaakow sagt „meine Frau“, nicht „Rachel“.
+- **„Meine *Frau*“** (ischti, אִשְׁתִּי): Die Hochzeit steht noch aus. *Ischa* kann auch die Braut heißen. Den Namen Rachel nennt Jaakow nicht.
 
 ## Genesis 29,22
 
@@ -283,7 +261,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er brachte“ und „er kam“** (wajawe, וַיָּבֵא; wajawo, וַיָּבֹא): Dieselbe Wurzel, „kommen“. Der Hifil heißt „kommen lassen“, also „bringen“.
+- **„Er brachte“ und „er kam“** (wajawe, וַיָּבֵא; wajawo, וַיָּבֹא): In beiden steckt „kommen“. „Bringen“ heißt auf Hebräisch „kommen lassen“.
 
 **Für Fortgeschrittene**
 
@@ -293,24 +271,18 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Magd“** (schifcha, שִׁפְחָה): Besonders die Dienerin einer Frau.
-
-**Für Fortgeschrittene**
-
-- **„*Ihr* … der Lea“:** Erst steht das Fürwort (lah, לָהּ), am Ende folgt der Name. Der Satz über die Magd unterbricht die Spannung zwischen Abend und Morgen.
+- **„Magd“** (schifcha, שִׁפְחָה): Besonders die Dienerin einer Frau. Der Satz über sie unterbricht die Spannung zwischen Abend und Morgen.
 
 ## Genesis 29,25
 
 **Für Anfänger**
 
 - **„Und siehe, es war Lea“** (wehinne hi lea, וְהִנֵּה הִוא לֵאָה): „Siehe“ zeigt, was Jaakow im Morgenlicht erkennt.
-- **„Du hast mich betrogen“** (rimmitani, רִמִּיתָנִי): Piel von רמה.
+- **„Du hast mich betrogen“** (rimmitani, רִמִּיתָנִי): Verwandt ist *mirma*, „Betrug“. So nennt Jizchak in 27,35, was Jaakow ihm angetan hat.
 
 **Für Fortgeschrittene**
 
-- **Dasselbe Wort wie bei Jizchak:** Verwandt ist *mirma*, „Betrug“. So nennt Jizchak in 27,35, was Jaakow ihm angetan hat.
 - **Noch eine Täuschung über eine Person:** Genau diese Form, „*du* hast mich betrogen“, steht nur noch in 1 Samuel 28,12. Dort erkennt die Totenbeschwörerin, dass Schaul vor ihr steht. Die Masora nennt beide Stellen (Berlin, Ms. or. quart. 9).
-- **„*Und* warum?“** (welamma, וְלָמָּה): Das „und“ verbindet hier nichts. Es zeigt die Erregung der Frage (Joüon S. 613).
 - **„*Um Rachel* habe ich gedient“:** Der Name steht betont vor dem Verb.
 
 Schlagworte: Leitwort Betrug · Betonung
@@ -319,11 +291,11 @@ Schlagworte: Leitwort Betrug · Betonung
 
 **Für Anfänger**
 
-- **„So tut man nicht“** (lo je'asse chen, לֹא יֵעָשֶׂה כֵן): Nifal von „tun“: „So wird nicht getan“. Das Imperfekt nennt eine Sitte.
+- **„So tut man nicht“** (lo je'asse chen, לֹא יֵעָשֶׂה כֵן): Wörtlich „So wird nicht getan“. Lawan beruft sich auf die Sitte seines Ortes.
 
 **Für Fortgeschrittene**
 
-- **„Nicht üblich“ oder „nicht erlaubt“?** Das Imperfekt kann beides ausdrücken. Hier beruft sich Lawan auf den Brauch „an unserem Ort“. In 34,7 steht dieselbe Wendung über ein Verbrechen. Dort heißt sie klar: So etwas *darf* nicht geschehen. Nach Sarna steht die Wendung sonst nur bei schweren sittlichen Vergehen. Lawan redet also, als wäre *Jaakow* der Schuldige.
+- **„Nicht üblich“ oder „nicht erlaubt“?** Die Form kann beides ausdrücken. In 34,7 steht dieselbe Wendung über ein Verbrechen. Dort heißt sie klar: So etwas *darf* nicht geschehen. Nach Sarna steht sie sonst nur bei schweren sittlichen Vergehen. Lawan redet also, als wäre *Jaakow* der Schuldige.
 - **Andere Wörter als zuvor:** Lawan sagt nicht „die Große und die Kleine“ wie der Erzähler in Vers 16, sondern „die Erstgeborene“ (ha-bechira, הַבְּכִירָה) und „die Junge“ (ha-ze'ira, הַצְּעִירָה). „Erstgeboren“ und „jung“ (*za'ir*) sind auch Schlüsselwörter bei Jaakow und Esaw (25,23 und 27,19).
 
 ## Genesis 29,27
@@ -334,9 +306,8 @@ Schlagworte: Leitwort Betrug · Betonung
 
 **Für Fortgeschrittene**
 
-- **„Die Woche *dieser*“** (schewua sot, שְׁבֻעַ זֹאת): Nicht „diese Woche“, sondern „die Woche dieser Frau“, also Leas (Waltke S. 239). *Schewua* ist die verkürzte Form vor einem zweiten Nomen.
-- **„Es wird gegeben“ oder „wir wollen geben“?** (wenittena, וְנִתְּנָה): Die Form kann Nifal sein, „und dir wird gegeben“, oder die Absichtsform der ersten Person Mehrzahl. Raschi zur Stelle versteht die Mehrzahl „wir“. Andere Textzeugen haben „ich“ (siehe unten).
-- **Übersetzungen:** „*Wir* geben“: Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter, Wenham, die NJPS. „*Wird* dir gegeben“, ohne zu sagen, von wem: Hamilton.
+- **„Die Woche *dieser*“** (schewua sot, שְׁבֻעַ זֹאת): Nicht „diese Woche“, sondern „die Woche dieser Frau“, also Leas (Waltke S. 239).
+- **„Es wird gegeben“ oder „wir wollen geben“?** (wenittena, וְנִתְּנָה): Die Form lässt beides zu. „*Wir* geben“: Raschi zur Stelle, Targum Onkelos, Hirsch, Alter. „*Wird* dir gegeben“, ohne zu sagen, von wem: Hamilton. Andere Textzeugen haben „ich“ (siehe unten).
 - **Rachel zuerst, Lohn danach:** Jaakow muss nur die Woche abwarten. Die sieben weiteren Jahre folgen (Vers 30).
 
 **Für Profis**
@@ -368,13 +339,15 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Mehr als Lea“** (mi-lea, מִלֵּאָה): *Min* drückt den Vergleich aus.
+- **„Mehr als Lea“** (mi-lea, מִלֵּאָה): Wörtlich „von Lea weg“. So vergleicht das Hebräische.
 
 **Für Fortgeschrittene**
 
-- **„Mehr als“ oder „statt“?** *Min* kann beides heißen. Joüon versteht „mehr als“ (S. 490), Waltke übersetzt „rather than“, „lieber als, statt“ (S. 265). **Davon hängt ab, ob Jaakow Lea weniger oder gar nicht liebt.** Vers 31 nennt sie „gehasst“.
-- **Zweimal „auch“** (gam, גַּם): „*Auch* zu Rachel“ ist klar. „Er liebte *auch* Rachel mehr als Lea“ ist schwierig. Man kann es so verstehen: Er kam zu ihr und liebte sie auch, und zwar mehr als Lea. Luzzatto löst es anders: *Auch* nach der Ehe mit beiden blieb die Liebe zu Rachel unvermindert.
-- **Übersetzungen:** „*Mehr* als Lea“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Er liebte Rachel, *nicht* Lea“: Hamilton. Sein Grund: Der nächste Vers nennt Lea „gehasst“, und das könne nicht „weniger geliebt“ heißen. Das zweite „auch“ behalten Hirsch („liebte auch Rachel, mehr als Lea“) und Buber-Rosenzweig. Alter und Wenham (in seiner Anmerkung) hören darin eine Verstärkung: „er liebte Rachel *wirklich*“.
+- **„Mehr als“ oder „statt“?**
+  - *Mehr als Lea:* Joüon (S. 490), Hirsch, Alter, Wenham.
+  - *Statt Lea:* Waltke (S. 265) und Hamilton: „Er liebte Rachel, *nicht* Lea“. Vers 31 nennt Lea „gehasst“, und das könne nicht „weniger geliebt“ heißen.
+  - **Davon hängt ab, ob Jaakow Lea weniger oder gar nicht liebt.**
+- **Zweimal „auch“** (gam, גַּם): „*Auch* zu Rachel“ ist klar. „Er liebte *auch* Rachel mehr als Lea“ ist schwierig. Luzzatto: *Auch* nach der Ehe mit beiden blieb die Liebe zu Rachel unvermindert. Alter und Wenham hören eine Verstärkung: „er liebte Rachel *wirklich*“.
 
 **Für Profis**
 
@@ -394,20 +367,17 @@ Schlagworte: Vergleich · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Gehasst“** (senua, שְׂנוּאָה): „Hassen“ und „nicht lieben“ sind im Hebräischen weniger scharf getrennt als im Deutschen (Joüon S. 571). HALOT versteht eine Frau, die verschmäht wird und im Rang sinkt. So stehen auch in Deuteronomium 21,15 „die Geliebte“ und „die Gehasste“ nebeneinander.
-- **Übersetzungen:** „Gehasst“: Hirsch, Buber-Rosenzweig, die RSV. „Verschmäht“: Alter. „Ungeliebt“: Wenham, Hamilton, die NJPS.
-- **„Rachel *aber*“:** Ein Satz ohne Verb nennt den Gegensatz.
+- **„Gehasst“** (senua, שְׂנוּאָה): „Hassen“ und „nicht lieben“ sind im Hebräischen weniger scharf getrennt als im Deutschen (Joüon S. 571). HALOT versteht eine Frau, die verschmäht wird und im Rang sinkt. So stehen auch in Deuteronomium 21,15 „die Geliebte“ und „die Gehasste“ nebeneinander. Wenham und Hamilton übersetzen „ungeliebt“.
 
 ## Genesis 29,32
 
 **Für Anfänger**
 
-- **„Reuwen“** (רְאוּבֵן): Ruben. Der Name klingt wie *re'u wen*, „Seht, ein Sohn!“
-- **„Er hat gesehen“** (raa, רָאָה): Mit diesem Wort erklärt Lea den Namen.
+- **„Reuwen“** (רְאוּבֵן): Ruben. Der Name klingt wie *re'u wen*, „Seht, ein Sohn!“ Lea greift nur das „Sehen“ auf. Vom „Sohn“ sagt sie nichts.
 
 **Für Fortgeschrittene**
 
-- **Gleichklang, keine Ableitung:** Lea greift nur „sehen“ auf. Vom „Sohn“ sagt sie nichts. Der Rest des Namens klingt höchstens an „mein Elend“ an (be-onji, בְּעָנְיִי). HALOT hört im ganzen Namen einen Ruf zur Begrüßung: „Seht, ein Sohn!“ Sicher ist das nicht. Josephus (Ῥουβῆλος) und die Peschitta haben am Ende ein *l* statt des *n*.
+- **Gleichklang, keine Ableitung:** Der Rest des Namens klingt höchstens an „mein Elend“ an (be-onji, בְּעָנְיִי). HALOT hört im ganzen Namen einen Ruf zur Begrüßung: „Seht, ein Sohn!“ Sicher ist das nicht. Josephus (Ῥουβῆλος) und die Peschitta haben am Ende ein *l* statt des *n*.
 - **„Er hat *auf* mein Elend gesehen“:** „Sehen“ mit *be-* heißt „mit Anteilnahme ansehen“. So bittet auch Channa in 1 Samuel 1,11.
 - **„Jetzt wird er mich lieben“** (jeehawani, יֶאֱהָבַנִי): Der Name redet von Gott, Leas Hoffnung gilt dem Mann.
 
@@ -422,8 +392,6 @@ Schlagworte: Namen · Wortspiel
 **Für Fortgeschrittene**
 
 - **Gleichklang und vielleicht auch Herkunft:** Alle drei Buchstaben von „hören“ stehen im Namen, dazu die Endung *-on*. Die Erklärung kann also sprachlich zutreffen.
-- **Zweimal „ki“** (כִּי): Das erste leitet nur die Rede ein, wie ein Doppelpunkt. So versteht es auch HALOT. Das zweite heißt „dass“.
-- **Übersetzungen:** Das erste „ki“ als Bekräftigung, „ja“: Buber-Rosenzweig, Alter. Als Begründung, „weil“: die NJPS, die NIV. Nur als Doppelpunkt, also unübersetzt: Hirsch, Wenham.
 - **Was hat Gott gehört?** „Dass ich gehasst bin.“ In Vers 31 *sah* er es, jetzt *hört* er es.
 
 Schlagworte: Namen
@@ -438,8 +406,10 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Gleichklang:** Name und Verb teilen Lamed und Waw. Ob der Name wirklich von לוה kommt, ist umstritten.
-- **„*Er* nannte“** (kara, קָרָא): Bei Reuwen, Schimon und Jehuda gibt Lea den Namen. Hier steht das Verb männlich, etwa „man nannte“ oder „er, Jaakow, nannte“. Andere Textzeugen haben „sie nannte“ (siehe unten). Auch Raschi zur Stelle fällt der Wechsel auf. Er führt einen Midrasch an, nach dem ein Engel das Kind vor Gott brachte und Gott selbst ihm den Namen gab.
-- **Übersetzungen:** „Man nannte“ oder „er wurde genannt“: Buber-Rosenzweig, Hamilton, die NJPS, die NRSV. „Nannte *er*“: Hirsch. „*Sie*“: Wenham, die NAB und die REB.
+- **„*Er* nannte“** (kara, קָרָא): Bei Reuwen, Schimon und Jehuda gibt Lea den Namen. Hier steht das Verb männlich.
+  - *„Man nannte“:* Buber-Rosenzweig, Hamilton, NJPS.
+  - *„Er“:* Hirsch. Raschi zur Stelle führt einen Midrasch an: Ein Engel brachte das Kind vor Gott, und Gott selbst gab ihm den Namen.
+  - *„Sie“:* Wenham, nach anderen Textzeugen (siehe unten).
 
 **Für Profis**
 
@@ -454,12 +424,12 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Jehuda“ und „ode“** (יְהוּדָה, אוֹדֶה): Juda. Das Verb heißt „ich will danken, preisen“, Hifil von ידה.
+- **„Jehuda“ und „ode“** (יְהוּדָה, אוֹדֶה): Juda. Das Verb heißt „ich will danken, preisen“. Auch der Segen in 49,8 spielt damit: „Dich preisen deine Brüder.“
 - **„Sie hörte auf zu gebären“** (wattaamod mi-ledet, וַתַּעֲמֹד מִלֶּדֶת): Wörtlich „sie blieb stehen vom Gebären“.
 
 **Für Fortgeschrittene**
 
-- **Gleichklang oder Herkunft?** Jod, He und Dalet des Namens passen zum Verb „preisen“. Auch der Segen in 49,8 spielt damit: „Dich preisen deine Brüder.“ Ob der Name so entstanden ist, bleibt umstritten.
 - **Kein Wort mehr vom Mann:** Bei den ersten drei Söhnen spricht Lea davon, dass sie nicht geliebt wird, oder hofft auf Jaakow. Hier dankt sie nur.
 
 Schlagworte: Namen
+

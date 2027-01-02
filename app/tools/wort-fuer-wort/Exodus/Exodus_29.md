@@ -7,10 +7,10 @@
 
 **Für Fortgeschrittene**
 
-- **„Nimm!“** (lekach, לְקַח): Dieser Befehl heißt sonst kurz *kach*. Die volle Form steht nur noch in Sprüche 20,16. Auf die beiden Stellen weist die Masora hin (Vatikan, hebr. Hs. 14). Raschi erklärt: Es gibt zwei Bildungen des Verbs mit einer Bedeutung.
+- **„Nimm!“** (lekach, לְקַח): Dieser Befehl heißt sonst kurz *kach*. Die volle Form ist sehr selten, sie steht auch in Sprüche 20,16. Raschi erklärt: Es gibt zwei Bildungen des Verbs mit einer Bedeutung.
 - **„Das ist die Sache“** (we-se ha-dawar, וְזֶה הַדָּבָר): *Dawar* ist „Wort“ und „Sache“. Der Satz ist die Überschrift für alles bis Vers 37. Ausgeführt wird der Auftrag in Levitikus 8.
 
-Schlagworte: Masora · Seltene Formen
+Schlagworte: Seltene Formen
 
 ## Exodus 29,2
 
@@ -21,17 +21,13 @@ Schlagworte: Masora · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Angerührt“ und „bestrichen“** (belulot, בְּלוּלֹת; meschuchim, מְשֻׁחִים): Zwei passive Partizipien. Raschi erklärt die Reihenfolge: Beim Kuchen kommt das Öl in das Mehl, beim Fladen wird es nach dem Backen aufgetragen. Das zweite Wort kommt von derselben Wurzel wie „salben“ in Vers 7.
+- **„Angerührt“ und „bestrichen“** (belulot, בְּלוּלֹת; meschuchim, מְשֻׁחִים): Raschi erklärt die Reihenfolge: Beim Kuchen kommt das Öl in das Mehl, beim Fladen wird es nach dem Backen aufgetragen. Das zweite Wort kommt von derselben Wurzel wie „salben“ in Vers 7.
 
 ## Exodus 29,3
 
 **Für Anfänger**
 
-- **„Bringe sie dar“** (we-hikrawta, וְהִקְרַבְתָּ): Hifil von „nahe sein“, wie in 28,1. Hier heißt es einfach „herbeibringen“. Raschi: in den Hof der Wohnung.
-
-**Für Fortgeschrittene**
-
-- **Ein nachgestelltes Objekt:** Erst heißt es „bringe *sie* im Korb“. Dann folgen „und den Stier und die zwei Widder“. Die Tiere hängen also noch vom selben Verb ab, liegen aber natürlich nicht im Korb. So verstehen es auch die Übersetzer („auch“, „mit“).
+- **„Bringe sie dar“** (we-hikrawta, וְהִקְרַבְתָּ): Wörtlich „lass nahe kommen“, wie in 28,1. Hier heißt es einfach „herbeibringen“. Raschi: in den Hof der Wohnung.
 
 ## Exodus 29,4
 
@@ -48,11 +44,11 @@ Schlagworte: Masora · Seltene Formen
 
 **Für Anfänger**
 
-- **„Bekleide Aharon mit dem Leibrock“** (we-hilbaschta, וְהִלְבַּשְׁתָּ): Zwei Objekte mit *et* nebeneinander, die Person und das Kleid. Ebenso in 28,41.
+- **„Bekleide Aharon mit dem Leibrock“** (we-hilbaschta, וְהִלְבַּשְׁתָּ): In dem Wort steckt „anziehen“ (לבשׁ), wörtlich „lass Aharon den Leibrock anziehen“.
 
 **Für Fortgeschrittene**
 
-- **„Umbinde ihm“** (we-afadta, וְאָפַדְתָּ): Ein Verb, das vom Nomen *efod* gebildet ist, also etwa „ihn efoden“. Es steht nur hier und in Levitikus 8,7. Buber-Rosenzweig bilden es nach: „umschürze ihn“.
+- **„Umbinde ihm“** (we-afadta, וְאָפַדְתָּ): Ein Verb, das vom Nomen *efod* gebildet ist, also etwa „ihn efoden“. Es steht nur hier und in Levitikus 8,7.
 - **Wo ist der Gürtel?** Er fehlt hier und folgt erst in Vers 9. Der samaritanische Text setzt ihn schon hier gleich nach dem Leibrock ein, wie Levitikus 8,7. Raschbam zu Vers 9 rät, aus der Reihenfolge nichts abzuleiten.
 
 Schlagworte: Wortbildung · Textvarianten
@@ -65,8 +61,7 @@ Schlagworte: Wortbildung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Kranz“ oder „Weihe“?** *Neser* heißt anderswo die Krone des Königs (2 Samuel 1,10). In Numeri 6 ist es das Haar des Nasiräers, das Zeichen seiner Weihe. HALOT nennt als Grundsinn des Verbs „sich vom Gewöhnlichen absondern“.
-- **Übersetzungen:** „Krone“ oder „Diadem“: Targum Onkelos, Hirsch, Alter, Propp, die NJPS. „Weihmal“: Buber-Rosenzweig. „Das heilige Blatt“ (τὸ πέταλον τὸ ἁγίασμα), also gleich das Stirnblatt aus 28,36: Septuaginta.
+- **„Kranz“ oder „Weihe“?** *Neser* heißt anderswo die Krone des Königs (2 Samuel 1,10). So auch hier Targum Onkelos und die meisten Übersetzungen. In Numeri 6 ist es das Haar des Nasiräers, das Zeichen seiner Weihe. Daran denken Buber-Rosenzweig („Weihmal“). HALOT nennt als Grundsinn des Verbs „sich vom Gewöhnlichen absondern“.
 
 Schlagworte: Übersetzungsfrage
 
@@ -88,22 +83,22 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Bekleide sie“** (we-hilbaschtam, וְהִלְבַּשְׁתָּם): Die Masora merkt an, dass diese Form zweimal vorkommt (Berlin, Ms. or. quart. 9). Die andere Stelle ist Numeri 20,26. Dort meint „sie“ die *Kleider*, die Mosche dem Elasar anzieht. Hier meint es die *Söhne*. Beides ist möglich, weil das Verb zwei Objekte hat.
+- **„Bekleide sie“** (we-hilbaschtam, וְהִלְבַּשְׁתָּם): Dieselbe Form steht in Numeri 20,26. Dort meint „sie“ die *Kleider*, die Mosche dem Elasar anzieht. Hier meint es die *Söhne*.
 
-Schlagworte: Masora
 
 ## Exodus 29,9
 
 **Für Anfänger**
 
-- **„Gürte sie mit einem Gürtel“** (we-chagarta otam awnet, וְחָגַרְתָּ אֹתָם אַבְנֵט): „Gürtel“ steht ohne „mit“ als zweites Objekt. Im einfachen Stamm ist das selten (Joüon S. 423).
+- **„Gürte sie mit einem Gürtel“** (we-chagarta otam awnet, וְחָגַרְתָּ אֹתָם אַבְנֵט): Wörtlich „gürte sie, Gürtel“. Das „mit“ fehlt.
 - **„Und binde auf“** (we-chawaschta, וְחָבַשְׁתָּ): Das Verb für „umwickeln“ dient auch für Verbände. Die Mützen werden also gewickelt.
 
 **Für Fortgeschrittene**
 
 - **„Zur ewigen Satzung“** (le-chukkat olam, לְחֻקַּת עוֹלָם): Raschi bezieht den Satz auf die ganze Einsetzung: Durch sie gehört ihnen das Priestertum für immer.
-- **„So füllst du die Hand“** (u-milleta, וּמִלֵּאתָ): Zur Wendung siehe 28,41. Offen ist, ob der Satz einen neuen Schritt nennt oder das Bisherige zusammenfasst. Raschi: „*durch* diese Dinge“.
-- **Übersetzungen:** Zusammenfassung: Hirsch („damit“). Eigener Auftrag: Buber-Rosenzweig, Propp, NJPS („dann“). Propps Grund: Kleider allein machen noch keinen Priester. Der Satz leitet zu den Opfern über, die jetzt folgen.
+- **„So füllst du die Hand“** (u-milleta, וּמִלֵּאתָ): Zur Wendung siehe 28,41.
+  - *Zusammenfassung:* Raschi versteht „*durch* diese Dinge“, ebenso Hirsch („damit“).
+  - *Neuer Schritt:* Buber-Rosenzweig, Propp, NJPS („dann“). Propps Grund: Kleider allein machen noch keinen Priester. Der Satz leitet zu den Opfern über.
 
 Schlagworte: Redewendung
 
@@ -130,7 +125,7 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„*Vom* Blut“** (mi-dam, מִדַּם): *Min* nennt einen Teil. Am Schluss folgt „das ganze Blut“ (kol ha-dam, כָּל־הַדָּם). Gemeint ist der ganze Rest, sagt Raschi. Das ergänzt auch die Septuaginta (λοιπόν, „übrig“).
+- **„*Vom* Blut“** (mi-dam, מִדַּם): Nur ein Teil. Am Schluss folgt „das ganze Blut“ (kol ha-dam, כָּל־הַדָּם). Gemeint ist der ganze Rest, sagt Raschi.
 
 **Für Fortgeschrittene**
 
@@ -140,13 +135,12 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Lass in Rauch aufgehen“** (we-hiktarta, וְהִקְטַרְתָּ): Hifil von קטר, verwandt mit *ketoret*, „Räucherwerk“. So heißt das Verbrennen *für* Gott. In Vers 14 steht für das Beseitigen der Reste ein anderes Verb: „verbrennen“ (שׂרף).
-- **„Auf dem Altar“** (ha-misbecha, הַמִּזְבֵּחָה): Mit Richtungsendung, eigentlich „zum Altar hin“. In Opfertexten heißt es meist nur noch „auf dem Altar“ (Joüon S. 257).
+- **„Lass in Rauch aufgehen“** (we-hiktarta, וְהִקְטַרְתָּ): Verwandt mit *ketoret*, „Räucherwerk“. So heißt das Verbrennen *für* Gott. In Vers 14 steht für das Beseitigen der Reste ein anderes Verb: „verbrennen“ (שׂרף).
+- **„Auf dem Altar“** (ha-misbecha, הַמִּזְבֵּחָה): Mit Richtungsendung, eigentlich „zum Altar hin“. In Opfertexten heißt es meist nur noch „auf dem Altar“.
 
 **Für Fortgeschrittene**
 
-- **„Joteret“ an der Leber** (ha-joteret al ha-kawed, הַיֹּתֶרֶת עַל־הַכָּבֵד): Von „übrig sein“ (יתר), „das Überstehende“. Das Wort gibt es nur in Opfertexten, elfmal. HALOT und Sarna denken an den Leberlappen, den die Mischna „Finger der Leber“ nennt. Er steht bei Schaf, Ziege und Rind vor, beim Menschen nicht.
-- **Übersetzungen:** Leberlappen: Septuaginta (τὸν λοβόν), Alter. „Zwerchfell“: Hirsch. Etwas Überstehendes, nach der Wurzel: Buber-Rosenzweig („das Überhangende“), Propp („Auswuchs“), NJPS.
+- **„Joteret“ an der Leber** (ha-joteret al ha-kawed, הַיֹּתֶרֶת עַל־הַכָּבֵד): Von „übrig sein“ (יתר), „das Überstehende“. Das Wort gibt es nur in Opfertexten, elfmal. Septuaginta (τὸν λοβόν), HALOT, Sarna und Alter denken an den Leberlappen, den die Mischna „Finger der Leber“ nennt. Er steht bei Schaf, Ziege und Rind vor, beim Menschen nicht. Hirsch denkt an das Zwerchfell.
 - **„*Auf* der Leber“:** In Vers 22 heißt es „die Joteret *der* Leber“. Raschi hört im „auf“ etwas Zusätzliches: Man nimmt auch ein Stück der Leber selbst mit.
 
 Schlagworte: Opfer · Übersetzungsfrage
@@ -156,12 +150,11 @@ Schlagworte: Opfer · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Außerhalb des Lagers“** (mi-chuz la-machane, מִחוּץ לַמַּחֲנֶה): *Chuz* ist das „Draußen“.
-- **„Sein Mist“** (pirscho, פִּרְשׁוֹ): Der Inhalt der Därme (HALOT).
+- **„Sein Mist“** (pirscho, פִּרְשׁוֹ): Der Inhalt der Därme.
 
 **Für Fortgeschrittene**
 
-- **„Ein *chattat* ist er“** (chattat hu, חַטָּאת הוּא): *Chattat* heißt „Sünde“ und auch das Opfer dagegen. Das Opfer heißt also nach dem, was es beseitigt. Nach Daʿat Mikra dient es auch bei bloßer Unreinheit, ohne Schuld. Milgrom sagt deshalb „Reinigungsopfer“. „Er“ (hu) meint den Stier. Der samaritanische Text hat „sie“ und richtet sich nach dem weiblichen Wort *chattat*.
-- **Übersetzungen:** „Sündopfer“: Propp, NJPS. Propp kennt Milgroms Einwand. Er bleibt trotzdem dabei, weil *chattat* fast immer einfach „Sünde“ heißt. Als *Entfernen* der Sünde: Hirsch („Entsündigungsopfer“), Buber-Rosenzweig („Entsündung“).
+- **„Ein *chattat* ist er“** (chattat hu, חַטָּאת הוּא): *Chattat* heißt „Sünde“ und auch das Opfer dagegen. Nach Daʿat Mikra dient es auch bei bloßer Unreinheit, ohne Schuld. Milgrom sagt deshalb „Reinigungsopfer“. Propp bleibt bei „Sündopfer“, weil *chattat* fast immer einfach „Sünde“ heißt. Hirsch hört das *Entfernen* der Sünde: „Entsündigungsopfer“.
 
 Schlagworte: Opfer · Übersetzungsfrage
 
@@ -170,10 +163,6 @@ Schlagworte: Opfer · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Den einen Widder“** (ha-ajil ha-echad, הָאַיִל הָאֶחָד): „Der eine“ heißt hier „der erste von beiden“. In Vers 19 folgt „der zweite“.
-
-**Für Fortgeschrittene**
-
-- **„Sie stützen“** (we-samechu, וְסָמְכוּ): Hier steht die Mehrzahl, in den Versen 10 und 19 die Einzahl. Der samaritanische Text hat an allen drei Stellen die Einzahl.
 
 ## Exodus 29,16
 
@@ -205,9 +194,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Ein beruhigender Duft“** (reach nichoach, רֵיחַ נִיחוֹחַ): *Nichoach* kommt von „ruhen“ (נוח). HALOT versteht „Beschwichtigung“. Zuerst steht der Ausdruck nach der Flut in Genesis 8,21. Raschi zur Stelle deutet: „Es ist mir eine Beruhigung, dass ich geboten habe und mein Wille geschah.“ Sarna sieht eine feste Wendung für „Gott nimmt an“.
-- **„Ische“** (אִשֶּׁה): Raschi hört *esch*, „Feuer“, ebenso HALOT. Propp und andere denken an ein Wort für „Gabe“. Ihr Grund: In Levitikus 24,9 heißt auch das Schaubrot so, das gegessen wird. **Davon hängt ab, ob der Name die Verbrennung meint oder das Geschenk.**
-- **Übersetzungen:** *Ische* mit *Feuer*: Alter und die NJPS („Feueropfer“). *Feuer* und *Gabe* zugleich: Hirsch („Feuergabe“), Buber-Rosenzweig („Feuerspende“). Nur „Gabe“, ohne Feuer: Targum Onkelos, Propp.
-- **Übersetzungen:** *Ola* vom Aufsteigen her: Hirsch („Emporopfer“), Buber-Rosenzweig („Darhöhung“), Propp („Aufstiegsopfer“). Vom Verbrennen her: Alter, NJPS.
+- **„Ische“** (אִשֶּׁה): *Feuer*: Raschi und HALOT hören *esch*, ebenso Alter und die NJPS („Feueropfer“). *Gabe*: Targum Onkelos, Propp. Ihr Grund: In Levitikus 24,9 heißt auch das Schaubrot so, das gegessen wird. Beides: Hirsch („Feuergabe“). **Davon hängt ab, ob der Name die Verbrennung meint oder das Geschenk.**
 
 Schlagworte: Opfer · Übersetzungsfrage
 
@@ -226,8 +213,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Tenuch“ am Ohr** (tenuch osen, תְּנוּךְ אֹזֶן): Die Herkunft ist unklar. Das Wort steht nur in Levitikus und hier, immer mit „Ohr“. Raschi erklärt es als den Knorpel in der Mitte. HALOT entscheidet sich mit der Septuaginta für das Ohrläppchen (λοβόν).
-- **Übersetzungen:** „Knorpel“: Hirsch. „Ohrläppchen“ oder „Ohrlappen“: Buber-Rosenzweig, Alter, Propp, der es ausdrücklich geraten nennt. Der Rand des Ohrs: NJPS. „Das *Obere* des Ohrs“: Targum Onkelos.
+- **„Tenuch“ am Ohr** (tenuch osen, תְּנוּךְ אֹזֶן): Die Herkunft ist unklar. Das Wort steht nur in Levitikus und hier, immer mit „Ohr“. Raschi und Hirsch verstehen den Knorpel. Das Ohrläppchen meinen Septuaginta (λοβόν), HALOT und Alter, auch Propp, der es ausdrücklich geraten nennt. „Das *Obere* des Ohrs“: Targum Onkelos.
 - **Ohr, Hand, Fuß bei wem?** Bei Aharon nennt der Vers nur das Ohr. „Ihre Hand“ und „ihr Fuß“ schließen ihn aber ein. Die Septuaginta sagt es für ihn eigens (siehe unten).
 
 **Für Profis**
@@ -243,12 +229,11 @@ Schlagworte: Seltenes Wort · Körper · Textvarianten
 
 **Für Anfänger**
 
-- **„Spritze“** (we-hisseta, וְהִזֵּיתָ): Hifil von נזה. Es meint feine Tropfen, anders als das „Schleudern“ in Vers 16 und 20.
+- **„Spritze“** (we-hisseta, וְהִזֵּיתָ): Es meint feine Tropfen, anders als das „Schleudern“ in Vers 16 und 20.
 
 **Für Fortgeschrittene**
 
-- **„Und er wird heilig sein“** (we-kadasch, וְקָדַשׁ): Hier steht der einfache Stamm. Er nennt den *Zustand*. Der Piel „heilig machen“ in Vers 1 nennt die *Handlung*. Waltke zeigt den Unterschied an diesem Vers (S. 401).
-- **Einzahl für viele:** Das Verb richtet sich nach „er“, erst dann folgen Kleider, Söhne und deren Kleider. Kleider und Menschen werden auf dieselbe Weise heilig.
+- **„Und er wird heilig sein“** (we-kadasch, וְקָדַשׁ): Das Verb nennt hier den *Zustand*, „heilig sein“. Der Piel in Vers 1 nennt die *Handlung*, „heilig machen“ (Waltke S. 401). Es richtet sich nach „er“, dann folgen Kleider, Söhne und deren Kleider: Kleider und Menschen werden auf dieselbe Weise heilig.
 - **Andere Reihenfolge:** Der samaritanische Text bringt diesen Vers erst nach Vers 28. Mehr dazu unten.
 
 **Für Profis**
@@ -265,12 +250,11 @@ Schlagworte: Verbstämme · Textvarianten
 **Für Anfänger**
 
 - **„Der Fettschwanz“** (ha-alja, הָאַלְיָה): Manche Schafe tragen am Schwanz ein großes Fettpolster. Beim Stier in Vers 13 fehlt das Wort. Raschi erklärt: Nur Schaf und Widder haben ihn.
-- **„Der rechte Schenkel“** (schok ha-jamin, שׁוֹק הַיָּמִין): Wörtlich „der Schenkel der rechten Seite“. *Schok* ist der obere Teil des Beins. HALOT denkt an das Hinterbein.
+- **„Der rechte Schenkel“** (schok ha-jamin, שׁוֹק הַיָּמִין): Wörtlich „der Schenkel der rechten Seite“. *Schok* ist der obere Teil des Beins, wohl des Hinterbeins.
 
 **Für Fortgeschrittene**
 
 - **„Widder der *milluim*“** (el milluim, אֵיל מִלֻּאִים): Von „füllen“ (מלא). Der Name ist aus der Wendung „die Hand füllen“ gebildet: das „Füllen“, die Einsetzung ins Amt. In 25,7 bezeichnet dasselbe Wort den Steinbesatz, der seine Fassung füllt. Raschi hört außerdem „vollständig“ und stellt den Widder zu den *schelamim*, den Friedensopfern. Denn auch hier bekommen Altar, Priester und Eigentümer ihren Teil.
-- **Übersetzungen:** „Einsetzung“: Alter, NJPS. „Bevollmächtigung“: Hirsch. Nach der Wurzel: Buber-Rosenzweig („Darfüllung“), Propp („Füllung“).
 - **„Denn“** (ki, כִּי): Der Schlusssatz begründet eine Ausnahme. Sonst kommt der Schenkel nicht auf den Altar. Raschi bemerkt, dass es nur hier geschieht.
 
 Schlagworte: Redewendung · Opfer
@@ -294,8 +278,11 @@ Schlagworte: Redewendung · Opfer
 
 **Für Fortgeschrittene**
 
-- **„Schwinge sie als *tenufa*“** (we-henafta … tenufa, וְהֵנַפְתָּ … תְּנוּפָה): Hifil und Nomen von נוף. Das Verb meint sonst das Schwingen eines Werkzeugs, so in 20,22 und Deuteronomium 23,26. Raschi beschreibt nach dem Talmud eine Bewegung hin und her, hinauf und hinab. Milgrom versteht dagegen „emporheben“, nach einer arabischen Wurzel „hoch sein“. HALOT neigt dazu. Sarna gibt zu bedenken: Beim Schwenken wäre der Stapel leicht heruntergefallen. In 35,22 ist *tenufa* einfach eine Gabe an Gott, und zwar aus Gold. **Davon hängt ab, ob Mosche die Gaben vor Gott bewegt oder ihm hinhebt.**
-- **Übersetzungen:** *Schwingen*: Buber-Rosenzweig. *Wenden*: Hirsch. *Emporheben*: Targum Onkelos, Alter, NJPS, Propp, der Milgrom folgt. *Absondern*: Septuaginta (ἀφοριεῖς), Peschitta.
+- **„Schwinge sie als *tenufa*“** (we-henafta … tenufa, וְהֵנַפְתָּ … תְּנוּפָה): Verb und Nomen von נוף.
+  - *Schwingen:* So das Verb bei einem Werkzeug in 20,22 und Deuteronomium 23,26. Raschi beschreibt nach dem Talmud eine Bewegung hin und her, hinauf und hinab.
+  - *Emporheben:* Targum Onkelos, Milgrom, nach einer arabischen Wurzel „hoch sein“, HALOT, Alter, NJPS. Sarna gibt zu bedenken: Beim Schwenken wäre der Stapel leicht heruntergefallen.
+  - *Absondern:* Septuaginta (ἀφοριεῖς), Peschitta. In 35,22 ist *tenufa* einfach eine Gabe an Gott, und zwar aus Gold.
+  - **Davon hängt ab, ob Mosche die Gaben vor Gott bewegt oder ihm hinhebt.**
 - **Wer bewegt?** „Du“, also Mosche, obwohl die Stücke auf fremden Händen liegen. Raschi: Der Priester legt seine Hand unter die Hand des Eigentümers. Hier ist Mosche der Priester.
 
 Schlagworte: Opfer · Übersetzungsfrage
@@ -308,8 +295,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Auf das Ganzopfer“** (al ha-ola, עַל־הָעֹלָה): Raschi meint den ersten Widder, der schon auf dem Altar liegt.
-- **Übersetzungen:** „*Zu*“ oder „zusätzlich zu“: Hirsch, Propp, ähnlich Alter und die NJPS. „*Neben*“: Buber-Rosenzweig.
+- **„Auf das Ganzopfer“** (al ha-ola, עַל־הָעֹלָה): Raschi meint den ersten Widder, der schon auf dem Altar liegt. Die meisten verstehen „zusätzlich zu“, Buber-Rosenzweig „*neben*“.
 
 ## Exodus 29,26
 
@@ -318,21 +304,16 @@ Schlagworte: Opfer · Übersetzungsfrage
 - **„Dir zum Anteil“** (lecha le-mana, לְךָ לְמָנָה): *Mana* kommt von „zuteilen“ (מנה). Heute heißt so eine Portion im Restaurant.
 - **„Brust“** (chase, חָזֶה): Nur die Brust eines Opfertiers.
 
-**Für Fortgeschrittene**
-
-- **„Der für Aharon ist“** (ascher le-Aharon, אֲשֶׁר לְאַהֲרֹן): Der Relativsatz gehört wohl zum Widder. Mosche bekommt das Stück, weil er hier den Dienst des Priesters tut.
-
 ## Exodus 29,27
 
 **Für Anfänger**
 
-- **Zwei Passive** (hunaf, הוּנַף; huram, הוּרָם): Hofal von „schwingen“ und „erheben“. Das erste gehört zur Brust, das zweite zum Schenkel. Propp bezieht dagegen beide Verben auf beide Stücke.
+- **„Geschwungen“ und „erhoben“** (hunaf, הוּנַף; huram, הוּרָם): Das erste gehört zur Brust, das zweite zum Schenkel. Propp bezieht dagegen beide Verben auf beide Stücke.
 
 **Für Fortgeschrittene**
 
 - **„Teruma“** (תְּרוּמָה): Von „hoch sein“ (רום), im Hifil „abheben, abgeben“. HALOT erwägt auch eine Herkunft von „schenken“. Raschi hört eine Bewegung auf und ab. Raschbam versteht beide Wörter, *tenufa* und *teruma*, als „Absonderung“.
-- **Für damals oder für immer?** Der Schenkel dieses Widders ist in Vers 25 verbrannt worden. Er kann also nicht mehr „geheiligt“ und gegessen werden. Raschi löst es so: „Heilige“ (we-kiddaschta, וְקִדַּשְׁתָּ) gilt für alle künftigen Friedensopfer. Dann erklärt „vom Widder der Einsetzung“ nur, woran man die beiden Stücke zuerst vollzogen hat. Ähnlich trennen Luzzattos Schüler Mainster und Propp. **Davon hängt ab, ob der Vers noch zur Feier gehört oder schon das bleibende Recht der Priester begründet.**
-- **Übersetzungen:** Bezug auf das eben Getane („so“): Hirsch, Buber-Rosenzweig. Neuer Auftrag: Alter, NJPS, Propp. Er versteht ihn als Regel für alle künftigen Friedensopfer.
+- **Für damals oder für immer?** Der Schenkel dieses Widders ist in Vers 25 verbrannt worden. Er kann also nicht mehr „geheiligt“ und gegessen werden. Raschi löst es so: „Heilige“ (we-kiddaschta, וְקִדַּשְׁתָּ) gilt für alle künftigen Friedensopfer. „Vom Widder der Einsetzung“ erklärt nur, woran man es zuerst vollzogen hat. Ähnlich Luzzattos Schüler Mainster und Propp. **Davon hängt ab, ob der Vers noch zur Feier gehört oder schon das bleibende Recht der Priester begründet.**
 
 Schlagworte: Satzbau · Opfer
 
@@ -345,20 +326,17 @@ Schlagworte: Satzbau · Opfer
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** *Chok* als *Anrecht* oder Gebühr: Hirsch, NJPS, HALOT. Als *Festsetzung*: Buber-Rosenzweig, Alter, Propp. Propp und Alter hören das andere jeweils mit.
-- **Ein männliches „er“** (hu, הוּא): *Teruma* ist weiblich, man erwartet „sie“. Das Fürwort fasst wohl Brust und Schenkel als „dies“ zusammen. Raschi umschreibt genau so: „diese Brust und dieser Schenkel“.
 - **Dreimal *teruma*:** Die Gabe geht „von den Söhnen Jisraels“ aus und „an den EWIGEN“. Sie gilt also zuerst Gott, auch wenn die Priester sie bekommen.
 
 ## Exodus 29,29
 
 **Für Anfänger**
 
-- **„Heilige Kleider“** (bigde ha-kodesch, בִגְדֵי הַקֹּדֶשׁ): Wieder das Nomen „Heiligkeit“ statt eines Beiworts (Joüon S. 437, Waltke S. 149).
-- **„In ihnen“** (bahem, בָהֶם; bam, בָם): Zwei gleichwertige Formen in einem Vers.
+- **„Heilige Kleider“** (bigde ha-kodesch, בִגְדֵי הַקֹּדֶשׁ): Wieder wörtlich „Kleider der Heiligkeit“, wie in 28,2.
 
 **Für Fortgeschrittene**
 
-- **„Um sie zu salben“** (le-moschcha, לְמָשְׁחָה): Eine seltene Form des Infinitivs mit weiblicher Endung (Gesenius § 45d, Joüon S. 135). In Numeri 18,8 steht dieselbe Form und meint dort eher „Anteil, Vorrecht“. Raschi und Raschbam hören auch hier „Würde“: Durch die Kleider werden die Söhne *groß*. Das passt zu einem Hohepriester, der das Amt durch die Kleider erhält. Hirsch, Buber-Rosenzweig, Alter, Propp und die NJPS bleiben beim Salben.
+- **„Um sie zu salben“** (le-moschcha, לְמָשְׁחָה): Eine seltene Form des Infinitivs (Gesenius § 45d). In Numeri 18,8 meint dieselbe Form eher „Anteil, Vorrecht“. Raschi und Raschbam hören auch hier „Würde“: Durch die Kleider werden die Söhne *groß*. Das passt zu einem Hohepriester, der das Amt durch die Kleider erhält. Die Übersetzungen bleiben beim Salben.
 - **„Seine Söhne nach ihm“:** Gemeint ist jeweils nur einer, der nächste Hohepriester. Das zeigt Vers 30. Zum ersten Mal geschieht es in Numeri 20,28 mit Elasar.
 
 Schlagworte: Seltene Formen
@@ -371,7 +349,6 @@ Schlagworte: Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Er zieht sie an“** (jilbascham, יִלְבָּשָׁם): Vor der Endung „sie“ steht ein a. Beim Imperfekt erwartet man ein e (Gesenius § 60d, Joüon S. 163).
 - **„Der Priester an seiner Stelle, von seinen Söhnen“** (ha-kohen, הַכֹּהֵן): *Kohen* ist hier fast ein Verb: „der von seinen Söhnen an seiner Stelle Priester *wird*“. So übersetzen Hirsch, Buber-Rosenzweig („priestert“) und die NJPS. Raschi beruft sich dafür auf das Vortragszeichen, das den Satz an dieser Stelle gliedert.
 
 Schlagworte: Seltene Formen
@@ -380,7 +357,7 @@ Schlagworte: Seltene Formen
 
 **Für Anfänger**
 
-- **„Koche“** (u-wischalta, וּבִשַּׁלְתָּ): Piel von „reif, gar werden“ (בשׁל), also „gar machen“.
+- **„Koche“** (u-wischalta, וּבִשַּׁלְתָּ): Von „reif, gar werden“ (בשׁל), also „gar machen“.
 
 **Für Fortgeschrittene**
 
@@ -391,7 +368,6 @@ Schlagworte: Seltene Formen
 
 **Für Anfänger**
 
-- **„Es esse Aharon und seine Söhne“** (we-achal, וְאָכַל): Wieder die Einzahl vor zwei Subjekten, wie in Vers 10. Im nächsten Vers folgt die Mehrzahl (we-achelu, וְאָכְלוּ).
 - **„Am Eingang des Zeltes“** (petach ohel moed, פֶּתַח אֹהֶל מוֹעֵד): Der „heilige Ort“ aus Vers 31 wird damit genannt. Raschi: Der ganze Hof heißt so.
 
 ## Exodus 29,33
@@ -402,9 +378,11 @@ Schlagworte: Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Durch die gesühnt wurde“** (ascher kuppar bahem, אֲשֶׁר כֻּפַּר בָּהֶם): Pual von „sühnen“ (כפר), ohne Subjekt: „es wurde gesühnt“ (Joüon S. 433). *Ascher* kann sich auf „sie“ als Objekt beziehen: Sie essen *die Dinge*, durch die gesühnt wurde. Es kann auch das Subjekt sein: Es essen *die Menschen*, für die dadurch gesühnt wurde. Raschi versteht „sie“ als Aharon und seine Söhne, „denn sie sind die Eigentümer“.
-- **Übersetzungen:** Die *Dinge*: Hirsch, Propp. Die *Menschen*: Targum Onkelos, Buber-Rosenzweig, Alter, NJPS. **Davon hängt ab, ob der Satz das Essen beschreibt oder die Berechtigten.**
-- **„Sühnen“** (kipper, von כפר): Die Grundbedeutung ist umstritten. HALOT nennt „bedecken“ und „abwischen“. Buber-Rosenzweig bleiben bei „bedecken“. Propp sucht ein neues Wort (*Clearing*, etwa „Bereinigung“). Es soll Reinigen, Aufheben und Versöhnen zugleich ausdrücken.
+- **„Durch die gesühnt wurde“** (ascher kuppar bahem, אֲשֶׁר כֻּפַּר בָּהֶם): „Es wurde gesühnt“ hat kein Subjekt, und *ascher* lässt zwei Bezüge zu.
+  - *Sie essen die Dinge,* durch die gesühnt wurde: Hirsch, Propp.
+  - *Es essen die Menschen,* für die gesühnt wurde: Targum Onkelos, Buber-Rosenzweig, Alter, NJPS. Ebenso Raschi: Aharon und seine Söhne, „denn sie sind die Eigentümer“.
+  - **Davon hängt ab, ob der Satz das Essen beschreibt oder die Berechtigten.**
+- **„Sühnen“** (kipper, von כפר): Zur umstrittenen Grundbedeutung siehe 25,17. Buber-Rosenzweig bleiben bei „bedecken“. Propp sucht ein neues Wort (*Clearing*, etwa „Bereinigung“). Es soll Reinigen, Aufheben und Versöhnen zugleich ausdrücken.
 
 Schlagworte: Satzbau · Übersetzungsfrage
 
@@ -412,7 +390,7 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Wenn übrig bleibt“** (we-im jiwwater, וְאִם־יִוָּתֵר): Nifal von יתר. Gleich darauf steht das Partizip: „das Übriggebliebene“ (ha-notar, הַנּוֹתָר). In der späteren Sprache ist *notar* der feste Name für Opferfleisch, das zu lange lag.
+- **„Wenn übrig bleibt“** (we-im jiwwater, וְאִם־יִוָּתֵר): Gleich darauf steht „das Übriggebliebene“ (ha-notar, הַנּוֹתָר), von derselben Wurzel (יתר). In der späteren Sprache ist *notar* der feste Name für Opferfleisch, das zu lange lag.
 
 **Für Fortgeschrittene**
 
@@ -426,7 +404,7 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Dich“ mit langem Schluss** (otacha, אֹתָכָה): Sonst schreibt man אֹתְךָ (Gesenius § 103b). Die Form steht hier am Einschnitt des Verses und reimt sich auf *kacha*. Mit He am Ende steht das Wort nur noch in Numeri 22,33.
+- **„Dich“ mit langem Schluss** (otacha, אֹתָכָה): Sonst schreibt man אֹתְךָ (Gesenius § 103b). Die Form steht am Einschnitt des Verses und reimt sich auf *kacha*.
 - **„Sieben Tage fülle ihre Hand“:** Raschi folgert: Alles wird an jedem der sieben Tage wiederholt. Hirsch übersetzt es so: „ihre Bevollmächtigung wiederholen“.
 
 Schlagworte: Klang · Seltene Formen
@@ -435,12 +413,14 @@ Schlagworte: Klang · Seltene Formen
 
 **Für Anfänger**
 
-- **„Entsündige“** (we-chitteta, וְחִטֵּאתָ): Von חטא, „sündigen“. Der Piel kehrt den Sinn um: „die Sünde *wegnehmen*“. So kann ein Stamm, der sonst „machen“ heißt, auch das Entfernen ausdrücken.
+- **„Entsündige“** (we-chitteta, וְחִטֵּאתָ): In dem Wort steckt „sündigen“ (חטא). Hier kehrt sich der Sinn um: „die Sünde *wegnehmen*“.
 
 **Für Fortgeschrittene**
 
-- **„*Al* ha-kippurim“** (עַל־הַכִּפֻּרִים): *Al* kann „außer, zusätzlich zu“ heißen. Dann kommt der Stier zu den übrigen Sühnopfern hinzu. Es kann auch „wegen, für“ heißen. Dann nennt es den Zweck. Raschi: „*für* die Sühne“, nämlich für den Altar. Er ergänzt: Von einem täglichen Opfer für den Altar war bisher nicht die Rede, darum steht dieser Vers. **Davon hängt ab, ob es ein zusätzlicher Stier ist oder nur sein Zweck genannt wird.**
-- **Übersetzungen:** Zusätzlich, „außer“ oder „noch zu“: Hirsch, Buber-Rosenzweig. Zweck, „*zur* Sühne“: NJPS. „*In Sachen* der Sühne“: Propp, denn er kennt keine andere Stelle, an der *al* einen Zweck angibt.
+- **„*Al* ha-kippurim“** (עַל־הַכִּפֻּרִים):
+  - *„Zusätzlich zu“:* Der Stier kommt zu den übrigen Sühnopfern hinzu. So Hirsch, Buber-Rosenzweig.
+  - *„Für“:* Raschi versteht „*für* die Sühne“, nämlich für den Altar. So auch die NJPS. Propp wendet ein, er kenne keine andere Stelle, an der *al* einen Zweck angibt.
+  - **Davon hängt ab, ob es ein zusätzlicher Stier ist oder nur sein Zweck genannt wird.**
 - **Sühne für einen Altar?** (be-chapperecha alaw, בְּכַפֶּרְךָ עָלָיו) Hier zeigt sich, dass „sühnen“ nicht immer Schuld voraussetzt. Ein Altar sündigt nicht. Raschi umschreibt: „von allem Fremden und Abscheulichen“. Der Altar wird behandelt wie die Priester: entsündigt, gesalbt, geheiligt.
 
 **Für Profis**
@@ -456,13 +436,12 @@ Schlagworte: Verbstämme · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Hochheilig“** (kodesch kodaschim, קֹדֶשׁ קָדָשִׁים): „Heiliges der Heiligen“. So bildet das Hebräische den höchsten Grad (Waltke S. 154).
+- **„Hochheilig“** (kodesch kodaschim, קֹדֶשׁ קָדָשִׁים): Wörtlich „Heiliges der Heiligen“. So bildet das Hebräische den höchsten Grad.
 
 **Für Fortgeschrittene**
 
-- **„Alles, was“ oder „jeder, der“?** (kol ha-nogea, כָּל־הַנֹּגֵעַ) Das Partizip „der Berührende“ passt auf Dinge und auf Menschen.
-- **„Wird heilig“ oder „muss heilig sein“?** (jikdasch, יִקְדָּשׁ) Raschi: Der Altar macht heilig, was auf ihn kommt. Selbst ein untauglich gewordenes Opfer bleibt dann oben. Raschbam: Wer herantritt, muss sich *vorher* heiligen. Das Imperfekt erlaubt beides. **Davon hängt ab, ob der Satz eine Wirkung des Altars beschreibt oder eine Bedingung für den, der kommt.**
-- **Übersetzungen:** *Was* berührt: Hirsch, Buber-Rosenzweig, NJPS, ähnlich Propp. *Wer* berührt: Septuaginta (πᾶς ὁ ἁπτόμενος), Alter. Alle verstehen „*wird*“ oder „*bleibt* heilig“. Alter hält aber auch Raschbams „*muss* heilig sein“ für möglich.
+- **„Alles, was“ oder „jeder, der“?** (kol ha-nogea, כָּל־הַנֹּגֵעַ) „Der Berührende“ passt auf Dinge und auf Menschen. *Was* berührt: Hirsch, Buber-Rosenzweig, NJPS. *Wer* berührt: Septuaginta (πᾶς ὁ ἁπτόμενος), Alter.
+- **„Wird heilig“ oder „muss heilig sein“?** (jikdasch, יִקְדָּשׁ) Raschi: Der Altar macht heilig, was auf ihn kommt. Selbst ein untauglich gewordenes Opfer bleibt dann oben. So verstehen es auch die Übersetzungen. Raschbam: Wer herantritt, muss sich *vorher* heiligen. Alter hält das für möglich. **Davon hängt ab, ob der Satz eine Wirkung des Altars beschreibt oder eine Bedingung für den, der kommt.**
 
 Schlagworte: Übersetzungsfrage · Steigerung
 
@@ -475,8 +454,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 
 **Für Fortgeschrittene**
 
-- **„Und dies“** (we-se, וְזֶה): Das Fürwort weist ohne Nomen voraus: „Dies ist es, was …“ (Joüon S. 498). Vers 1 begann ähnlich. Dort ging es um sieben Tage, hier um jeden Tag.
-- **„Tamid“** (תָּמִיד): Hier noch ein Umstandswort. In Daniel 12,11 ist *ha-tamid*, „das Beständige“, schon der Name dieses Opfers. Zu einem längeren Text siehe unten.
+- **„Tamid“** (תָּמִיד): In Daniel 12,11 ist *ha-tamid*, „das Beständige“, schon der Name dieses Opfers. Zu einem längeren Text siehe unten.
 
 **Für Profis**
 
@@ -491,23 +469,22 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Zwischen den beiden Abenden“** (ben ha-arbajim, בֵּין הָעַרְבָּיִם): *Arbajim* ist eine Zweizahl von „Abend“. Dieselbe Zeitangabe steht in 12,6 beim Pessachopfer. HALOT versteht die Dämmerung.
+- **„Zwischen den beiden Abenden“** (ben ha-arbajim, בֵּין הָעַרְבָּיִם): In *arbajim* steckt „Abend“, mit der Endung für „zwei“. Gemeint ist wohl die Dämmerung. Dieselbe Zeitangabe steht in 12,6 beim Pessachopfer.
 - **„Machen“** (taase, תַּעֲשֶׂה): Zweimal in diesem Vers. Bei Opfern heißt es „zubereiten, darbringen“.
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** Wörtlich „zwischen den beiden Abenden“: Hirsch, Propp. „Zwischen den Abendstunden“: Buber-Rosenzweig. „In der Dämmerung“: Alter, NJPS. „Am Nachmittag“ (τὸ δειλινόν): Septuaginta.
+- **Übersetzungen:** „In der Dämmerung“: Alter, NJPS, HALOT. Früher, „am Nachmittag“ (τὸ δειλινόν): Septuaginta.
 
 ## Exodus 29,40
 
 **Für Anfänger**
 
-- **„Ein Zehntel“** (issaron, עִשָּׂרֹן): Von „zehn“. Das ganze Maß wird nicht genannt. Gemeint ist das Efa, so Raschi (vgl. Waltke S. 288).
+- **„Ein Zehntel“** (issaron, עִשָּׂרֹן): Von „zehn“. Das ganze Maß wird nicht genannt. Gemeint ist das Efa, so Raschi.
 - **„Gestoßenes Öl“** (schemen katit, שֶׁמֶן כָּתִית): Von „zerstoßen“ (כתת), wie das Öl für den Leuchter in 27,20.
 
 **Für Fortgeschrittene**
 
-- **Zweimal „Viertel“** (rewa, רֶבַע; rewi'it, רְבִעִית): Zwei Bildungen von „vier“ mit derselben Bedeutung. Das zweite Wort ist eigentlich „die vierte“.
 - **„Guss“** (nesech, נֶסֶךְ): Von „gießen“ (נסך). Der Wein wird nicht getrunken, sondern am Altar ausgegossen.
 - **Herkunft von „Hin“** (הִין): Ein ägyptisches Lehnwort für ein Gefäß, dann für das Maß (HALOT).
 
@@ -520,7 +497,6 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **Auf wen zeigt „ihr“?** (we-chi-niskah, וּכְנִסְכָּהּ; lah, לָּהּ) Beide Endungen sind weiblich. *Kewes*, „Lamm“, ist männlich. „Ihr Guss“ gehört also zur *mincha* des Morgens: „wie *deren* Guss“. Schwerer ist „mache *ihr*“. Hirsch und Buber-Rosenzweig beziehen es auf die Gabe. Luzzatto denkt an das Ganzopfer (ola), das in Vers 42 folgt. Auch dieses Wort ist weiblich. Der samaritanische Text hat beide Male „ihm“ (siehe unten).
-- **„Zum beruhigenden Duft“:** Raschi bezieht die Wendung hier auf die Mehlgabe, weil sie ganz verbrannt wird.
 
 **Für Profis**
 
@@ -535,15 +511,14 @@ Schlagworte: Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Beständiges Ganzopfer“** (olat tamid, עֹלַת תָּמִיד): Jetzt steht *tamid* als Nomen im Status constructus: „Ganzopfer der Beständigkeit“.
-- **„Ich begegne“** (iwwa'ed, אִוָּעֵד): Nifal von יעד, „bestimmen, sich verabreden“. Davon kommt *moed*, „verabredete Zeit, Begegnung“. Der Satz erklärt also den Namen „Zelt der Begegnung“ (ohel moed, אֹהֶל מוֹעֵד).
+- **„Beständiges Ganzopfer“** (olat tamid, עֹלַת תָּמִיד): Wörtlich „Ganzopfer der Beständigkeit“.
+- **„Ich begegne“** (iwwa'ed, אִוָּעֵד): Von „bestimmen, sich verabreden“ (יעד). Davon kommt *moed*, „verabredete Zeit, Begegnung“. Der Satz erklärt also den Namen „Zelt der Begegnung“ (ohel moed, אֹהֶל מוֹעֵד).
 
 **Für Fortgeschrittene**
 
 - **„*Euch* … zu *dir*“** (lachem, לָכֶם; elecha, אֵלֶיךָ): Gott begegnet allen, aber er spricht mit Mosche. Nicht alle Zeugen haben diesen Wechsel (siehe unten).
 - **„Wo“** (ascher … schamma, אֲשֶׁר … שָׁמָּה): Worauf bezieht es sich? Raschi nennt zwei Meinungen: auf den Altar, von dem aus Gott dann spräche, oder auf das Zelt. Für das zweite führt er 25,22 an, wo Gott von der Kapporet her spricht.
-- **Begegnen oder erkennen?** Die Septuaginta übersetzt: „ich werde mich *zu erkennen geben*“ (γνωσθήσομαι). Warum, ist umstritten (siehe unten).
-- **Übersetzungen:** „Begegnen“ oder „treffen“: Buber-Rosenzweig, Alter, NJPS. Eine Verabredung: Hirsch („zur Zusammenkunft bestimme“). „Ich werde *anzutreffen* sein“: Propp.
+- **Übersetzungen:** „Begegnen“ oder „treffen“: Buber-Rosenzweig, Alter, NJPS. „Ich werde *anzutreffen* sein“: Propp. „Ich werde mich *zu erkennen geben*“ (γνωσθήσομαι): Septuaginta. Warum, ist umstritten (siehe unten).
 
 **Für Profis**
 
@@ -567,8 +542,11 @@ Schlagworte: Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Was wird geheiligt?** (we-nikdasch, וְנִקְדַּשׁ) Nifal, „es wird geheiligt“ oder „erweist sich als heilig“. Ein Subjekt fehlt. Raschi ergänzt „die Wohnung“. Propp denkt an den Altar und verweist auf Levitikus 9,24, wo Feuer von Gott das Opfer verzehrt. Auch Raschbam erklärt den Vers von diesem Tag her. Targum Onkelos hat die erste Person: „*Ich* werde geheiligt“. Einen Midrasch führt Raschi an: Lies „durch meine *Geehrten*“. Dann deutet der Vers den Tod von Nadaw und Awihu an (Levitikus 10,3). **Davon hängt ab, ob ein Ort heilig wird oder Gott selbst sich als heilig zeigt.**
-- **Übersetzungen:** Nur „es“: Hirsch, Buber-Rosenzweig, Alter, NJPS. „Es“ oder „man“: Propp, der die Unklarheit stehen lässt.
+- **Was wird geheiligt?** (we-nikdasch, וְנִקְדַּשׁ) „Es wird geheiligt“ oder „erweist sich als heilig“. Ein Subjekt fehlt.
+  - *Die Wohnung:* Raschi.
+  - *Der Altar:* Propp verweist auf Levitikus 9,24, wo Feuer von Gott das Opfer verzehrt. Auch Raschbam erklärt den Vers von diesem Tag her.
+  - *Gott:* Targum Onkelos hat „*Ich* werde geheiligt“. Raschi führt dazu einen Midrasch an: Lies „durch meine *Geehrten*“. Dann deutet der Vers den Tod von Nadaw und Awihu an (Levitikus 10,3).
+  - **Davon hängt ab, ob ein Ort heilig wird oder Gott selbst sich als heilig zeigt.**
 - **„Ich lasse mich suchen“:** So steht es im samaritanischen Text statt „ich werde begegnen“ (siehe unten).
 
 **Für Profis**
@@ -588,11 +566,11 @@ Schlagworte: Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Ich heilige“** (we-kiddaschti, וְקִדַּשְׁתִּי; akaddesch, אֲקַדֵּשׁ): Zweimal Piel von „heilig sein“, erst als Perfekt mit „und“, dann als Imperfekt. Beide meinen die Zukunft.
+- **„Ich heilige“** (we-kiddaschti, וְקִדַּשְׁתִּי; akaddesch, אֲקַדֵּשׁ): Zweimal dasselbe Verb in verschiedener Form. Beide meinen die Zukunft. Bisher hieß es immer „*du* sollst heiligen“, jetzt sagt Gott „*ich*“.
 
 **Für Fortgeschrittene**
 
-- **Wer heiligt eigentlich?** Bisher hieß es immer „*du* sollst heiligen“, so in Vers 1, 36 und 37. Jetzt sagt Gott „*ich*“. Mosche führt die Handlungen aus, die Heiligkeit kommt von Gott. Das Kapitel spielt die Wurzel קדשׁ in mehreren Stämmen durch: „heilig machen“ (Vers 1), „heilig sein“ (Vers 21), „geheiligt werden“ (Vers 43).
+- **Wer heiligt eigentlich?** Mosche führt die Handlungen aus, die Heiligkeit kommt von Gott. Das Kapitel spielt die Wurzel קדשׁ durch: „heilig machen“ (Vers 1), „heilig sein“ (Vers 21), „geheiligt werden“ (Vers 43).
 - **Gekreuzte Stellung:** Erst Verb, dann Zelt und Altar. Danach Aharon und die Söhne, dann das Verb. So stehen Ort und Menschen in der Mitte beieinander.
 
 Schlagworte: Leitwort · Verbstämme
@@ -618,8 +596,12 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Um in ihrer Mitte zu wohnen“** (le-schochni we-tocham, לְשָׁכְנִי בְתוֹכָם): Infinitiv mit der Endung „ich“, wörtlich „zu meinem Wohnen“. Meist versteht man den Zweck: Gott führte sie heraus, *damit* er unter ihnen wohnt. So Raschbam ausdrücklich. Raschi sagt: „*in der Absicht*, unter ihnen zu wohnen“. Ehrlich und Propp verstehen das Mittel: Sie erkennen ihn, *indem* er unter ihnen wohnt. Das *le-* lässt beides zu. **Davon hängt ab, ob das Wohnen das Ziel des Auszugs ist oder der Weg zur Erkenntnis.**
-- **Übersetzungen:** Den Zweck („damit“, „um“) nennen Hirsch, Buber-Rosenzweig, Alter und die NJPS. Das Mittel nennt Propp: „*indem* ich unter ihnen zelte“. Die Septuaginta umgeht das Wohnen: „um von ihnen *angerufen* zu werden“ (ἐπικληθῆναι αὐτοῖς).
+- **„Um in ihrer Mitte zu wohnen“** (le-schochni we-tocham, לְשָׁכְנִי בְתוֹכָם): Wörtlich „zu meinem Wohnen“.
+  - *Zweck:* Gott führte sie heraus, *damit* er unter ihnen wohnt. So Raschbam, ähnlich Raschi („*in der Absicht*“) und die meisten Übersetzungen.
+  - *Mittel:* Sie erkennen ihn, *indem* er unter ihnen wohnt. So Ehrlich und Propp.
+  - Die Septuaginta umgeht das Wohnen: „um von ihnen *angerufen* zu werden“ (ἐπικληθῆναι αὐτοῖς).
+  - **Davon hängt ab, ob das Wohnen das Ziel des Auszugs ist oder der Weg zur Erkenntnis.**
 - **Rahmen:** „Ich bin der EWIGE, ihr Gott“ steht am Anfang und am Ende des Verses. Mit „der ich sie herausgeführt habe“ klingt der erste Satz der Zehn Worte an (20,2). Cassuto und Alter weisen darauf hin.
 
 Schlagworte: Übersetzungsfrage · Gottesname
+

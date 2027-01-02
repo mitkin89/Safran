@@ -8,19 +8,17 @@
 
 **Für Fortgeschrittene**
 
-- **„Mit Jaakow“** (et, אֵת): Hier ist *et* die Präposition „mit“ und nicht das Objektzeichen (siehe Karte „Das Objektzeichen et“). Die Akzente trennen nach „Mizrajim“. So gehört „mit Jaakow“ zum zweiten Satz.
-- **Übersetzungen:** „*Mit Jaakow* kamen sie, jeder“: Hirsch, Buber-Rosenzweig. „Die nach Mizrajim kamen *mit Jaakow*“, also schon im ersten Satz: Alter, die NJPS und Propp. Propp gibt den Grund an: Die Trennung der Akzente sei möglich, klinge aber nicht nach gutem Hebräisch.
-- **Zweimal „kommen“** (ha-ba'im, הַבָּאִים; ba'u, בָּאוּ): Erst ein Partizip mit Artikel, „die Kommenden“, dann das Perfekt. Es blickt zurück: „sie waren gekommen“.
+- **„Mit Jaakow“** (et, אֵת): Hier heißt *et* „mit“ und ist nicht das Objektzeichen (siehe Karte „Das Objektzeichen et“). Die Akzente trennen nach „Mizrajim“: „*Mit Jaakow* kamen sie, jeder“, so Hirsch, Buber-Rosenzweig. Alter, die NJPS und Propp ziehen es nach vorn: „die nach Mizrajim kamen *mit Jaakow*“. Das klinge natürlicher.
 
 ## Exodus 1,2
 
 **Für Anfänger**
 
-- **„Und Jehuda“** (wi-jhuda, וִיהוּדָה): Aus *we-* und *Jehuda* wird *wi-jhuda*. Das kurze „und“ verschmilzt mit dem schwachen ersten Vokal des Namens.
+- **„Und Jehuda“** (wi-jhuda, וִיהוּדָה): Das kurze „und“ verschmilzt mit dem Anfang des Namens: *wi-jhuda*.
 
 **Für Fortgeschrittene**
 
-- **Wo steht „und“?** Nicht vor jedem Namen, sondern so, dass Gruppen entstehen. Vers 2 nennt die vier ersten Söhne Leas, erst der letzte hat ein „und“. Vers 4 bildet zwei Paare. Joüon bemerkt diese auffällige Verteilung (S. 613). Der samaritanische Text setzt hier vor jeden weiteren Namen ein „und“ und verwischt so die Gruppe.
+- **Wo steht „und“?** Nicht vor jedem Namen, sondern so, dass Gruppen entstehen (Joüon S. 613). Vers 2 nennt die vier ersten Söhne Leas, erst der letzte hat ein „und“. Vers 4 bildet zwei Paare.
 
 ## Exodus 1,3
 
@@ -30,7 +28,7 @@
 
 **Für Fortgeschrittene**
 
-- **Binjamin neben den Söhnen Leas:** Jissachar und Sewulun sind Leas Söhne, Binjamin ist Rachels Sohn. Sein Bruder Josef fehlt in der Reihe. Vers 5 sagt, warum: Er war schon in Mizrajim.
+- **Binjamin neben den Söhnen Leas:** Er ist Rachels Sohn. Sein Bruder Josef fehlt in der Reihe. Vers 5 sagt, warum: Er war schon in Mizrajim.
 
 ## Exodus 1,4
 
@@ -51,8 +49,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Josef aber war in Mizrajim“** (we-josef haja, וְיוֹסֵף הָיָה): Das Subjekt steht vorn, dann folgt das Perfekt. Der Satz trägt etwas nach, das schon vorher galt (siehe Karte „Das Subjekt vor dem Verb“).
-- **Übersetzungen:** „*Mit* Josef“, er ist mitgezählt: Buber-Rosenzweig. Ein eigener Satz, er war schon dort: Hirsch, Alter, Propp, die NJPS.
+- **„Josef aber war in Mizrajim“** (we-josef haja, וְיוֹסֵף הָיָה): Der Satz trägt etwas nach, das schon vorher galt (siehe Karte „Das Subjekt vor dem Verb“). Buber-Rosenzweig verbinden ihn mit der Zahl: „*mit* Josef“, er ist also mitgezählt.
 - **Siebzig oder fünfundsiebzig?** Die Septuaginta zählt fünfundsiebzig, ebenso eine hebräische Handschrift aus Qumran. Genesis 46,27 nennt im hebräischen Text siebzig.
 
 **Für Profis**
@@ -72,7 +69,7 @@ Schlagworte: Zahlen · Wortstellung · Textvarianten
 
 **Für Anfänger**
 
-- **„Da starb Josef“** (wajamot, וַיָּמָת): Das Verb steht in der Einzahl, obwohl viele sterben. Es kommt vor dem Subjekt und richtet sich nach dem ersten Namen.
+- **„Da starb Josef“** (wajamot, וַיָּמָת): Das Verb steht in der Einzahl, obwohl viele sterben. Es richtet sich nach dem ersten Namen.
 - **„Jene Generation“** (ha-dor ha-hu, הַדּוֹר הַהוּא): *Dor* sind die Menschen, die zur selben Zeit leben.
 
 **Für Fortgeschrittene**
@@ -88,8 +85,7 @@ Schlagworte: Zahlen · Wortstellung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Vier Verben, ein Subjekt:** „Fruchtbar sein, wimmeln, sich mehren, stark werden“ (Waltke S. 79). Raschbam gibt jedem Verb eine eigene Stufe: Schwangerschaft, Geburt, Aufwachsen, am Leben bleiben.
-- **„Voll von ihnen“** (otam, אֹתָם): Womit etwas voll ist, steht im Hebräischen als Objekt, ohne „von“ (Joüon S. 413, Waltke S. 168).
+- **Vier Verben, ein Subjekt:** „Fruchtbar sein, wimmeln, sich mehren, stark werden.“ Raschbam gibt jedem eine eigene Stufe: Schwangerschaft, Geburt, Aufwachsen, am Leben bleiben.
 - **„Das Land wurde voll“** (wattimmale ha-arez, וַתִּמָּלֵא הָאָרֶץ): Genau diese Worte stehen in Genesis 6,11 vor der Flut. Dort füllt sich das Land mit Gewalttat, hier mit Menschen.
 
 Schlagworte: Segen · Wortwahl
@@ -99,13 +95,15 @@ Schlagworte: Segen · Wortwahl
 **Für Anfänger**
 
 - **„Da stand ein neuer König auf“** (wajakom, וַיָּקָם): *Kum* heißt „aufstehen“, hier „auftreten, an die Macht kommen“.
-- **„Der nicht kannte“** (ascher lo jada, אֲשֶׁר לֹא־יָדַע): „Ein König“ steht ohne Artikel. Der Nebensatz mit „der“ sagt, was für ein König es war (Joüon S. 561).
+- **„Der nicht kannte“** (ascher lo jada, אֲשֶׁר לֹא־יָדַע): Einen Namen bekommt der König nicht. Der Vers sagt nur, was ihm fehlt.
 
 **Für Fortgeschrittene**
 
 - **Wirklich „neu“?** (chadasch, חָדָשׁ) Raschi zur Stelle nennt zwei Meinungen: Es war ein anderer König, oder nur seine Erlasse waren neu. Sarna achtet auf das Verb: Es heißt nicht „er wurde König“, sondern „er stand auf“. Das bezeichne oft den Beginn einer neuen Zeit.
-- **„Er kannte Josef nicht“:** *Jada* heißt „kennen“, aber auch „sich jemandem verbunden fühlen“. So hört es Sarna. HALOT denkt an Wissen über die Vergangenheit. Raschi versteht: Er stellte sich, als kenne er ihn nicht. **Davon hängt ab, ob der König unwissend ist oder undankbar.**
-- **Übersetzungen:** Er hatte Josef *nicht gekannt*: Buber-Rosenzweig, ähnlich Alter, Propp und die NJPS. Propp erklärt: Er missachtete, was Josef für das Land getan hatte. Er *wusste nichts* von ihm: Hirsch. Er *hielt Josefs Erlass nicht aufrecht*: Targum Onkelos.
+- **„Er kannte Josef nicht“:** *Jada* heißt „kennen“, aber auch „sich jemandem verbunden fühlen“.
+  - *Er wusste nichts von ihm:* Hirsch, ähnlich HALOT.
+  - *Er wollte nichts wissen:* Raschi, Sarna. Propp erklärt: Er missachtete, was Josef für das Land getan hatte.
+  - **Davon hängt ab, ob der König unwissend ist oder undankbar.**
 
 Schlagworte: Übersetzungsfrage
 
@@ -118,8 +116,10 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Als wir“ oder „für uns“?** (mimmennu, מִמֶּנּוּ) *Min* bildet den Vergleich: „zahlreicher *als* wir“. So übersetzt auch Merwe (S. 363). Es kann aber auch das Übermaß bezeichnen: „*zu* zahlreich für uns“. **Davon hängt ab, ob Pharao behauptet, Jisrael sei schon größer als Mizrajim, oder ob er nur sagt, es werde ihm zu viel.**
-- **Übersetzungen:** „*Als* wir“: Alter, Propp. „*Zu* viel“ oder „*zu* zahlreich“: Hirsch, Buber-Rosenzweig, die NJPS. Propp gibt zu, dass „zu viel für uns“ besser in die Szene passt. Er bleibt trotzdem beim Vergleich, wegen ähnlicher Stellen wie Numeri 14,12.
+- **„Als wir“ oder „für uns“?** (mimmennu, מִמֶּנּוּ)
+  - *Vergleich:* „zahlreicher *als* wir“, so Alter, Propp, Merwe (S. 363). Propp vergleicht Numeri 14,12.
+  - *Übermaß:* „*zu* zahlreich für uns“, so Hirsch, Buber-Rosenzweig, die NJPS.
+  - **Davon hängt ab, ob Pharao behauptet, Jisrael sei schon größer als Mizrajim, oder ob es ihm nur zu viel wird.**
 
 Schlagworte: Vergleich · Übersetzungsfrage
 
@@ -127,15 +127,18 @@ Schlagworte: Vergleich · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Auf!“** (hawa, הָבָה): Eigentlich der Befehl „gib!“. Er ist zum bloßen Zuruf erstarrt und bleibt in der Einzahl, obwohl viele angesprochen sind (Joüon S. 324, Waltke S. 683). So sprechen auch die Erbauer der Stadt in Genesis 11,3 und 11,4.
-- **„Lasst uns klug vorgehen“** (nitchakkema, נִתְחַכְּמָה): Hitpael von „weise sein“ (חכם). In diesem Stamm steht das Verb sonst nur in Kohelet 7,16.
+- **„Auf!“** (hawa, הָבָה): Eigentlich der Befehl „gib!“, hier ein bloßer Zuruf. So sprechen auch die Erbauer der Stadt in Genesis 11,3 und 11,4.
+- **„Lasst uns klug vorgehen“** (nitchakkema, נִתְחַכְּמָה): In dem Wort steckt „weise“ (חכם). In dieser Form steht das Verb sonst nur in Kohelet 7,16.
 
 **Für Fortgeschrittene**
 
-- **„Wenn Krieg eintritt“** (tikrena, תִקְרֶאנָה): Von קרא, „begegnen, eintreten“, einer Nebenform von קרה (Gesenius § 75rr). Schwierig ist die Endung -na. Sie sieht nach Mehrzahl aus, aber „Krieg“ steht in der Einzahl. Joüon sieht darin eine alte verstärkte Einzahl (S. 161). HALOT erwägt, dass „Krieg“ hier viele Kriege meint. Raschbam vergleicht Richter 5,26. Der samaritanische Text hat „wenn Krieg *uns* trifft“.
-- **Wie „klug“ ist gemeint?** Ohne Tadel: „mit Klugheit“, Hirsch. Als List: Buber-Rosenzweig („überlisten“), Alter und die NJPS („schlau“). Propp sagt „Lasst uns *weise* sein“. Er erwägt sogar „miteinander beraten“, denn der Hitpael kann „einander“ ausdrücken. Dann wäre ganz Mizrajim beteiligt.
-- **„Und zieht hinauf aus dem Land“** (we-ala min ha-arez, וְעָלָה מִן־הָאָרֶץ): *Ala*, „hinaufziehen“, ist das übliche Verb für den Weg von Mizrajim nach Kenaan. Es steht auch in 3,8. Dann fürchtet Pharao, Arbeiter zu verlieren. So erklärt es Raschbam. Der Satz klingt aber seltsam: Will er ein gefährliches Volk behalten? Raschi nennt daneben einen Midrasch: Pharao meint „*wir* müssen fort“, spricht das Unheil aber nicht über sich selbst aus. Sarna hält eine verlorene Redewendung für möglich, „die Oberhand gewinnen“. Der Ausdruck steht für ein Volk nur noch in Hosea 2,2. Alter findet solche Lösungen weit hergeholt. **Davon hängt ab, ob Pharao Jisraels *Auszug* fürchtet oder Jisraels *Herrschaft*.**
-- **Übersetzungen:** Jisrael *zieht weg*: Hirsch, Buber-Rosenzweig, Alter, Propp, ebenso HALOT und Targum Onkelos. Es „*erhebt sich* vom Boden“: die NJPS. Es wird „*Herr* des Landes“: die REB. „Sie werden *uns* hinauftreiben“: wohl die Peschitta. Propp hält das Wegziehen für Absicht des Erzählers: Gerade das, was Pharao am meisten fürchtet, wird geschehen.
+- **„Wenn Krieg eintritt“** (tikrena, תִקְרֶאנָה): Die Endung -na sieht nach Mehrzahl aus, aber „Krieg“ steht in der Einzahl. Joüon sieht darin eine alte verstärkte Einzahl (S. 161). HALOT erwägt, dass viele Kriege gemeint sind.
+- **Wie „klug“ ist gemeint?** Ohne Tadel: Hirsch („mit Klugheit“). Als List: Buber-Rosenzweig („überlisten“), Alter, die NJPS. Propp erwägt „miteinander *beraten*“, denn der Hitpael kann „einander“ ausdrücken. Dann wäre ganz Mizrajim beteiligt.
+- **„Und zieht hinauf aus dem Land“** (we-ala min ha-arez, וְעָלָה מִן־הָאָרֶץ):
+  - *Es zieht weg:* *Ala* ist das übliche Verb für den Weg nach Kenaan, auch in 3,8. So Raschbam, Hirsch, Alter, Propp. Pharao fürchtet, Arbeiter zu verlieren. Propp: Gerade das wird geschehen.
+  - *Es gewinnt die Oberhand:* die NJPS, die REB. Sarna hält eine verlorene Redewendung für möglich, wie in Hosea 2,2. Alter findet das weit hergeholt.
+  - *„Wir müssen fort“:* ein Midrasch bei Raschi. Pharao spreche das Unheil nicht über sich selbst aus.
+  - **Davon hängt ab, ob Pharao Jisraels *Auszug* fürchtet oder Jisraels *Herrschaft*.**
 
 **Für Profis**
 
@@ -150,15 +153,13 @@ Schlagworte: Übersetzungsfrage · Seltene Formen · Textvarianten
 
 **Für Anfänger**
 
-- **„Um es zu bedrücken“** (lemaan annoto, לְמַעַן עַנֹּתוֹ): Piel von ענה, „niederdrücken“, mit der Endung „es“. „Es“ ist das Volk. Dasselbe Verb steht in der Ankündigung an Awram in Genesis 15,13.
+- **„Um es zu bedrücken“** (lemaan annoto, לְמַעַן עַנֹּתוֹ): „Es“ ist das Volk. Dasselbe Verb steht in der Ankündigung an Awram in Genesis 15,13.
 - **„Mit ihren Lasten“** (be-siwlotam, בְּסִבְלֹתָם): Von „tragen“ (סבל). Raschi zur Stelle bezieht „ihre“ auf die Ägypter: Es sind *deren* Lasten, die Jisrael trägt.
 
 **Für Fortgeschrittene**
 
-- **„Fronaufseher“** (sare missim, שָׂרֵי מִסִּים): *Mas* ist im Tanach die Zwangsarbeit für einen Herrscher. Beide Wörter stehen in der Mehrzahl, gemeint ist einfach „Aufseher der Fron“ (HALOT). Im späteren Hebräisch heißt *mas* „Steuer“. Raschi verbindet beides: Die Abgabe bestand darin, die Städte zu bauen.
-- **Übersetzungen:** „Fron“: Alter, Propp, die NJPS, HALOT. „Fiskalbeamte“, also Steuereinnehmer: Hirsch. „Zwangsvögte“: Buber-Rosenzweig.
+- **„Fronaufseher“** (sare missim, שָׂרֵי מִסִּים): *Mas* ist im Tanach die Zwangsarbeit für einen Herrscher, im späteren Hebräisch die „Steuer“. So übersetzt Hirsch „Fiskalbeamte“. Raschi verbindet beides: Die Abgabe bestand darin, die Städte zu bauen.
 - **„Vorratsstädte“** (are miskenot, עָרֵי מִסְכְּנוֹת): HALOT leitet das Wort von einem akkadischen Wort für „Speicher“ ab und denkt an Militärlager mit Magazinen. Die Septuaginta sagt „befestigte Städte“ (πόλεις ὀχυράς). Ähnlich Sarna: „Garnisonsstädte“.
-- **„Es baute“** (wajiwen, וַיִּבֶן): Einzahl, das Volk als Ganzes. Der samaritanische Text hat „sie bauten“.
 - **Herkunft von „Pharao“** (par'o, פַּרְעֹה): Ägyptisch „das große Haus“, also der Palast. Seit der 18. Dynastie heißt so der König selbst (HALOT). Ähnlich sagen wir „das Weiße Haus“ und meinen den Präsidenten.
 - **„Pitom und Ramses“** (פִּתֹם; רַעַמְסֵס): Pitom ist ägyptisch „Haus des Atum“, eines Gottes (HALOT). Ramses heißt in Genesis 47,11 eine Gegend, hier die Stadt.
 
@@ -175,14 +176,15 @@ Schlagworte: Ägypten · Ortsnamen · Textvarianten
 
 **Für Anfänger**
 
-- **„Je mehr …, desto mehr“** (ka-ascher … ken, כַאֲשֶׁר … כֵּן): Wörtlich „wie sie es bedrückten, *so* mehrte es sich“. Hier geht es nicht um die Art, sondern um das Maß (Joüon S. 604, Waltke S. 641).
+- **„Je mehr …, desto mehr“** (ka-ascher … ken, כַאֲשֶׁר … כֵּן): Wörtlich „wie sie es bedrückten, *so* mehrte es sich“.
 - **„Es breitete sich aus“** (jifroz, יִפְרֹץ): Eigentlich „durchbrechen“, wie Wasser durch einen Damm.
 
 **Für Fortgeschrittene**
 
 - **Pharaos Wort kehrt sich um:** In Vers 10 sagte er *pen jirbe* (פֶּן־יִרְבֶּה), „damit es sich nicht mehrt“. Jetzt antwortet der Erzähler *ken jirbe* (כֵּן יִרְבֶּה), „so mehrte es sich“. Beides klingt fast gleich. Schon der Midrasch, den Raschi zur Stelle anführt, stellt beide Worte gegeneinander.
-- **„Es graute ihnen“** (wajakuzu, וַיָּקֻצוּ): *Kuz* heißt „Überdruss haben, sich ekeln“, mit *mipne* „sich grauen vor“ (HALOT). In Numeri 22,3 empfindet Moab dasselbe vor Jisrael. Raschi und Raschbam ergänzen „ihr Leben“, wie in Genesis 27,46: Sie waren des Lebens überdrüssig.
-- **Übersetzungen:** Grauen oder Angst *vor Jisrael*: Buber-Rosenzweig, Propp, die NJPS. *Abscheu* vor Jisrael: Alter. Er nimmt einen Gedanken Propps auf: Die Ägypter ekeln sich, weil Jisrael „wimmelt“ wie Kriechtiere (Vers 7). Überdruss *an allem*, wegen Jisrael: Hirsch.
+- **„Es graute ihnen“** (wajakuzu, וַיָּקֻצוּ):
+  - *Vor Jisrael:* HALOT, Buber-Rosenzweig, Propp. In Numeri 22,3 empfindet Moab dasselbe. Alter hört Ekel, weil Jisrael „wimmelt“ wie Kriechtiere (Vers 7).
+  - *Vor dem eigenen Leben,* wie in Genesis 27,46: Raschi und Raschbam, ähnlich Hirsch.
 
 **Für Profis**
 
@@ -197,12 +199,11 @@ Schlagworte: Wortspiel · Klang · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie ließen arbeiten“** (wajaawidu, וַיַּעֲבִדוּ): Hifil von „arbeiten, dienen“ (עבד). „Mizrajim“ meint die Ägypter, darum steht das Verb in der Mehrzahl.
+- **„Sie ließen arbeiten“** (wajaawidu, וַיַּעֲבִדוּ): In dem Wort steckt „arbeiten, dienen“ (עבד). Die Ägypter arbeiten nicht, sie lassen andere arbeiten.
 
 **Für Fortgeschrittene**
 
 - **„Mit Härte“** (be-farech, בְּפָרֶךְ): Das Nomen steht im Tanach sechsmal, immer mit *be-*. Raschi und Raschbam leiten es von einem Verb für „zerbrechen“ ab. In Levitikus 25,43 verbietet die Tora, einen verarmten Bruder „mit Härte“ zu beherrschen.
-- **Übersetzungen:** „*Brechende* Härte“, nach der Wurzel: Hirsch, ähnlich Alter („*zermalmende* Arbeit“). „Verfronung“, also eine Art des Dienstes: Buber-Rosenzweig. „Unter *Zwang*“: Propp. „Erbarmungslos“: die NJPS.
 
 Schlagworte: Wortwahl
 
@@ -210,13 +211,14 @@ Schlagworte: Wortwahl
 
 **Für Anfänger**
 
-- **„Sie machten bitter“** (wajemareru, וַיְמָרְרוּ): Piel von „bitter sein“ (מרר). Davon kommen die „Bitterkräuter“ (merorim) in 12,8.
+- **„Sie machten bitter“** (wajemareru, וַיְמָרְרוּ): In dem Wort steckt „bitter“ (מרר). Davon kommen die „Bitterkräuter“ (merorim) in 12,8.
 - **„Lehm und Ziegel“** (chomer, חֹמֶר; lewenim, לְבֵנִים): Dieselben Baustoffe wie in Genesis 11,3.
 
 **Für Fortgeschrittene**
 
-- **Ein *et* ohne Verb** (et kol awodatam, אֵת כָּל־עֲבֹדָתָם): „All ihre Arbeit“ steht mit Objektzeichen, aber kein Verb regiert es. Joüon versteht es als Zusammenfassung der Arbeiten davor: „… mit aller Feldarbeit, all ihrer Arbeit“ (S. 417). Raschbam liest *et* als „mit, samt“. Dann kommt zur Feldarbeit noch weitere Arbeit hinzu.
-- **Übersetzungen:** Ein zweites Objekt zu „verbittern“: Hirsch. Eine Zusammenfassung: Buber-Rosenzweig, Alter und Propp („*kurz*, all ihre Arbeit“). Die NJPS stellt um: Sie zieht den Schluss des Verses zu Vers 13 hinauf.
+- **Ein *et* ohne Verb** (et kol awodatam, אֵת כָּל־עֲבֹדָתָם):
+  - *Zusammenfassung:* „*kurz*, all ihre Arbeit“, so Joüon (S. 417), Buber-Rosenzweig, Alter, Propp.
+  - *„Samt“:* Raschbam. Dann kommt zur Feldarbeit noch weitere Arbeit hinzu.
 - **Siebenmal Zwang:** In den Versen 13 und 14 steht die Wurzel „arbeiten“ fünfmal, „Härte“ zweimal. Cassuto hört das wie Hammerschläge.
 
 Schlagworte: Leitwort · Satzbau
@@ -225,13 +227,15 @@ Schlagworte: Leitwort · Satzbau
 
 **Für Anfänger**
 
-- **„Hebammen“** (mejalledot, מְיַלְּדֹת): Partizip Piel von „gebären“ (ילד), „die beim Gebären hilft“. Der Piel macht aus „gebären“ „gebären helfen“.
-- **„Schifra“ und „Pua“** (שִׁפְרָה; פּוּעָה): Schifra heißt „Schönheit“. Pua gleicht einem ugaritischen Wort für „Mädchen“ (HALOT). Raschi zur Stelle hört in Pua die Laute, mit denen man ein Kind beruhigt.
+- **„Hebammen“** (mejalledot, מְיַלְּדֹת): In dem Wort steckt „gebären“ (ילד). Wörtlich sind es Frauen, die gebären helfen.
+- **„Schifra“ und „Pua“** (שִׁפְרָה; פּוּעָה): Schifra heißt „Schönheit“. Pua gleicht einem ugaritischen Wort für „Mädchen“. Raschi zur Stelle hört in Pua die Laute, mit denen man ein Kind beruhigt.
 
 **Für Fortgeschrittene**
 
-- **„Hebräische Hebammen“ oder „Hebammen der Hebräerinnen“?** (la-mejalledot ha-iwrijjot, לַמְיַלְּדֹת הָעִבְרִיֹּת) Das a in *la-* zeigt den Artikel an, „zu *den* Hebammen“. Ein Wort im Status constructus hätte keinen. Die Vokale sprechen also für ein Beiwort: „den hebräischen Hebammen“. So auch Raschbam. Man kann das Partizip aber als Verb hören: „denen, die die Hebräerinnen entbinden“. Luzzatto entscheidet sich dafür: Wie hätte der König Frauen aus Jisrael befehlen können, ihr eigenes Volk zu töten? Sarna lässt es offen, bemerkt aber, dass die Namen semitisch sind. Auch Joüon lässt offen, welchem Volk die Frauen angehören (S. 436). **Davon hängt ab, ob hier Jisraelitinnen dem König trotzen oder Ägypterinnen.**
-- **Übersetzungen:** „Hebräische Hebammen“: Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter, die NJPS, Propp. Propp nennt zwei Gründe: Die Namen sind nicht ägyptisch, und so mutig trotzen dem König wohl nur Frauen aus dem eigenen Volk. „Hebammen der Hebräerinnen“ (μαίαις τῶν Ἑβραίων): Septuaginta.
+- **„Hebräische Hebammen“ oder „Hebammen der Hebräerinnen“?** (la-mejalledot ha-iwrijjot, לַמְיַלְּדֹת הָעִבְרִיֹּת) Der Artikel in *la-* spricht für ein Beiwort. Man kann das Wort aber auch als Verb hören: „denen, die die Hebräerinnen entbinden“.
+  - *Hebräische:* Raschbam, Targum Onkelos, die meisten Übersetzer. Propps Gründe: Die Namen sind nicht ägyptisch, und so mutig sind wohl nur Frauen aus dem eigenen Volk.
+  - *Der Hebräerinnen:* Septuaginta (μαίαις τῶν Ἑβραίων), Luzzatto: Wie hätte der König Frauen aus Jisrael befehlen können, ihr eigenes Volk zu töten?
+  - **Davon hängt ab, ob hier Jisraelitinnen dem König trotzen oder Ägypterinnen.**
 - **Name und Glanz:** Die Masora merkt an, dass *schifra* „zweimal in zwei Bedeutungen“ steht (München, Cod. hebr. 2). In Ijob 26,13 ist es der heitere Himmel.
 
 Schlagworte: Namen · Übersetzungsfrage
@@ -240,15 +244,15 @@ Schlagworte: Namen · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Wenn ihr entbindet“** (be-jalledchen, בְּיַלֶּדְכֶן): „Bei eurem Entbinden“, mit weiblicher Endung „ihr“ (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“).
-- **„So soll sie leben“** (wachaja, וָחָיָה): Der Form nach „und sie lebt“. Nach einem Befehl setzt sie den Auftrag fort. Der lange Vokal entsteht am Versende (Gesenius § 76i).
+- **„Wenn ihr entbindet“** (be-jalledchen, בְּיַלֶּדְכֶן): Das „ihr“ steckt in der Endung *-chen*. Angeredet sind Frauen.
+- **„So soll sie leben“** (wachaja, וָחָיָה): Im Vers stehen sich zwei kurze Sätze gegenüber: „tötet ihn“ und „sie soll leben“.
 
 **Für Fortgeschrittene**
 
-- **„Auf die zwei Steine“** (al ha-ownajim, עַל־הָאָבְנָיִם): Eine Zweizahl, verwandt mit *ewen*, „Stein“. In Jeremia 18,3 ist es die Töpferscheibe. Hier ist der Sinn unsicher. Meist denkt man an die beiden Steine oder den Stuhl, auf dem die Gebärende sitzt. So auch Raschi. HALOT nennt daneben eine rabbinische Deutung: Das Wort umschreibt den Schoß der Frau. Der Auftrag bleibt derselbe: im Augenblick der Geburt hinsehen.
-- **Übersetzungen:** Ein Gebärstuhl: Targum Onkelos, Alter, die NJPS. „Stützsteine“: Buber-Rosenzweig. „Der kreißende Schoß“: Hirsch. „Die *zwei Steine*“: Propp. Er denkt dabei an die Geschlechtsteile des Kindes, denn an ihnen sieht man, ob es ein Junge oder ein Mädchen ist. Die Septuaginta umschreibt: „und sie beim Gebären sind“ (καὶ ὦσιν πρὸς τῷ τίκτειν). Die Peschitta sagt: „wenn sie niederknien“.
-- **Zwei Stellen, zwei Bedeutungen:** So kennzeichnet auch die Masora das Wort: „zweimal in zwei Bedeutungen“ (Vatikan, Urb. hebr. 1). Von der Töpferscheibe her lässt sich unsere Stelle also nicht einfach erklären.
-- **„Lebt sie“ oder „lasst sie leben“?** Die Peschitta und die Septuaginta sprechen wohl auch hier die Hebammen an: „so lasst sie am Leben“ (περιποιεῖσθε).
+- **„Auf die zwei Steine“** (al ha-ownajim, עַל־הָאָבְנָיִם): Eine Zweizahl, verwandt mit *ewen*, „Stein“. In Jeremia 18,3 ist es die Töpferscheibe. „Zweimal in zwei Bedeutungen“, sagt die Masora (Vatikan, Urb. hebr. 1).
+  - *Gebärstuhl:* Raschi, Targum Onkelos, Alter, die NJPS.
+  - *Schoß der Frau:* Hirsch, auch HALOT nennt es.
+  - *Geschlechtsteile des Kindes:* Propp, denn an ihnen sieht man, ob es ein Junge oder ein Mädchen ist.
 
 **Für Profis**
 
@@ -263,13 +267,13 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie fürchteten“** (wattirena, וַתִּירֶאןָ): Von „fürchten“ (ירא). „Sie sahen“ (ראה) klänge fast gleich. In Vers 16 sollten sie „sehen“, jetzt „fürchten“ sie. Raschbam warnt vor der Verwechslung: Das Jod gehört zu „fürchten“.
-- **„Sie ließen leben“** (wattechajjena, וַתְּחַיֶּיןָ): Piel von „leben“ (חיה), „am Leben lassen“.
+- **„Sie fürchteten“** (wattirena, וַתִּירֶאןָ): „Sie sahen“ klänge fast gleich. In Vers 16 sollten sie „sehen“, jetzt „fürchten“ sie.
+- **„Sie ließen leben“** (wattechajjena, וַתְּחַיֶּיןָ): In dem Wort steckt „leben“ (חיה). Erst heißt es „sie taten nicht“, dann „sie ließen leben“.
 
 **Für Fortgeschrittene**
 
-- **Mehr als Nichtstun:** Erst heißt es „sie taten nicht“, dann „sie ließen leben“. Der Piel kann auch „am Leben erhalten“ bedeuten. Darauf stützt sich der Midrasch, den Raschi zur Stelle anführt: Sie versorgten die Kinder mit Wasser und Nahrung.
-- **„Den Gott“** (ha-elohim, הָאֱלֹהִים): Mit Artikel. Gottesfurcht ist in der Genesis auch von Menschen außerhalb Jisraels zu erwarten, so in Genesis 20,11. Luzzatto folgert: Das Wort beweist nicht, dass die Hebammen Jisraelitinnen waren.
+- **Mehr als Nichtstun:** Die Form kann auch „am Leben *erhalten*“ bedeuten. Darauf stützt sich der Midrasch, den Raschi zur Stelle anführt: Sie versorgten die Kinder mit Wasser und Nahrung.
+- **„Den Gott“** (ha-elohim, הָאֱלֹהִים): Gottesfurcht ist in der Genesis auch von Menschen außerhalb Jisraels zu erwarten, so in Genesis 20,11. Luzzatto folgert: Das Wort beweist nicht, dass die Hebammen Jisraelitinnen waren.
 
 Schlagworte: Wortspiel
 
@@ -281,20 +285,21 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Eine Form, zwei Personen** (wattechajjena, וַתְּחַיֶּיןָ): In Vers 17 heißt sie „*sie* ließen leben“, hier „*ihr* ließt leben“. In der weiblichen Mehrzahl sehen „sie“ und „ihr“ bei dieser Verbform gleich aus. Raschi erklärt das zu Vers 17 an weiteren Beispielen.
+- **Eine Form, zwei Personen** (wattechajjena, וַתְּחַיֶּיןָ): In Vers 17 heißt sie „*sie* ließen leben“, hier „*ihr* ließt leben“. Raschi erklärt das zu Vers 17 an weiteren Beispielen.
 
 ## Exodus 1,19
 
 **Für Anfänger**
 
-- **„Bevor“** (be-terem, בְּטֶרֶם): Danach steht meist das Imperfekt: „bevor sie kommt“.
-- **„Die Hebamme“ und „sie haben geboren“** (ha-mejalledet, הַמְיַלֶּדֶת; wejaladu, וְיָלָדוּ): Eine Wurzel in zwei Stämmen: Piel „gebären helfen“, Kal „gebären“ (Waltke S. 402). Das „und“ vor dem Verb leitet den Hauptsatz ein.
+- **„Die Hebamme“ und „sie haben geboren“** (ha-mejalledet, הַמְיַלֶּדֶת; wejaladu, וְיָלָדוּ): Eine Wurzel, zwei Bedeutungen: „gebären helfen“ und „gebären“.
 
 **Für Fortgeschrittene**
 
-- **„Lebenskräftig“ oder „wie Tiere“?** (chajot, חָיוֹת) Das Beiwort steht nur hier. Es kommt von „leben“, HALOT übersetzt „lebhaft, kräftig“. „Tiere“ hieße *chajjot*, mit verdoppeltem Jod. Darauf weist die Masora hin: „einmalig, ohne Dagesch“ (Vatikan, hebr. Hs. 14). Die Rabbinen, die Raschi zur Stelle anführt, hören trotzdem „Tiere“: Diese brauchen keine Hebamme. Raschi selbst nennt zuerst eine dritte Deutung nach dem Aramäischen: „kundig *wie Hebammen*“. **Davon hängt ab, ob die Frauen gelobt oder mit Tieren verglichen werden.**
-- **Übersetzungen:** „Lebendig“, „kräftig“, „zäh“: Hirsch, Propp, die NJPS, Alter. Beides zugleich: Buber-Rosenzweig („tierlebig“). Auch Alter hört die „Tiere“ leise mit. „Klug, kundig“: Targum Onkelos. Die Septuaginta umschreibt: „denn sie gebären“ (τίκτουσιν γάρ).
-- **Ein Wortspiel mit dem Leben:** *Chajot* nimmt „sie ließen leben“ aus den Versen 17 und 18 auf.
+- **„Lebenskräftig“ oder „wie Tiere“?** (chajot, חָיוֹת) Das Beiwort steht nur hier. Es nimmt „sie ließen leben“ aus Vers 17 auf.
+  - *Kräftig:* HALOT, Hirsch, Propp, die NJPS. „Tiere“ hieße *chajjot*. Darauf weist die Masora hin: „einmalig, ohne Dagesch“ (Vatikan, hebr. Hs. 14).
+  - *Wie Tiere:* die Rabbinen bei Raschi zur Stelle, denn diese brauchen keine Hebamme. Beides hören Buber-Rosenzweig („tierlebig“).
+  - *Kundig wie Hebammen:* Raschi zuerst, nach dem Aramäischen, ebenso Targum Onkelos.
+  - **Davon hängt ab, ob die Frauen gelobt oder mit Tieren verglichen werden.**
 
 Schlagworte: Nur hier im Tanach · Wortspiel
 
@@ -302,13 +307,11 @@ Schlagworte: Nur hier im Tanach · Wortspiel
 
 **Für Anfänger**
 
-- **„Gott tat Gutes“** (wajetew, וַיֵּיטֶב): Hifil von „gut sein“ (יטב), mit *le-*, „jemandem Gutes tun“.
-- **„Es mehrte sich“** (wajirew, וַיִּרֶב): Eine kurze Form von „viel sein“ (רבה).
+- **„Gott tat Gutes“** (wajetew, וַיֵּיטֶב): In dem Wort steckt „gut“ (יטב).
+- **„Es mehrte sich“** (wajirew, וַיִּרֶב): Dasselbe Verb wie in Pharaos Furcht in Vers 10. Sein Plan bewirkt wieder das Gegenteil.
 
 **Für Fortgeschrittene**
 
-- **Woran man den Hifil erkennt:** Raschi zur Stelle vergleicht die beiden Verben: Der Vokal e unter dem Jod zeigt „gut *machen*“, der Vokal i „viel *werden*“.
-- **Von der Einzahl zur Mehrzahl:** „Das Volk mehrte sich (Einzahl), und sie wurden stark (Mehrzahl).“ Der samaritanische Text gleicht an und hat zweimal die Mehrzahl.
 - **Was ist das Gute?** Hirsch verbindet die Sätze: Die Wohltat *besteht darin*, dass das Volk wächst. Sonst folgt der Lohn erst in Vers 21.
 
 Schlagworte: Kongruenz
@@ -321,8 +324,11 @@ Schlagworte: Kongruenz
 
 **Für Fortgeschrittene**
 
-- **Wer baut, für wen, was?** Das Subjekt „er“ bleibt offen. „Ihnen“ (lahem, לָהֶם) ist männlich, obwohl von Frauen die Rede ist. Das kommt öfter vor, zum Beispiel in 2,17. HALOT versteht: Gott gab ihnen Familien. „Ein Haus machen“ steht so in 2 Samuel 7,11 und 1 Könige 2,24. Raschi zur Stelle denkt an die Häuser der Priester, Leviten und Könige, die von den Hebammen abstammen. Raschbam sieht Pharao am Werk: Er baute Häuser, um sie zu *bewachen*. Dem neigt Sarna zu. Luzzatto widerspricht: Der Ausdruck passe nicht dazu. **Davon hängt ab, ob Gott die Frauen belohnt oder Pharao sie einsperrt.**
-- **Übersetzungen:** „*Häuser*“, wörtlich: Hirsch, Buber-Rosenzweig, Propp. „*Hausstände*“, also eigene Familien: Alter, die NJPS. Auch Propp denkt an Familien. Sein Grund ist das Verb: Ein Gebäude würde man „bauen“, nicht „machen“.
+- **Wer baut, für wen?** Das Subjekt „er“ bleibt offen, und „ihnen“ (lahem, לָהֶם) ist männlich, obwohl von Frauen die Rede ist.
+  - *Gott gab ihnen Familien:* HALOT, Alter, Propp, die NJPS. So steht „ein Haus machen“ in 2 Samuel 7,11.
+  - *Gott gab ihnen Herrscherhäuser:* Raschi zur Stelle denkt an die Priester, Leviten und Könige, die von ihnen abstammen.
+  - *Pharao baute Häuser, um sie zu bewachen:* Raschbam, dem neigt Sarna zu. Luzzatto widerspricht: Der Ausdruck passe nicht dazu.
+  - **Davon hängt ab, ob Gott die Frauen belohnt oder Pharao sie einsperrt.**
 - **Ein halber Satz?** (wajehi ki, וַיְהִי כִּי) „Und es geschah, weil …“ kann in diesem Vers enden oder erst in Vers 22: „*Als* die Hebammen Gott fürchteten …, *da* befahl Pharao.“ So bauen Hirsch und Buber-Rosenzweig den Satz.
 
 **Für Profis**
@@ -339,14 +345,13 @@ Schlagworte: Übersetzungsfrage · Bildsprache · Textvarianten
 **Für Anfänger**
 
 - **„In den Nil“** (ha-jeora, הַיְאֹרָה): *Jeor* ist der Nil. Das -a am Ende heißt „in … hinein“ (siehe Karte „Die Richtungsendung -a“).
-- **„Jeder Sohn“** (kol ha-ben, כָּל־הַבֵּן): Wörtlich „all der Sohn“. Einzahl mit Artikel nach *kol* meint alle Einzelnen (Joüon S. 485).
+- **„Jeder Sohn“** (kol ha-ben, כָּל־הַבֵּן): Wörtlich „all der Sohn“. Gemeint ist jeder einzelne.
 
 **Für Fortgeschrittene**
 
-- **„Der geborene“** (ha-jillod, הַיִּלּוֹד): Eine seltene Form von „gebären“ mit passivem Sinn (Waltke S. 375). Wem geboren? Der hebräische Text sagt es nicht. Raschi zur Stelle folgert: Der Befehl galt auch für ägyptische Kinder.
+- **„Der geborene“** (ha-jillod, הַיִּלּוֹד): Wem geboren? Der hebräische Text sagt es nicht. Raschi zur Stelle folgert: Der Befehl galt auch für ägyptische Kinder. Der samaritanische Text und die Septuaginta fügen „den Hebräern“ (τοῖς Ἑβραίοις) hinzu, Targum Onkelos „den Juden“. **Davon hängt ab, ob Pharao nur Jisrael trifft oder auch sein eigenes Volk.**
 - **Herkunft von „Jeor“** (יְאֹר): Ein ägyptisches Lehnwort, zuerst nur für den Nil, dann für jeden Fluss (HALOT). Das gewöhnliche hebräische Wort für „Fluss“ ist *nahar*.
-- **Ergänzung:** Der samaritanische Text und die Septuaginta fügen „den Hebräern“ (τοῖς Ἑβραίοις) hinzu, Targum Onkelos „den Juden“. **Davon hängt ab, ob Pharao nur Jisrael trifft oder auch sein eigenes Volk.**
-- **Zwei Objekte vorn:** „Jeden Sohn … jede Tochter“ steht jeweils vor dem Verb. So prallen „werft“ und „lasst leben“ aufeinander. Beim Sohn nimmt „ihn“ das Objekt noch einmal auf (taschlichuhu, תַּשְׁלִיכֻהוּ).
+- **Zwei Objekte vorn:** „Jeden Sohn … jede Tochter“ steht jeweils vor dem Verb. So prallen „werft“ und „lasst leben“ aufeinander.
 
 **Für Profis**
 

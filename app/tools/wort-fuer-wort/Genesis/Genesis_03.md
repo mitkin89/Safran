@@ -2,12 +2,11 @@
 
 **Für Anfänger**
 
-- **„Listig“** (arum, עָרוּם): Klingt wie „nackt“ in 2,25. In den Sprüchen ist das Wort ein Lob: „klug“.
-- **„Listiger als alle“** (arum mi-kol, עָרוּם מִכֹּל): Der Vergleich wird mit „von“ (min) gebildet: „listig weg von allen“.
+- **„Listig“** (arum, עָרוּם): Klingt wie „nackt“ im Vers davor. In den Sprüchen ist das Wort ein Lob: „klug“.
+- **„Listiger als alle“** (arum mi-kol, עָרוּם מִכֹּל): Wörtlich „listig *von* allen *weg*“. So vergleicht das Hebräische. „Listiger als *alle*“ heißt dann: am listigsten.
 
 **Für Fortgeschrittene**
 
-- **„Der listigste“:** „Mehr als *alle*“ ergibt den höchsten Grad (Waltke S. 270, Merwe S. 272).
 - **„Hat Gott wirklich gesagt …?“** (af ki, אַף כִּי): Eine Frage ohne Fragewort. Joüon löst auf: „Ist es auch so, *dass* er gesagt hat?“ (S. 554 Anm.).
 - **Übersetzungen:** Eine *Frage*: HALOT, Wenham, Hendel, die NIV. Ein *Satz, der abbricht*, weil die Frau dazwischenredet: Buber-Rosenzweig („Ob schon Gott sprach“), Alter. Alter folgt E. A. Speiser: Die Schlange fragt nicht, sie behauptet etwas Falsches. Ein *Ausruf* gespielten Staunens: Hamilton („Wirklich! Gott soll gesagt haben …“). Erst Einwand, dann Frage: Hirsch.
 - **„Nicht von jedem Baum“ oder „von keinem Baum“?** *Lo … mi-kol* kann beides heißen. Gesenius (§ 152b) und Merwe (S. 465) verstehen „von *keinem*“, Joüon „nicht von *jedem*“ (§ 160k). **Im ersten Fall verdreht die Schlange das Gebot, im zweiten gibt sie es richtig wieder und fragt nur scheinheilig.** Für „von keinem“ entscheiden sich auch HALOT, Alter, Wenham und Hamilton. Buber-Rosenzweig lassen es mit „nicht von allen Bäumen“ offen.
@@ -25,7 +24,7 @@ Schlagworte: Wortspiel · Steigerung · Verneinung · Textvarianten
 
 **Für Anfänger**
 
-- **„Wir dürfen essen“** (nochel, נֹאכֵל): Das Imperfekt kann auch „dürfen“ bedeuten.
+- **„Wir dürfen essen“** (nochel, נֹאכֵל): Dasselbe Wort kann auch „wir werden essen“ heißen. Dass „dürfen“ gemeint ist, zeigt der Zusammenhang.
 - **„Von der Frucht der Bäume des Gartens“** (mi-pri ez ha-gan, מִפְּרִי עֵץ־הַגָּן): Drei Nomen in einer Kette. „Baum“ steht in der Einzahl und meint alle.
 
 **Für Fortgeschrittene**
@@ -36,12 +35,11 @@ Schlagworte: Wortspiel · Steigerung · Verneinung · Textvarianten
 
 **Für Anfänger**
 
-- **„Damit ihr nicht sterbt“** (pen temutun, פֶּן־תְּמֻתוּן): *Pen* warnt vor einer Folge.
+- **„Damit ihr nicht sterbt“** (pen temutun, פֶּן־תְּמֻתוּן): In 2,17 hieß es „sterben musst du“. *Pen*, „damit nicht“, nennt den Tod nur noch als Gefahr, die man meiden will.
 - **„Nicht berühren“** (lo tigge'u, לֹא תִגְּעוּ): Davon stand in 2,17 nichts. Raschi zur Stelle: Sie fügte zum Gebot etwas hinzu und kam gerade dadurch dazu, etwas davon wegzunehmen.
 
 **Für Fortgeschrittene**
 
-- **Aus „gewiss“ wird „damit nicht“:** In 2,17 hieß es „sterben musst du“. *Pen* nennt den Tod nur noch als Gefahr, die man meiden will (vgl. Joüon S. 597).
 - **„Ihr werdet sterben“ mit -n** (temutun, תְּמֻתוּן): Eine längere, volltönende Endung statt *temutu*. Sie steht auch in Vers 4.
 
 ## Genesis 3,4
@@ -59,7 +57,7 @@ Schlagworte: Wortspiel · Steigerung · Verneinung · Textvarianten
 
 **Für Anfänger**
 
-- **„Gott weiß“** (jodea elohim, יֹדֵעַ אֱלֹהִים): Partizip: Er weiß es die ganze Zeit.
+- **„Gott weiß“** (jodea elohim, יֹדֵעַ אֱלֹהִים): Die Form beschreibt, was andauert: Er weiß es die ganze Zeit.
 - **„Wie Gott“** (ke-elohim, כֵּאלֹהִים): Oder „wie göttliche Wesen“. Die Form lässt beides zu.
 
 **Für Fortgeschrittene**
@@ -98,7 +96,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Sie wurden geöffnet“** (wattippakachna, וַתִּפָּקַחְנָה): Nifal, genau das Verb der Schlange aus Vers 5. Was sie erkennen, ist aber etwas anderes: dass sie nackt sind.
+- **„Sie wurden geöffnet“** (wattippakachna, וַתִּפָּקַחְנָה): Genau das Verb der Schlange aus Vers 5. Was sie erkennen, ist aber etwas anderes: dass sie nackt sind.
 - **„Schurze“** (chagorot, חֲגֹרֹת): Von „gürten“.
 
 **Für Fortgeschrittene**
@@ -111,7 +109,7 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Stimme“ oder „Geräusch“** (kol, קוֹל): Das Wort heißt beides. „Stimme“ sagt Hirsch, „Schall“ Buber-Rosenzweig, „Rascheln“ Hamilton. HALOT denkt an Schritte.
-- **„Beim Wind des Tages“** (le-ruach ha-jom, לְרוּחַ הַיּוֹם): Die kühle Tageszeit.
+- **„Beim Wind des Tages“** (le-ruach ha-jom, לְרוּחַ הַיּוֹם): Meist denkt man an die Zeit, in der es kühl wird.
 
 **Für Fortgeschrittene**
 
@@ -156,7 +154,7 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Wer hat dir gesagt?“** (mi higgid lecha, מִי הִגִּיד לְךָ): *Mi* heißt „wer“.
-- **„Nicht zu essen“** (lewilti, לְבִלְתִּי): Ein Infinitiv wird nicht mit *lo* verneint, sondern mit diesem Wort.
+- **„Nicht zu essen“** (lewilti, לְבִלְתִּי): Vor „zu essen“ steht nicht das gewöhnliche *lo*, „nicht“, sondern dieses eigene Wort.
 
 **Für Fortgeschrittene**
 
@@ -180,12 +178,11 @@ Schlagworte: Wortstellung · Stil
 
 **Für Anfänger**
 
-- **„Was hast du da getan?“** (ma sot assit, מַה־זֹּאת עָשִׂית): *Sot* („dies“) verstärkt die Frage.
-- **„Sie hat mich getäuscht“** (hischi'ani, הִשִּׁיאַנִי): Hifil von נשׁא.
+- **„Was hast du da getan?“** (ma sot assit, מַה־זֹּאת עָשִׂית): *Sot*, „dies“, macht die Frage lebhafter: „Was hast du *bloß* getan?“
+- **„Sie hat mich getäuscht“** (hischi'ani, הִשִּׁיאַנִי): Ein einziges Wort. Das „mich“ steckt in der Endung *-ani*.
 
 **Für Fortgeschrittene**
 
-- **„Dies“ in der Frage:** Es ändert den Sinn kaum, macht aber den Ton lebhaft: „Was hast du bloß getan?“ (Joüon § 143g, Waltke S. 323).
 - **„*Die Schlange* hat mich getäuscht“:** Das Subjekt steht vor dem Verb. Auch sie nennt zuerst den Schuldigen.
 
 ## Genesis 3,14
@@ -308,7 +305,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Er bekleidete sie“** (wajalbischem, וַיַּלְבִּשֵׁם): Hifil von „anziehen“: jemanden anziehen lassen.
+- **„Er bekleidete sie“** (wajalbischem, וַיַּלְבִּשֵׁם): Ein einziges Wort. In ihm steckt „anziehen“ (לבשׁ), und das „sie“ ist die Endung *-em*.
 - **„Röcke aus Fell“** (kotnot or, כָּתְנוֹת עוֹר): „Fell“ (or, mit Ajin) klingt wie „Licht“ (or, אוֹר, mit Alef).
 
 **Für Fortgeschrittene**
@@ -343,11 +340,10 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Er schickte ihn fort“** (wajeschallechehu, וַיְשַׁלְּחֵהוּ): Piel. Im Kal heißt dasselbe Verb „ausstrecken, schicken“.
+- **„Er schickte ihn fort“** (wajeschallechehu, וַיְשַׁלְּחֵהוּ): Dasselbe Verb stand gerade in Vers 22: Der Mensch soll nicht die Hand „*ausstrecken*“. Jetzt „*schickt*“ Gott ihn „*fort*“. Im Deutschen hört man das nicht.
 
 **Für Fortgeschrittene**
 
-- **Ein Verb, zwei Seiten:** „Dass er nicht die Hand *ausstrecke*“ (Kal, V. 22), „und er *schickte* ihn *fort*“ (Piel). Die Antwort hat dieselbe Wurzel.
 - **„Von dem er genommen war *von dort*“** (mi-scham, מִשָּׁם): „Von dort“ nimmt das „welcher“ noch einmal auf (Gesenius § 138c, Waltke S. 334, Merwe S. 304). Im Deutschen fällt es weg.
 
 ## Genesis 3,24

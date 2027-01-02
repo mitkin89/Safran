@@ -2,13 +2,13 @@
 
 **Für Anfänger**
 
-- **„Er war hinabgebracht worden“** (hurad, הוּרַד): Hofal von „hinabsteigen“ (ירד). Am Versende steht das Hifil dazu: „die ihn hinabgebracht hatten“ (horiduhu, הוֹרִדֻהוּ).
+- **„Er war hinabgebracht worden“** (hurad, הוּרַד): In dem Wort steckt „hinabsteigen“ (ירד). Am Versende steht dasselbe Verb noch einmal: „die ihn hinabgebracht hatten“ (horiduhu, הוֹרִדֻהוּ).
 - **„Hofbeamter“** (saris, סְרִיס): Das Wort heißt oft „Eunuch“. Es bezeichnet auch einen hohen Diener am Hof. Dieser hier hat eine Frau.
+- **„Ein ägyptischer Mann“** (isch mizri, אִישׁ מִצְרִי): Das wirkt neben „Beamter des Pharao“ überflüssig. „Der Ägypter“ bleibt aber in den Versen 2 und 5 seine Bezeichnung. In Vers 14 heißt Josef dagegen „ein hebräischer Mann“.
 
 **Für Fortgeschrittene**
 
 - **„*Josef* aber …“** (we-josef, וְיוֹסֵף): Der Name steht vor dem Verb. So kehrt die Erzählung nach Kapitel 38 zu ihm zurück und nimmt 37,36 wieder auf (siehe Karte „Das Subjekt vor dem Verb“).
-- **„Ein ägyptischer Mann“** (isch mizri, אִישׁ מִצְרִי): Das wirkt neben „Beamter des Pharao“ überflüssig. „Der Ägypter“ bleibt aber in den Versen 2 und 5 seine Bezeichnung. In Vers 14 heißt Josef dagegen „ein hebräischer Mann“.
 
 Schlagworte: Wortstellung · Leitwort
 
@@ -17,11 +17,11 @@ Schlagworte: Wortstellung · Leitwort
 **Für Anfänger**
 
 - **„Der EWIGE war *mit* Josef“** (et, אֶת): Hier ist *et* nicht das Objektzeichen, sondern „mit“.
-- **„Ein Mann, dem alles gelingt“** (isch mazliach, אִישׁ מַצְלִיחַ): Partizip Hifil von צלח, „Gelingen haben“.
+- **„Ein Mann, dem alles gelingt“** (isch mazliach, אִישׁ מַצְלִיחַ): In Vers 3 steht dasselbe Wort vom EWIGEN. Er ist es, der gelingen *lässt*.
 
 **Für Fortgeschrittene**
 
-- **„Und *so* wurde er …“** (wajehi, וַיְהִי): Dreimal „und er war“ in einem Vers. Das zweite kann die Folge des ersten nennen: Weil der EWIGE mit ihm war, hatte er Erfolg (Waltke S. 548, ähnlich Joüon S. 363).
+- **„Und *so* wurde er …“** (wajehi, וַיְהִי): Dreimal „und er war“ in einem Vers. Das zweite kann die Folge des ersten nennen: Weil der EWIGE mit ihm war, hatte er Erfolg (Waltke S. 548).
 
 Schlagworte: Waw
 
@@ -31,24 +31,18 @@ Schlagworte: Waw
 
 - **„In seiner Hand“** (be-jado, בְּיָדוֹ): „Hand“ ist ein Leitwort des Kapitels. Es steht neunmal darin.
 
-**Für Fortgeschrittene**
-
-- **Ein Verb, zwei Bedeutungen:** In Vers 2 ist Josef selbst *mazliach*, „erfolgreich“. Hier ist es der EWIGE. Er „lässt gelingen“, und „alles, was er tut“ ist das Objekt.
-- **„Tut“ und „lässt gelingen“** (ose … mazliach, עֹשֶׂה … מַצְלִיחַ): Partizipien. Sie beschreiben, was immer wieder geschah (Joüon S. 382).
-
-Schlagworte: Partizip · Leitwort
+Schlagworte: Leitwort
 
 ## Genesis 39,4
 
 **Für Anfänger**
 
 - **„Er fand Gunst in seinen Augen“** (wajimza … chen, וַיִּמְצָא … חֵן): Feste Wendung für „er gefiel ihm“.
-- **„Er bediente ihn“** (wajescharet, וַיְשָׁרֶת): Von שׁרת. Es meint oft den persönlichen Dienst bei jemandem. HALOT stellt es dem gewöhnlichen „dienen, arbeiten“ (awad, עבד) gegenüber.
+- **„Er bediente ihn“** (wajescharet, וַיְשָׁרֶת): Das Verb meint oft den persönlichen Dienst bei jemandem, anders als das gewöhnliche „dienen, arbeiten“ (awad, עבד).
 
 **Für Fortgeschrittene**
 
-- **„Alles, *was* er hatte“** (kol jesch lo, כָל־יֶשׁ־לוֹ): Das Wort „was“ (ascher) fehlt. Joüon erklärt das als Nebensatz ohne Einleitung (S. 443). Gesenius will *ascher* ergänzen (vgl. Gesenius § 155n). So steht es im samaritanischen Text und in den Versen 5 und 8. Auch Wenham möchte es ergänzen. Hamilton hält das für unnötig.
-- **Wer ist „er“?** Subjekt und Objekt wechseln ohne Namen: Josef dient, der Herr setzt ihn ein.
+- **„Alles, *was* er hatte“** (kol jesch lo, כָל־יֶשׁ־לוֹ): Das Wort „was“ (ascher) fehlt. Gesenius und Wenham wollen es ergänzen (vgl. Gesenius § 155n). So steht es im samaritanischen Text und in den Versen 5 und 8. Joüon und Hamilton halten das für unnötig.
 
 Schlagworte: Textvarianten · Relativsatz
 
@@ -56,12 +50,7 @@ Schlagworte: Textvarianten · Relativsatz
 
 **Für Anfänger**
 
-- **„Seitdem“** (me-as, מֵאָז): Aus „von“ und „damals“.
 - **„Um Josefs willen“** (bi-glal, בִּגְלַל): Nennt den Grund. Lawan sagt in 30,27 dasselbe über Jaakow: „Der EWIGE hat mich um deinetwillen gesegnet.“
-
-**Für Fortgeschrittene**
-
-- **„Es *war* der Segen“** (wajehi birkat, וַיְהִי בִּרְכַּת): „Segen“ ist weiblich, das Verb männlich. Steht das Verb voran, muss es sich nicht anpassen (Joüon S. 519).
 - **„In Haus und Feld“** (ba-bajit uwa-sade, בַּבַּיִת וּבַשָּׂדֶה): Die beiden Gegensätze zusammen meinen „überall“.
 
 Schlagworte: Kongruenz
@@ -71,14 +60,12 @@ Schlagworte: Kongruenz
 **Für Anfänger**
 
 - **„Er überließ“** (wajaasow, וַיַּעֲזֹב): Von „verlassen, lassen“. Dasselbe Verb steht ab Vers 12 von Josefs Kleid.
-- **„Schön von Gestalt“** (jefe to'ar, יְפֵה־תֹאַר): „Schön“ steht in verbundener Form. Das zweite Wort sagt, *worin* er schön ist (Gesenius § 128x, Joüon S. 438, Waltke S. 151).
+- **„Schön von Gestalt“** (jefe to'ar, יְפֵה־תֹאַר): Dieselben beiden Ausdrücke für Schönheit stehen in 29,17 von Rachel, Josefs Mutter.
 
 **Für Fortgeschrittene**
 
-- **„Er kümmerte sich *neben ihm* um nichts“** (lo jada itto, לֹא־יָדַע אִתּוֹ): „Wissen“ meint hier „sich kümmern“. „Neben ihm“: weil er Josef hatte.
-- **Übersetzungen:** Potifar kümmerte sich *neben* Josef um nichts mehr: Hirsch, Buber-Rosenzweig, Alter. Er dachte über *Josef* nicht weiter nach: Hamilton. Bei ihm nennt *itto* nicht den Helfer, sondern den, um den man sich keine Gedanken macht.
+- **„Er kümmerte sich *neben ihm* um nichts“** (lo jada itto, לֹא־יָדַע אִתּוֹ): „Wissen“ meint hier „sich kümmern“. „Neben ihm“: weil er Josef hatte. So Hirsch, Buber-Rosenzweig, Alter. Hamilton versteht: Er dachte über *Josef* nicht weiter nach.
 - **„Außer um das Brot, das er aß“** (ha-lechem, הַלֶּחֶם): Wörtlich genommen sind es seine Mahlzeiten. Raschi zur Stelle versteht „Brot“ als schonendes Wort für seine Frau. Dazu passt Vers 9: „außer dir“.
-- **Rachels Sohn:** Dieselben beiden Ausdrücke für Schönheit stehen in 29,17 von Rachel.
 
 Schlagworte: Bildsprache · Status constructus
 
@@ -87,39 +74,35 @@ Schlagworte: Bildsprache · Status constructus
 **Für Anfänger**
 
 - **„Sie hob ihre Augen auf zu“** (wattissa … et eneha, וַתִּשָּׂא … אֶת־עֵינֶיהָ): Mit „zu“ (el) kann die Wendung Verlangen ausdrücken.
-- **„Leg dich zu mir“** (schichwa immi, שִׁכְבָה עִמִּי): Befehl an einen Mann, mit einem verlängernden *-a*. Das Verb שׁכב umschreibt hier den geschlechtlichen Umgang.
+- **„Leg dich zu mir“** (schichwa immi, שִׁכְבָה עִמִּי): Im Hebräischen nur zwei Wörter. Josefs Antwort füllt zwei Verse.
 
 **Für Fortgeschrittene**
 
 - **„Die Frau *seines Herrn*“** (eschet adonaw, אֵשֶׁת־אֲדֹנָיו): Sie hat keinen Namen. Der Ausdruck nennt, was Josef in Vers 9 antworten wird: Sie gehört zu einem anderen.
-- **Zwei Wörter:** Ihre Aufforderung besteht im Hebräischen aus zwei Wörtern. Josefs Antwort füllt zwei Verse.
 
 ## Genesis 39,8
 
 **Für Anfänger**
 
-- **„Er weigerte sich“** (wajemaen, וַיְמָאֵן): Piel von מאן. Erst nach diesem einen Wort folgt die Begründung.
+- **„Er weigerte sich“** (wajemaen, וַיְמָאֵן): Zuerst kommt dieses eine Wort. Erst danach folgt die Begründung.
 
 **Für Fortgeschrittene**
 
 - **Ein seltenes Lesezeichen:** Über „er weigerte sich“ steht das Schalschelet, ein langer, mehrfach auf- und absteigender Ton. In der Tora kommt es nur viermal vor (19,16, 24,12, hier und Levitikus 8,23). Es trennt das Wort vom Rest des Satzes.
-- **„Er kümmert sich nicht, *was* im Haus ist“** (ma, מַה): Nach „nicht“ kann *ma* auch „irgend etwas“ heißen, also „um gar nichts“. So versteht es auch HALOT. Der samaritanische Text hat das gewöhnliche Wort *meuma*, wie Vers 6.
-- **Übersetzungen:** Er kümmert sich „um nichts“: Hirsch, Buber-Rosenzweig („um nichts mehr“), Hamilton und die jüdische NJPS. Er weiß nicht, *was* im Haus ist: Wenham, ähnlich Alter.
+- **„Er kümmert sich nicht, *was* im Haus ist“** (ma, מַה): Nach „nicht“ kann *ma* auch „irgend etwas“ heißen, also „um gar nichts“. So HALOT, Hirsch, Hamilton. Er weiß nicht, *was* im Haus ist: Wenham, ähnlich Alter.
 
-Schlagworte: Akzente · Textvarianten
 
 ## Genesis 39,9
 
 **Für Anfänger**
 
 - **„Er hat mir nichts vorenthalten“** (chasach, חָשַׂךְ): Dasselbe Verb wie in 22,12: „Du hast mir deinen Sohn nicht *vorenthalten*.“
-- **„Weil du seine Frau bist“** (ba-ascher, בַּאֲשֶׁר): „Weil“ bedeutet es nur selten (Joüon S. 601). In Vers 23 steht es noch einmal so.
+- **„Weil du seine Frau bist“** (ba-ascher, בַּאֲשֶׁר): „Weil“ bedeutet es nur selten. In Vers 23 steht es noch einmal so.
 
 **Für Fortgeschrittene**
 
-- **„Er ist nicht größer als ich“** (enennu gadol, אֵינֶנּוּ גָדוֹל): Die Form heißt „er ist nicht“. Manche übersetzen freier „niemand ist größer“. Joüon erwägt eine Frage: „Ist er nicht größer als ich?“ (S. 574). **Davon hängt ab, ob Josef seine hohe Stellung betont oder den Abstand zu seinem Herrn.**
-- **Übersetzungen:** *Niemand* steht höher: Hirsch, Wenham, die NIV, ebenso Targum Onkelos. Hamilton erklärt das Targum: Es mildert ab, Josef misst sich nur mit den anderen Dienern. „*Er*“, also Potifar, ist nicht größer: Buber-Rosenzweig, Alter. Hamilton und die NJPS denken dabei an Befugnis: Er hat in diesem Haus nicht mehr zu sagen als ich.
-- **„Wie könnte ich?“** (we-ech e'ese, וְאֵיךְ אֶעֱשֶׂה): Die Frage meint: unmöglich (Waltke S. 528, Joüon S. 551).
+- **„Er ist nicht größer als ich“** (enennu gadol, אֵינֶנּוּ גָדוֹל): Die Form heißt „*er* ist nicht“. Manche übersetzen freier „*niemand* ist größer“. Joüon erwägt eine Frage: „Ist er nicht größer als ich?“ (S. 574). **Davon hängt ab, ob Josef seine hohe Stellung betont oder den Abstand zu seinem Herrn.**
+- **Übersetzungen:** *Niemand* steht höher: Hirsch, Wenham, Targum Onkelos. Hamilton erklärt das Targum: Es mildert ab, Josef misst sich nur mit den anderen Dienern. „*Er*“, also Potifar, ist nicht größer: Buber-Rosenzweig, Alter. Hamilton denkt dabei an Befugnis: Er hat in diesem Haus nicht mehr zu sagen als ich.
 - **„Gegen Gott“** (lelohim, לֵאלֹהִים): Der Erzähler sagt in diesem Kapitel „der EWIGE“. Josef sagt zu der Ägypterin „Gott“.
 
 Schlagworte: Übersetzungsfrage · Rhetorische Frage
@@ -128,26 +111,25 @@ Schlagworte: Übersetzungsfrage · Rhetorische Frage
 
 **Für Anfänger**
 
-- **„Tag für Tag“** (jom jom, יוֹם יוֹם): Die Verdopplung heißt „jeder“ (Gesenius § 123c, Joüon S. 468, Waltke S. 116).
+- **„Tag für Tag“** (jom jom, יוֹם יוֹם): Wörtlich „Tag Tag“. Die Verdopplung heißt „jeder“.
 - **„Er hörte nicht auf sie“** (lo schama eleha, לֹא־שָׁמַע אֵלֶיהָ): „Hören auf“ heißt gehorchen, nachgeben.
 
 **Für Fortgeschrittene**
 
-- **„*Neben* ihr zu liegen, *mit* ihr zu sein“** (ezlah … immah, אֶצְלָהּ … עִמָּהּ): Sie hatte *immi* gesagt, wörtlich „mit mir“. Hier steht zuerst „neben“, dann „mit“. Der zweite Ausdruck folgt ohne „und“. Er kann den ersten erklären oder steigern: nicht einmal in ihrer Nähe sein. So versteht es Hamilton: neben ihr zu liegen „*oder*“ bei ihr zu sein.
+- **„*Neben* ihr zu liegen, *mit* ihr zu sein“** (ezlah … immah, אֶצְלָהּ … עִמָּהּ): Sie hatte „*mit* mir“ gesagt. Hier steht zuerst „neben“, dann „mit“. Der zweite Ausdruck kann den ersten erklären oder steigern: nicht einmal in ihrer Nähe sein. So Hamilton: neben ihr zu liegen „*oder*“ bei ihr zu sein.
 
 ## Genesis 39,11
 
 **Für Anfänger**
 
-- **„Ins Haus“** (ha-bajta, הַבַּיְתָה): Mit der Endung *-a* für die Richtung. Am Versende steht dagegen *ba-bajit*, „im Haus“.
-- **„Niemand“** (en isch, אֵין אִישׁ): „Es gab keinen Mann.“
+- **„Ins Haus“** (ha-bajta, הַבַּיְתָה): Die Endung *-a* zeigt die Richtung. Am Versende steht dagegen *ba-bajit*, „im Haus“.
+- **„Niemand“** (en isch, אֵין אִישׁ): Wörtlich „es gab keinen Mann“. Es gibt also keinen Zeugen.
 
 **Für Fortgeschrittene**
 
-- **„Eines Tages“** (ke-ha-jom ha-se, כְּהַיּוֹם הַזֶּה): Sonst heißt der Ausdruck „wie heute“. Hier meint er „um diese Zeit, an einem bestimmten Tag“ (Gesenius § 35n und § 126s). HALOT übersetzt: „an einem jener Tage“.
-- **Übersetzungen:** „Eines Tages“: die NIV. „An einem *solchen* Tag“, also einem wie in Vers 10: Hirsch, Buber-Rosenzweig, Alter, Hamilton. „Um *diese Zeit*“: Wenham. Hamilton hört außerdem „wie gewöhnlich“: Josef ging nur seiner täglichen Arbeit nach und suchte die Begegnung nicht.
+- **„Eines Tages“** (ke-ha-jom ha-se, כְּהַיּוֹם הַזֶּה): Sonst heißt der Ausdruck „wie heute“. Hier meint er „an einem bestimmten Tag“ (Gesenius § 126s). HALOT übersetzt: „an einem jener Tage“.
+- **Übersetzungen:** „An einem *solchen* Tag“, also einem wie in Vers 10: Hirsch, Buber-Rosenzweig, Alter. „Um *diese Zeit*“: Wenham. Hamilton hört „wie gewöhnlich“: Josef ging nur seiner täglichen Arbeit nach und suchte die Begegnung nicht.
 - **„Seine Arbeit zu tun“** (melachto, מְלַאכְתּוֹ): Der Wortlaut meint seinen Dienst im Haus. Targum Onkelos wird genauer: Josef wollte die Rechnungen prüfen. Der Talmud überliefert dazu einen Streit (Sota 36b): Einer versteht wirkliche Arbeit, der andere eine Umschreibung, nämlich dass Josef beinahe nachgegeben hätte.
-- **„Und niemand *war* …“:** Kein neues Ereignis, sondern der Umstand, unter dem alles geschieht (Waltke S. 651).
 
 Schlagworte: Zeitangabe
 
@@ -155,14 +137,12 @@ Schlagworte: Zeitangabe
 
 **Für Anfänger**
 
-- **„Sie packte ihn“** (wattitpesehu, וַתִּתְפְּשֵׂהוּ): Von תפשׂ, „fassen“. Mit *be-* folgt, *woran* sie ihn fasst.
-- **„Er floh“** (wajanas, וַיָּנָס): Von נוס.
+- **„Er floh und ging hinaus“** (wajanas, וַיָּנָס; ha-chuza, הַחוּצָה): *Chuz* ist „draußen“ und auch „die Straße“. Targum Onkelos versteht: Er floh „auf die Straße“.
 
 **Für Fortgeschrittene**
 
 - **„Er *ließ* sein Kleid *in ihrer Hand*“** (wajaasow bigdo be-jadah, וַיַּעֲזֹב בִּגְדוֹ בְּיָדָהּ): Dieselben Worte wie in Vers 6. Dort *ließ* der Herr alles *in Josefs Hand*. Zum zweiten Mal wird Josef ein Kleidungsstück genommen (vgl. 37,23), und wieder dient es zu einer falschen Nachricht.
-- **„Hinaus“** (ha-chuza, הַחוּצָה): *Chuz* ist „draußen“ und auch „die Straße“. Er floh „auf die Straße“: Targum Onkelos. Nur „hinaus“: Hirsch, Wenham, ähnlich Buber-Rosenzweig („ins Freie“).
-- **Übersetzungen:** *Beged* ist ein allgemeines Wort für Kleidung. Ein *Mantel*: Speiser. Ein *Lendentuch*: die REB. Alter lehnt beides ab und bleibt bei „Gewand“, ebenso Hirsch und Buber-Rosenzweig. **Davon hängt ab, ob Josef fast nackt hinausläuft.**
+- **Übersetzungen:** *Beged* ist ein allgemeines Wort für Kleidung. Ein *Mantel*: Speiser. Ein *Lendentuch*: die REB. Alter lehnt beides ab und bleibt bei „Gewand“. **Davon hängt ab, ob Josef fast nackt hinausläuft.**
 
 Schlagworte: Leitwort
 
@@ -170,23 +150,19 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Als sie sah“** (kirotah, כִּרְאוֹתָהּ): *Ke-* mit Infinitiv von „sehen“ (ראה) und der Endung „sie“.
-
-**Für Fortgeschrittene**
-
-- **„Dass er gelassen *hatte* und geflohen *war*“** (asaw … wajanas, עָזַב … וַיָּנָס): Das Perfekt blickt zurück. Die Erzählform danach folgt ihm in die Vergangenheit (Waltke S. 556). Der Vers erzählt also nichts Neues, sondern zeigt, was sie begreift.
+- **„Als sie sah“** (kirotah, כִּרְאוֹתָהּ): In dem Wort steckt „sehen“ (ראה). Der Vers erzählt nichts Neues, sondern zeigt, was sie begreift.
 
 ## Genesis 39,14
 
 **Für Anfänger**
 
 - **„Seht“** (re'u, רְאוּ): Ein Aufruf, ähnlich wie „siehe“.
-- **„Er hat uns gebracht“** (hewi lanu, הֵבִיא לָנוּ): Hifil von „kommen“. Wer „er“ ist, sagt sie nicht. Gemeint ist ihr Mann.
+- **„Er hat uns gebracht“** (hewi lanu, הֵבִיא לָנוּ): Wer „er“ ist, sagt sie nicht. Gemeint ist ihr Mann.
 
 **Für Fortgeschrittene**
 
-- **„Um *mit uns* seinen Mutwillen zu treiben“** (lezachek banu, לְצַחֶק בָּנוּ): Piel von „lachen“. Mit *et* heißt es in 26,8 „zärtlich sein“. Hier steht *be-*. Dafür nennt HALOT „sich lustig machen“, ebenso Merwe (S. 339). Vielleicht soll man die andere Bedeutung mithören.
-- **Übersetzungen:** *Schaden oder Spott:* „Mutwillen treiben“ (Hirsch), „beleidigen“ (NRSV), „zum Narren halten“ (NJB). *Liebesspiel:* „mit uns schlafen“ (Speiser), „schäkern“ (NJPS). *Beides:* „sein Spiel treiben“ (Buber-Rosenzweig), „spielen“ (Alter). *Harmlos:* Hamilton. Bei ihm holte der Mann Josef ins Haus, damit er alle *unterhält*. Erst Josef habe daraus etwas anderes gemacht.
+- **„Um *mit uns* seinen Mutwillen zu treiben“** (lezachek banu, לְצַחֶק בָּנוּ): In dem Verb steckt „lachen“. Mit *et* heißt es in 26,8 „zärtlich sein“. Hier steht *be-*. Dafür nennt HALOT „sich lustig machen“. Vielleicht soll man die andere Bedeutung mithören.
+- **Übersetzungen:** *Spott:* „Mutwillen treiben“ (Hirsch), „beleidigen“ (NRSV). *Liebesspiel:* „schäkern“ (NJPS). *Beides:* „sein Spiel treiben“ (Buber-Rosenzweig), „spielen“ (Alter). *Harmlos:* Bei Hamilton holte der Mann Josef ins Haus, damit er alle *unterhält*. Erst Josef habe daraus etwas anderes gemacht.
 - **„Uns“:** Sie schließt die Dienerschaft ein. „Ein *hebräischer* Mann“ stellt den Fremden gegen alle.
 - **Die Reihenfolge ist vertauscht:** In Wirklichkeit fasste sie ihn, und er floh. Von einem Ruf war nicht die Rede.
 
@@ -207,7 +183,7 @@ Schlagworte: Wortwahl · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Dass ich meine Stimme erhob“** (harimoti, הֲרִימֹתִי): Hifil von „hoch sein“ (רום).
+- **„Dass ich meine Stimme erhob“** (harimoti, הֲרִימֹתִי): In dem Wort steckt „hoch sein“ (רום): die Stimme „hoch machen“.
 
 **Für Fortgeschrittene**
 
@@ -226,12 +202,8 @@ Schlagworte: Wortwahl · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie ließ liegen“** (wattannach, וַתַּנַּח): Hifil von „ruhen“ (נוח): hinlegen und liegen lassen.
-
-**Für Fortgeschrittene**
-
-- **„Bis sein Herr kam“** (ad bo adonaw, עַד־בּוֹא אֲדֹנָיו): Wörtlich „bis zum Kommen seines Herrn“. Nach „bis“ steht ein Infinitiv (Waltke S. 603).
-- **„*Sein* Herr“:** „Sein“ meint Josef. Der Erzähler sagt nicht „ihr Mann“, sondern sieht den Heimkehrenden als den, der über Josef entscheidet.
+- **„Sie ließ liegen“** (wattannach, וַתַּנַּח): Wörtlich „sie ließ ruhen“. In dem Wort steckt „ruhen“ (נוח). Das Kleid bleibt als Beweisstück neben ihr.
+- **„*Sein* Herr“** (adonaw, אֲדֹנָיו): „Sein“ meint Josef. Der Erzähler sagt nicht „ihr Mann“, sondern sieht den Heimkehrenden als den, der über Josef entscheidet.
 
 ## Genesis 39,17
 
@@ -258,11 +230,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Als ich erhob“** (kaharimi, כַּהֲרִימִי): *Ke-* mit Infinitiv Hifil. Die Endung *-i* nennt, wer handelt, danach folgt das Objekt „meine Stimme“ (Gesenius § 115h).
-
-**Für Fortgeschrittene**
-
-- **„Und rief“** (wa'ekra, וָאֶקְרָא): Nach dem Infinitiv geht der Satz mit einem gebeugten Verb weiter (Gesenius § 114r, Joüon S. 408). Beides geschieht zugleich. Die Erzählform zeigt hier keine Reihenfolge an (Joüon S. 365).
+- **„Als ich erhob“** (kaharimi, כַּהֲרִימִי): Wörtlich „bei meinem Hochmachen“. Zum dritten Mal erzählt das Kapitel vom lauten Rufen, immer aus dem Mund der Frau.
 
 ## Genesis 39,19
 
@@ -279,14 +247,13 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Gefängnis“** (bet ha-sohar, בֵּית הַסֹּהַר): *Sohar* bedeutet wohl „Umschließung“. Das Wort steht nur in den Kapiteln 39 und 40. Luzzatto hält es mit Ibn Esra für ägyptisch. Er begründet das so: Der Text erklärt das Wort sofort selbst. Sarna denkt an einen runden, umschlossenen Bau.
+- **„Gefängnis“** (bet ha-sohar, בֵּית הַסֹּהַר): *Sohar* bedeutet wohl „Umschließung“. Das Wort steht nur in den Kapiteln 39 und 40.
 - **„Josefs Herr“** (adone josef, אֲדֹנֵי יוֹסֵף): Der Form nach Mehrzahl, gemeint ist einer (siehe Karte „Mehrzahlform für einen“).
 
 **Für Fortgeschrittene**
 
-- **„Der Ort, *wo*“** (mekom ascher, מְקוֹם אֲשֶׁר): „Ort“ steht in der verbundenen Form, obwohl ein ganzer Satz folgt (Gesenius § 130c, Joüon S. 443, Waltke S. 156).
-- **Übersetzungen:** „Gefängnis“: Hirsch, Wenham, Alter. „Zwinger“: Buber-Rosenzweig. „Das *runde* Haus“: Hamilton. Er übersetzt den Namen wörtlich und denkt an eine Festung, die auch als Gefängnis diente. In diese Richtung weist schon das Wort der Septuaginta (ὀχύρωμα).
-- **Geschrieben und gelesen:** Geschrieben steht *asure*, „die Gefesselten“. Gelesen wird *asire* (אֲסִירֵי), „die Gefangenen“. Beides kommt von „binden“ (אסר). Danach folgt noch *asurim* (אֲסוּרִים).
+- **Was ist *sohar*?** Luzzatto hält das Wort mit Ibn Esra für ägyptisch, denn der Text erklärt es sofort selbst. Sarna denkt an einen runden, umschlossenen Bau. So übersetzt Hamilton: „das *runde* Haus“, eine Festung, die auch als Gefängnis diente. In diese Richtung weist schon das Wort der Septuaginta (ὀχύρωμα).
+- **Geschrieben und gelesen:** Geschrieben steht *asure*, „die Gefesselten“. Gelesen wird *asire* (אֲסִירֵי), „die Gefangenen“. Beides kommt von „binden“ (אסר).
 - **„Und er war dort im Gefängnis“** (wajehi scham, וַיְהִי־שָׁם): Luzzatto, Alter und Sarna ziehen den Satz zu Vers 21: *Während* Josef dort war, stand der EWIGE ihm bei.
 
 **Für Profis**
@@ -303,12 +270,11 @@ Schlagworte: Ketiw und Qere · Status constructus · Textvarianten
 **Für Anfänger**
 
 - **„Er neigte ihm Zuneigung zu“** (wajet elaw chased, וַיֵּט אֵלָיו חָסֶד): *Chesed* ist Güte, Treue, Zuneigung.
+- **Wie am Anfang:** „Der EWIGE war mit Josef“ steht wörtlich so in Vers 2. Der Aufstieg im Haus wiederholt sich im Gefängnis.
 
 **Für Fortgeschrittene**
 
-- **„Er gab *seine Gunst*“** (chinno, חִנּוֹ): Nicht die Gunst, die Josef hat, sondern die, die man *ihm* entgegenbringt (Waltke S. 303, Joüon S. 438).
-- **Wie am Anfang:** „Der EWIGE war mit Josef“ steht wörtlich so in Vers 2. Der Aufstieg im Haus wiederholt sich im Gefängnis.
-- **Übersetzungen:** *Chesed* als Gefühl oder Geste: „Wohlwollen“ (Hirsch), „Huld“ (Buber-Rosenzweig), „Güte“ (Alter). Als Verlässlichkeit: „Er war ihm *treu*“ (Wenham). Wenham denkt an die Stellen, an denen Betende sich auf Gottes *chesed* berufen, etwa 24,12.
+- **Übersetzungen:** *Chesed* als Gefühl: „Wohlwollen“ (Hirsch), „Huld“ (Buber-Rosenzweig). Als Verlässlichkeit: „Er war ihm *treu*“ (Wenham). Wenham denkt an die Stellen, an denen Betende sich auf Gottes *chesed* berufen, etwa 24,12.
 
 Schlagworte: Wiederholung
 
@@ -316,24 +282,22 @@ Schlagworte: Wiederholung
 
 **Für Anfänger**
 
-- **„Gefangene“** (asirim, אֲסִירִם): Von „binden“, wie in Vers 20.
+- **„Gefangene“** (asirim, אֲסִירִם): In dem Wort steckt „binden“ (אסר).
 
 **Für Fortgeschrittene**
 
-- **„Was *man* dort tat“** (osim, עֹשִׂים): Partizip in der Mehrzahl ohne Subjekt. Im Deutschen steht dafür „man“.
-- **„*Er* war es, der es tat“** (hu haja ose, הוּא הָיָה עֹשֶׂה): „Sein“ mit Partizip beschreibt etwas Andauerndes. Das betonte „er“ sagt, wer verantwortlich ist. Selbst getan haben muss er nicht alles.
-- **Übersetzungen:** Er *tat* es: Hirsch, Buber-Rosenzweig, Alter. Er war dafür *verantwortlich*: Wenham, die NIV. Es geschah „auf sein Wort“: Targum Onkelos.
+- **„*Er* war es, der es tat“** (hu haja ose, הוּא הָיָה עֹשֶׂה): Das betonte „er“ sagt, wer verantwortlich ist. Selbst getan haben muss er nicht alles. So Wenham und die NIV. Targum Onkelos: Es geschah „auf sein Wort“.
 
 ## Genesis 39,23
 
 **Für Anfänger**
 
-- **„Er sah nicht nach“** (en … roe, אֵין … רֹאֶה): *En* verneint das Partizip (Gesenius § 152l, Joüon S. 570). „Sehen“ heißt hier „sich kümmern um“.
+- **„Er sah nicht nach“** (en … roe, אֵין … רֹאֶה): „Sehen“ heißt hier „sich kümmern um“.
 
 **Für Fortgeschrittene**
 
-- **„Weil der EWIGE mit ihm war“** (ba-ascher, בַּאֲשֶׁר): Dasselbe seltene „weil“ wie in Vers 9 (Waltke S. 641, Joüon S. 601).
-- **„Nicht das Geringste“** (et kol me'uma, אֶת־כָּל־מְאוּמָה): Targum Onkelos versteht: Der Aufseher sah an Josef keine *Verfehlung*. Die Septuaginta sagt: Er kümmerte sich um nichts (οὐθέν), denn alles lag in Josefs Hand. **Davon hängt ab, ob der Satz Josefs Unschuld meint oder das Vertrauen in ihn.**
+- **„Nicht das Geringste“** (et kol me'uma, אֶת־כָּל־מְאוּמָה): Targum Onkelos versteht: Der Aufseher sah an Josef keine *Verfehlung*. Die Septuaginta sagt: Er kümmerte sich um nichts, denn alles lag in Josefs Hand. **Davon hängt ab, ob der Satz Josefs Unschuld meint oder das Vertrauen in ihn.**
 - **Der Rahmen schließt sich:** „Der EWIGE mit ihm“ und „lässt gelingen“ (mazliach, מַצְלִיחַ) stehen in Vers 3 und hier. Der Gottesname kommt achtmal im Kapitel vor: fünfmal bis Vers 5, dann erst wieder ab Vers 21. In der Szene mit der Frau fehlt er.
 
 Schlagworte: Leitwort · Rahmen
+

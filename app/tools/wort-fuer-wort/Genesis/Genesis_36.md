@@ -2,11 +2,11 @@
 
 **Für Anfänger**
 
-- **„Das sind die Nachkommen“** (toledot, תֹּלְדוֹת): Von „gebären, zeugen“ (jalad, ילד). Mit diesem Wort beginnt ein neuer Abschnitt, hier der über Esaws Familie.
+- **„Das sind die Nachkommen“** (toledot, תֹּלְדוֹת): In dem Wort steckt „gebären, zeugen“ (ילד). Mit ihm beginnt ein neuer Abschnitt, hier der über Esaws Familie.
 
 **Für Fortgeschrittene**
 
-- **„Das ist Edom“** (hu edom, הוּא אֱדוֹם): „Er, Edom“, ein Satz ohne Verb. Der Name Edom wurde in 25,30 mit dem „Roten“ erklärt. Jetzt steht er für ein Volk. Die Gleichung kehrt in den Versen 8 und 19 wieder, in Vers 43 etwas anders.
+- **„Das ist Edom“** (hu edom, הוּא אֱדוֹם): Der Name Edom wurde in 25,30 mit dem „Roten“ erklärt. Jetzt steht er für ein Volk. Die Gleichung kehrt in den Versen 8 und 19 wieder, in Vers 43 etwas anders.
 
 Schlagworte: Namen · Toledot
 
@@ -18,9 +18,8 @@ Schlagworte: Namen · Toledot
 
 **Für Fortgeschrittene**
 
-- **„Tochter Anas, Tochter Ziwons“** (bat ana bat ziw'on, בַּת עֲנָה בַּת צִבְעוֹן): Zweimal „Tochter“. Andere Textzeugen haben beim zweiten Mal „Sohn“ (siehe unten).
-- **Übersetzungen:** „Tochter Anas, *Enkelin* Ziwons“: Buber-Rosenzweig („Enkeltochter“), so versteht es auch Wenham. „Tochter Anas, des *Sohnes* Ziwons“: Hamilton, Alter. Beim Wortlaut „Tochter … Tochter“ bleibt Hirsch.
-- **„Der Chiwiter“** (ha-chiwwi, הַחִוִּי): In Vers 20 gehört ein Ziwon zu den Choritern (chori, חרי). Die beiden Wörter unterscheiden sich nur in einem Buchstaben, Waw oder Resch. In 34,2, wo der hebräische Text „Chiwiter“ hat, schwankt die Septuaginta zwischen beiden. Manche ändern deshalb auch hier in „Choriter“. Einen Textzeugen dafür gibt es nicht. Mathews traut dieser einfachen Lösung nicht: Man habe wohl verschiedene Gruppen „Choriter“ genannt.
+- **„Tochter Anas, Tochter Ziwons“** (bat ana bat ziw'on, בַּת עֲנָה בַּת צִבְעוֹן): Zweimal „Tochter“. Andere Textzeugen haben beim zweiten Mal „Sohn“ (siehe unten). Ihnen folgen Hamilton und Alter: „Tochter Anas, des *Sohnes* Ziwons“. Buber-Rosenzweig und Wenham verstehen das zweite „Tochter“ als „*Enkelin*“.
+- **„Der Chiwiter“** (ha-chiwwi, הַחִוִּי): In Vers 20 gehört ein Ziwon zu den Choritern (chori, חרי). Die beiden Wörter unterscheiden sich nur in einem Buchstaben, Waw oder Resch. Manche ändern deshalb auch hier in „Choriter“. Einen Textzeugen dafür gibt es nicht. Mathews traut dieser einfachen Lösung nicht: Man habe wohl verschiedene Gruppen „Choriter“ genannt.
 
 **Für Profis**
 
@@ -35,7 +34,7 @@ Schlagworte: Textvarianten · Namen
 
 **Für Anfänger**
 
-- **„Schwester Newajots“** (achot newajot, אֲחוֹת נְבָיוֹת): Zwei Nomen in einem Zug, ohne „von“. Newajot ist Jischmaels ältester Sohn.
+- **„Schwester Newajots“** (achot newajot, אֲחוֹת נְבָיוֹת): Newajot ist Jischmaels ältester Sohn. Die Frau wird also über ihren Bruder vorgestellt.
 
 **Für Fortgeschrittene**
 
@@ -54,21 +53,17 @@ Schlagworte: Textvarianten · Namen
 
 **Für Anfänger**
 
-- **„Ada gebar“** (watteled, וַתֵּלֶד): Erzählform von „gebären“, weiblich.
-
-**Für Fortgeschrittene**
-
-- **„Und Basmat gebar“** (jaleda, יָלְדָה): Beim zweiten Mal steht der Name vor dem Verb, deshalb die andere Verbform. So werden zwei Mütter nebeneinandergestellt, nicht zwei Ereignisse hintereinander (siehe Karte „Das Subjekt vor dem Verb“).
+- **„Ada gebar … und Basmat gebar“** (watteled, וַתֵּלֶד; jaleda, יָלְדָה): Zweimal dasselbe Verb in zwei Formen. Beim zweiten Mal steht der Name vor dem Verb. So stehen zwei Mütter nebeneinander, nicht zwei Ereignisse hintereinander (siehe Karte „Das Subjekt vor dem Verb“).
 
 ## Genesis 36,5
 
 **Für Anfänger**
 
-- **„Die ihm geboren wurden“** (julledu, יֻלְּדוּ): Passiv (Pual) von „gebären“.
+- **„Die ihm geboren wurden“** (julledu, יֻלְּדוּ): Dasselbe Wort „gebären“ (ילד) wie am Anfang des Verses, jetzt von den Söhnen her gesehen.
 
 **Für Fortgeschrittene**
 
-- **„Jeusch“** (יְעוּשׁ): Geschrieben steht *Jeisch*, gelesen wird *Jeusch*. Ebenso in Vers 14. In Vers 18 ist der Name auch mit Waw geschrieben. Die Buchstaben Jod und Waw sehen einander ähnlich.
+- **„Jeusch“** (יְעוּשׁ): Geschrieben steht *Jeisch*, gelesen wird *Jeusch*. Ebenso in Vers 14. In Vers 18 ist der Name auch mit Waw geschrieben. Jod und Waw sehen einander ähnlich.
 
 Schlagworte: Ketiv und Kere
 
@@ -77,13 +72,11 @@ Schlagworte: Ketiv und Kere
 **Für Anfänger**
 
 - **„Alle Seelen seines Hauses“** (kol nafschot beto, כָּל־נַפְשׁוֹת בֵּיתוֹ): „Seele“ (nefesch) heißt hier „Person“.
-- **„Erworben hatte“** (rachasch, רָכַשׁ): Ein seltenes Verb. Davon kommt „Besitz“ (rechusch) im nächsten Vers.
+- **„Erworben hatte“** (rachasch, רָכַשׁ): Ein seltenes Verb. Mit ihm verwandt ist „Besitz“ (rechusch) im nächsten Vers.
 
 **Für Fortgeschrittene**
 
-- **„Seine Frauen und seine Söhne und seine Töchter“:** Im Hebräischen muss „sein“ an jedem einzelnen Nomen stehen (Gesenius § 135m).
-- **„In ein Land“** (el erez, אֶל־אֶרֶץ): Welches Land, sagt der Satz nicht. Erst Vers 8 nennt das Gebirge Seir.
-- **Übersetzungen:** „In ein *anderes* Land“: Targum Onkelos, Hirsch, Alter. „In das Land *Seir*“: Peschitta, Hamilton. „In ein Land, *weg von* Jaakow“: Buber-Rosenzweig, Wenham.
+- **„In ein Land“** (el erez, אֶל־אֶרֶץ): Welches Land, sagt der Satz nicht. Erst Vers 8 nennt das Gebirge Seir. Die Übersetzungen füllen die Lücke: „In ein *anderes* Land“: Targum Onkelos, Hirsch, Alter. „In das Land *Seir*“: Peschitta, Hamilton. „In ein Land, *weg von* Jaakow“: Buber-Rosenzweig, Wenham.
 
 **Für Profis**
 
@@ -98,12 +91,12 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Zu groß, um zusammen zu wohnen“** (raw mi-schewet, רָב מִשֶּׁבֶת): „Groß *von* wohnen weg“. *Min* vor einem Infinitiv heißt „zu sehr, um zu …“ (Joüon S. 490, Waltke S. 266).
-- **„Land ihrer Fremdlingschaft“** (erez megurehem, אֶרֶץ מְגוּרֵיהֶם): Von „als Fremder wohnen“ (gur, גור).
+- **„Zu groß, um zusammen zu wohnen“** (raw mi-schewet, רָב מִשֶּׁבֶת): Wörtlich „groß *von* wohnen weg“. So sagt das Hebräische „zu groß, um zu …“.
+- **„Land ihrer Fremdlingschaft“** (erez megurehem, אֶרֶץ מְגוּרֵיהֶם): In dem Wort steckt „als Fremder wohnen“ (גור).
 
 **Für Fortgeschrittene**
 
-- **„Das Land konnte sie nicht tragen“** (laset, לָשֵׂאת): Infinitiv von „tragen“ (nasa, נשׂא). „Land“ ist weiblich, darum steht *jachela*, „sie konnte“. Fast dieselben Worte beschreiben in 13,6 die Trennung von Awram und Lot.
+- **„Das Land konnte sie nicht tragen“** (laset, לָשֵׂאת): Fast dieselben Worte beschreiben in 13,6 die Trennung von Awram und Lot.
 
 Schlagworte: Vergleich · Wiederholung
 
@@ -112,10 +105,6 @@ Schlagworte: Vergleich · Wiederholung
 **Für Anfänger**
 
 - **„Im Gebirge Seir“** (be-har seir, בְּהַר שֵׂעִיר): *Har* heißt „Berg“ und auch „Gebirge“.
-
-**Für Fortgeschrittene**
-
-- **„Esaw, das ist Edom“** (esaw hu edom, עֵשָׂו הוּא אֱדוֹם): Das Fürwort *hu*, „er“, steht zwischen den beiden Namen. Es wirkt fast wie unser „ist“ (Waltke S. 131 und S. 297). Joüon zählt den Satz zu den erklärenden Zusätzen (S. 539).
 
 Schlagworte: Satz ohne Verb
 
@@ -133,11 +122,7 @@ Schlagworte: Satz ohne Verb
 
 **Für Anfänger**
 
-- **„Die Namen“** (schemot, שְׁמוֹת): Mehrzahl von *schem*. Das Wort ist männlich, hat aber die Endung *-ot*.
-
-**Für Fortgeschrittene**
-
-- **„Frau Esaws“** (eschet esaw, אֵשֶׁת עֵשָׂו): Die Liste ist nach Müttern geordnet. *Eschet* ist die verbundene Form von *ischa*, „Frau“.
+- **„Frau Esaws“** (eschet esaw, אֵשֶׁת עֵשָׂו): Die Liste ist nach Müttern geordnet.
 
 ## Genesis 36,11
 
@@ -159,7 +144,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Timna“** (תִמְנַע): Ihr Sohn Amalek wird getrennt von den Söhnen in Vers 11 genannt. In 1 Chronik 1,36 steht *Timna* mitten in der Reihe der Söhne des Elifas. Die knappe Aufzählung dort erklärt nicht, wer sie ist. Eine Timna erscheint noch in Vers 22 und ein gleichnamiger Stamm in Vers 40.
+- **„Timna“** (תִמְנַע): Ihr Sohn Amalek wird getrennt von den Söhnen in Vers 11 genannt. In 1 Chronik 1,36 steht *Timna* mitten in der Reihe der Söhne des Elifas, ohne Erklärung. Eine Timna erscheint noch in Vers 22 und ein gleichnamiger Stamm in Vers 40.
 
 Schlagworte: Namen
 
@@ -167,21 +152,13 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Das waren“** (elle haju, אֵלֶּה הָיוּ): Hier steht das Verb „sein“. In den meisten Zeilen der Liste fehlt es, wie in „Das sind die Söhne Reuels“ am Anfang des Verses.
-
-**Für Fortgeschrittene**
-
-- **„Nachat und Serach, Schamma und Misa“** (נַחַת וָזֶרַח שַׁמָּה וּמִזָּה): Nur jedes zweite Glied hat ein „und“. So entstehen zwei Paare.
+- **„Nachat und Serach, Schamma und Misa“** (נַחַת וָזֶרַח שַׁמָּה וּמִזָּה): Nur jeder zweite Name hat ein „und“. So entstehen zwei Paare.
 
 ## Genesis 36,14
 
-**Für Anfänger**
-
-- **„Sie gebar dem Esaw“** (watteled le-esaw, וַתֵּלֶד לְעֵשָׂו): *Le-* nennt den Vater, für den das Kind geboren wird.
-
 **Für Fortgeschrittene**
 
-- **„Das waren die Söhne … und sie gebar“:** Die Erzählform führt hier nicht weiter. Sie erklärt den ersten Satz und nennt die Namen (vgl. Waltke S. 551). Die drei Söhne standen ja schon in Vers 5.
+- **„Das waren die Söhne … und sie gebar“** (watteled, וַתֵּלֶד): Die Erzählform führt hier nicht weiter. Sie erklärt den ersten Satz und nennt die Namen (vgl. Waltke S. 551). Die drei Söhne standen ja schon in Vers 5.
 
 Schlagworte: Wajjiqtol
 
@@ -193,8 +170,7 @@ Schlagworte: Wajjiqtol
 
 **Für Fortgeschrittene**
 
-- **„Der Erstgeborene Esaws“** (bechor esaw, בְּכוֹר עֵשָׂו): Bezieht sich auf Elifas, nicht auf „Söhne“. Der Beisatz schließt an das letzte Wort der Kette an.
-- **Übersetzungen:** *Alluf* ist ein *Mensch*: „Fürst“ (Hirsch), „Häuptling“ (Buber-Rosenzweig, Wenham, Alter). Wenham beruft sich auf die alten Übersetzungen und auf ein ähnliches Wort für „Anführer“ aus Ugarit. *Alluf* ist eine *Gruppe*, die „Sippe“: Hamilton, die NRSV, die NAB. Hamilton vergleicht Secharja 9,7.
+- **Übersetzungen:** *Alluf* ist ein *Mensch*: „Fürst“ (Hirsch), „Häuptling“ (Wenham, Alter). Wenham beruft sich auf die alten Übersetzungen und auf ein ähnliches Wort für „Anführer“ aus Ugarit. *Alluf* ist eine *Gruppe*, die „Sippe“: Hamilton, die NRSV. Hamilton vergleicht Secharja 9,7.
 
 Schlagworte: Titel
 
@@ -223,10 +199,6 @@ Schlagworte: Textvarianten
 
 - **„Im Land Edom“** (be-erez edom, בְּאֶרֶץ אֱדוֹם): *Edom* ist hier der Name des Landes, nicht der Person.
 
-**Für Fortgeschrittene**
-
-- **„Das sind“ am Anfang und am Ende** (elle, אֵלֶּה): Das erste kündigt an, die beiden anderen fassen zusammen. Auch am Ende einer Liste ist das Wort nicht besonders betont (Joüon S. 533).
-
 ## Genesis 36,18
 
 **Für Fortgeschrittene**
@@ -237,23 +209,19 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Ihre Stammhäupter“** (allufehem, אַלּוּפֵיהֶם): Mit der Endung *-hem*, „ihre“.
-
-**Für Fortgeschrittene**
-
-- **„Er ist Edom“** (hu edom, הוּא אֱדוֹם): „Er“ meint Esaw, obwohl zuletzt von vielen die Rede war. Der samaritanische Text setzt den Namen noch einmal ein: „Esaw, das ist Edom“.
+- **„Er ist Edom“** (hu edom, הוּא אֱדוֹם): „Er“ meint Esaw, obwohl zuletzt von vielen Stammhäuptern die Rede war.
 
 ## Genesis 36,20
 
 **Für Anfänger**
 
-- **„Der Choriter“** (ha-chori, הַחֹרִי): Volksname in der Einzahl mit Artikel. Schon in 14,6 wohnen die Choriter im Gebirge Seir.
-- **„Die Bewohner des Landes“** (joschwe ha-arez, יֹשְׁבֵי הָאָרֶץ): Partizip von „wohnen“. Sie waren vor Esaw da.
+- **„Der Choriter“** (ha-chori, הַחֹרִי): Ein Volksname in der Einzahl. Schon in 14,6 wohnen die Choriter im Gebirge Seir.
+- **„Die Bewohner des Landes“** (joschwe ha-arez, יֹשְׁבֵי הָאָרֶץ): Wörtlich „die Sitzenden des Landes“. Sie waren vor Esaw da.
 
 **Für Fortgeschrittene**
 
 - **„Seir“ als Person:** In Vers 8 war es ein Gebirge, hier ist es der Stammvater. Den Namen *Chori* leitet man oft von *chor*, „Höhle“, ab. HALOT bringt ihn dagegen mit den Hurritern zusammen, einem Volk des alten Vorderen Orients.
-- **Übersetzungen:** „Die *Bewohner* des Landes“: Hirsch, Buber-Rosenzweig („Insassen“), Wenham, Alter. „Die *Herrscher* des Landes“: Hamilton. Er folgt N. Gottwald. Das Wort heißt eigentlich „die Sitzenden“.
+- **Übersetzungen:** „Die *Bewohner* des Landes“: Hirsch, Wenham, Alter. „Die *Herrscher* des Landes“: Hamilton, der N. Gottwald folgt. Wer „sitzt“, kann auch auf einem Thron sitzen.
 
 Schlagworte: Namen
 
@@ -277,20 +245,23 @@ Schlagworte: Namen
 - **„Alwan“ und „Schefo“** (עַלְוָן, שְׁפוֹ): In 1 Chronik 1,40 heißen sie *Aljan* und *Schefi*. Wieder wechseln Waw und Jod.
 - **„Ewal“** (עֵיבָל): So heißt auch der Berg bei Schechem.
 
-Schlagworte: Namen · Textvarianten
+Schlagworte: Namen
 
 ## Genesis 36,24
 
 **Für Anfänger**
 
 - **„Das ist der Ana, der …“** (hu ana ascher, הוּא עֲנָה אֲשֶׁר): Eine kleine Geschichte mitten in der Liste. Sie unterscheidet diesen Ana von dem in Vers 20.
-- **„Als er weidete“** (bir'oto, בִּרְעֹתוֹ): *Be-* mit Infinitiv: „bei seinem Weiden“.
 
 **Für Fortgeschrittene**
 
-- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Raschi zur Stelle). Maultiere heißen sonst aber *peradim*. Luzzatto antwortet: *Jemim* seien die selteneren Maulesel aus Eselin und Pferdehengst. Eine andere alte Erklärung ist „warme Quellen“. Neuere Forscher denken auch an Schlangen, wie HALOT berichtet. Zu den alten Textzeugen siehe unten. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
-- **Übersetzungen:** „*Maultiere*“: die NEB. „*Quellen*“: Buber-Rosenzweig („Sprudel“), Wenham, die NIV („heiße Quellen“). „*Wasser*“: Alter, die NAB. „*Seen*“: Hamilton. „*Riesen*“: Targum Onkelos. Unübersetzt bleibt das Wort bei Hirsch.
-- **„Und Ajja und Ana“** (we-ajja wa-ana, וְאַיָּה וַעֲנָה): Schon vor dem ersten Namen steht „und“. Das kann „sowohl … als auch“ heißen. So Hirsch und Buber-Rosenzweig. Raschi zur Stelle hält das „und“ für überzählig und nennt ähnliche Stellen. Im samaritanischen Text fehlt dieses erste „und“.
+- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher (siehe unten).
+  - *Maultiere:* so die jüdische Überlieferung (Raschi zur Stelle). Maultiere heißen sonst aber *peradim*. Luzzatto antwortet: *Jemim* seien die selteneren Maulesel aus Eselin und Pferdehengst.
+  - *Warme Quellen:* eine andere alte Erklärung, so Buber-Rosenzweig („Sprudel“), Wenham, die NIV.
+  - *Riesen:* Targum Onkelos.
+  - *Schlangen:* So denken neuere Forscher, wie HALOT berichtet.
+  - **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
+- **„Und Ajja und Ana“** (we-ajja wa-ana, וְאַיָּה וַעֲנָה): Schon vor dem ersten Namen steht „und“. Hirsch und Buber-Rosenzweig verstehen „sowohl … als auch“. Raschi zur Stelle hält das „und“ für überzählig und nennt ähnliche Stellen.
 
 **Für Profis**
 
@@ -303,7 +274,7 @@ Schlagworte: Übersetzungsfrage · Einmalige Wörter · Textvarianten
 
 ## Genesis 36,25
 
-**Für Fortgeschrittene**
+**Für Anfänger**
 
 - **„Die Söhne Anas“** (bene ana, בְנֵי עֲנָה): Es folgen ein Sohn und eine Tochter. *Banim* kann also auch „Kinder“ heißen. Bei Oholiwama steht eigens „Tochter Anas“ dabei.
 
@@ -327,7 +298,6 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Akan“** (עֲקָן): In 1 Chronik 1,42 steht *Jaakan*, mit einem Jod am Anfang.
-- **„Das sind“** (elle, אֵלֶּה): Weist hier auf das, was folgt (vgl. Waltke S. 309).
 
 ## Genesis 36,28
 
@@ -353,16 +323,14 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Die Könige, die König waren“** (ha-melachim ascher malechu, הַמְּלָכִים אֲשֶׁר מָלְכוּ): Nomen und Verb haben dieselbe Wurzel (מלך). Im selben Vers folgt sie noch zweimal.
+- **„Die Könige, die König waren“** (ha-melachim ascher malechu, הַמְּלָכִים אֲשֶׁר מָלְכוּ): In „König“ und „König sein“ steckt dasselbe Wort (מלך). Im selben Vers folgt es noch zweimal.
 - **„Bevor“** (lifne, לִפְנֵי): Wörtlich „vor dem Gesicht von“, hier zeitlich.
 
 **Für Fortgeschrittene**
 
-- **„Bevor ein König herrschte“** (lifne meloch melech, לִפְנֵי מְלָךְ־מֶלֶךְ): Nach *lifne* steht ein Infinitiv, „vor dem Herrschen eines Königs“.
-- **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Man kann auch hören: bevor ein König *aus* Jisrael herrschte. Dann kann die Herrschaft über Edom gemeint sein. Raschbam und Ibn Esra denken an Mosche als den König und vergleichen Deuteronomium 33,5. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
-- **Übersetzungen:** Ein König *über* Jisrael: Hirsch, Alter. Alter begründet es mit dem *le-*; für „aus“ stünde *min*. Ein König, der *aus* Jisrael kommt: Buber-Rosenzweig („von den Söhnen Jissraels“), ähnlich Hamilton in einer Anmerkung: „ein König *der* Israeliten herrschte (über Edom)“. Ein König *in* Jisrael (ἐν Ἰσραήλ): Septuaginta.
+- **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. So Hirsch und Alter. Alter begründet es mit dem *le-*; für „aus“ stünde *min*. Man kann auch hören: bevor ein König *aus* Jisrael herrschte, so Buber-Rosenzweig. Dann kann die Herrschaft über Edom gemeint sein (Hamilton in einer Anmerkung). Raschbam und Ibn Esra denken an Mosche als den König und vergleichen Deuteronomium 33,5. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
 
-Schlagworte: Übersetzungsfrage · Infinitiv
+Schlagworte: Übersetzungsfrage
 
 ## Genesis 36,32
 
@@ -387,7 +355,7 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„An seiner Stelle“** (tachtaw, תַּחְתָּיו): Von *tachat*, „unter, anstelle von“. „Er starb, und es wurde König an seiner Stelle“ wiederholt sich nun bis Vers 39.
+- **„An seiner Stelle“** (tachtaw, תַּחְתָּיו): Wörtlich „unter ihm“. „Er starb, und es wurde König an seiner Stelle“ wiederholt sich nun bis Vers 39.
 
 **Für Fortgeschrittene**
 
@@ -403,14 +371,9 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Der Midjan schlug“** (ha-makke, הַמַּכֶּה): Partizip mit Artikel, „der Schlagende“. Es ersetzt einen Nebensatz mit „der“.
+- **„Der Midjan schlug“** (ha-makke, הַמַּכֶּה): Wörtlich „der Schlagende“.
 - **„Im Feld Moaws“** (bisde moaw, בִּשְׂדֵה מוֹאָב): „Feld“ heißt hier „Gebiet“ eines Volkes.
 
-**Für Fortgeschrittene**
-
-- **Wann war das?** Das Partizip hat keine eigene Zeit. Die Vergangenheit ergibt sich nur aus dem Zusammenhang.
-
-Schlagworte: Partizip
 
 ## Genesis 36,36
 
@@ -426,7 +389,7 @@ Schlagworte: Partizip
 
 **Für Fortgeschrittene**
 
-- **„Rechowot am Strom“** (rechowot ha-nahar, רְחֹבוֹת הַנָּהָר): *Der* Strom ist sonst oft der Eufrat. So verstehen es hier auch Targum Onkelos und HALOT. Andere suchen den Ort in Edom. Dann ist „Strom“ ein anderer Wasserlauf.
+- **„Rechowot am Strom“** (rechowot ha-nahar, רְחֹבוֹת הַנָּהָר): *Der* Strom ist sonst oft der Eufrat. So verstehen es hier auch Targum Onkelos und HALOT. Andere suchen den Ort in Edom.
 
 Schlagworte: Namen
 
@@ -442,14 +405,13 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Mehetawel“** (מְהֵיטַבְאֵל): In dem Namen stecken „gut sein“ (jataw, יטב) und „Gott“ (el).
+- **„Mehetawel“** (מְהֵיטַבְאֵל): In dem Namen stecken „gut sein“ (יטב) und „Gott“ (el).
 
 **Für Fortgeschrittene**
 
-- **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35 (siehe unten). Die Masora schützt das Resch: „einmalig als Personenname“ (Vatikan, hebr. Hs. 14).
+- **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35 (siehe unten). So übersetzen hier auch Wenham, Hamilton und Alter. Die Masora schützt das Resch: „einmalig als Personenname“ (Vatikan, hebr. Hs. 14).
 - **Kein „und er starb“:** Beim letzten König fehlt die Todesnotiz. In der Chronik steht sie (1,51).
 - **„Me-Sahaw“** (מֵי זָהָב): Wörtlich „Goldwasser“. Ob ein Mann oder eine Frau gemeint ist, bleibt offen. Manche halten es für einen Ortsnamen. HALOT vergleicht *Di-Sahaw* in Deuteronomium 1,1.
-- **Übersetzungen:** „*Hadar*“: Hirsch, Buber-Rosenzweig. „*Hadad*“: Wenham, Hamilton, Alter.
 
 **Für Profis**
 
@@ -472,8 +434,7 @@ Schlagworte: Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Stammhaupt Timna“** (alluf timna, אַלּוּף תִּמְנָע): In Vers 12 war Timna eine Frau. „Nach ihren Orten“ spricht dafür, dass die Namen hier Gebiete oder Stämme meinen. *Alluf Timna* hieße dann „das Stammhaupt *von* Timna“. So erklärt es Raschi zur Stelle: Sie heißen nach ihren Landschaften.
-- **Übersetzungen:** „Das Stammhaupt *von* Timna“: Buber-Rosenzweig, Alter. „Die *Sippe* Timna“: Hamilton. Timna ist der Name des Mannes: Wenham, wohl auch Hirsch.
+- **„Stammhaupt Timna“** (alluf timna, אַלּוּף תִּמְנָע): In Vers 12 war Timna eine Frau. „Nach ihren Orten“ spricht dafür, dass die Namen hier Gebiete oder Stämme meinen: „das Stammhaupt *von* Timna“. So Raschi zur Stelle, Buber-Rosenzweig und Alter. Für Wenham ist Timna der Name des Mannes.
 
 Schlagworte: Übersetzungsfrage
 
@@ -498,7 +459,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Nach ihren Wohnsitzen“** (le-moschwotam, לְמֹשְׁבֹתָם): Der samaritanische Text hat „nach ihren Sippen“, wie in Vers 40.
 - **„Das ist Esaw, der Vater Edoms“** (hu esaw awi edom, הוּא עֵשָׂו אֲבִי אֱדוֹם): Der Schluss nimmt den Anfang auf. In Vers 1 *war* Esaw Edom, hier ist er der *Vater* Edoms.
 
 Schlagworte: Rahmen
+

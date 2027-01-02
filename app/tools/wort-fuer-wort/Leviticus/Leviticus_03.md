@@ -7,9 +7,10 @@
 
 **Für Fortgeschrittene**
 
-- **Was heißt „schelamim“?** (schelamim, שְׁלָמִים) Üblich ist „Friedensopfer“. Das Wort steht fast immer in der Mehrzahl. Die Einzahl *schelem* kommt nur in Amos 5,22 vor. Die Wurzel שׁלם heißt „ganz, heil sein“. Daraus folgen mehrere Deutungen. Raschi: von *schalom*, „Frieden“, denn Altar, Priester und Eigentümer bekommen alle ihren Teil. Raschbam: von „bezahlen“ (*schillem*), denn man erfüllt damit ein Gelübde. Luzzatto vergleicht Sprüche 7,14 („heute habe ich meine Gelübde bezahlt“). Er denkt an ein Freudenmahl, vielleicht für einen erfüllten Wunsch. Milgrom sagt „Wohlergehen“, nennt aber jede Ableitung eine Vermutung.
-- **Übersetzungen:** *Frieden*: Hirsch („Friedensmahl“), Hoffmann („Friedensopfer“), Buber-Rosenzweig („Friedmahlschlachtung“). *Wohlergehen*: NJPS.
-- **Zwei Nomen in einem Zug** (sewach schelamim, זֶבַח שְׁלָמִים): „Ein Schlachtopfer *der* Friedensopfer“. Der Name ist aus der Gattung und der Art zusammengesetzt (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
+- **Was heißt „schelamim“?** (schelamim, שְׁלָמִים) Das Wort steht fast immer in der Mehrzahl, die Einzahl *schelem* nur in Amos 5,22. Die Wurzel שׁלם heißt „ganz, heil sein“.
+  - *„Frieden“* (*schalom*): Altar, Priester und Eigentümer bekommen alle ihren Teil (Raschi). So auch Hirsch, Hoffmann, Buber-Rosenzweig.
+  - *„Bezahlen“* (*schillem*): Man erfüllt damit ein Gelübde (Raschbam). Luzzatto vergleicht Sprüche 7,14 und denkt an ein Freudenmahl, vielleicht für einen erfüllten Wunsch.
+  - *„Wohlergehen“:* Milgrom und die NJPS. Milgrom nennt aber jede Ableitung eine Vermutung.
 
 Schlagworte: Opfer · Wortbedeutung
 
@@ -17,7 +18,7 @@ Schlagworte: Opfer · Wortbedeutung
 
 **Für Anfänger**
 
-- **„Er schlachtet es“** (u-schechato, וּשְׁחָטוֹ): „Es“ steckt in der Endung -o. In 1,5 stand das Objekt für sich. Das Wort steht in dieser Form nur hier. Auch die Masora zählt es so (Vatikan, hebr. Hs. 14). Ohne Vokale könnte man auch „und sie schlachten“ lesen.
+- **„Er schlachtet es“** (u-schechato, וּשְׁחָטוֹ): „Es“ steckt in der Endung *-o*. In 1,5 stand es für sich. Das Wort steht in dieser Form nur hier.
 
 **Für Fortgeschrittene**
 
@@ -28,11 +29,11 @@ Schlagworte: Opfer · Wortbedeutung
 **Für Anfänger**
 
 - **„Fett“** (chelew, חֵלֶב): Dieselben drei Buchstaben wie „Milch“ (*chalaw*, חָלָב). Nur die Vokale unterscheiden die Wörter. *Chelew* ist hier das lose Fett, das wie ein Tuch auf den Organen liegt. Fett, das ins Fleisch eingewachsen ist, gehört nach Hoffmann und Milgrom nicht dazu.
-- **„Das bedeckende“** (ha-mechasse, הַמְכַסֶּה): Partizip Piel von „bedecken“ (כסה) mit Artikel. Deutsch: „das … bedeckt“.
+- **„Das bedeckende“** (ha-mechasse, הַמְכַסֶּה): Von „bedecken“ (כסה). Das Fett liegt über den Eingeweiden wie eine Decke.
 
 **Für Fortgeschrittene**
 
-- **Artikel ohne Punkt** (ha-mechasse, הַמְכַסֶּה): Nach dem Artikel erwartet man einen Punkt im Mem, der es verdoppelt. Vor *me-* mit flüchtigem Vokal fällt er oft weg (Joüon S. 103). In Genesis 18,17 sieht das Wort genauso aus. Dort ist *ha-* aber das Fragewort: „Soll ich verbergen?“ (Joüon S. 308).
+- **Artikel ohne Punkt** (ha-mechasse, הַמְכַסֶּה): Nach dem Artikel erwartet man einen Punkt im Mem (Joüon S. 103). In Genesis 18,17 sieht das Wort genauso aus. Dort ist *ha-* aber das Fragewort: „Soll ich verbergen?“ (Joüon S. 308).
 
 **Für Profis**
 
@@ -47,13 +48,15 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Die Nieren“** (ha-kelajot, הַכְּלָיֹת): Die Zahl „zwei“ steht weiblich davor (schete, שְׁתֵּי).
-- **„Er löst sie ab“** (jesirenna, יְסִירֶנָּה): Hifil von סור, „entfernen“. Die Endung „sie“ ist weiblich und Einzahl. Sie meint nur das letzte Stück, die *joteret*.
+- **„Die Nieren“** (ha-kelajot, הַכְּלָיֹת): Sie stehen im Tanach auch für das Innerste des Menschen (siehe Vers 10).
+- **„Er löst sie ab“** (jesirenna, יְסִירֶנָּה): Von סור, „weichen“, also „weichen lassen“. Das „sie“ steckt in der Endung *-enna*. Es meint nur das letzte Stück, die *joteret*.
 
 **Für Fortgeschrittene**
 
-- **„Joteret“ an der Leber** (ha-joteret al ha-kawed, הַיֹּתֶרֶת עַל־הַכָּבֵד): Von „übrig sein“ (יתר), „das Überstehende“. Raschbam: was auf der Leber überschüssig wächst. Hoffmann, Milgrom und HALOT verstehen einen Lappen der Leber, der beim Schaf, bei der Ziege und beim Rind vorsteht. Raschi denkt an die trennende Wand, das Zwerchfell. **Davon hängt ab, ob ein Stück der Leber selbst gemeint ist oder das, was an sie grenzt.** Das Wort steht elfmal, immer in Opfertexten.
-- **Übersetzungen:** *Leberlappen*: Septuaginta (λοβόν), Hoffmann. *Zwerchfell*: Hirsch. *Überstehendes*: Buber-Rosenzweig („das Überhangende“), NJPS.
+- **„Joteret“ an der Leber** (ha-joteret al ha-kawed, הַיֹּתֶרֶת עַל־הַכָּבֵד): Von „übrig sein“ (יתר), „das Überstehende“. Das Wort steht elfmal, immer in Opfertexten.
+  - *Ein Lappen der Leber,* der beim Schaf, bei der Ziege und beim Rind vorsteht: Hoffmann, Milgrom, HALOT, ebenso die Septuaginta (λοβόν). Ähnlich Raschbam: was auf der Leber überschüssig wächst.
+  - *Das Zwerchfell,* die trennende Wand: Raschi, Hirsch.
+  - **Davon hängt ab, ob ein Stück der Leber selbst gemeint ist oder das, was an sie grenzt.**
 - **„Mit den Nieren“ oder „bei den Nieren“?** (al ha-kelajot, עַל־הַכְּלָיוֹת) *Al* heißt „auf“, aber auch „zusammen mit“. Ibn Esra versteht „mit“ und vergleicht Exodus 35,22: „die Männer *mit* den Frauen“. Ebenso Hirsch und die NJPS. Hoffmann und Buber-Rosenzweig verstehen den Ort, an dem man schneidet.
 - **„An den Lenden“** (al ha-kesalim, עַל־הַכְּסָלִים): Die Lendenmuskeln bei den Nieren. Andere denken an die oberen Schenkelmuskeln. Dafür spricht, dass das Wort nicht im Dual steht, der Form für Paare (Olam ha-Tanach). Dasselbe Wort kann „Zuversicht“ heißen, so in Sprüche 3,26.
 
@@ -67,8 +70,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Auf“, „neben“ oder „zusätzlich zu“?** (al ha-ola, עַל־הָעֹלָה) Wieder geht es um *al*. Welches Ganzopfer liegt schon auf dem Holz? Raschi versteht das tägliche Morgenopfer. „*Außer* dem Ganzopfer“ heißt für ihn: Dieses kommt zuerst, das Fett kommt danach dazu.
-- **Übersetzungen:** „*Auf*“ oder „*über*“: Hirsch, Buber-Rosenzweig. „*Neben*“: Hoffmann. „*Mit*“: NJPS.
+- **„Auf“, „neben“ oder „zusätzlich zu“?** (al ha-ola, עַל־הָעֹלָה) Wieder geht es um *al*. Welches Ganzopfer liegt schon auf dem Holz? Raschi: das tägliche Morgenopfer. „*Außer* dem Ganzopfer“ heißt für ihn: Dieses kommt zuerst, das Fett danach. „*Auf*“ sagen Hirsch und Buber-Rosenzweig, „*neben*“ Hoffmann, „*mit*“ die NJPS.
 
 **Für Profis**
 
@@ -85,10 +87,6 @@ Schlagworte: Textvarianten
 
 - **„Männlich oder weiblich“** (sachar o nekewa, זָכָר אוֹ נְקֵבָה): Hier steht das einfache „oder“ (*o*), in Vers 1 stand „ob … ob“. Der Sinn ist derselbe.
 
-**Für Fortgeschrittene**
-
-- **„Zum Schlachtopfer“** (le-sewach, לְזֶבַח): Das Tier steht vorn, die Art des Opfers folgt mit *le-*, „zu, als“. So ist auch 1,10 gebaut.
-
 ## Levitikus 3,7
 
 **Für Anfänger**
@@ -97,14 +95,13 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Bringt er dar“** (hu makriw, הוּא־מַקְרִיב): Partizip Hifil mit „er“, wie in Vers 1. Das Partizip beschreibt, was jemand vorhat oder gerade tut. Das eigentliche Gebot folgt im Perfekt mit „und“ (we-hikriw, וְהִקְרִיב).
 - **Warum zwei Abschnitte?** (im kesew, אִם־כֶּשֶׂב) In Kapitel 1 stehen Schaf und Ziege zusammen. Raschi erklärt, warum sie hier getrennt sind: Beim Schaf kommt auch der Fettschwanz auf den Altar, bei der Ziege nicht.
 
 ## Levitikus 3,8
 
 **Für Anfänger**
 
-- **„*Sein* Blut“** (damo, דָּמוֹ): „Blut“ (dam) mit der Endung „sein“. Beim Rind in Vers 2 hieß es „*das* Blut“ (הַדָּם).
+- **„*Sein* Blut“** (damo, דָּמוֹ): Beim Rind in Vers 2 hieß es „*das* Blut“ (הַדָּם).
 
 **Für Fortgeschrittene**
 
@@ -128,9 +125,12 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Sein Fett, der ganze Fettschwanz“** (chelbo ha-alja temima, חֶלְבּוֹ הָאַלְיָה תְמִימָה): Zwischen den Wörtern steht kein „und“. Ibn Esra liest daher „sein Fett, *nämlich* der Fettschwanz“. Dann heißt auch der Fettschwanz *chelew*. Die Lesart „sein Fett *und* der Fettschwanz“ hält er für sprachlich unmöglich. Raschi übersetzt *chelbo* mit „sein Bestes“. Hoffmann versteht „sein Fett“ als Überschrift für alles, was folgt, auch für Nieren und Leberlappen. **Davon hängt ab, ob der Fettschwanz zu dem Fett gehört, das Vers 17 verbietet.** Die Karäer verboten ihn, die Weisen erlauben ihn beim gewöhnlichen Schlachten.
-- **„Dicht am Steißbein“** (le-ummat he-aze, לְעֻמַּת הֶעָצֶה): *Aze* steht nur hier. HALOT vergleicht ein arabisches Wort für das Steißbein des Schafes, an dem der Fettschwanz hängt. Luzzatto hört *ez*, „Baum“, weil vom Rückgrat gleichsam Äste ausgehen. Raschi hört *eza*, „Rat“, und denkt an die „ratenden“ Nieren. *Le-ummat* heißt „nahe bei, entlang“.
-- **Übersetzungen:** *Rückgrat*: Hirsch, Hoffmann, NJPS. „*Steißbein*“: Buber-Rosenzweig.
+- **„Sein Fett, der ganze Fettschwanz“** (chelbo ha-alja temima, חֶלְבּוֹ הָאַלְיָה תְמִימָה): Zwischen den Wörtern steht kein „und“.
+  - Ibn Esra liest „sein Fett, *nämlich* der Fettschwanz“. Dann heißt auch der Fettschwanz *chelew*. „Sein Fett *und* der Fettschwanz“ hält er für sprachlich unmöglich.
+  - Raschi übersetzt *chelbo* mit „sein Bestes“.
+  - Hoffmann versteht „sein Fett“ als Überschrift für alles, was folgt.
+  - **Davon hängt ab, ob der Fettschwanz zu dem Fett gehört, das Vers 17 verbietet.** Die Karäer verboten ihn, die Weisen erlauben ihn beim gewöhnlichen Schlachten.
+- **„Dicht am Steißbein“** (le-ummat he-aze, לְעֻמַּת הֶעָצֶה): *Aze* steht nur hier. HALOT vergleicht ein arabisches Wort für das Steißbein des Schafes, an dem der Fettschwanz hängt. So Buber-Rosenzweig. „*Rückgrat*“ sagen Hirsch, Hoffmann und die NJPS. Luzzatto hört *ez*, „Baum“, weil vom Rückgrat gleichsam Äste ausgehen. Raschi hört *eza*, „Rat“, und denkt an die „ratenden“ Nieren.
 
 **Für Profis**
 
@@ -155,12 +155,11 @@ Schlagworte: Seltene Wörter · Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Speise“** (lechem, לֶחֶם): Das Wort heißt meist „Brot“, aber auch „Nahrung“ überhaupt. Hier geht es um Fett und Nieren, nicht um Brot. Raschi belegt die weite Bedeutung mit dem aramäischen Satz in Daniel 5,1, wo der König ein großes *lechem*, ein Festmahl, gibt.
+- **„Speise“** (lechem, לֶחֶם): Das Wort heißt meist „Brot“, aber auch „Nahrung“ überhaupt. Hier geht es um Fett und Nieren. In Daniel 5,1 gibt der König ein großes *lechem*, ein Festmahl.
 
 **Für Fortgeschrittene**
 
-- **Speise für Gott?** (lechem ische, לֶחֶם אִשֶּׁה) Das klingt, als äße Gott. Milgrom sieht einen Ausdruck aus alter Zeit, den die Bibel nicht mehr wörtlich nimmt. Er verweist auf Psalm 50,12. Raschi verbindet anders: „die Speise *des Feuers*, für den EWIGEN“. **Davon hängt ab, wer hier „isst“, Gott oder das Feuer.**
-- **Übersetzungen:** „Speise“: Hoffmann, NJPS. „Brot“: Buber-Rosenzweig. Ohne Speise: Hirsch („Opfer“). Ebenso die Septuaginta, die hier vom „Duft des Wohlgefallens“ spricht (ὀσμὴ εὐωδίας).
+- **Speise für Gott?** (lechem ische, לֶחֶם אִשֶּׁה) Das klingt, als äße Gott. Milgrom sieht einen Ausdruck aus alter Zeit, den die Bibel nicht mehr wörtlich nimmt, und verweist auf Psalm 50,12. Raschi verbindet anders: „die Speise *des Feuers*, für den EWIGEN“. Hirsch („Opfer“) und die Septuaginta („Duft des Wohlgefallens“, ὀσμὴ εὐωδίας) vermeiden das Bild. **Davon hängt ab, wer hier „isst“, Gott oder das Feuer.**
 
 Schlagworte: Bild von Gott · Übersetzungsfrage
 
@@ -180,15 +179,11 @@ Schlagworte: Bild von Gott · Übersetzungsfrage
 
 - **„Sie sprengen“** (we-sareku, וְזָרְקוּ): Siehe 1,5. Bis zum Schlachten steht die Einzahl „er“, vom Blut an die Mehrzahl „die Söhne Aharons“.
 
-**Für Fortgeschrittene**
-
-- **„Auf seinen Kopf“** (al roscho, עַל־רֹאשׁוֹ): In den Versen 2 und 8 hieß es „auf den Kopf *seines Opfers*“. Hier genügt die Endung. In den Einzelheiten wechselt der Text, der Ablauf bleibt gleich.
-
 ## Levitikus 3,14
 
 **Für Anfänger**
 
-- **„Davon“** (mimmennu, מִמֶּנּוּ): „Von ihm“, also von dem Tier. *Min* heißt hier „ein Teil von“. Nur dieser Teil kommt auf den Altar.
+- **„Davon“** (mimmennu, מִמֶּנּוּ): „Von ihm“, also von dem Tier. Nur dieser Teil kommt auf den Altar.
 
 **Für Fortgeschrittene**
 
@@ -198,18 +193,17 @@ Schlagworte: Bild von Gott · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Dreimal dieselbe Liste** (schete ha-kelajot, שְׁתֵּי הַכְּלָיֹת): Der Vers gleicht den Versen 4 und 10. Die Wörter sind dort erklärt. Man könnte die Liste kürzen: „wie beim Schaf“. Sie steht aber ganz da. So ist klar, dass bei der Ziege genau diese Stücke gemeint sind und der Fettschwanz nicht dazugehört (Hoffmann).
+- **Dreimal dieselbe Liste** (schete ha-kelajot, שְׁתֵּי הַכְּלָיֹת): Der Vers gleicht den Versen 4 und 10. Warum steht nicht einfach „wie beim Schaf“? So ist klar, dass bei der Ziege genau diese Stücke gemeint sind und der Fettschwanz nicht dazugehört (Hoffmann).
 
 ## Levitikus 3,16
 
 **Für Anfänger**
 
-- **„Er lässt *sie* in Rauch aufgehen“** (we-hiktiram, וְהִקְטִירָם): Die Endung -am heißt „sie“, Mehrzahl. In Vers 11 stand „es“ (וְהִקְטִירוֹ).
+- **„Er lässt *sie* in Rauch aufgehen“** (we-hiktiram, וְהִקְטִירָם): Die Endung *-am* heißt „sie“, Mehrzahl. In Vers 11 stand „es“ (וְהִקְטִירוֹ).
 
 **Für Fortgeschrittene**
 
-- **„Alles Fett dem EWIGEN“** (kol chelew la-, כָּל־חֵלֶב לַיהוָה): Ein Satz ohne Verb. *La-* drückt das Eigentum aus: „gehört dem EWIGEN“. Hirsch und Hoffmann übersetzen „ist Gottes“, „ist des Ewigen“. Der Satz schließt die Reihe der Opfer ab und bereitet das Verbot in Vers 17 vor. Ibn Esra nennt ihn die allgemeine Regel: Weil das Fett Gott gehört, dürfen Menschen es nicht essen.
-- **„Zum wohlgefälligen Duft“** (le-reach nichoach, לְרֵיחַ נִיחֹחַ): Mit *le-*, „zu“. In den Versen 5 und 11 lautet die Formel jedes Mal etwas anders. Diese Fassung verbindet beide: „Speise“ und „Duft“.
+- **„Alles Fett dem EWIGEN“** (kol chelew la-, כָּל־חֵלֶב לַיהוָה): Ein Satz ohne Verb: „*gehört* dem EWIGEN“. Er schließt die Reihe der Opfer ab und bereitet das Verbot in Vers 17 vor. Ibn Esra nennt ihn die allgemeine Regel: Weil das Fett Gott gehört, dürfen Menschen es nicht essen.
 
 **Für Profis**
 
@@ -225,8 +219,6 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Ewige Satzung“** (chukkat olam, חֻקַּת עוֹלָם): *Chukka* ist eine feste Vorschrift. *Olam* heißt in der Bibel „unbegrenzte Zeit“, erst später „Welt“. Buber-Rosenzweig hört beides: „Weltzeit-Satzung“.
-- **„In allen euren Wohnsitzen“** (be-chol moschewotechem, בְּכֹל מוֹשְׁבֹתֵיכֶם): Von „sitzen, wohnen“ (ישׁב).
-- **„Alles Fett … nicht“** (kol chelew … lo, כָּל־חֵלֶב … לֹא): Im Deutschen „gar kein“, wie in 2,11.
 
 **Für Fortgeschrittene**
 
@@ -234,3 +226,4 @@ Schlagworte: Textvarianten
 - **Blut „essen“** (dam lo tochelu, דָּם לֹא תֹאכֵלוּ): Wir würden „trinken“ sagen. Olam ha-Tanach bemerkt, dass die Bibel bei diesem Verbot immer „essen“ sagt. Gedacht ist an Blut, das man mit dem Fleisch isst. Vom Trinken des Blutes ist bei Tieren die Rede, so beim Löwen in Numeri 23,24.
 
 Schlagworte: Verneinung · Wortbedeutung
+

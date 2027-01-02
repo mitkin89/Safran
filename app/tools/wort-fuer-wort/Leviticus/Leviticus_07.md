@@ -2,8 +2,7 @@
 
 **Für Anfänger**
 
-- **„Dies ist die Weisung“** (we-sot torat, וְזֹאת תּוֹרַת): *Tora* heißt zuerst „Weisung, Unterricht“. Hier meint es die Anleitung zu *einem* Opfer. Mit demselben Satz beginnen in 6,2, 6,7 und 6,18 die Abschnitte über die anderen Opfer.
-- **„Hochheilig“** (kodesch kodaschim, קֹדֶשׁ קָדָשִׁים): Wörtlich „Heiliges von Heiligem“. So bildet das Hebräische den höchsten Grad.
+- **„Dies ist die Weisung“** (we-sot torat, וְזֹאת תּוֹרַת): *Tora* meint hier die Anleitung zu *einem* Opfer. Mit demselben Satz beginnen in 6,2, 6,7 und 6,18 die Abschnitte über die anderen Opfer.
 
 **Für Fortgeschrittene**
 
@@ -14,7 +13,6 @@
 **Für Anfänger**
 
 - **„Am Ort, wo“** (bi-mkom ascher, בִּמְקוֹם אֲשֶׁר): *Makom* ist der „Ort“. Gemeint ist die Nordseite des Altars, die in 1,11 beim Ganzopfer steht.
-- **„Er sprengt“** (jisrok, יִזְרֹק): Siehe 1,5.
 
 **Für Fortgeschrittene**
 
@@ -24,12 +22,11 @@
 
 **Für Anfänger**
 
-- **„Er bringt davon dar“** (jakriw mimmennu, יַקְרִיב מִמֶּנּוּ): „Von ihm“, also von dem Tier.
+- **Warum erst hier?** (chelbo, חֶלְבּוֹ) Raschi bemerkt, dass die Fettstücke des Schuldopfers bisher nicht genannt waren. Beim Sündopfer stehen sie schon in Kapitel 4. Der Fettschwanz gehört dazu, weil das Schuldopfer ein Widder oder Lamm ist.
 
 **Für Fortgeschrittene**
 
 - **„All sein Fett: den Fettschwanz und …“** (et ha-alja, אֵת הָאַלְיָה): Vor „den Fettschwanz“ steht kein „und“. Mit ihm beginnt die Aufzählung, die „all sein Fett“ erklärt. Die Wörter für die Fettstücke sind in 3,3, 3,4 und 3,9 erklärt.
-- **Warum erst hier?** (chelbo, חֶלְבּוֹ) Raschi bemerkt, dass die Fettstücke des Schuldopfers bisher nicht genannt waren. Beim Sündopfer stehen sie schon in Kapitel 4. Der Fettschwanz gehört dazu, weil das Schuldopfer ein Widder oder Lamm ist.
 
 **Für Profis**
 
@@ -58,14 +55,14 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Ein Schuldopfer ist es“** (ascham hu, אָשָׁם הוּא): Ein Satz ohne Verb. Er benennt das Opfer und schließt den Ablauf am Altar ab. In Vers 1 stand das Fürwort in dem ähnlichen Satz „Hochheiliges ist es“. Die Schlussformel vom „wohlgefälligen Duft“ fehlt hier.
+- **„Ein Schuldopfer ist es“** (ascham hu, אָשָׁם הוּא): Ein Satz ohne Verb. Er schließt den Ablauf am Altar ab. Die Schlussformel vom „wohlgefälligen Duft“ fehlt hier.
 
 ## Levitikus 7,6
 
 **Für Anfänger**
 
 - **„Jeder Männliche“** (kol sachar, כָּל־זָכָר): *Kol* ohne Artikel heißt „jeder“. Die Söhne der Priester sind eingeschlossen, die Frauen nicht.
-- **„Es wird gegessen“** (je'achel, יֵאָכֵל): Nifal, das Passiv, von „essen“ (אכל). Vorher im Vers steht der einfache Stamm mit „es“ als Endung: „er isst es“ (jochelennu, יֹאכְלֶנּוּ).
+- **„Es wird gegessen“** (je'achel, יֵאָכֵל): Vorher im Vers heißt es „er isst es“ (jochelennu, יֹאכְלֶנּוּ). Erst steht im Blick, *wer* isst, dann, *wo* gegessen wird.
 
 **Für Fortgeschrittene**
 
@@ -75,12 +72,12 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Wie das Sündopfer, so das Schuldopfer“** (ka-chattat ka-ascham, כַּחַטָּאת כָּאָשָׁם): Zweimal *ke-*, „wie“. Mit „wie A, wie B“ sagt das Hebräische, dass zwei Dinge gleich sind (Joüon S. 605, Waltke S. 642).
+- **„Wie das Sündopfer, so das Schuldopfer“** (ka-chattat ka-ascham, כַּחַטָּאת כָּאָשָׁם): Wörtlich zweimal „wie“. Mit „wie A, wie B“ sagt das Hebräische, dass zwei Dinge gleich sind.
 - **„Eine Weisung“** (tora achat, תּוֹרָה אַחַת): „Eine“ heißt hier „ein und dieselbe“.
 
 **Für Fortgeschrittene**
 
-- **Gleich, worin?** (tora achat, תּוֹרָה אַחַת) Der Satz sagt nicht, dass die beiden Opfer in allem gleich sind. Raschi schränkt ein: „in *dieser* Sache“. Sie folgt sofort: Das Fleisch gehört dem Priester.
+- **Gleich, worin?** (tora achat, תּוֹרָה אַחַת) Nicht in allem. Raschi schränkt ein: „in *dieser* Sache“. Sie folgt sofort: Das Fleisch gehört dem Priester.
 - **„Der Priester, der damit Sühne schafft, ihm …“** (ha-kohen ascher jechapper bo, הַכֹּהֵן אֲשֶׁר יְכַפֶּר־בּוֹ): Der Priester steht vorn, außerhalb des Satzes. „Ihm“ (lo, לוֹ) nimmt ihn wieder auf. So sind auch die Verse 8, 9 und 14 gebaut. *Bo*, „damit“, meint das Opfer.
 
 Schlagworte: Satzbau
@@ -127,7 +124,7 @@ Schlagworte: Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **Widerspruch zu Vers 9?** (le-chol bene Aharon, לְכָל־בְּנֵי אַהֲרֹן) Dort bekommt das Speiseopfer der Priester, der es darbringt, hier bekommen es alle. Ramban trennt nach der Mühe: Beim Backen und Braten wird der eine belohnt. Luzzatto versteht „allen“ wörtlich, solange es nur wenige Priester gab, später von denen, die gerade im Heiligtum waren. Was die beiden Verse unterscheidet, lässt er ausdrücklich offen.
+- **Widerspruch zu Vers 9?** (le-chol bene Aharon, לְכָל־בְּנֵי אַהֲרֹן) Dort bekommt das Speiseopfer der Priester, der es darbringt, hier bekommen es alle. Ramban trennt nach der Mühe: Beim Backen und Braten wird der eine belohnt. Luzzatto versteht „allen“ wörtlich, solange es nur wenige Priester gab. Was die beiden Verse unterscheidet, lässt er offen.
 
 ## Levitikus 7,11
 
@@ -143,15 +140,14 @@ Schlagworte: Seltene Formen
 
 **Für Anfänger**
 
-- **„Dank“** (toda, תּוֹדָה): Von ידה im Hifil, „danken, bekennen“. Hier steht das Wort zum ersten Mal in der Tora. Es hat zwei Seiten. In Josua 7,19 heißt es „Bekenntnis“, denn Achan soll seine Tat gestehen. In beiden Fällen spricht ein Mensch offen aus, was geschehen ist. Im heutigen Hebräisch heißt *toda* einfach „danke“.
+- **„Dank“** (toda, תּוֹדָה): Hier steht das Wort zum ersten Mal in der Tora. Es gehört zu „danken, bekennen“ (ידה) und hat zwei Seiten: In Josua 7,19 heißt es „Bekenntnis“, denn Achan soll seine Tat gestehen. In beiden Fällen spricht ein Mensch offen aus, was geschehen ist. Im heutigen Hebräisch heißt *toda* einfach „danke“.
 - **„Kuchen“** (challot, חַלּוֹת) und **„Fladen“** (rekike, רְקִיקֵי): Beide sind hier ungesäuert (mazzot, מַצּוֹת). Die einen sind mit Öl *angerührt* (belulot, בְּלוּלֹת), die anderen mit Öl *bestrichen* (meschuchim, מְשֻׁחִים).
 
 **Für Fortgeschrittene**
 
-- **Dank wofür?** (al toda, עַל־תּוֹדָה) Das Wort bezeichnet das Opfer und auch das Lied, das dazugehört (HALOT). Nach Raschi dankt, wer aus einer Gefahr gerettet wurde. Er stützt sich auf Psalm 107: Reisende auf dem Meer und in der Wüste, Gefangene, Kranke. Im selben Psalm steht, dass sie „Opfer der *toda*“ bringen sollen (107,22). Raschbam achtet auf die Sprache des Gelübdes: Der Mensch hat „*toda*“ gesagt und nicht „*schelamim*“.
+- **Dank wofür?** (al toda, עַל־תּוֹדָה) Das Wort bezeichnet das Opfer und auch das Lied dazu (HALOT). Nach Raschi dankt, wer aus einer Gefahr gerettet wurde. Er stützt sich auf Psalm 107: Reisende auf dem Meer und in der Wüste, Gefangene, Kranke. Sie sollen dort „Opfer der *toda*“ bringen (107,22). Raschbam achtet auf das Gelübde: Der Mensch hat „*toda*“ gesagt und nicht „*schelamim*“.
 - **Zweimal „al“** (al toda, עַל־תּוֹדָה; al sewach ha-toda, עַל־זֶבַח הַתּוֹדָה): Zuerst nennt *al* den Anlass, „wegen eines Dankes“. Danach heißt es „zusammen mit“: Das Brot kommt zum Schlachtopfer hinzu.
-- **„Murbechet“** (murbechet, מֻרְבֶּכֶת): Ein Partizip Hofal, das es nur dreimal gibt: in 6,14, hier und in 1 Chronik 23,29. HALOT versteht „eingerührt, vermengt“. Raschi: mit kochendem Wasser gebrüht. Ibn Esra hält das Wort für eine Gütebezeichnung: „vom Besten“.
-- **Übersetzungen:** *Vermengt*: Buber-Rosenzweig („wohlvermengt“). *Getränkt*: Hoffmann („wohlgetränkt“), NJPS. *Gekocht*: Hirsch („weichgesotten“).
+- **„Murbechet“** (murbechet, מֻרְבֶּכֶת): Gebrüht, getränkt oder vermengt, siehe 6,14. Ibn Esra hält das Wort hier für eine Gütebezeichnung: „vom Besten“.
 
 Schlagworte: Opfer · Wortbedeutung · Seltene Wörter
 
@@ -164,18 +160,18 @@ Schlagworte: Opfer · Wortbedeutung · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Auf“ den Kuchen?** (al challot, עַל־חַלֹּת) *Al* heißt hier „samt, mit“. Ibn Esra verweist auf Exodus 35,22: „die Männer *mit* den Frauen“.
-- **„Sein Dankfriedensopfer“** (sewach todat schelamaw, זֶבַח תּוֹדַת שְׁלָמָיו): Drei Nomen in einer Kette. Der Dank ist eine Art der Friedensopfer. Buber-Rosenzweig zieht alles in ein Wort: „Frieddankschlachtung“. Die Kette kommt nur hier und in Vers 15 vor.
+- **„Sein Dankfriedensopfer“** (sewach todat schelamaw, זֶבַח תּוֹדַת שְׁלָמָיו): Drei Nomen in einer Kette, nur hier und in Vers 15. Der Dank ist eine Art der Friedensopfer. Buber-Rosenzweig zieht alles in ein Wort: „Frieddankschlachtung“.
 
 ## Levitikus 7,14
 
 **Für Anfänger**
 
 - **„Eines von jeder Gabe“** (echad mi-kol korban, אֶחָד מִכָּל־קָרְבָּן): *Korban* meint hier die einzelne Brotsorte. Raschi: ein Stück von jeder Art.
-- **„Abgabe, Hebe“** (teruma, תְּרוּמָה): Von רום, „hoch sein“. Im Hifil heißt das Verb auch „abheben, wegnehmen und geben“. In Levitikus steht das Wort hier zuerst. Aus Exodus 25,2 ist es bekannt, dort für die Spenden zum Bau der Wohnung.
+- **„Abgabe, Hebe“** (teruma, תְּרוּמָה): In dem Wort steckt „hoch sein“ (רום), daher auch „abheben, wegnehmen und geben“. Aus Exodus 25,2 ist es bekannt, dort für die Spenden zum Bau der Wohnung.
 
 **Für Fortgeschrittene**
 
-- **Wird sie hochgehoben?** (teruma, תְּרוּמָה) Milgrom sieht im Namen keine Handlung am Altar: Man sondert etwas aus und übergibt es Gott. Hoffmann denkt ähnlich an das Abheben eines Teils vom Ganzen. HALOT stellt daneben eine zweite Herkunft zur Wahl, von einem akkadischen Verb für „schenken“, hält die Frage aber für kaum lösbar.
+- **Wird sie hochgehoben?** (teruma, תְּרוּמָה) Milgrom sieht im Namen keine Handlung am Altar: Man sondert etwas aus und übergibt es Gott. Hoffmann denkt ähnlich an das Abheben eines Teils vom Ganzen. HALOT erwägt daneben die Herkunft von einem akkadischen Verb für „schenken“, hält die Frage aber für kaum lösbar.
 - **Zwei Empfänger** (la-, לַיהוָה; la-kohen, לַכֹּהֵן): Die Gabe geht „an den EWIGEN“, und der Priester bekommt sie. Das ist kein Widerspruch: Gott gibt seinen Teil weiter. So sagt es Vers 34.
 
 Schlagworte: Opfer · Herkunft
@@ -184,11 +180,11 @@ Schlagworte: Opfer · Herkunft
 
 **Für Anfänger**
 
-- **„Er lässt nicht liegen“** (lo janniach, לֹא־יַנִּיחַ): Von נוח, „ruhen“. Dieses Verb hat zwei Formen des Hifil. Mit einfachem n heißt es „Ruhe geben“, mit verdoppeltem n „hinlegen, liegen lassen“. So steht es auch beim Manna in Exodus 16,23.
+- **„Er lässt nicht liegen“** (lo janniach, לֹא־יַנִּיחַ): In dem Wort steckt „ruhen“ (נוח). Das verdoppelte n macht daraus „hinlegen, liegen lassen“. So steht es auch beim Manna in Exodus 16,23.
 
 **Für Fortgeschrittene**
 
-- **„Am Tag seiner Darbringung“** (be-jom korbano, בְּיוֹם קָרְבָּנוֹ): *Korban* bezeichnet sonst das, was man bringt. Hier meint es das Bringen selbst. In Vers 16 steht an gleicher Stelle das Verb: „am Tag, da er darbringt“ (hakriwo, הַקְרִיבוֹ).
+- **„Am Tag seiner Darbringung“** (be-jom korbano, בְּיוֹם קָרְבָּנוֹ): *Korban* bezeichnet sonst das, was man bringt, hier das Bringen selbst. In Vers 16 steht dafür das Verb: „am Tag, da er darbringt“ (hakriwo, הַקְרִיבוֹ).
 
 ## Levitikus 7,16
 
@@ -200,8 +196,8 @@ Schlagworte: Opfer · Herkunft
 **Für Fortgeschrittene**
 
 - **Worin liegt der Unterschied?** (neder o nedawa, נֶדֶר אוֹ נְדָבָה) Luzzatto fasst ihn mit den Weisen in zwei kurze Sätze. *Neder*: „Es liegt auf mir“. *Nedawa*: „Dieses hier sei es“. Das eine bindet den Menschen, das andere ein bestimmtes Tier.
-- **„Und am nächsten Tag, *und* das Übrige“** (u-mi-mochorat we-ha-notar, וּמִמָּחֳרָת וְהַנּוֹתָר): Das zweite „und“ stört. Raschi nennt es überzählig und vergleicht Genesis 36,24: „*und* Aja und Ana“. Ibn Esra erkennt darin ein „und“, das die Fortsetzung einleitet. Das Arabische hat dafür ein eigenes Wort (*fa*). Deutsch: „am nächsten Tag, *da* wird das Übrige gegessen“.
-- **Was wird wann gegessen?** (we-ha-notar mimmennu, וְהַנּוֹתָר מִמֶּנּוּ) Hirsch hört eine Erlaubnis: Auch am zweiten Tag *darf* man essen, nämlich das Übriggebliebene. Gedacht ist also nicht an zwei Portionen, sondern an einen Rest.
+- **„Und am nächsten Tag, *und* das Übrige“** (u-mi-mochorat we-ha-notar, וּמִמָּחֳרָת וְהַנּוֹתָר): Das zweite „und“ stört. Raschi nennt es überzählig und vergleicht Genesis 36,24: „*und* Aja und Ana“. Ibn Esra versteht: „am nächsten Tag, *da* wird das Übrige gegessen“. Das Arabische hat dafür ein eigenes Wort (*fa*).
+- **Was wird wann gegessen?** (we-ha-notar mimmennu, וְהַנּוֹתָר מִמֶּנּוּ) Hirsch hört eine Erlaubnis: Auch am zweiten Tag *darf* man essen, was übrig geblieben ist. Gedacht ist nicht an zwei Portionen, sondern an einen Rest.
 
 **Für Profis**
 
@@ -216,7 +212,7 @@ Schlagworte: Satzbau · Opfer · Textvarianten
 
 **Für Anfänger**
 
-- **„Das Übriggebliebene“** (ha-notar, הַנּוֹתָר): Partizip Nifal von יתר, „übrig bleiben“. In der späteren Sprache ist *notar* der feste Name für Opferfleisch, das zu lange lag.
+- **„Das Übriggebliebene“** (ha-notar, הַנּוֹתָר): In dem Wort steckt „übrig bleiben“ (יתר). Später ist *notar* der feste Name für Opferfleisch, das zu lange lag.
 
 **Für Fortgeschrittene**
 
@@ -227,14 +223,16 @@ Schlagworte: Satzbau · Opfer · Textvarianten
 
 **Für Anfänger**
 
-- **„Wird aber doch gegessen“** (he'achol je'achel, הֵאָכֹל יֵאָכֵל): Infinitiv und Verb im Nifal, dem Passiv. Die Verdoppelung hebt den Fall hervor (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Der Infinitiv hat hier ein o in der letzten Silbe. Im Nifal ist das selten (Gesenius § 51k).
+- **„Wird aber doch gegessen“** (he'achol je'achel, הֵאָכֹל יֵאָכֵל): Das Verb „essen“ steht doppelt. Das hebt den Fall hervor (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 - **„Es wird nicht wohlgefällig angenommen“** (lo jeraze, לֹא יֵרָצֶה): Dasselbe Verb wie in 1,4, nun verneint.
 
 **Für Fortgeschrittene**
 
-- **Was ist „piggul“?** (piggul, פִּגּוּל) Das Wort steht nur viermal im Tanach, hier zuerst. Es meint immer Fleisch: in 19,7 dasselbe Opferfleisch am dritten Tag, in Ezechiel 4,14 und Jesaja 65,4 unreine Speise. Die Herkunft ist ungeklärt. HALOT vergleicht ein arabisches Verb für „schlaff, welk sein“. Hoffmann sagt „Verworfenes“, Buber-Rosenzweig „Unflat“. Milgrom versteht nicht verdorbenes, sondern *entweihtes* Fleisch.
-- **„Angerechnet“ oder „gedacht“?** (lo jechaschew, לֹא יֵחָשֵׁב) Die Wurzel חשׁב heißt „denken“ und „rechnen“. Nach dem einfachen Sinn gilt das Opfer nachträglich nicht mehr: Es wird dem, der es brachte, „nicht angerechnet“. Raschi hört dagegen „denken“, denn Gültiges kann nicht im Nachhinein ungültig werden: Schon beim Opfern darf niemand daran *denken*, erst am dritten Tag zu essen. Raschbam sagt offen, dass die Weisen den Vers damit „aus seinem einfachen Sinn gelöst“ haben. Luzzatto nennt ihren Grund: Sonst trüge auch der Schuld, der rechtzeitig gegessen hat. **Davon hängt ab, ob das späte Essen das Opfer verdirbt oder die Absicht am Anfang.**
-- **Übersetzungen:** *Anrechnen*: Hoffmann, Buber-Rosenzweig („zugerechnet“), NJPS. *Denken*: Hirsch („es wird ihm nicht gedacht“).
+- **Was ist „piggul“?** (piggul, פִּגּוּל) Das Wort steht nur viermal im Tanach, hier zuerst. In 19,7 meint es dasselbe Opferfleisch am dritten Tag, in Ezechiel 4,14 und Jesaja 65,4 unreine Speise. Die Herkunft ist ungeklärt. HALOT vergleicht ein arabisches Verb für „schlaff, welk sein“. Hoffmann sagt „Verworfenes“, Buber-Rosenzweig „Unflat“. Milgrom versteht nicht verdorbenes, sondern *entweihtes* Fleisch.
+- **„Angerechnet“ oder „gedacht“?** (lo jechaschew, לֹא יֵחָשֵׁב) Die Wurzel חשׁב heißt „denken“ und „rechnen“.
+  - *Rechnen:* Nach dem einfachen Sinn gilt das Opfer nachträglich nicht mehr. Es wird dem, der es brachte, „nicht angerechnet“. So Hoffmann, Buber-Rosenzweig, NJPS.
+  - *Denken:* Gültiges kann nicht im Nachhinein ungültig werden. Darum versteht Raschi: Schon beim Opfern darf niemand daran *denken*, erst am dritten Tag zu essen. Raschbam sagt offen, dass die Weisen den Vers damit „aus seinem einfachen Sinn gelöst“ haben. Luzzatto nennt ihren Grund: Sonst trüge auch der Schuld, der rechtzeitig gegessen hat.
+  - **Davon hängt ab, ob das späte Essen das Opfer verdirbt oder die Absicht am Anfang.**
 - **„Ihre Schuld wird sie tragen“** (awonah tissa, עֲוֺנָהּ תִּשָּׂא): *Awon* ist die Schuld und auch ihre Folge. „Sie“ ist weiblich wegen *nefesch*, „Person“.
 
 Schlagworte: Seltene Wörter · Wortbedeutung · Übersetzungsfrage
@@ -247,7 +245,7 @@ Schlagworte: Seltene Wörter · Wortbedeutung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Und das Fleisch, jeder Reine isst Fleisch“** (we-ha-basar kol tahor jochal basar, וְהַבָּשָׂר כָּל־טָהוֹר יֹאכַל בָּשָׂר): „Das Fleisch“ steht vorn, außerhalb des Satzes. „Was das Fleisch sonst betrifft …“. Gemeint ist nun das rein gebliebene. Der Satz ist sehr knapp. Hoffmann, Buber-Rosenzweig und die NJPS ergänzen „sonst“ oder „anderes“, Hirsch lässt ihn stehen. Raschi hört in „*jeder* Reine“: nicht nur der Eigentümer, sondern auch seine Gäste.
+- **„Und das Fleisch, jeder Reine isst Fleisch“** (we-ha-basar kol tahor jochal basar, וְהַבָּשָׂר כָּל־טָהוֹר יֹאכַל בָּשָׂר): „Das Fleisch“ steht vorn, außerhalb des Satzes: „Was das Fleisch sonst betrifft …“. Gemeint ist nun das rein gebliebene. Raschi hört in „*jeder* Reine“: nicht nur der Eigentümer, sondern auch seine Gäste.
 
 Schlagworte: Satzbau
 
@@ -256,13 +254,12 @@ Schlagworte: Satzbau
 **Für Anfänger**
 
 - **„Die Person“** (ha-nefesch, הַנֶּפֶשׁ): *Nefesch* ist „Leben, Lebewesen“. In Gesetzen heißt es „jemand“. Das Wort ist weiblich, darum steht „*sie* isst“ und „*sie* wird abgeschnitten“.
-- **„Sie wird abgeschnitten“** (we-nichreta, וְנִכְרְתָה): Nifal von כרת, „schneiden, fällen“. Davon kommt der Name dieser Strafe, *karet*. In Levitikus steht sie hier zuerst, in diesem Kapitel viermal. Zum ersten Mal in der Tora kommt sie in Genesis 17,14 vor.
+- **„Sie wird abgeschnitten“** (we-nichreta, וְנִכְרְתָה): In dem Wort steckt „schneiden, fällen“ (כרת). Davon kommt der Name dieser Strafe, *karet*. In diesem Kapitel steht sie viermal, in der Tora zuerst in Genesis 17,14.
 
 **Für Fortgeschrittene**
 
 - **Wer schneidet ab?** (we-nichreta, וְנִכְרְתָה) Das Passiv nennt keinen Täter. Die Weisen und Milgrom verstehen eine Strafe Gottes, nicht des Gerichts. In Exodus 31,14 steht *karet* neben der Todesstrafe, kann also nicht dasselbe sein. In 20,3 sagt Gott selbst: „*Ich* schneide ihn ab“. Viele neuere Forscher denken dagegen an die Ausstoßung aus der Gemeinschaft. **Davon hängt ab, ob Gott straft oder die Menschen.**
-- **Abgeschnitten wovon?** (me-ammeha, מֵעַמֶּיהָ) Das Wort steht in der Mehrzahl. *Am* heißt „Volk“, ursprünglich aber „Vaterbruder, Verwandtschaft“ (HALOT). „Aus ihren Verwandten“ kann die Lebenden meinen oder die Vorfahren, zu denen man nach dem Tod „versammelt“ wird. Milgrom nennt das Ende der Nachkommen und die Trennung von den Vorfahren.
-- **Übersetzungen:** *Volksgenossen*: Hoffmann, Buber-Rosenzweig („Volkleute“). *Verwandtschaft*: NJPS.
+- **Abgeschnitten wovon?** (me-ammeha, מֵעַמֶּיהָ) Das Wort steht in der Mehrzahl. *Am* heißt „Volk“, ursprünglich aber „Vaterbruder, Verwandtschaft“ (HALOT). Hoffmann und Buber-Rosenzweig denken an das Volk, die NJPS an die Verwandten. Das können die Lebenden sein oder die Vorfahren, zu denen man nach dem Tod „versammelt“ wird. Milgrom nennt das Ende der Nachkommen und die Trennung von den Vorfahren.
 - **Wessen Unreinheit?** (we-tum'ato alaw, וְטֻמְאָתוֹ עָלָיו) „*Seine* Unreinheit ist an *ihm*“, beide Male männlich. *Nefesch* ist aber weiblich, „Fleisch“ (basar, בָּשָׂר) männlich. Nach der Grammatik könnte also das Fleisch unrein sein. Raschi entscheidet sich für den Menschen: Vom unreinen Fleisch sprach schon Vers 19.
 
 Schlagworte: Wortbedeutung · Subjekt
@@ -291,7 +288,7 @@ Schlagworte: Wortbedeutung · Textvarianten
 
 **Für Anfänger**
 
-- **„Der EWIGE redete zu Mosche“** (wajedabber, וַיְדַבֵּר): Mit diesem Satz beginnt ein neues Thema. Bisher galt die Rede Aharon und seinen Söhnen (6,18), jetzt folgt etwas für ganz Jisrael. *Lemor* (לֵּאמֹר), „sagend“, steht wie ein Doppelpunkt vor der Rede.
+- **„Der EWIGE redete zu Mosche“** (wajedabber, וַיְדַבֵּר): Ein neues Thema beginnt. Bisher galt die Rede Aharon und seinen Söhnen (6,18), jetzt ganz Jisrael. *Lemor* (לֵּאמֹר), „sagend“, steht wie ein Doppelpunkt vor der Rede.
 
 ## Levitikus 7,23
 
@@ -302,18 +299,18 @@ Schlagworte: Wortbedeutung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Ihr sollt nicht essen“** (lo tochelu, לֹא תֹאכֵלוּ): *Lo* mit dem Imperfekt drückt ein dauerndes Verbot aus. In 3,17 hing das Verbot am Friedensopfer. Hier werden die Tierarten genannt.
+- **„Ihr sollt nicht essen“** (lo tochelu, לֹא תֹאכֵלוּ): In 3,17 hing das Verbot am Friedensopfer. Hier werden die Tierarten genannt.
 
 ## Levitikus 7,24
 
 **Für Anfänger**
 
 - **„Verendetes“** (newela, נְבֵלָה): Von נבל, „welken, verfallen“. Ein Tier, das nicht richtig geschlachtet wurde, sondern gestorben ist.
-- **„Zerrissenes“** (terefa, טְרֵפָה): Von טרף, „reißen“. So sagt man vom Raubtier. Daher kommt über das Jiddische das Wort *treife*, „nicht koscher“ (HALOT).
+- **„Zerrissenes“** (terefa, טְרֵפָה): In dem Wort steckt „reißen“ (טרף). So sagt man vom Raubtier. Daher kommt über das Jiddische das Wort *treife*, „nicht koscher“.
 
 **Für Fortgeschrittene**
 
-- **„Es wird zu jeder Arbeit gemacht“** (je'asse le-chol melacha, יֵעָשֶׂה לְכָל־מְלָאכָה): „Machen zu“ heißt hier „verwenden für“. Das Imperfekt drückt aus, was man *darf*. Das Verbot folgt mit verdoppeltem Verb: „aber *essen* dürft ihr es nicht“ (we-achol lo tochluhu, וְאָכֹל לֹא תֹאכְלֻהוּ). Der vorangestellte Infinitiv bildet den Gegensatz.
+- **„Es wird zu jeder Arbeit gemacht“** (je'asse le-chol melacha, יֵעָשֶׂה לְכָל־מְלָאכָה): Gemeint ist „es *darf* verwendet werden“. Das Verbot folgt als Gegensatz, mit verdoppeltem Verb: „aber *essen* dürft ihr es nicht“ (we-achol lo tochluhu, וְאָכֹל לֹא תֹאכְלֻהוּ).
 
 Schlagworte: Herkunft · Verneinung
 
@@ -321,7 +318,7 @@ Schlagworte: Herkunft · Verneinung
 
 **Für Anfänger**
 
-- **„Jeder, der isst“** (kol ochel, כָּל־אֹכֵל): Ein Partizip steht für einen ganzen Nebensatz. Am Ende steht es weiblich, „die essende Person“ (ha-nefesch ha-ochelet, הַנֶּפֶשׁ הָאֹכֶלֶת).
+- **„Jeder, der isst“** (kol ochel, כָּל־אֹכֵל): Wörtlich „jeder Essende“. Am Ende des Verses steht es weiblich, „die essende Person“ (ha-nefesch ha-ochelet, הַנֶּפֶשׁ הָאֹכֶלֶת).
 
 **Für Fortgeschrittene**
 
@@ -335,7 +332,7 @@ Schlagworte: Herkunft · Verneinung
 
 **Für Fortgeschrittene**
 
-- **„Vom Vogel und vom Vieh“** (la-of we-la-behema, לָעוֹף וְלַבְּהֵמָה): Wörtlich „*dem* Vogel und *dem* Vieh“. Das *le-* zeigt die Zugehörigkeit an: Blut, das ihnen gehört. Der Zusatz ist wichtig. Beim Fett waren nur Rind, Schaf und Ziege genannt. Luzzatto: Das Blut ist auch bei Tieren verboten, die nicht auf den Altar kommen. Raschi grenzt nach der anderen Seite ab: Das Blut der Fische ist nicht gemeint.
+- **„Vom Vogel und vom Vieh“** (la-of we-la-behema, לָעוֹף וְלַבְּהֵמָה): Beim Fett waren nur Rind, Schaf und Ziege genannt. Luzzatto: Das Blut ist auch bei Tieren verboten, die nicht auf den Altar kommen. Raschi grenzt nach der anderen Seite ab: Das Blut der Fische ist nicht gemeint.
 
 ## Levitikus 7,27
 
@@ -345,7 +342,7 @@ Schlagworte: Herkunft · Verneinung
 
 **Für Fortgeschrittene**
 
-- **„*Kol*“ mit zwei Bedeutungen** (kol nefesch … kol dam, כָּל־נֶפֶשׁ … כָּל־דָּם): Beide Male steht *kol* vor einem Nomen ohne Artikel. Zuerst heißt es „*jede* Person“, dann „*irgendwelches* Blut“. Genannt wird also nicht, wer alles Blut isst, sondern wer auch nur etwas davon isst.
+- **„*Kol*“ mit zwei Bedeutungen** (kol nefesch … kol dam, כָּל־נֶפֶשׁ … כָּל־דָּם): Zuerst heißt es „*jede* Person“, dann „*irgendwelches* Blut“. Strafbar macht sich also nicht erst, wer alles Blut isst, sondern wer auch nur etwas davon isst.
 
 ## Levitikus 7,28
 
@@ -357,24 +354,27 @@ Schlagworte: Herkunft · Verneinung
 
 **Für Anfänger**
 
-- **„Wer darbringt“** (ha-makriw, הַמַּקְרִיב): Partizip Hifil mit Artikel. In den Versen 8 und 9 war das der *Priester*, hier ist es der Mensch, dem das Tier gehört.
+- **„Wer darbringt“** (ha-makriw, הַמַּקְרִיב): In den Versen 8 und 9 war das der *Priester*, hier ist es der Mensch, dem das Tier gehört.
 
 **Für Fortgeschrittene**
 
-- **„Er bringe *sein Opfer* von seinem Schlachtopfer“** (jawi et korbano … mi-sewach schelamaw, יָבִיא אֶת־קָרְבָּנוֹ … מִזֶּבַח שְׁלָמָיו): Das klingt doppelt, ist es aber nicht. Das *sewach* ist das ganze Tier. *Korban* sind nur die Stücke, die *von* ihm an Gott gehen, wie in 3,14. Vers 30 nennt sie. Auch das Verb wechselt: „bringen“ (הביא) statt „darbringen“.
+- **„Er bringe *sein Opfer* von seinem Schlachtopfer“** (jawi et korbano … mi-sewach schelamaw, יָבִיא אֶת־קָרְבָּנוֹ … מִזֶּבַח שְׁלָמָיו): Das klingt doppelt, ist es aber nicht. Das *sewach* ist das ganze Tier. *Korban* sind nur die Stücke, die *von* ihm an Gott gehen, wie in 3,14. Vers 30 nennt sie.
 
 ## Levitikus 7,30
 
 **Für Anfänger**
 
-- **„Seine Hände“** (jadaw, יָדָיו): Das Subjekt steht betont vorn: *Seine eigenen* Hände sollen es bringen. Buber-Rosenzweig übersetzt genau so.
-- **„Sie sollen bringen“** (tewi'ena, תְּבִיאֶינָה): Hifil von „kommen“ (בוא), weibliche Mehrzahl. Körperteile, die man doppelt hat, sind im Hebräischen meist weiblich. Vor der Endung *-na* ist ein langes *e* eingeschoben. Es macht die Form leichter sprechbar (Gesenius § 72i). Die Masora merkt an, dass sie nur hier vorkommt und voll geschrieben ist (London, Add. Ms. 21160).
+- **„Seine Hände“** (jadaw, יָדָיו): Sie stehen betont vorn: *Seine eigenen* Hände sollen es bringen.
+- **„Sie sollen bringen“** (tewi'ena, תְּבִיאֶינָה): Weibliche Mehrzahl, denn die „Hände“ sind weiblich wie die meisten Körperteile, die man doppelt hat.
 
 **Für Fortgeschrittene**
 
-- **„Schwingung“ oder „Emporhebung“?** (le-hanif … tenufa, לְהָנִיף … תְּנוּפָה) Verb und Nomen gehören zu נוף (siehe Karte „Gleiche Wurzel in Verb und Nomen“). Die Weisen beschreiben eine Bewegung hin und her, hinauf und hinab. Raschi stellt sich vor: oben die Hand des Eigentümers, darunter die des Priesters. Milgrom findet in der Bibel nur das Emporheben. Er stützt sich auf ein arabisches Verb für „hoch sein“. Dass *tenufa* auch ohne Bewegung einfach „Gabe“ heißen kann, zeigt das Gold in Exodus 35,22. Mehr dazu bei Exodus 29,24. **Davon hängt ab, ob die Brust vor Gott hin und her bewegt oder ihm hingehalten wird.**
-- **Übersetzungen:** *Schwingen*: Hoffmann, Buber-Rosenzweig. *Wenden*: Hirsch. *Emporheben*: Targum Onkelos, NJPS.
-- **Das Fett *auf* oder *samt* der Brust?** (al he-chase, עַל־הֶחָזֶה) *Al* erlaubt beides. Raschi denkt an die Lage: Beim Bringen liegt das Fett obenauf. „*Auf*“: Hirsch. „*Samt*“ oder „mit“: Hoffmann, Buber-Rosenzweig, NJPS. Für den Altar ist nur das Fett bestimmt. Die Brust kommt zum Schwingen mit, wie der Satz gleich hinzufügt.
+- **„Schwingung“ oder „Emporhebung“?** (le-hanif … tenufa, לְהָנִיף … תְּנוּפָה) Verb und Nomen gehören zu נוף (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
+  - *Schwingen:* Die Weisen beschreiben eine Bewegung hin und her, hinauf und hinab. Raschi stellt sich vor: oben die Hand des Eigentümers, darunter die des Priesters. Auch Hoffmann und Buber-Rosenzweig schreiben „schwingen“.
+  - *Emporheben:* Targum Onkelos, NJPS, Milgrom. Er stützt sich auf ein arabisches Verb für „hoch sein“.
+  - *Gabe:* Das Gold in Exodus 35,22 heißt *tenufa* ohne jede Bewegung. Mehr dazu bei Exodus 29,24.
+  - **Davon hängt ab, ob die Brust vor Gott hin und her bewegt oder ihm hingehalten wird.**
+- **Das Fett *auf* oder *samt* der Brust?** (al he-chase, עַל־הֶחָזֶה) *Al* erlaubt beides. „*Auf*“: Hirsch, auch Raschi, denn beim Bringen liegt das Fett obenauf. „*Samt*“: Hoffmann, Buber-Rosenzweig, NJPS. Für den Altar ist nur das Fett bestimmt. Die Brust kommt zum Schwingen mit.
 
 Schlagworte: Opfer · Übersetzungsfrage · Seltene Formen
 
@@ -392,11 +392,12 @@ Schlagworte: Opfer · Übersetzungsfrage · Seltene Formen
 
 **Für Anfänger**
 
-- **„Den rechten Schenkel“** (schok ha-jamin, שׁוֹק הַיָּמִין): Wörtlich „den Schenkel der rechten Seite“. HALOT versteht das Hinterbein. Nach Raschi ist nur dessen mittlerer Teil zwischen zwei Gelenken gemeint.
+- **„Den rechten Schenkel“** (schok ha-jamin, שׁוֹק הַיָּמִין): Wörtlich „den Schenkel der rechten Seite“.
+- **„*Ihr* sollt geben“** (tittenu, תִּתְּנוּ): Bisher hieß es „er“. Nun spricht der Text die Jisraeliten unmittelbar an.
 
 **Für Fortgeschrittene**
 
-- **„*Ihr* sollt geben“** (tittenu, תִּתְּנוּ): Bisher hieß es „er“. Nun spricht der Text die Jisraeliten unmittelbar an. Bei der Brust stand *tenufa*, beim Schenkel steht *teruma*, „Abgabe“ (siehe Vers 14).
+- **Welcher Teil?** (schok ha-jamin, שׁוֹק הַיָּמִין) HALOT versteht das Hinterbein, Raschi nur dessen mittleren Teil zwischen zwei Gelenken. Bei der Brust stand *tenufa*, beim Schenkel steht *teruma*, „Abgabe“ (siehe Vers 14).
 
 ## Levitikus 7,33
 
@@ -412,8 +413,7 @@ Schlagworte: Opfer · Übersetzungsfrage · Seltene Formen
 
 **Für Anfänger**
 
-- **„Ich habe genommen … und gegeben“** (lakachti … wa-etten, לָקַחְתִּי … וָאֶתֵּן): Zwei Verben in der ersten Person. Gott selbst spricht. Die Stücke gehören zuerst ihm, die Priester haben sie von ihm.
-- **„Zum ewigen Anteil“** (le-chok olam, לְחָק־עוֹלָם): *Chok* ist das Festgesetzte: die „Satzung“ und auch der Anteil, der einem nach ihr zusteht.
+- **„Ich habe genommen … und gegeben“** (lakachti … wa-etten, לָקַחְתִּי … וָאֶתֵּן): Gott selbst sagt „ich“. Die Stücke gehören zuerst ihm, die Priester haben sie von ihm.
 
 **Für Fortgeschrittene**
 
@@ -428,8 +428,10 @@ Schlagworte: Opfer · Übersetzungsfrage · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Salbung“ oder „Anteil“?** (mischchat, מִשְׁחַת) *Mischcha* heißt sonst „Salbung“, so im „Öl der Salbung“ in 8,2. Hier passt das nicht glatt: Brust und Schenkel sind keine Salbung. Raschbam und Ibn Esra ergänzen darum: der *Lohn* der Salbung, also was den Gesalbten zusteht. Targum Onkelos übersetzt „Würde“. HALOT und Milgrom nehmen ein zweites, gleich klingendes Wort an: *maschach*, „messen“, davon „das Zugemessene“. Es ist im Aramäischen und Akkadischen belegt. Dafür spricht Numeri 18,8, wo das verwandte *moschcha* neben *chok*, „Anteil“, steht. **Davon hängt ab, ob der Vers an das Salböl erinnert oder nur vom Anteil der Priester spricht.**
-- **Übersetzungen:** *Salbung, Weihe*: Hirsch („Weihe“), Hoffmann („Salbungs-Antheil“). *Anteil*: Buber-Rosenzweig („Einstich“), NJPS.
+- **„Salbung“ oder „Anteil“?** (mischchat, מִשְׁחַת)
+  - *Salbung:* So heißt *mischcha* sonst, etwa im „Öl der Salbung“ in 8,2. Brust und Schenkel sind aber keine Salbung. Raschbam und Ibn Esra ergänzen darum: der *Lohn* der Salbung, also was den Gesalbten zusteht. Ähnlich Hoffmann („Salbungs-Antheil“).
+  - *Anteil:* HALOT und Milgrom nehmen ein zweites, gleich klingendes Wort an: *maschach*, „messen“, davon „das Zugemessene“, belegt im Aramäischen und Akkadischen. Dafür spricht Numeri 18,8, wo das verwandte *moschcha* neben *chok*, „Anteil“, steht. So auch die NJPS.
+  - **Davon hängt ab, ob der Vers an das Salböl erinnert oder nur vom Anteil der Priester spricht.**
 
 Schlagworte: Wortbedeutung · Übersetzungsfrage · Herkunft
 
@@ -437,12 +439,11 @@ Schlagworte: Wortbedeutung · Übersetzungsfrage · Herkunft
 
 **Für Anfänger**
 
-- **„Da er sie salbte“** (moschcho otam, מָשְׁחוֹ אֹתָם): Infinitiv von משׁח mit der Endung „sein“: „bei seinem Salben“. Das erste *a*-Zeichen wird hier wie o gelesen.
+- **„Da er sie salbte“** (moschcho otam, מָשְׁחוֹ אֹתָם): Wörtlich „sein Salben“, mit der Endung *-o* für „sein“. Das erste *a*-Zeichen wird hier wie o gelesen.
 
 **Für Fortgeschrittene**
 
 - **Hilft der Vers bei der Frage aus Vers 35?** (moschcho, מָשְׁחוֹ) Hier heißt die Wurzel sicher „salben“. Wer dort „Salbung“ versteht, findet das hier bestätigt. Wer „Anteil“ versteht, kann ein Spiel mit zwei gleich klingenden Wörtern hören.
-- **„Am Tag“** (be-jom, בְּיוֹם): Ibn Esra umschreibt: „*von* dem Tag *an*“. Das passt zu „ewige Satzung für ihre Geschlechter“.
 
 **Für Profis**
 
@@ -461,16 +462,20 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Für die Einsetzung“** (la-milluim, לַמִּלּוּאִים): Wörtlich „Füllungen“, nach der Wendung „die Hand füllen“, „ins Amt einsetzen“. Mehr dazu bei 8,33. Ein Opfer dieses Namens kam bisher in Levitikus nicht vor. Raschi denkt an den Tag, an dem die Priester ihr Amt antraten, Ibn Esra an die Vorschrift in Exodus 29. Hirsch sagt „Bevollmächtigungsopfer“, Buber-Rosenzweig „Darfüllungen“.
+- **„Für die Einsetzung“** (la-milluim, לַמִּלּוּאִים): Wörtlich „Füllungen“, nach der Wendung „die Hand füllen“, „ins Amt einsetzen“. Mehr dazu bei 8,33. Ein Opfer dieses Namens kam bisher in Levitikus nicht vor. Raschi denkt an den Tag, an dem die Priester ihr Amt antraten, Ibn Esra an die Vorschrift in Exodus 29.
 
 ## Levitikus 7,38
 
 **Für Anfänger**
 
-- **„Am Tag, da er gebot“** (be-jom zawwoto, בְּיוֹם צַוֺּתוֹ): Infinitiv Piel von „gebieten“ (צוה) mit der Endung „sein“. Die Form steht nur hier. Auch die Masora zählt sie so (Vatikan, hebr. Hs. 14).
+- **„Am Tag, da er gebot“** (be-jom zawwoto, בְּיוֹם צַוֺּתוֹ): Wörtlich „am Tag seines Gebietens“. Darin steckt „gebieten“ (צוה), wie in *mizwa*. Die Form steht nur hier.
 
 **Für Fortgeschrittene**
 
-- **„Auf dem Berg Sinai“ und „in der Wüste Sinai“** (be-har Sinai, בְּהַר סִינָי; be-midbar Sinai, בְּמִדְבַּר סִינָי): Der Vers nennt zwei Orte. Sie können zu zwei Geboten gehören. Milgrom: Auf dem Berg erfuhr *Mosche* die Kapitel 6 und 7, in der Wüste hörten die *Jisraeliten* die Kapitel 1 bis 5. Man kann „in der Wüste“ auch zum Darbringen ziehen: *Dort* sollten sie ihre Opfer bringen. So versteht es Ibn Esra. **Davon hängt ab, ob die Wüste der Ort des Gebots ist oder der Ort der Opfer.** In Levitikus steht „Wüste Sinai“ nur hier. Darauf achtet auch die Masora (Vatikan, hebr. Hs. 14).
+- **„Auf dem Berg Sinai“ und „in der Wüste Sinai“** (be-har Sinai, בְּהַר סִינָי; be-midbar Sinai, בְּמִדְבַּר סִינָי): Der Vers nennt zwei Orte.
+  - *Zwei Gebote:* Auf dem Berg erfuhr *Mosche* die Kapitel 6 und 7, in der Wüste hörten die *Jisraeliten* die Kapitel 1 bis 5 (Milgrom).
+  - *Gebot und Ausführung:* In der Wüste sollten sie ihre Opfer *bringen* (Ibn Esra).
+  - **Davon hängt ab, ob die Wüste der Ort des Gebots ist oder der Ort der Opfer.** In Levitikus steht „Wüste Sinai“ nur hier. Darauf achtet auch die Masora (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Satzbau · Masora
+

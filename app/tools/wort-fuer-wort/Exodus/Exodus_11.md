@@ -7,8 +7,12 @@
 
 **Für Fortgeschrittene**
 
-- **„Völlig“** (kala, כָּלָה): Ein Nomen von „zu Ende sein“ (כלה). An anderen Stellen heißt es „völlige Vernichtung“, hier „ganz und gar“. Unklar ist, wohin es gehört. Gehört es nach vorn, dann heißt es: „wenn er euch *alle* ziehen lässt“. So Raschi: „euch alle“. Raschbam zählt auf: Männer, Frauen, Kinder und Vieh. Gehört es nach hinten, dann heißt es: „*völlig* wird er euch verjagen“. Die Akzente trennen das Wort von beiden Seiten. **Davon hängt ab, ob Pharao endlich *alle* freigibt oder ob er sie *endgültig* loswerden will.**
-- **Übersetzungen:** Zum Ziehenlassen: Targum Onkelos, die Septuaginta („mit allem“, σὺν παντί), Alter, Propp. Zum Verjagen: Hirsch, die NJPS. Als Satz für sich: Buber-Rosenzweig („ists garaus“). J. Coppens, den Propp anführt, liest mit anderen Vokalen *kalla*, „Braut“. D. Daube versteht das so: Pharao schickt Jisrael weg wie eine Frau, von der man sich scheidet. Propp braucht das nicht, der überlieferte Text gibt ihm guten Sinn.
+- **„Völlig“** (kala, כָּלָה): Ein Nomen von „zu Ende sein“ (כלה). Unklar ist, wohin es gehört.
+  - *Nach vorn:* „wenn er euch *alle* ziehen lässt“. So Raschi, Targum Onkelos, Septuaginta („mit allem“, σὺν παντί), Alter, Propp. Raschbam zählt auf: Männer, Frauen, Kinder und Vieh.
+  - *Nach hinten:* „*völlig* wird er euch verjagen“. So Hirsch und die NJPS.
+  - *Für sich:* Buber-Rosenzweig („ists garaus“). Auch die Akzente trennen das Wort von beiden Seiten.
+  - **Davon hängt ab, ob Pharao endlich *alle* freigibt oder ob er sie *endgültig* loswerden will.**
+- **„Braut“ statt „völlig“?** J. Coppens, den Propp anführt, liest mit anderen Vokalen *kalla*, „Braut“. D. Daube versteht das so: Pharao schickt Jisrael weg wie eine Frau, von der man sich scheidet. Propp braucht das nicht, der überlieferte Text gibt ihm guten Sinn.
 - **Wann spricht Gott?** Mosche steht seit 10,24 vor Pharao und geht erst in Vers 8. Nach Raschbam hört er dieses Wort noch im Palast. Ebenso Sarna, der die Verse 1 bis 3 als Einschub liest. Buber-Rosenzweig übersetzen: Gott „*hatte* gesprochen“.
 
 Schlagworte: Übersetzungsfrage · Verdoppeltes Verb
@@ -23,9 +27,8 @@ Schlagworte: Übersetzungsfrage · Verdoppeltes Verb
 **Für Fortgeschrittene**
 
 - **Warum bittet Gott?** Raschi zur Stelle: Gott hatte Awraham in Genesis 15,14 „große Habe“ zugesagt. Awraham soll nicht sagen können, nur die Knechtschaft sei eingetroffen, die Habe aber nicht.
-- **„Sie sollen erbitten“** (we-jisch'alu, וְיִשְׁאֲלוּ): Zu „erbitten“ und „leihen“ siehe schon 3,22. Raschbam wiederholt hier: ein *volles Geschenk*.
+- **„Sie sollen erbitten“** (we-jisch'alu, וְיִשְׁאֲלוּ): Zu „erbitten“ und „leihen“ siehe schon 3,22. Raschbam wiederholt hier: ein *volles Geschenk*. „*Borgen*“ übersetzen Alter und die NJPS.
 - **Männer und Frauen:** In 3,22 baten nur die Frauen, hier beide. Zu den Kleidern siehe unten.
-- **Übersetzungen:** „Erbitten“: Hirsch, Propp. „Verlangen“: Buber-Rosenzweig. „*Borgen*“: Alter, die NJPS.
 
 **Für Profis**
 
@@ -41,14 +44,13 @@ Schlagworte: Bitte · Textvarianten
 **Für Anfänger**
 
 - **„Gunst in den Augen“** (chen … be-ene, חֵן … בְּעֵינֵי): So war es in 3,21 angekündigt. Dieselbe Wendung steht bei Josef in Genesis 39,21.
-- **„Auch der Mann Mosche“** (gam ha-isch, גַּם הָאִישׁ): *Gam* fügt einen neuen Umstand hinzu: „außerdem“ (Merwe S. 496).
+- **„Auch der Mann Mosche“** (gam ha-isch, גַּם הָאִישׁ): Nicht nur das Volk gewinnt Ansehen, sondern „auch“ Mosche selbst.
 
 **Für Fortgeschrittene**
 
 - **„Sehr groß“** (gadol meod, גָּדוֹל מְאֹד): Kein Verb steht dabei. Der Satz erzählt also nicht weiter, sondern gibt einen Zustand an: Er *war* angesehen.
 - **Wer ist „das Volk“?** (ha-am, הָעָם) Im ersten Halbvers ist es Jisrael. Am Schluss steht es neben Pharaos Dienern. Dort kann auch das ägyptische Volk gemeint sein. Der Satz lässt es offen. In der Septuaginta fehlt dieser Schluss.
-- **Wer spricht?** Im hebräischen Text der Erzähler. Im samaritanischen redet Gott weiter: „*Ich werde* dem Volk Gunst *geben*“ (siehe unten).
-- **Übersetzungen:** „Er *gab*“: die Septuaginta (ἔδωκεν), Hirsch, Buber-Rosenzweig, die NJPS. „Er *wird* geben“: Alter, Propp. Dafür muss man nur ein Wort anders vokalisieren, *wejitten* statt *wajjitten*. Propp versteht den ganzen Vers als Gottes Rede, auch den Schluss: Mosche „wird sehr groß *sein*“. Gott spreche oft von sich in der dritten Person, so in 9,5 und 11,7.
+- **Wer spricht?** Im hebräischen Text der Erzähler: „Er *gab*“. Im samaritanischen redet Gott weiter: „*Ich werde* dem Volk Gunst *geben*“ (siehe unten). Auch Alter und Propp übersetzen „er *wird* geben“. Dafür muss man nur anders vokalisieren, *wejitten* statt *wajjitten*. Für Propp ist der ganze Vers Gottes Rede. Gott spreche oft von sich in der dritten Person, so in 9,5 und 11,7.
 
 **Für Profis**
 
@@ -67,12 +69,13 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Ich ziehe aus“** (ani joze, אֲנִי יוֹצֵא): Partizip für die nahe Zukunft. Mosche spricht Gottes Worte, darum „ich“. „Ausziehen“ ist das Leitwort bis Vers 8.
+- **„Ich ziehe aus“** (ani joze, אֲנִי יוֹצֵא): Wörtlich „ich bin ausziehend“, es steht kurz bevor. Mosche spricht Gottes Worte, darum „ich“. „Ausziehen“ ist das Leitwort bis Vers 8.
 
 **Für Fortgeschrittene**
 
-- **„Um Mitternacht“** (ka-chazot ha-laila, כַּחֲצֹת הַלַּיְלָה): Das kleine *ke-* heißt „wie, etwa“. Zwei Deutungen gibt Raschi zur Stelle. Dem einfachen Sinn nach ist *chazot* ein Verb, „sich teilen“: „*wenn* die Nacht sich teilt“, also genau in der Mitte. So auch Raschbam. HALOT sieht in dem Wort ebenfalls einen alten Infinitiv. Die Rabbinen hören „*etwa* um Mitternacht“. Nach ihnen wählte Mosche das ungenaue Wort mit Absicht: Pharaos Sterndeuter könnten sich verrechnen und ihn einen Lügner nennen. In 12,29 steht dann ohne *ke-* „*in* der Mitte der Nacht“ (ba-chazi).
-- **Übersetzungen:** „Um Mitternacht“, genau: Propp. „*Gegen*“ oder „etwa um“ Mitternacht: die NJPS, Alter. „Wenn die Nacht sich wiederum teilt“: Hirsch. „In der Hälfte der Nacht“: Buber-Rosenzweig.
+- **„Um Mitternacht“** (ka-chazot ha-laila, כַּחֲצֹת הַלַּיְלָה): Das kleine *ke-* heißt „wie, etwa“. Zwei Deutungen gibt Raschi zur Stelle.
+  - *Genau:* *Chazot* ist ein Verb, „sich teilen“: „*wenn* die Nacht sich teilt“. So auch Raschbam, ähnlich HALOT, Hirsch, Propp.
+  - *„Etwa um Mitternacht“:* So die Rabbinen, auch Alter und die NJPS. Nach den Rabbinen wählte Mosche das ungenaue Wort mit Absicht: Pharaos Sterndeuter könnten sich verrechnen und ihn einen Lügner nennen.
 
 **Für Profis**
 
@@ -92,10 +95,11 @@ Schlagworte: Zeitangabe · Leitwort · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Wer sitzt auf dem Thron?** (ha-joschew, הַיֹּשֵׁב) Das Partizip kann „der sitzt“ heißen oder „der sitzen *wird*“. Im ersten Fall ist es Pharao, im zweiten sein Sohn. Joüon zieht das zweite klar vor: der Erstgeborene, der ihm auf dem Thron folgen soll (S. 384, 484). Propp denkt an Pharao selbst, denn auch im zweiten Glied mahlt die Mutter und nicht ihr Kind.
-- **Übersetzungen:** Auf dem Thron sitzt *Pharao*: die NJPS, Propp. Der *Sohn* wird dort sitzen: Targum Onkelos. Offen lassen es Hirsch, Buber-Rosenzweig, Alter. An der Mühle ist die *Magd*: Alter, die NJPS, Propp. Dort ist ihr *Sohn*: Hirsch.
+- **Wer sitzt auf dem Thron?** (ha-joschew, הַיֹּשֵׁב): Das Wort kann „der sitzt“ heißen oder „der sitzen *wird*“.
+  - *Pharao:* NJPS, Propp. Denn auch im zweiten Glied mahlt die Mutter und nicht ihr Kind.
+  - *Sein Sohn,* der ihm folgen soll: Targum Onkelos. Joüon zieht das klar vor (S. 384).
 
-Schlagworte: Partizip · Übersetzungsfrage
+Schlagworte: Übersetzungsfrage
 
 ## Exodus 11,6
 
@@ -105,8 +109,7 @@ Schlagworte: Partizip · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Wie *er*“ statt „wie sie“** (kamohu, כָּמֹהוּ): „Geschrei“ ist weiblich, und auch die beiden Verben sind weiblich. Das Wort „wie er“ aber ist zweimal männlich. Das kommt öfter vor (Joüon S. 516). Raschbam sagt dasselbe und nennt als Beispiel das „Lager“ in Genesis 32. Die Masora warnt den Schreiber: Man würde hier „wie *sie*“ (kamoha) erwarten (Valmadonna, Hs. 1). Der samaritanische Text hat genau das.
-- **„Wird nicht wieder sein“** (lo tosif, לֹא תֹסִף): Wörtlich „wird nicht hinzufügen“. „Zu sein“ ist zu ergänzen.
+- **„Wie *er*“ statt „wie sie“** (kamohu, כָּמֹהוּ): „Geschrei“ ist weiblich, „wie er“ aber zweimal männlich. Das kommt öfter vor. Raschbam nennt als Beispiel das „Lager“ in Genesis 32. Die Masora warnt den Schreiber: Man würde hier „wie *sie*“ (kamoha) erwarten (Valmadonna, Hs. 1). Der samaritanische Text hat genau das.
 
 Schlagworte: Männlich und weiblich
 
@@ -114,14 +117,14 @@ Schlagworte: Männlich und weiblich
 
 **Für Anfänger**
 
-- **„Vom Menschen bis zum Vieh“** (le-me'isch we-ad behema, לְמֵאִישׁ וְעַד־בְּהֵמָה): Mit der Verneinung heißt es „weder … noch“ (HALOT).
+- **„Vom Menschen bis zum Vieh“** (le-me'isch we-ad behema, לְמֵאִישׁ וְעַד־בְּהֵמָה): Nach dem „kein“ heißt es hier „weder … noch“.
 - **„Damit ihr erkennt“** (tede'un, תֵּדְעוּן): Die Endung -un ist eine vollere Nebenform von „ihr“.
 
 **Für Fortgeschrittene**
 
-- **„Kein Hund wird seine Zunge spitzen“** (lo jecheraz, לֹא יֶחֱרַץ): *Charaz* heißt eigentlich „einschneiden“. Raschi versteht „schärfen“ und vergleicht den „scharfen“ Dreschschlitten in Jesaja 41,15. HALOT übersetzt „die Zunge regen“, um zu drohen. In Josua 10,21 steht dieselbe Wendung *ohne* Hund: Niemand spitzte gegen Jisrael die Zunge. Sarna vermutet ein Sprichwort. Raschbam deutet: In Mizrajim tötet der Verderber, in Jisrael schadet nicht einmal ein Bellen.
-- **Übersetzungen:** „Schärfen“: Propp. „Regen“: Hirsch, Buber-Rosenzweig. „Knurren“: Alter, die NJPS. Ähnlich die Septuaginta: Kein Hund wird „mucken“ (γρύξει). Propp denkt an drohendes Bellen: Die Ägypter schreien, und in Goschen bellt nicht einmal ein Hund.
-- **„Er macht einen Unterschied“** (jafle, יַפְלֶה): Hifil von פלה, mit He wie in 8,18 und 9,4. Der samaritanische Text schreibt es mit Alef. Das ist die Wurzel von „Wunder“. HALOT hält beide für verwandt. Hirsch verbindet sie: „wunderbar scheidet“.
+- **„Kein Hund wird seine Zunge spitzen“** (lo jecheraz, לֹא יֶחֱרַץ): *Charaz* heißt eigentlich „einschneiden“. Raschi versteht „schärfen“ und vergleicht den „scharfen“ Dreschschlitten in Jesaja 41,15. HALOT übersetzt „die Zunge regen“, um zu drohen. In Josua 10,21 steht dieselbe Wendung *ohne* Hund. Sarna vermutet ein Sprichwort. Raschbam deutet: In Mizrajim tötet der Verderber, in Jisrael schadet nicht einmal ein Bellen.
+- **Übersetzungen:** „Knurren“: Alter, die NJPS. Ähnlich die Septuaginta: Kein Hund wird „mucken“ (γρύξει). Propp stellt gegenüber: Die Ägypter schreien, und in Goschen bellt nicht einmal ein Hund.
+- **„Er macht einen Unterschied“** (jafle, יַפְלֶה): Von פלה, mit He wie in 8,18 und 9,4. Der samaritanische Text schreibt es mit Alef. Das ist die Wurzel von „Wunder“. Hirsch verbindet beides: „wunderbar scheidet“.
 
 Schlagworte: Redewendung · Seltenes Wort
 
@@ -130,7 +133,7 @@ Schlagworte: Redewendung · Seltenes Wort
 **Für Anfänger**
 
 - **„Das dir folgt“** (ascher be-ragleicha, אֲשֶׁר־בְּרַגְלֶיךָ): Wörtlich „das zu deinen Füßen ist“.
-- **„In glühendem Zorn“** (bo-chori af, בָּחֳרִי־אָף): *Af* ist die Nase, dann der Zorn. *Chori* ist die Glut. Das erste a ist wohl ein kurzes o, denn der Artikel hat hier keinen Platz (Gesenius § 9v).
+- **„In glühendem Zorn“** (bo-chori af, בָּחֳרִי־אָף): *Af* ist die Nase, dann der Zorn. *Chori* ist die Glut. Wörtlich also „in der Glut der Nase“.
 
 **Für Fortgeschrittene**
 
@@ -147,9 +150,8 @@ Schlagworte: Leitwort · Körperteile
 
 **Für Fortgeschrittene**
 
-- **„Damit meine Wunder viel werden“** (lemaan rewot, לְמַעַן רְבוֹת): Infinitiv von „viel sein“ (רבה). Subjekt sind die Wunder. In 7,3 hieß es noch: „*Ich* mache meine Zeichen und Wunder viel.“
-- **Schon früher gesagt?** Mosche ist eben hinausgegangen. Raschbam erklärt: Nach jeder Plage hatte Gott so gesprochen. Der Vers blickt also zurück.
-- **Übersetzungen:** „*Hatte* gesprochen“: Buber-Rosenzweig, die NJPS. „Sprach“: Hirsch, Alter, Propp.
+- **„Damit meine Wunder viel werden“** (lemaan rewot, לְמַעַן רְבוֹת): Hier werden die Wunder selbst „viel“. In 7,3 hieß es noch: „*Ich* mache meine Zeichen und Wunder viel.“
+- **Schon früher gesagt?** Mosche ist eben hinausgegangen. Raschbam erklärt: Nach jeder Plage hatte Gott so gesprochen. Der Vers blickt also zurück. Buber-Rosenzweig und die NJPS schreiben darum „*hatte* gesprochen“.
 
 Schlagworte: Zeitstufe
 

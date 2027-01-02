@@ -2,13 +2,15 @@
 
 **Für Anfänger**
 
-- **„Steig hinauf!“** (ale, עֲלֵה): Von עלה. Das Verb trägt das Kapitel, es steht hier achtmal.
+- **„Steig hinauf!“** (ale, עֲלֵה): Das Verb trägt das Kapitel, es steht hier achtmal.
 - **„Werft euch nieder“** (we-hischtachawitem, וְהִשְׁתַּחֲוִיתֶם): Erst „steig hinauf“ in der Einzahl, dann „ihr“. Der Auftrag beginnt bei Mosche und schließt die anderen ein.
 
 **Für Fortgeschrittene**
 
-- **„Zu Mosche aber hatte er gesagt“** (we-el mosche amar, וְאֶל־מֹשֶׁה אָמַר): Gewöhnlich hieße es *wajomer el mosche*. Hier steht „zu Mosche“ voran und danach das Perfekt. So hebt sich der Satz ab, sei es im Gegensatz zu den Geboten für das Volk, sei es als Rückblende. Raschi zur Stelle versteht ihn als Rückblende: Das wurde noch vor den Zehn Worten gesagt. Raschbam: am selben Tag, aber zu Mosche allein. **Davon hängt ab, ob das Kapitel zurückblickt oder weitererzählt.**
-- **Übersetzungen:** „*Hatte* gesprochen“, also ein Rückblick: Hirsch, Buber-Rosenzweig, Alter. „*Sprach*“, die Erzählung geht weiter: NJPS, Propp. Propp erklärt: Bis hierher galten die Worte dem Volk, jetzt wendet sich Gott an Mosche selbst.
+- **„Zu Mosche aber hatte er gesagt“** (we-el mosche amar, וְאֶל־מֹשֶׁה אָמַר): „Zu Mosche“ steht voran, danach das Perfekt. So hebt sich der Satz ab.
+  - *Als Rückblende:* Das wurde noch vor den Zehn Worten gesagt. So Raschi zur Stelle, auch Hirsch und Alter übersetzen „*hatte*“.
+  - *Als Gegensatz:* Bis hierher galten die Worte dem Volk, jetzt wendet sich Gott an Mosche selbst. So Propp, ähnlich Raschbam und die NJPS.
+  - **Davon hängt ab, ob das Kapitel zurückblickt oder weitererzählt.**
 - **„Zum EWIGEN“, nicht „zu mir“:** Raschbam schließt daraus, dass ein Engel redet. In Vers 12 heißt es dagegen „steig herauf zu *mir*“.
 
 Schlagworte: Wortstellung · Übersetzungsfrage
@@ -17,8 +19,8 @@ Schlagworte: Wortstellung · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Allein“** (lewaddo, לְבַדּוֹ): *Le-wad* mit der Endung „er“, „für sich“.
-- **„Er soll herantreten“** (we-niggasch, וְנִגַּשׁ) und **„sie sollen nicht herantreten“** (jiggaschu, יִגָּשׁוּ): Dasselbe Verb und dieselbe Bedeutung. Das eine ist Nifal, das andere Kal (Waltke S. 392). Die beiden Stämme ergänzen einander.
+- **„Allein“** (lewaddo, לְבַדּוֹ): Wörtlich „für sich“. Auch die Begleiter bleiben zurück.
+- **„Er soll herantreten“** (we-niggasch, וְנִגַּשׁ) und **„sie sollen nicht herantreten“** (jiggaschu, יִגָּשׁוּ): Zweimal dasselbe Verb. Was Mosche darf, dürfen die anderen nicht.
 
 **Für Fortgeschrittene**
 
@@ -31,14 +33,13 @@ Schlagworte: Verbstämme · Wortstellung
 
 **Für Anfänger**
 
-- **„Er erzählte“** (wajesapper, וַיְסַפֵּר): Piel von ספר, verwandt mit *sefer*, „Buch“, in Vers 7.
-- **„Mit *einer* Stimme“** (kol echad, קוֹל אֶחָד): Ohne „mit“. Das Nomen steht als bloße Angabe der Art und Weise (Joüon S. 427).
+- **„Er erzählte“** (wajesapper, וַיְסַפֵּר): Verwandt mit *sefer*, „Buch“, in Vers 7.
+- **„Mit *einer* Stimme“** (kol echad, קוֹל אֶחָד): Wörtlich nur „*eine* Stimme“, ohne „mit“. Alle sprechen wie einer.
 
 **Für Fortgeschrittene**
 
 - **„Worte“ und „Rechtssätze“** (dewarim, דְּבָרִים; ha-mischpatim, הַמִּשְׁפָּטִים): *Mischpatim* heißt die Überschrift in 21,1. Darum denken Alter und Hoffmann an die Gesetze ab Kapitel 21. Die „Worte“ sind für Alter die Zehn Worte. Raschi zur Stelle setzt das Kapitel früher an. Er versteht unter den „Worten“ die Vorschriften am Berg und unter den „Rechtssätzen“ Gebote, die schon vor dem Sinai galten. **Davon hängt ab, wozu das Volk hier Ja sagt.**
 - **„Erzählen“, nicht „befehlen“:** Hoffmann achtet auf das Verb. Mosche legt erst einmal dar, was auf das Volk zukommt.
-- **„Wir wollen tun“:** Wie in 19,8, noch ohne „und hören“ (καὶ ἀκουσόμεθα). Die Septuaginta ergänzt es nach Vers 7.
 
 Schlagworte: Wortwahl · Recht
 
@@ -46,8 +47,8 @@ Schlagworte: Wortwahl · Recht
 
 **Für Anfänger**
 
-- **„Er stand früh auf“** (wajaschkem, וַיַּשְׁכֵּם): Hifil von שכם. Das Verb zeigt oft Eifer, so bei Awraham in Genesis 22,3.
-- **„Steinmal“** (mazzewa, מַצֵּבָה): Von „aufstellen“ (נצב), ein aufgerichteter Stein. Nach „zwölf“ steht das Wort in der Einzahl.
+- **„Er stand früh auf“** (wajaschkem, וַיַּשְׁכֵּם): Das Verb zeigt oft Eifer, so bei Awraham in Genesis 22,3.
+- **„Steinmal“** (mazzewa, מַצֵּבָה): In dem Wort steckt „aufstellen“ (נצב), also ein aufgerichteter Stein.
 
 **Für Fortgeschrittene**
 
@@ -67,15 +68,14 @@ Schlagworte: Zahlen · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie brachten Brandopfer dar“** (wajaalu olot, וַיַּעֲלוּ עֹלֹת): Hifil von „hinaufsteigen“, „hinaufsteigen lassen“. Das Nomen *ola* kommt von derselben Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
-- **„Sie schlachteten Schlachtopfer“** (wajisbechu sewachim, וַיִּזְבְּחוּ זְבָחִים): Noch einmal Verb und Nomen von einer Wurzel. Das Brandopfer geht ganz in Rauch auf. Vom Schlachtopfer essen die Menschen.
+- **„Sie brachten Brandopfer dar“** (wajaalu olot, וַיַּעֲלוּ עֹלֹת): Wörtlich „sie ließen Aufsteigendes aufsteigen“. Das Brandopfer geht ganz in Rauch auf (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
+- **„Sie schlachteten Schlachtopfer“** (wajisbechu sewachim, וַיִּזְבְּחוּ זְבָחִים): Noch einmal Verb und Objekt von einer Wurzel. Vom Schlachtopfer essen die Menschen.
 
 **Für Fortgeschrittene**
 
 - **„Die Jünglinge“** (naare, נַעֲרֵי): *Naar* ist der junge Mann, oft auch der Diener. Raschi und Raschbam sagen: die Erstgeborenen, die vor Aharons Söhnen den Dienst taten. So hat es schon Targum Onkelos im Text. Sarna denkt an Helfer am Heiligtum. So heißt auch der junge Schmuel bei Eli. **Davon hängt ab, ob das Wort ein Alter oder ein Amt nennt.**
-- **„Schlachtopfer, Friedensopfer“** (sewachim schelamim, זְבָחִים שְׁלָמִים): Zwei Mehrzahlen nebeneinander. Das zweite Wort erklärt das erste: Schlachtopfer, *und zwar* Friedensopfer (Joüon S. 449, Waltke S. 230). Sonst heißt es meist *sewach schelamim*, im Status constructus. Die lose Form steht nur noch in 1 Samuel 11,15.
-- **„Stiere“ am Schluss** (parim, פָּרִים): Das Wort hängt lose an. Der Haupteinschnitt des Verses liegt nach „Brandopfer“. Danach gehören die Stiere nur zu den Friedensopfern. Welche Tiere die Brandopfer waren, bliebe offen.
-- **Übersetzungen:** Stiere nur als *Friedensopfer*: Hirsch, NJPS. Lose angehängt wie im Hebräischen: Buber-Rosenzweig, Alter, Propp. Propp bezieht die Stiere auf beide Opfer: Auch das Brandopfer, das ganz Gott gehört, verdiene das wertvollste Tier.
+- **„Schlachtopfer, Friedensopfer“** (sewachim schelamim, זְבָחִים שְׁלָמִים): Das zweite Wort erklärt das erste: Schlachtopfer, *und zwar* Friedensopfer. Sonst heißt es meist *sewach schelamim*. Die lose Form steht nur noch in 1 Samuel 11,15.
+- **„Stiere“ am Schluss** (parim, פָּרִים): Das Wort hängt lose an. Nach den Akzenten gehören die Stiere nur zu den Friedensopfern. So Hirsch und die NJPS. Welche Tiere die Brandopfer waren, bliebe offen. Propp bezieht die Stiere auf beide Opfer: Auch das Brandopfer, das ganz Gott gehört, verdiene das wertvollste Tier.
 
 Schlagworte: Opfer · Satzbau · Akzente
 
@@ -83,12 +83,11 @@ Schlagworte: Opfer · Satzbau · Akzente
 
 **Für Anfänger**
 
-- **„Die Hälfte des Blutes“** (chazi ha-dam, חֲצִי הַדָּם): Status constructus, der einen Teil vom Ganzen nennt (Waltke S. 146).
 - **„Er sprengte“** (sarak, זָרַק): Aus dem Gefäß kräftig ausgießen oder schleudern, nicht mit dem Finger tupfen.
 
 **Für Fortgeschrittene**
 
-- **Zwei gleiche Hälften:** „Und er nahm die Hälfte“, dann „und die Hälfte sprengte er“. Das zweite Mal steht das Objekt vorn. So treten beide Teile einander gegenüber. Der eine ist für den Altar, der andere in Vers 8 für das Volk.
+- **Zwei gleiche Hälften:** „Und er nahm die Hälfte“ (chazi ha-dam, חֲצִי הַדָּם), dann „und die Hälfte sprengte er“. So treten beide Teile einander gegenüber. Der eine ist für den Altar, der andere in Vers 8 für das Volk.
 - **„Die Becken“** (ba-aggannot, בָּאַגָּנֹת): Ein großes, tiefes Gefäß. Das Wort steht nur dreimal im Tanach. Hier fehlt das Waw der Mehrzahl. Die Masora erklärt die Schreibung aus der Sache: „weil man es in *ein* Becken gab“ (Berlin, Ms. or. quart. 9). Raschi zur Stelle zählt anders: zwei Becken, eines für das Blut der Brandopfer und eines für das der Friedensopfer.
 
 Schlagworte: Seltenes Wort · Masora · Opfer
@@ -102,8 +101,11 @@ Schlagworte: Seltenes Wort · Masora · Opfer
 
 **Für Fortgeschrittene**
 
-- **„Wir wollen tun und hören“** (naase we-nischma, נַעֲשֶׂה וְנִשְׁמָע): Man erwartet die umgekehrte Folge: erst hören, dann tun. Es gibt drei Erklärungen. Erstens: *Schama* heißt auch „gehorchen“. Dann erklärt das zweite Verb das erste: „tun, also gehorchen“. So Waltke (S. 653), Cassuto und Hoffmann. Zweitens: „Hören“ meint, was noch kommt. Raschbam: Wir tun, was er *gesagt hat*, und hören, was er uns noch *gebieten wird*. Drittens: Die Reihenfolge ist das Besondere. Die Weisen rühmen Jisrael, weil es zusagte, ehe es alles gehört hatte. Sie vergleichen die Engel in Psalm 103,20, die Gottes Wort „tun, um zu hören“. **Davon hängt ab, ob das Volk zweimal dasselbe verspricht oder sich auch für Unbekanntes bindet.**
-- **Übersetzungen:** „*Gehorchen, beachten*“: Alter, Propp. „*Hören*“: Hirsch, Buber-Rosenzweig. „*Annehmen*“: Targum Onkelos. Beide Verben in eins gezogen: die NJPS („getreu tun“).
+- **„Wir wollen tun und hören“** (naase we-nischma, נַעֲשֶׂה וְנִשְׁמָע): Man erwartet die umgekehrte Folge: erst hören, dann tun.
+  - *„Hören“ heißt auch „gehorchen“:* „tun, also gehorchen“. So Waltke (S. 653), Cassuto, Hoffmann, Alter und Propp.
+  - *„Hören“ meint, was noch kommt:* Raschbam: Wir tun, was er *gesagt hat*, und hören, was er uns noch *gebieten wird*.
+  - *Die Reihenfolge ist das Besondere:* Die Weisen rühmen Jisrael, weil es zusagte, ehe es alles gehört hatte. Sie vergleichen die Engel in Psalm 103,20, die Gottes Wort „tun, um zu hören“.
+  - **Davon hängt ab, ob das Volk zweimal dasselbe verspricht oder sich auch für Unbekanntes bindet.**
 - **Dreimal Ja:** In 19,8 und 24,3 sagte das Volk nur „wir wollen tun“. Das „Hören“ kommt erst hinzu, als das Buch verlesen ist.
 
 **Für Profis**
@@ -124,9 +126,8 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Bund
 
 **Für Fortgeschrittene**
 
-- **„Auf“ das Volk oder „für“ das Volk?** (al ha-am, עַל־הָעָם) Targum Onkelos übersetzt: Mosche sprengte auf den *Altar*, um für das Volk zu sühnen. Raschi zur Stelle führt das an. *Al* heißt dann „zugunsten von“. Raschi zu Vers 6 kennt aber auch das Besprengen des Volkes. **Davon hängt ab, ob das Blut die Menschen berührt.**
-- **Übersetzungen:** *Auf* das Volk: Buber-Rosenzweig, Alter, Propp, NJPS. „*Gegen* das Volk hin“: Hirsch. Auf den Altar, *für* das Volk: Targum Onkelos. Sarna versteht „auf das Volk“ so, dass das Blut auf die zwölf Steinmale kam, die für die Stämme stehen. Alter lehnt das ab: Es nehme dem Ritus seine Urgewalt.
-- **„Über all diesen Worten“** (al kol ha-dewarim, עַל כָּל־הַדְּבָרִים): Dieselbe Präposition in anderem Sinn: „auf Grund von, gemäß“ (Waltke S. 218).
+- **„Auf“ das Volk oder „für“ das Volk?** (al ha-am, עַל־הָעָם) Targum Onkelos übersetzt: Mosche sprengte auf den *Altar*, um für das Volk zu sühnen. Raschi zur Stelle führt das an. Raschi zu Vers 6 kennt aber auch das Besprengen des Volkes. So verstehen es Alter, Propp und die NJPS. **Davon hängt ab, ob das Blut die Menschen berührt.**
+- **Auf die Steinmale?** Sarna versteht „auf das Volk“ so, dass das Blut auf die zwölf Steinmale kam, die für die Stämme stehen. Alter lehnt das ab: Es nehme dem Ritus seine Urgewalt.
 
 Schlagworte: Bund · Übersetzungsfrage · Präpositionen
 
@@ -134,7 +135,7 @@ Schlagworte: Bund · Übersetzungsfrage · Präpositionen
 
 **Für Anfänger**
 
-- **„Da stieg hinauf“** (wajaal, וַיַּעַל): Das Verb steht in der Einzahl, obwohl viele folgen. Geht das Verb voran, richtet es sich oft nach dem ersten Namen: Mosche.
+- **„Da stieg hinauf“** (wajaal, וַיַּעַל): Das Verb steht in der Einzahl, obwohl viele folgen. Es richtet sich nach dem ersten Namen: Mosche.
 
 **Für Fortgeschrittene**
 
@@ -153,15 +154,17 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie sahen“** (wajir'u, וַיִּרְאוּ): Vom Verb ראה, mit *et* und Objekt: Der Satz sagt ohne Umschweife, dass sie den Gott Jisraels *sahen*.
-- **„Wie der Himmel selbst“** (u-che-ezem ha-schamajim, וּכְעֶצֶם הַשָּׁמַיִם): *Ezem* ist der „Knochen“, dann das „Selbst“ einer Sache (Joüon S. 511). Man kennt es aus „an eben diesem Tag“.
+- **„Sie sahen“** (wajir'u, וַיִּרְאוּ): Der Satz sagt ohne Umschweife, dass sie den Gott Jisraels *sahen*.
+- **„Wie der Himmel selbst“** (u-che-ezem ha-schamajim, וּכְעֶצֶם הַשָּׁמַיִם): *Ezem* ist der „Knochen“, dann das „Selbst“ einer Sache. Man kennt es aus „an eben diesem Tag“.
 
 **Für Fortgeschrittene**
 
 - **Gott sehen?** Nach 33,20 kann kein Mensch Gott sehen und leben. Die Septuaginta weicht aus (siehe unten). Targum Onkelos: „die *Herrlichkeit*“. Raschbam vergleicht 33,23, wo Mosche Gott nur von hinten sieht. Cassuto bemerkt, wie vorsichtig der Text selbst ist: Er beschreibt nur, was *unter den Füßen* lag, und auch das nur mit „wie“. Raschi zur Stelle urteilt streng: Sie schauten zu dreist hin.
-- **„Ziegel“ oder „Glanz“?** (liwnat ha-sappir, לִבְנַת הַסַּפִּיר) Die Form steht nur hier. Sie kann zu *lewena* gehören, „Ziegel, Platte“. So HALOT und Raschi. Er denkt an die Lehmziegel der Knechtschaft: Gott hatte das Leid Jisraels immer vor sich. Oder sie gehört zu *lawan*, „weiß“. Dann ist es das „Leuchten“. So Raschbam und Luzzatto. **Davon hängt ab, ob man einen gebauten Boden sieht oder nur Licht.**
-- **Übersetzungen:** Ziegel, Fliesen oder ein Pflaster: Septuaginta (πλίνθου), Hirsch, Buber-Rosenzweig, Alter, Propp, NJPS. „Weiß, hell“ (λευκοῦ): ein griechischer Übersetzer ohne Namen. Den Stein nennen die meisten „Saphir“, Propp „Lapislazuli“.
-- **Herkunft von „sappir“** (סַפִּיר): Aus dem Hebräischen führt der Weg über das Griechische (σάπφειρος) zu unserem „Saphir“. Gemeint ist aber wohl der tiefblaue Lapislazuli (HALOT). Ezechiel 1,26 beschreibt Gottes Thron mit demselben Stein.
+- **„Ziegel“ oder „Glanz“?** (liwnat ha-sappir, לִבְנַת הַסַּפִּיר) Die Form steht nur hier.
+  - *Von lewena,* „Ziegel, Platte“: Septuaginta (πλίνθου), HALOT, Alter und Raschi. Er denkt an die Lehmziegel der Knechtschaft: Gott hatte das Leid Jisraels immer vor sich.
+  - *Von lawan,* „weiß“, also das „Leuchten“: Raschbam, Luzzatto.
+  - **Davon hängt ab, ob man einen gebauten Boden sieht oder nur Licht.**
+- **Herkunft von „sappir“** (סַפִּיר): Über das Griechische (σάπφειρος) wurde daraus unser „Saphir“. Gemeint ist aber wohl der tiefblaue Lapislazuli (HALOT). Ezechiel 1,26 beschreibt Gottes Thron mit demselben Stein.
 
 **Für Profis**
 
@@ -182,7 +185,7 @@ Schlagworte: Übersetzungsfrage · Edelsteine · Gottesschau · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Die Vornehmen“** (azile, אֲצִילֵי): In dieser Bedeutung steht das Wort nur hier. HALOT und Raschi verstehen „Edle, Große“, also Nadaw, Awihu und die Ältesten. Ein gleich geschriebenes Wort in Jesaja 41,9 meint die „Enden“ der Erde. Olam ha-Tanach verbindet beide: die äußerste, oberste Schicht des Volkes.
-- **Übersetzungen:** „Edle, Erwählte, Führende“: Targum Onkelos, Alter, Propp, NJPS. „Entferntere“, von „beiseite“: Hirsch. „Eckpfeiler“: Buber-Rosenzweig. Dass „Ecken“ mitklingen, hält auch Propp für möglich: In Richter 20,2 heißen die Führer „die Ecken des Volkes“.
+- **Übersetzungen:** „Edle“ oder „Führende“: Targum Onkelos, Alter, Propp, NJPS. „Entferntere“, von „beiseite“: Hirsch. „Eckpfeiler“: Buber-Rosenzweig. Dass „Ecken“ mitklingen, hält auch Propp für möglich: In Richter 20,2 heißen die Führer „die Ecken des Volkes“.
 - **„Sie schauten“** (wajechesu, וַיֶּחֱזוּ): Ein anderes Verb als „sehen“ in Vers 10. *Chasa* ist oft das Schauen der Propheten. Davon kommt *chason*, „Vision“. Sarna, Alter und Daʿat Mikra hören das hier, Propp sieht keinen Unterschied. Hirsch übersetzt: „sie schauten *innerlich* Gott“.
 - **Essen vor Gott:** Raschi führt den Midrasch an, der das tadelt: Sie schauten und aßen dabei. Targum Onkelos sagt: Sie freuten sich über ihre Opfer, *als ob* sie äßen und tränken. Sarna denkt an das Mahl, das einen Bund besiegelt. **Davon hängt ab, ob das Mahl ein Fehltritt ist oder der Abschluss des Bundes.**
 
@@ -192,15 +195,13 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Gottesschau
 
 **Für Anfänger**
 
-- **„Auf den Berg“** (ha-hara, הָהָרָה): Mit der Richtungsendung -a (siehe Karte „Die Richtungsendung -a“).
-- **„Und sei dort“** (we-heje scham, וֶהְיֵה־שָׁם): Befehlsform von „sein“. Gemeint ist: Bleib dort. Das kündigt den langen Aufenthalt an.
-- **„Um sie zu lehren“** (le-horotam, לְהוֹרֹתָם): Hifil von ירה. Von derselben Wurzel kommt *tora*, „Weisung“, das kurz vorher steht.
+- **„Auf den Berg“** (ha-hara, הָהָרָה): Das kleine *-a* am Ende heißt „hin, hinauf“ (siehe Karte „Die Richtungsendung -a“).
+- **„Und sei dort“** (we-heje scham, וֶהְיֵה־שָׁם): Gemeint ist: Bleib dort. Das kündigt den langen Aufenthalt an.
+- **„Um sie zu lehren“** (le-horotam, לְהוֹרֹתָם): Von derselben Wurzel kommt *tora*, „Weisung“, das kurz vorher steht.
 
 **Für Fortgeschrittene**
 
-- **„Die Tafeln, die Weisung und das Gebot“** (we-ha-tora we-ha-mizwa, וְהַתּוֹרָה וְהַמִּצְוָה): Sind das drei Dinge oder eines? Das „und“ kann auch erklären: „die Tafeln, *nämlich* die Weisung“. So Cassuto: Der Inhalt sind die Zehn Worte. Raschi zur Stelle hält beides zusammen: In den Zehn Worten sind alle Gebote enthalten. Luzzatto wendet ein, dass *tora* Regeln für einzelne Fälle meint. Die fehlen auf den Tafeln. **Davon hängt ab, was Gott selbst geschrieben hat.**
-- **Übersetzungen:** Die Weisung *ist* der Inhalt der Tafeln: Buber-Rosenzweig, die einen Doppelpunkt setzen, ähnlich Propp. Tafeln *mit* der Lehre: die NJPS. *Und* die Lehre: Alter, ähnlich Hirsch.
-- **„Tafeln des Steins“** (luchot ha-ewen, לֻחֹת הָאֶבֶן): „Stein“ steht in der Einzahl, als Stoff. In Deuteronomium 9,9 steht die Mehrzahl (Joüon S. 473).
+- **„Die Tafeln, die Weisung und das Gebot“** (we-ha-tora we-ha-mizwa, וְהַתּוֹרָה וְהַמִּצְוָה): Sind das drei Dinge oder eines? Das „und“ kann auch erklären: „die Tafeln, *nämlich* die Weisung“. So Cassuto und Buber-Rosenzweig: Der Inhalt sind die Zehn Worte. Raschi zur Stelle hält beides zusammen: In den Zehn Worten sind alle Gebote enthalten. Luzzatto wendet ein, dass *tora* Regeln für einzelne Fälle meint. Die fehlen auf den Tafeln. Getrennt halten es auch Alter und Hirsch. **Davon hängt ab, was Gott selbst geschrieben hat.**
 
 **Für Profis**
 
@@ -215,7 +216,7 @@ Schlagworte: Wortspiel · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Sein Diener“** (mescharto, מְשָׁרְתוֹ): Partizip Piel von שרת, „dienen“. Es ist ein ehrenvoller Dienst, nicht der eines Sklaven. Das Wort steht auch vom Dienst im Heiligtum.
+- **„Sein Diener“** (mescharto, מְשָׁרְתוֹ): Es ist ein ehrenvoller Dienst, nicht der eines Sklaven. Das Wort steht auch vom Dienst im Heiligtum.
 
 **Für Fortgeschrittene**
 
@@ -236,13 +237,11 @@ Schlagworte: Einzahl und Mehrzahl · Textvarianten
 **Für Anfänger**
 
 - **„Wartet hier auf uns“** (schewu lanu, שְׁבוּ־לָנוּ): Wörtlich „sitzt für uns“. *Jaschaw* heißt auch „bleiben“. Fast so sprach Awraham zu seinen Knechten in Genesis 22,5.
-- **„Hier“** (ba-se, בָזֶה): Wörtlich „in diesem“.
 
 **Für Fortgeschrittene**
 
-- **„Wer immer eine Sache hat“** (mi waal dewarim, מִי־בַעַל דְּבָרִים): *Mi*, sonst „wer?“, heißt hier „wer auch immer“ (Waltke S. 320). *Baal dewarim* ist „ein Herr von Worten“, also einer mit einem Rechtsstreit. *Dawar* ist auch in 18,16 der Streitfall. Die Wendung steht nur hier.
-- **Wer sind „wir“?** Mosche spricht von sich und Jehoschua. Das „uns“ passt zu „es stand auf Mosche und Jehoschua“ im Vers davor.
-- **„Er hatte gesagt“:** „Zu den Ältesten“ steht vor dem Verb, wie in Vers 1. Hirsch übersetzt deshalb: „*hatte* er gesprochen“. Raschi zur Stelle: Es war beim Weggang aus dem Lager.
+- **„Wer immer eine Sache hat“** (mi waal dewarim, מִי־בַעַל דְּבָרִים): *Baal dewarim* ist „ein Herr von Worten“, also einer mit einem Rechtsstreit. *Dawar* ist auch in 18,16 der Streitfall. Die Wendung steht nur hier.
+- **„Er hatte gesagt“:** „Zu den Ältesten“ steht vor dem Verb, wie „zu Mosche“ in Vers 1. Hirsch übersetzt deshalb: „*hatte* er gesprochen“. Raschi zur Stelle: Es war beim Weggang aus dem Lager.
 
 Schlagworte: Recht · Wortstellung
 
@@ -250,7 +249,7 @@ Schlagworte: Recht · Wortstellung
 
 **Für Anfänger**
 
-- **„Die Wolke bedeckte“** (wajechas, וַיְכַס): Piel von כסה, in der verkürzten Erzählform. In Vers 16 steht dasselbe Verb vollständig, mit der Endung „ihn“.
+- **„Die Wolke bedeckte“** (wajechas, וַיְכַס): In Vers 16 steht dasselbe Verb noch einmal, dort mit der Endung „ihn“.
 
 **Für Fortgeschrittene**
 
@@ -262,14 +261,13 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Sie ließ sich nieder“** (wajischkon, וַיִּשְׁכֹּן): Von שכן, „wohnen“. Davon kommen *mischkan*, die „Wohnung“ in den folgenden Kapiteln, und das spätere Wort *Schechina*.
-- **„Die Herrlichkeit“** (kewod, כְּבוֹד): Von „schwer sein“, also Gewicht, Glanz. Es ist Gottes sichtbare Gegenwart.
+- **„Sie ließ sich nieder“** (wajischkon, וַיִּשְׁכֹּן): Das Verb heißt „wohnen“ (שכן). Davon kommen *mischkan*, die „Wohnung“ in den folgenden Kapiteln, und das spätere Wort *Schechina*.
+- **„Die Herrlichkeit“** (kewod, כְּבוֹד): In dem Wort steckt „schwer“, also Gewicht, Glanz. Es ist Gottes sichtbare Gegenwart.
 
 **Für Fortgeschrittene**
 
 - **Wen bedeckte die Wolke?** (wajechassehu, וַיְכַסֵּהוּ) „Ihn“ kann der Berg sein oder Mosche. Raschi zur Stelle nennt beide Meinungen. Ist es der Berg, dann sind die sechs Tage die Zeit *vor* den Zehn Worten. Ist es Mosche, dann bereitet er sich nach ihnen sechs Tage lang vor. **Davon hängt ab, ob die sechs Tage zu den vierzig gehören.**
 - **Sechs und sieben:** Sechs Tage Wolke, am siebten der Ruf. Den gleichen Takt hatten die Woche in 20,9–11 und die Schöpfung.
-- **Übersetzungen:** *Kawod* als „Herrlichkeit“: Hirsch, Alter, Propp. Als „Erscheinung“: Buber-Rosenzweig. Als „Gegenwart“: die NJPS. Sarna begründet es: Das Wort steht für die Weise, wie Gott sich spürbar zeigt.
 
 Schlagworte: Leitwort · Zeitangabe
 
@@ -277,8 +275,8 @@ Schlagworte: Leitwort · Zeitangabe
 
 **Für Anfänger**
 
-- **„Das Aussehen“** (mar'e, מַרְאֵה): Nomen von „sehen“ (ראה), wie bei der Erscheinung am Dornbusch in 3,3.
-- **„Verzehrendes Feuer“** (esch ochelet, אֵשׁ אֹכֶלֶת): Wörtlich „fressendes“. Partizip von „essen“, demselben Verb wie in Vers 11.
+- **„Das Aussehen“** (mar'e, מַרְאֵה): In dem Wort steckt „sehen“ (ראה), wie bei der Erscheinung am Dornbusch in 3,3.
+- **„Verzehrendes Feuer“** (esch ochelet, אֵשׁ אֹכֶלֶת): Wörtlich „fressendes“ Feuer. Es ist dasselbe Verb wie „sie aßen“ in Vers 11.
 
 **Für Fortgeschrittene**
 
@@ -291,10 +289,11 @@ Schlagworte: Vergleich
 **Für Anfänger**
 
 - **„Mitten in die Wolke“** (be-toch, בְּתוֹךְ): „In der Mitte von“. In Vers 16 rief Gott *aus* der Mitte der Wolke, nun geht Mosche *in* sie hinein. Raschi zur Stelle: Gott machte ihm darin einen Pfad.
-- **„Vierzig Tage“** (arbaim jom, אַרְבָּעִים יוֹם): Nach den Zehnerzahlen steht „Tag“ in der Einzahl.
+- **„Vierzig Tage“** (arbaim jom, אַרְבָּעִים יוֹם): Wörtlich „vierzig Tag“. Nach den Zehnerzahlen steht das Gezählte hier in der Einzahl.
 
 **Für Fortgeschrittene**
 
 - **Immer wieder „er stieg hinauf“** (wajaal, וַיַּעַל): Schon in Vers 13 und 15 stand derselbe Satz. Man kann an Etappen denken: bis zur Grenze, auf den Berg, in die Wolke. Man kann es auch als Wiederaufnahme lesen: Der Erzähler kehrt nach der Beschreibung der Wolke zu Mosche zurück.
 
 Schlagworte: Zahlen · Wiederholung
+
