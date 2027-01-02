@@ -9,8 +9,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHAPE = json.load(open(os.path.join(ROOT, 'tools/ownlinks/tanakh_shape.json'), encoding='utf-8'))
 VERSION = 'KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)'
-BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua']
-DE = {'Leviticus': 'Levitikus', 'Numbers': 'Numeri', 'Deuteronomy': 'Deuteronomium', 'Joshua': 'Josua'}  # Buchname in den Überschriften der Markdown-Dateien
+BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges']
+DE = {'Leviticus': 'Levitikus', 'Numbers': 'Numeri', 'Deuteronomy': 'Deuteronomium', 'Joshua': 'Josua', 'Judges': 'Richter'}  # Buchname in den Überschriften der Markdown-Dateien
 
 
 def inline(t):
