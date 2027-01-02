@@ -424,6 +424,10 @@ window.LibraryWordCards = (() => {
       for (const b of hd.querySelectorAll('.fmCats .fmCat')) b.addEventListener('click', () => host.jumpTo(b.dataset.sref));
     }).catch(() => {});
     const ST = await loadStems(); if (token !== wcToken) return;
+    { // Verb: Bedeutung je Stammform neben der Bedeutung des Wortes, nur zum Lesen (gefiltert wird bei den Übersetzungen)
+      const st = family ? [] : mdl.sections.filter(x => x.kind === 'verb' && ST?.[lemma]?.[x.sk]);
+      if (st.length > 1) (host.$('#fmHead .fmUsual') || host.$('#fmHead .fmGloss'))?.insertAdjacentHTML('afterend', `<dl class="fmStamm" title="${host.esc(I18N.t('Bedeutung je Stammform, nach BDB und Gesenius'))}">${st.map(x => `<div><dt>${host.esc(x.title)} <small>${wcNum(x.n)}</small></dt><dd>${host.esc(ST[lemma][x.sk][I18N.lang === 'de' ? 0 : 1].replace(/;/g, ','))}</dd></div>`).join('')}</dl>`);
+    }
     const gloss = (sk, id = lemma) => { const g = ST && ST[id] && ST[id][sk]; return g ? { text: I18N.lang === 'de' ? g[0] : g[1], u: !!g[2] } : null; };
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
     wcRender(token, cur);
@@ -727,9 +731,9 @@ window.LibraryWordCards = (() => {
         <div class="wcRefs" id="wcBookRefs"></div></section>`, formS = `<section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
         <div class="wcForms" dir="ltr">${tf.list.map(chip).join('')}</div><div class="wcRefs" id="wcFormRefs"></div></section>`;
     const leer = (...ids) => ids.map(x => `<section class="wcSec" id="${x}" hidden></section>`).join('');
-    // Reihenfolge: bei Wörtern zuerst die Übersetzung, bei Eigennamen zuerst die Person (Plätze unten) und die Vorkommen
+    // Reihenfolge: zuerst die Vorkommen (die Bedeutung steht schon im Kopf), bei Wörtern darunter die Übersetzung; bei Eigennamen davor die Person (Plätze unten)
     const name0 = hebr && isName(fmCur.lemma, family);
-    card.innerHTML = `${hebr ? name0 ? distS + leer('wcColl', 'wcTr', 'wcTummim') : leer('wcTr', 'wcTummim') + distS + leer('wcColl') : `<div class="wcAct">${akt}</div>` + distS}${formS}${hebr ? '' : leer('wcColl', 'wcTr')}${leer('wcOv', 'wcSyn', 'wcQum')}${hebr ? '' : leer('wcTummim')}
+    card.innerHTML = `${hebr ? name0 ? distS + leer('wcColl', 'wcTr', 'wcTummim') : distS + leer('wcTr', 'wcTummim', 'wcColl') : `<div class="wcAct">${akt}</div>` + distS}${formS}${hebr ? '' : leer('wcColl', 'wcTr')}${leer('wcOv', 'wcSyn', 'wcQum')}${hebr ? '' : leer('wcTummim')}
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>
       <details class="wcZaehl"><summary>${host.esc(I18N.t('Wie gezählt wird'))}</summary><div></div></details>`;
     wcZahlen(card);
@@ -1558,11 +1562,6 @@ window.LibraryWordCards = (() => {
     const lem=LEM[S.lemma],hom='';
     const tabs = `<div class="wcTrTabs">${wcQuellen(S, { cur: S.cur, cmps: wcCmpL(S), attr: 'src', vgl: true })}</div>`;
     const dimRow = d => `<div class="wcTrFR"><span class="muted">${host.esc(I18N.t(d.name))}</span>${d.vals.map(([v, n]) => `<button type="button" class="wcTrFV${S.f[d.k] === v ? ' on' : ''}" data-dim="${d.k}" data-val="${host.esc(v)}" aria-pressed="${S.f[d.k] === v}">${host.esc(I18N.t(v))} <small>${wcNum(n)}</small></button>`).join('')}${S.f[d.k] && !d.vals.some(([v]) => v === S.f[d.k]) ? `<button type="button" class="wcTrFV on" data-dim="${d.k}" data-val="${host.esc(S.f[d.k])}" aria-pressed="true">${host.esc(I18N.t(S.f[d.k]))} <small>0</small></button>` : ''}</div>`;
-    // Wie gibt die Fassung jede Stammform wieder? („Pi‘el: segnen, preisen“) – nur ohne Filter und ohne Vergleich
-    const stamm = (() => { const d = dims.find(x => x.k === 'stem'); if (!d || S.f.stem || wcCmpL(S).length) return '';
-      const per = new Map(); D.cells.forEach(c => { if (!match(c) || D.labels[c.g].other) return; const v = wcFeat(c.code, c.lemma || S.lemma).stem; if (!v) return; const m = per.get(v) || per.set(v, new Map()).get(v); m.set(c.g, (m.get(c.g) || 0) + c.n); });
-      const zeilen = d.vals.filter(([v]) => per.has(v)).map(([v, n]) => { const l = [...per.get(v)].sort((a, b) => b[1] - a[1]), top = l.filter(([, x], i) => !i || x >= l[0][1] * 0.3 && x > 1).slice(0, 3); return `<button type="button" class="wcTrFV wcTrStm" data-dim="stem" data-val="${host.esc(v)}" aria-pressed="false"><b>${host.esc(I18N.t(v))}</b><span lang="${D.lang}" dir="${RTL(D.lang) ? 'rtl' : 'ltr'}">${host.esc(top.map(([g]) => D.labels[g].forms[0]).join(', '))}</span><small>${wcNum(n)}</small></button>`; });
-      return zeilen.length > 1 ? `<div class="wcTrStL"><h5>${host.esc(I18N.t('Nach Stammform'))}</h5>${zeilen.join('')}</div>` : ''; })();
     const vgl = wcCmpL(S), X = vgl.length ? cmpView(vgl) : null;
     const groupSummary = D.grouped ? [I18N.t('{} Belege',wcNum(tot)), ...[
       ['lemma','{} Lemma','{} Lemmata'], ['form','{} Wortform ohne Lemma','{} Wortformen ohne Lemma'], ['phrase','{} Wortgruppe','{} Wortgruppen']
@@ -1582,7 +1581,7 @@ window.LibraryWordCards = (() => {
     box.innerHTML = `<h4>${host.esc(I18N.t('Wie wird das Wort übersetzt?'))}${S.family ? ` <small class="wcTrLem">${host.esc(I18N.t('Wurzel'))} <bdi lang="he">${host.esc(S.family.root)}</bdi></small>` : ''}</h4>
       ${hom}${tabs}
       <div class="wcTrF">${sum}<div class="wcTrFAll"${wcTrMore ? '' : ' hidden'}>${dims.map(dimRow).join('')}</div></div>
-      ${X ? `<div class="wcTrBody cmp"><div class="wcTrL">${X.list}</div></div>` : `<div class="wcTrBody${gs.length === 1 ? ' eins' : ''}"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${list}</div></div>${stamm}`}
+      ${X ? `<div class="wcTrBody cmp"><div class="wcTrL">${X.list}</div></div>` : `<div class="wcTrBody${gs.length === 1 ? ' eins' : ''}"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${list}</div></div>`}
       ${wcSameHtml(S,D)}<p class="muted wcLxN">${host.esc(I18N.t(note))}</p>`;
     // Ring und Liste hängen über die Farbe zusammen: Zeigen auf ein Segment hebt die Zeile hervor und umgekehrt
     const hl = k => box.querySelectorAll('.wcTrS, .wcTrR').forEach(x => x.classList.toggle('dim', k != null && x.dataset.s !== k));
