@@ -42,7 +42,7 @@ Schlagworte: Leitwort · Gegensatz
 
 **Für Anfänger**
 
-- **„Das Jowel“** (ha-jowel, הַיֹּבֵל): Das fünfzigste Jahr, in dem verkauftes Land zurückkehrt (siehe Levitikus 25,10). Man würde denken, dann sei alles wieder gut. Aber dieses Land ist nicht verkauft, sondern *vererbt*.
+- **„Das Jowel“** (ha-jowel, הַיֹּבֵל): Das fünfzigste Jahr, in dem verkauftes Land zurückkehrt (siehe Levitikus 25,10).
 
 **Für Fortgeschrittene**
 
@@ -152,7 +152,7 @@ Schlagworte: Wortwahl
 
 **Für Anfänger**
 
-- **„Das sind die Gebote“** (elle ha-mizwot, אֵלֶּה הַמִּצְוֺת): So endet auch das Buch Levitikus (27,34). Dort heißt es „am Berg Sinai“, hier „in den Steppen Moaws“. Dazwischen liegt die ganze Wanderung.
+- **„Das sind die Gebote“** (elle ha-mizwot, אֵלֶּה הַמִּצְוֺת): So endet auch das Buch Levitikus (27,34). Dort heißt es „am Berg Sinai“, hier „in den Steppen Moaws“.
 - **„Jericho“** (Jerecho, יְרֵחוֹ): Das letzte Wort des Buches. Die Stadt liegt schon auf der anderen Seite des Flusses.
 
 **Für Fortgeschrittene**
@@ -160,3 +160,4 @@ Schlagworte: Wortwahl
 - **„Und die Rechtssatzungen“** (we-ha-mischpatim, וְהַמִּשְׁפָּטִים): In Levitikus 27,34 steht dieses Wort nicht. Ibn Esra bezieht den Vers auf die letzten Kapitel: Erbe, Gelübde, die Erbtochter und das Blutrecht. „Gebote und Rechtssatzungen“ schließt also diese Reihe ab, nicht das ganze Buch.
 
 Schlagworte: Rahmen
+

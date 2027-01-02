@@ -89,10 +89,6 @@
 
 - **„Das dritte Geschlecht“** (dor schelischi, דּוֹר שְׁלִישִׁי): Die Enkel. Nach „zehntes Geschlecht“ und „auf ewig“ ist das eine kurze Frist.
 
-**Für Fortgeschrittene**
-
-- **Ab wann zählt man?** (banim, בָּנִים) Nach den Weisen ab dem Übertritt. Wer übertritt, ist das erste Geschlecht. „Die Kinder, die ihnen geboren werden“ verhindert, dass man schon ab dem Auszug rechnet. Diese andere Zählung erwägt Daʿat Mikra und gibt sie wieder auf.
-
 ## Deuteronomium 23,10
 
 **Für Anfänger**
@@ -169,7 +165,6 @@
 **Für Fortgeschrittene**
 
 - **„Seine Herren“** (adonaw, אֲדֹנָיו): Mehrzahl der Form nach, gemeint ist *ein* Herr (siehe Karte „Mehrzahlform für einen“).
-- **Welcher Sklave?** (ewed, עֶבֶד) Der Vers sagt es nicht. Ibn Esra: ein Fremder, der im Krieg ins Lager flieht. Raschi führt auch den Sklaven eines Jisraeliten an, der aus dem Ausland ins Land Jisrael entkommt.
 
 ## Deuteronomium 23,17
 
@@ -224,7 +219,6 @@
 **Für Fortgeschrittene**
 
 - **„Darfst“ oder „sollst“?** (taschich, תַשִּׁיךְ) Der Satz steht im Gegensatz zu „deinem Bruder nicht“. Hirsch, Hoffmann, Buber-Rosenzweig und die NJPS lesen eine Erlaubnis. Der Sifre spricht von einem „Gebot“. Ramban und Hoffmann erklären das: Aus der Erlaubnis folgt noch einmal das Verbot beim Bruder.
-- **Warum gerade der Ausländer?** (nochri, נָּכְרִי) Luzzatto: Er ist Händler und verdient mit dem geliehenen Geld.
 
 ## Deuteronomium 23,22
 
@@ -270,6 +264,3 @@
 - **„Ähren zum Reiben“** (melilot, מְלִילֹת): Nur hier. Weiche Ähren, aus denen man die Körner mit den Händen reibt.
 - **„Sichel“** (chermesch, חֶרְמֵשׁ): Nur noch in 16,9. Hand gegen Sichel: Die Hand nimmt, was man isst, die Sichel erntet.
 
-**Für Fortgeschrittene**
-
-- **Ein Einwand gegen den „Arbeiter“** (lo tanif, לֹא תָנִיף): Wer auf dem Feld arbeitet, muss doch die Sichel schwingen. Deshalb dachten manche an Vorübergehende, berichtet Ibn Esra. Luzzatto: Dann würden alle kommen und das Feld leer essen.

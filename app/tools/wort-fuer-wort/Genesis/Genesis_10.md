@@ -27,7 +27,7 @@ Schlagworte: Namen · Toledot
 
 **Für Anfänger**
 
-- **„Aschkenas“** (אַשְׁכֲּנַז): Ein Volk im Norden, in Jeremia 51,27 neben Ararat genannt. Man denkt an die Skythen. Erst viel später wurde es der jüdische Name für Deutschland.
+- **„Aschkenas“** (אַשְׁכֲּנַז): Der Name eines Volks. Erst viel später wurde er der jüdische Name für Deutschland.
 
 **Für Fortgeschrittene**
 
@@ -89,7 +89,7 @@ Schlagworte: Sprache
 
 **Für Anfänger**
 
-- **„Sewa“ und „Schewa“** (סְבָא, שְׁבָא): Zwei verschiedene Namen, der eine mit Samech, der andere mit Schin. *Schewa* ist das Land in Südarabien.
+- **„Sewa“ und „Schewa“** (סְבָא, שְׁבָא): Zwei verschiedene Namen, der eine mit Samech, der andere mit Schin.
 
 **Für Fortgeschrittene**
 
@@ -135,7 +135,7 @@ Schlagworte: Übersetzungsfrage · Sprichwort
 
 **Für Fortgeschrittene**
 
-- **Die Städte:** Babel, Erech (Uruk) und Akkad sind bekannt. Wo Kalne lag, weiß man nicht. Oder ist es gar kein Name (siehe unten)?
+- **„Kalne“:** Ein Ortsname oder gar kein Name (siehe unten)?
 - **Übersetzungen:** *Reschit* zeitlich, „Anfang“: Hirsch, Buber-Rosenzweig, Alter. Nach dem Rang, „das Vornehmste“ oder „die Hauptorte“: Wenham, Hamilton, die NJPS. Wenham hört beides: Was zuerst kommt, gilt in der Tora oft als das Beste.
 
 **Für Profis**
@@ -276,7 +276,6 @@ Schlagworte: Textvarianten · Ortsangaben
   - *Schem,* „der ältere Bruder Jefets“: Alter, Wenham, Hamilton. Dafür spricht die Reihe „Schem, Cham, Jefet“. Nach Sarna auch die Grammatik: Ein Eigenname wie „Jefet“ bekommt gewöhnlich kein Beiwort.
   - *Jefet,* „der Bruder des älteren Jefet“: Septuaginta (τοῦ μείζονος), Hirsch, Buber-Rosenzweig. So verbinden es auch die Akzente. Raschi zur Stelle rechnet: Noach war 500, als er zu zeugen begann (5,32), und 600 bei der Flut. Schem wurde aber erst zwei Jahre nach der Flut hundert (11,10). Also kam ein anderer Sohn vor ihm.
   - **Davon hängt ab, ob Schem oder Jefet der ältere Sohn Noachs ist.**
-- **Warum „Bruder Jefets“?** Cassuto erklärt es aus einem alten Brauch: Man benennt jemanden nach dem ältesten Bruder, wie Mirjam in Exodus 15,20.
 
 Schlagworte: Übersetzungsfrage · Steigerung
 
@@ -315,10 +314,6 @@ Schlagworte: Übersetzungsfrage · Steigerung
 Schlagworte: Textvarianten
 
 ## Genesis 10,24
-
-**Für Anfänger**
-
-- **Der Weg zu Ewer:** Arpachschad, Schelach, Ewer. Diese Linie führt in 11,12 bis 11,26 weiter bis zu Awram.
 
 **Für Fortgeschrittene**
 
@@ -377,10 +372,6 @@ Schlagworte: Textvarianten
 
 - **„Ofir“** (אוֹפִר): Das sprichwörtliche Goldland, zum Beispiel in 1 Könige 10,11. Auch Chawila ist in 2,11 das Land des Goldes.
 
-**Für Fortgeschrittene**
-
-- **„Alle diese“** (kol elle, כָּל אֵלֶּה): Dreizehn Namen von Vers 26 an. Kein anderer in diesem Kapitel hat so viele Söhne wie Joktan.
-
 ## Genesis 10,30
 
 **Für Anfänger**
@@ -389,7 +380,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Mescha und Sefar:** Beide Orte sind unsicher. HALOT sucht Mescha in Nordarabien. Dazu passt, was Hendel erwägt: Mescha hat dieselben Konsonanten (משא) wie Massa, ein Sohn Jischmaels in 25,14. Für Sefar nennt HALOT mehrere Orte im Süden der Halbinsel, darunter eine Hafenstadt im heutigen Oman.
+- **Mescha:** Hendel erwägt: Mescha hat dieselben Konsonanten (משא) wie Massa, ein Sohn Jischmaels in 25,14.
 
 ## Genesis 10,31
 

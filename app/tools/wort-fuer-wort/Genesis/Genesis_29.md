@@ -217,7 +217,6 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„*Für* Rachel“** (be-rachel, בְּרָחֵל): *Be-* nennt hier den Preis: „im Tausch für“.
-- **Genau benannt:** „Um Rachel, deine Tochter, die Jüngere.“ Name, Verwandtschaft und Alter lassen keine Verwechslung zu. Lawan nennt in seiner Antwort keinen Namen.
 
 ## Genesis 29,19
 
@@ -245,7 +244,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Meine *Frau*“** (ischti, אִשְׁתִּי): Die Hochzeit steht noch aus. *Ischa* kann auch die Braut heißen. Den Namen Rachel nennt Jaakow nicht.
+- **„Meine *Frau*“** (ischti, אִשְׁתִּי): Die Hochzeit steht noch aus. *Ischa* kann auch die Braut heißen.
 
 ## Genesis 29,22
 
@@ -308,7 +307,6 @@ Schlagworte: Leitwort Betrug · Betonung
 
 - **„Die Woche *dieser*“** (schewua sot, שְׁבֻעַ זֹאת): Nicht „diese Woche“, sondern „die Woche dieser Frau“, also Leas (Waltke S. 239).
 - **„Es wird gegeben“ oder „wir wollen geben“?** (wenittena, וְנִתְּנָה): Die Form lässt beides zu. „*Wir* geben“: Raschi zur Stelle, Targum Onkelos, Hirsch, Alter. „*Wird* dir gegeben“, ohne zu sagen, von wem: Hamilton. Andere Textzeugen haben „ich“ (siehe unten).
-- **Rachel zuerst, Lohn danach:** Jaakow muss nur die Woche abwarten. Die sieben weiteren Jahre folgen (Vers 30).
 
 **Für Profis**
 

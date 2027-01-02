@@ -126,7 +126,6 @@ Schlagworte: Übersetzungsfrage · Wortspiel · Textvarianten
 
 - **„Vertreibe“** (garesch, גָּרֵשׁ): So hart wie in 3,24 und 4,14: Dasselbe Verb steht dort bei der Vertreibung aus dem Garten und bei Kajin.
 - **„Magd“** (ama, אָמָה): In Kapitel 16 hieß Hagar *schifcha*. Beide Wörter bezeichnen eine unfreie Frau.
-- **„Mit *meinem* Sohn, mit *Jizchak*“:** Ihren Sohn nennt Sara mit Namen. Hagar und deren Sohn heißen nur „diese Magd“ und „der Sohn dieser Magd“.
 
 **Für Fortgeschrittene**
 
@@ -139,7 +138,7 @@ Schlagworte: Stil · Wortspiel
 **Für Anfänger**
 
 - **„Es war sehr schlecht in den Augen Awrahams“** (wajera … be-ene, וַיֵּרַע … בְּעֵינֵי): Das heißt: Es missfiel ihm.
-- **„Wegen seines Sohnes“** (al odot beno, עַל אוֹדֹת בְּנוֹ): Gemeint ist Jischmael. Sara sprach vom „Sohn der Magd“, der Erzähler nennt ihn „*seinen* Sohn“.
+- **„Wegen seines Sohnes“** (al odot beno, עַל אוֹדֹת בְּנוֹ): Gemeint ist Jischmael.
 
 ## Genesis 21,12
 

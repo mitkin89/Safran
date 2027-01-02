@@ -9,7 +9,6 @@
 **Für Fortgeschrittene**
 
 - **Beweist die weibliche Form, dass Mirjam anfing?** Nicht für sich allein. Ein Verb vor mehreren Subjekten richtet sich oft nur nach dem ersten (Joüon S. 521). Auffällig ist aber, dass Mirjam vor Aharon steht. Raschi schließt daraus, dass sie das Gespräch eröffnete.
-- **Wer ist die Kuschitin?** Ibn Esra: Zippora, von der Sonne dunkel wie eine Kuschitin. Raschbam widerspricht: Midjan stammt von Ketura, Kusch von Cham. Auch müsste man von der längst bekannten Zippora nicht eigens sagen, dass er sie genommen hatte.
 - **Übersetzungen:** „Schön“: Targum Onkelos, als lobende Umschreibung. „Kuschitisch“: Buber-Rosenzweig, die NJPS, ähnlich Hirsch („Mohrin“). Ibn Esra wendet gegen „schön“ ein, dass ein Lobwort nicht zugleich tadeln kann.
 
 Schlagworte: Präpositionen · Namen

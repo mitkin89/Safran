@@ -17,7 +17,6 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„*Über* Sara“ oder „*zu* Sara“** (el, אֶל): *El* heißt meist „zu“, hier „über“ (Merwe S. 510). Das zeigt der Inhalt: Nicht Sara soll es hören, sondern die Leute von Gerar.
-- **„Sara, seine Frau“:** Der Erzähler nennt sie so, bevor Awraham sie „Schwester“ nennt. Der Leser weiß also mehr als Awimelech.
 - **Warum lügt Awraham?** Der hebräische Text schweigt hier und lässt den König erst in Vers 10 fragen. Die Septuaginta trägt den Grund sofort nach: Er fürchtete um sein Leben (siehe unten).
 
 **Für Profis**

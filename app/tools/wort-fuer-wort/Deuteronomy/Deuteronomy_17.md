@@ -96,10 +96,6 @@ Schlagworte: Recht · Übersetzungsfrage
 
 ## Deuteronomium 17,9
 
-**Für Anfänger**
-
-- **„In jenen Tagen“** (ba-jamim ha-hem, בַּיָּמִים הָהֵם): Das scheint selbstverständlich. Raschi: Auch wenn der Richter deiner Zeit den früheren nicht gleichkommt, hör auf ihn. Du hast keinen anderen.
-
 **Für Fortgeschrittene**
 
 - **„Die Priester, die Leviten“** (ha-kohanim ha-lewijim, הַכֹּהֲנִים הַלְוִיִּם): Ohne „und“. Das zweite Wort erklärt das erste: Priester aus dem Stamm Lewi (Raschi).
@@ -183,7 +179,6 @@ Schlagworte: König · Recht
 **Für Fortgeschrittene**
 
 - **„Und“ oder „damit nicht“?** (we-lo jaschiw, וְלֹא־יָשִׁיב) Hirsch liest ein zweites Verbot. Hoffmann und Buber-Rosenzweig lesen den Zweck: wenig Pferde, *damit* er das Volk nicht nach Mizrajim bringt. So auch Raschi, denn die Pferde kamen von dort (1 Könige 10,29).
-- **Wo hat Gott das gesagt?** Ibn Esra: Es war ein Gebot, das nicht aufgeschrieben wurde. Als andere Deutung nennt er Exodus 14,13: „Ihr werdet sie nie wieder sehen.“ So auch Hoffmann.
 
 Schlagworte: König
 

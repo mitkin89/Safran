@@ -27,7 +27,7 @@
 
 **Für Fortgeschrittene**
 
-- **Zwei Hälften für das Ganze** (ba-ir … ba-sade, בָּעִיר … בַּשָּׂדֶה): „Stadt und Feld“ meint überall. Ibn Esra verteilt die Berufe: in der Stadt der Handel, auf dem Feld Saat und Pflanzung.
+- **Zwei Hälften für das Ganze** (ba-ir … ba-sade, בָּעִיר … בַּשָּׂדֶה): „Stadt und Feld“ meint überall.
 
 ## Deuteronomium 28,4
 
@@ -296,7 +296,6 @@
 **Für Fortgeschrittene**
 
 - **„Du wirst tastend *sein*“** (we-hajita memaschesch, וְהָיִיתָ מְמַשֵּׁשׁ): „Sein“ mit Partizip beschreibt einen Zustand, der andauert (Waltke S. 629). Luzzatto versteht die Blindheit als Bild.
-- **Warum tastet der Blinde „im Dunkeln“?** (ba-afela, בָּאֲפֵלָה) Ihm ist es doch gleich. Nach Megilla 24b quälte diese Frage Rabbi Jose, bis er nachts einen Blinden mit Fackel traf: Bei Licht sehen ihn wenigstens *andere* und helfen ihm.
 
 ## Deuteronomium 28,30
 
@@ -357,20 +356,12 @@
 
 - **„Von der Fußsohle bis zum Scheitel“** (mi-kaf raglecha we-ad kodkodecha, מִכַּף רַגְלְךָ וְעַד קָדְקֳדֶךָ): Der ganze Mensch, von unten nach oben. Mit fast denselben Worten wird Ijob (Hiob) 2,7 geschlagen, auch dort mit „bösem Geschwür“ (schechin ra, שְׁחִין רָע).
 
-**Für Fortgeschrittene**
-
-- **Warum zuerst Knie und Schenkel?** (birkajim, בִּרְכַּיִם) Ibn Esra: Dort geht ein Geschwür schwer weg.
-
 ## Deuteronomium 28,36
 
 **Für Anfänger**
 
 - **„Dich und deinen König“** (otecha we-et malkecha, אֹתְךָ וְאֶת־מַלְכְּךָ): Auch wer oben steht, wird weggeführt.
 - **„Holz und Stein“** (ez wa-awen, עֵץ וָאָבֶן): Die Götter heißen einfach nach ihrem Material. So auch in 4,28.
-
-**Für Fortgeschrittene**
-
-- **„Den du über dich setzt“** (takim, תָּקִים): Ramban hört darin einen König, den das Volk gegen die Tora einsetzte, und denkt an Agrippa, der nach Rom reiste. Er erwägt auch Aristobul, den ein römischer Feldherr gefangen dorthin brachte.
 
 ## Deuteronomium 28,37
 
@@ -591,7 +582,6 @@
 **Für Anfänger**
 
 - **„Ihre Nachgeburt“** (schiljatah, שִׁלְיָתָהּ): Ein Wort, das nur hier steht.
-- **„Im Verborgenen“** (ba-sater, בַּסָּתֶר): Raschbam: Niemand soll davon erfahren.
 
 **Für Fortgeschrittene**
 

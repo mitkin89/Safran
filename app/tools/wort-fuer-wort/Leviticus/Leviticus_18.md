@@ -28,7 +28,7 @@ Schlagworte: Satz ohne Verb
 
 **Für Fortgeschrittene**
 
-- **„Und in ihren Satzungen“** (u-we-chukkotehem, וּבְחֻקֹּתֵיהֶם): *Chukka* gehört zu „einritzen, eingraben“ (חקק). Raschi: Dinge, die bei ihnen „eingegraben“ sind. Sonst steht das Wort meist für Gottes Gesetze, so in Vers 4 und 5. Hoffmann unterscheidet das „Tun“ der Einzelnen von den „Satzungen“, den anerkannten Bräuchen. Luzzatto fragt: Welcher der folgenden Gräuel war denn eine *Satzung*? Er vermutet, dass manche der Verbindungen dort unter bestimmten Bedingungen vorgeschrieben waren.
+- **„Und in ihren Satzungen“** (u-we-chukkotehem, וּבְחֻקֹּתֵיהֶם): *Chukka* gehört zu „einritzen, eingraben“ (חקק). Raschi: Dinge, die bei ihnen „eingegraben“ sind. Sonst steht das Wort meist für Gottes Gesetze, so in Vers 4 und 5. Hoffmann unterscheidet das „Tun“ der Einzelnen von den „Satzungen“, den anerkannten Bräuchen.
 - **„Ihre“: wessen?** (u-we-chukkotehem, וּבְחֻקֹּתֵיהֶם) Vorher standen nur Länder. Das Land steht für seine Bewohner. Targum Onkelos schreibt es aus: „die Taten *des Volkes* des Landes“.
 
 Schlagworte: Wortbedeutung · Herkunft
@@ -137,7 +137,6 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Denn deine Blöße sind sie“** (ki erwatecha henna, כִּי עֶרְוָתְךָ הֵנָּה): In Vers 8 war es die Blöße des Vaters, hier ist es die eigene. Luzzatto: Sie sind du selbst und dein Fleisch, als decktest du dich selbst auf.
-- **Warum fehlt die Tochter?** (bat bincha, בַּת־בִּנְךָ) Der Vers beginnt erst bei der Enkelin. Raschi: Für die eigene Tochter gilt es erst recht. Luzzatto findet die Tochter in Vers 17 mitgenannt, bei „einer Frau und ihrer Tochter“. Milgrom findet sie schon in „Fleisch seines Fleisches“ (Vers 6).
 
 ## Levitikus 18,11
 

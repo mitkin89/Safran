@@ -165,7 +165,6 @@ Schlagworte: Waw · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie zerrissen ihre Kleider“** (wajikre'u, וַיִּקְרְעוּ): Zeichen der Trauer. So tat es Jaakow in 37,34 wegen Josef.
 - **„Er belud“** (wajaamos, וַיַּעֲמֹס): Ein seltenes Verb, neunmal im Tanach, hier zum ersten Mal.
 
 **Für Fortgeschrittene**
@@ -427,7 +426,6 @@ Schlagworte: Jussiv · Höfliche Rede
 **Für Fortgeschrittene**
 
 - **„Dass ich nur nicht das Unheil ansehe!“** (pen er'e, פֶּן אֶרְאֶה): *Pen* braucht sonst einen Satz davor. Hier fehlt er. Man hört *Abwehr*, „lass mich das nicht sehen“ (Alter), die gefürchtete *Folge*, „ich müsste es ansehen“ (Buber-Rosenzweig), oder eine *Frage* (Hirsch, Wenham).
-- **Das letzte Wort:** Die Rede endet mit „mein Vater“. In den Versen 19 bis 34 fällt das Wort „Vater“ vierzehnmal.
 
 Schlagworte: Stil
 

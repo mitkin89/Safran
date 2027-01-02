@@ -202,7 +202,7 @@ Schlagworte: Masora
 
 **Für Anfänger**
 
-- **„Er sieht ihre Blöße“** (we-ra'a et erwatah, וְרָאָה אֶת־עֶרְוָתָהּ): Ein weiterer zurückhaltender Ausdruck neben „aufdecken“, „nahen“ und „liegen“. „Und sie sieht seine Blöße“ zeigt: Beide sind einverstanden (Ibn Esra). Luzzatto nimmt das Sehen wörtlich. Schon der Blick ist zwischen Geschwistern ungehörig.
+- **„Er sieht ihre Blöße“** (we-ra'a et erwatah, וְרָאָה אֶת־עֶרְוָתָהּ): Ein weiterer zurückhaltender Ausdruck neben „aufdecken“, „nahen“ und „liegen“. „Und sie sieht seine Blöße“ zeigt: Beide sind einverstanden (Ibn Esra).
 
 **Für Fortgeschrittene**
 
@@ -243,7 +243,6 @@ Schlagworte: Bildsprache
 **Für Fortgeschrittene**
 
 - **Plötzlich „du“** (lo tegalle, לֹא תְגַלֵּה): Nur dieser Vers der Reihe ist ein Verbot wie in Kapitel 18. Danach springt er zu „er“: „denn sein Fleisch *hat er* entblößt“. Ibn Esra füllt die Lücke: Ich habe es dir schon verboten, und wer es tut, hat sein Fleisch entblößt. Raschi findet in der Wiederholung eine Ergänzung: Sie gilt der Schwester vom selben Vater und der von derselben Mutter. Luzzatto gibt zu, dass der Wechsel schwer zu erklären ist.
-- **Welche Strafe?** (awonam jissa'u, עֲוֺנָם יִשָּׂאוּ) „Sie tragen ihre Schuld“ sagt es nicht. Luzzatto vermutet: dieselbe wie in Vers 20, kinderlos sterben.
 
 **Für Profis**
 

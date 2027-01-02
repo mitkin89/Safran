@@ -320,10 +320,6 @@ Schlagworte: Dichtung · Übersetzungsfrage
 
 - **„Siebenundsiebzig“** (schiw'im weschiw'a, שִׁבְעִים וְשִׁבְעָה): „Siebzig und sieben“.
 
-**Für Fortgeschrittene**
-
-- **Steigerung von Vers 15:** Lemech nimmt Gottes Wort zum Schutz Kajins und macht daraus eine Drohung.
-
 ## Genesis 4,25
 
 **Für Anfänger**

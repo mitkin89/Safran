@@ -26,7 +26,6 @@
 
 **Für Anfänger**
 
-- **„Dein Bruder“** (achicha, אָחִיךָ): Eben hieß er noch „der Schuldige“. Raschi zur Stelle: Nach der Strafe ist er wieder dein Bruder.
 - **„Entwürdigt“** (we-nikla, וְנִקְלָה): In dem Wort steckt „leicht“. Ehre ist im Hebräischen etwas Schweres.
 
 **Für Fortgeschrittene**
@@ -65,7 +64,6 @@
 **Für Fortgeschrittene**
 
 - **„Er soll auf dem Namen seines Bruders stehen“** (jakum al schem, יָקוּם עַל שֵׁם): Wer? Raschbam: der Sohn, den sie gebären wird. Raschi zur Stelle: der älteste *Bruder*, der die Witwe heiratet und das Erbe antritt.
-- **Bekommt das Kind den Namen des Toten?** Ja, sagt Ibn Esra. Nein, sagt Ramban: Auch Ruts Sohn hieß nicht Machlon wie ihr toter Mann.
 
 ## Deuteronomium 25,7
 
@@ -143,7 +141,6 @@
 **Für Fortgeschrittene**
 
 - **Verdoppelung für Verschiedenes:** Ein Wort zweimal mit „und“ kann „von zweierlei Art“ bedeuten (Waltke S. 116, Joüon S. 468). So auch „mit Herz und Herz“ in Psalm 12,3: doppelzüngig.
-- **„Ein großer und ein kleiner“:** Raschi zur Stelle: Mit dem einen kauft man, mit dem anderen verkauft man. Raschbam: zwei ungleiche Hälften eines Gewichts.
 
 ## Deuteronomium 25,14
 

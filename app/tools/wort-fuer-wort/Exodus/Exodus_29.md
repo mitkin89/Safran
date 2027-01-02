@@ -170,10 +170,6 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 - **„Sprenge ringsum“** (we-sarakta … sawiw, וְזָרַקְתָּ … סָבִיב): *Sarak* heißt „werfen, schleudern“. Hirsch übersetzt „wirfst“. Nach Raschi geschieht es aus einem Gefäß, nicht mit dem Finger wie in Vers 12.
 
-**Für Fortgeschrittene**
-
-- **Wie „ringsum“?** Raschi folgt den Weisen: zwei Würfe gegen zwei gegenüberliegende Ecken. So ist das Blut an allen vier Seiten.
-
 ## Exodus 29,17
 
 **Für Anfänger**

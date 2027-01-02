@@ -33,7 +33,7 @@ Schlagworte: Seltene Formen · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Kein Marktpreis** (erkecha, עֶרְכְּךָ): Raschi betont, dass es nicht um den Kaufpreis eines Menschen geht. Der Satz hängt nur am Alter und am Geschlecht.
+- **Kein Marktpreis** (erkecha, עֶרְכְּךָ): Raschi betont, dass es nicht um den Kaufpreis eines Menschen geht.
 
 Schlagworte: Zahlen
 
@@ -331,7 +331,6 @@ Schlagworte: Bezug
 **Für Fortgeschrittene**
 
 - **Bann oder Weihe?** (cherem, חֵרֶם) Geweihtes kann man auslösen, Gebanntes nicht. Diesen Unterschied nennen die beiden Passive: „nicht verkauft und nicht ausgelöst“ (lo jimmacher we-lo jiggael, לֹא יִמָּכֵר וְלֹא יִגָּאֵל). Im Krieg meint *cherem* die Vernichtung. Hier meint es die endgültige Übergabe an Gott. Nach Numeri 18,14 bekommt sie der Priester.
-- **„Von Mensch und Vieh“** (me-adam u-wehema, מֵאָדָם וּבְהֵמָה): Beim Menschen denken Raschi und Luzzatto an kenaanitische Knechte. Milgrom betont: Sie werden nicht getötet, sondern gehen an das Heiligtum. Ibn Esra vergleicht dagegen den Bann über eroberte Städte.
 
 Schlagworte: Bann · Wortbedeutung
 
@@ -406,7 +405,6 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **„An“ oder „für“ die Söhne Jisraels?** (el bene Jisrael, אֶל־בְּנֵי יִשְׂרָאֵל) *El* heißt „zu, an“. Mosche erhält die Gebote, sie sind aber *für* das Volk bestimmt. So übersetzen Hirsch, Hoffmann und die NJPS. Buber-Rosenzweig bleibt bei „an“.
-- **Der zweite Schluss** (be-har Sinai, בְּהַר סִינָי): 26,46 schloss mit „Satzungen, Rechten und Weisungen“ und mit den Worten „zwischen sich und den Söhnen Jisraels“. Hier fehlt diese Sprache des Bundes. Alter erklärt es so: Vom Bund handelt dieses Kapitel nicht. „Am Berg Sinai“ steht in beiden Versen und schon in 25,1.
 
 Schlagworte: Schlussformel
 

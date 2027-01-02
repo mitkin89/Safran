@@ -66,10 +66,6 @@ Schlagworte: Raschi · Schreibung · Textvarianten
 
 - **„Wer sind diese dir?“** (mi elle lach, מִי־אֵלֶּה לָּךְ): Das heißt: „Wen hast du da bei dir?“ *Lach* klingt weiblich, meint aber Jaakow (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
-**Für Fortgeschrittene**
-
-- **Nur die halbe Antwort:** Esaw sah „die Frauen und die Kinder“. Jaakow spricht nur von den Kindern.
-
 ## Genesis 33,6
 
 **Für Anfänger**

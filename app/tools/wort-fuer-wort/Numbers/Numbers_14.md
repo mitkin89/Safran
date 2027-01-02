@@ -137,13 +137,8 @@ Schlagworte: Bild
 
 - **Enterben oder vertreiben?** (orischennu, אוֹרִשֶׁנּוּ): Hifil von „erben, in Besitz nehmen“ (ירש). Das Volk sollte das Land erben, nun kehrt sich das Wort gegen es.
 - **Übersetzungen:** „Enterben“: Buber-Rosenzweig, ähnlich die NJPS („verstoßen“). „Vertreiben“: Raschi, Hirsch („aus dem Hiersein vertreiben“). „Vernichten“: Targum Onkelos.
-- **Beschluss oder offene Tür?** In Exodus 32,10 sagte Gott noch „lass mich“. Hier fehlt das. Milgrom hört es trotzdem mit: „*Lass mich* es schlagen“. Dann lädt der Satz Mosche ein, zu widersprechen.
 
 ## Numeri 14,13
-
-**Für Anfänger**
-
-- **„Die Ägypter werden es hören“** (we-schame'u mizrajim, וְשָׁמְעוּ מִצְרַיִם): Mosche spricht nicht von sich und nicht vom Angebot in Vers 12. Er fragt, was die anderen Völker sagen werden.
 
 **Für Fortgeschrittene**
 
@@ -231,7 +226,7 @@ Schlagworte: Eigenschaften Gottes · Verdoppeltes Verb
 **Für Fortgeschrittene**
 
 - **„Nach deinem Wort“** (ki-dwarecha, כִּדְבָרֶךָ): Nach welchem? Raschi: wegen des Einwands, man könnte sagen „er konnte nicht“. Raschbam: nicht alle auf einmal, sondern mit Geduld, über vierzig Jahre verteilt.
-- **Verziehen und doch bestraft?** Luzzatto: Die Vergebung ist vollständig, sie sterben zu ihrer Zeit wie alle Menschen. Das Land aber ist ein Geschenk, und das entgeht ihnen. Milgrom: *Salach* sagt nicht, dass die Schuld verschwindet, sondern dass Gott die Verbindung fortsetzt.
+- **Verziehen und doch bestraft?** Milgrom: *Salach* sagt nicht, dass die Schuld verschwindet, sondern dass Gott die Verbindung fortsetzt.
 
 ## Numeri 14,21
 
@@ -301,7 +296,7 @@ Schlagworte: Schwur
 
 **Für Anfänger**
 
-- **„Zu Mosche und zu Aharon“** (we-el aharon, וְאֶל־אַהֲרֹן): In Vers 11 redete Gott nur zu Mosche. Jetzt beginnt eine zweite Rede, die an das Volk weitergegeben werden soll. Deshalb kommt Aharon dazu.
+- **„Zu Mosche und zu Aharon“** (we-el aharon, וְאֶל־אַהֲרֹן): In Vers 11 redete Gott nur zu Mosche.
 
 ## Numeri 14,27
 
@@ -311,7 +306,7 @@ Schlagworte: Schwur
 
 **Für Fortgeschrittene**
 
-- **Wer ist „die böse Gemeinde“?** Raschi: die zehn Kundschafter. Daher lernt man, dass zehn eine „Gemeinde“ sind. Luzzatto: das ganze Volk, denn in Vers 35 meint derselbe Ausdruck alle, die in der Wüste sterben.
+- **Wer ist „die böse Gemeinde“?** Raschi: die zehn Kundschafter. Luzzatto: das ganze Volk, denn in Vers 35 meint derselbe Ausdruck alle, die in der Wüste sterben.
 - **„Murren“ oder „zum Murren bringen“?** (mallinim, מַלִּינִים): Hifil, also möglich: „die *andere* gegen mich aufbringen“. So Raschi und Hirsch, das passt zu den zehn. Luzzatto: trotz der Form einfach „murren“, wie in 17,20. So auch Buber-Rosenzweig. **Davon hängt ab, ob Gott hier die Anstifter meint oder alle.**
 
 ## Numeri 14,28

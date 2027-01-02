@@ -270,7 +270,6 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Dreihundert Silber“** (kesef, כֶּסֶף): Das Gewicht, wohl Schekel, wird nicht genannt, ebenso bei den „zwanzig Silber“ für Josef in 37,28.
-- **Wieder fünf für Binjamin:** Wie in 43,34. Damals ging es um Essen, hier um Kleider. Ein Kleid spielte schon beim Streit in Kapitel 37 eine Rolle.
 
 **Für Profis**
 

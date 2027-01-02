@@ -3,7 +3,6 @@
 **Für Anfänger**
 
 - **„Korach nahm …“** (wajikkach korach, וַיִּקַּח קֹרַח): Was nahm er? Das sagt der Satz nicht. Schon die ältesten Ausleger haben darüber gerätselt.
-- **„Söhne Reuwens“** (bene re'uwen, בְּנֵי רְאוּבֵן): Korach ist Lewit, die drei anderen sind aus dem Stamm Reuwen. Zwei Gruppen kommen zusammen. On wird danach nie wieder erwähnt.
 
 **Für Fortgeschrittene**
 
@@ -15,7 +14,7 @@
 
 **Für Anfänger**
 
-- **„Männer von Namen“** (ansche schem, אַנְשֵׁי־שֵׁם): Angesehene Leute, deren Namen man kennt. Ihre eigenen Namen nennt die Tora nicht.
+- **„Männer von Namen“** (ansche schem, אַנְשֵׁי־שֵׁם): Angesehene Leute, deren Namen man kennt.
 - **„Sie standen auf vor Mosche“** (wajakumu lifne mosche, וַיָּקֻמוּ לִפְנֵי מֹשֶׁה): Ibn Esra: nicht heimlich, sondern offen, ihm ins Gesicht.
 
 **Für Fortgeschrittene**
@@ -48,7 +47,7 @@
 
 **Für Anfänger**
 
-- **„Am Morgen“** (boker, בֹּקֶר): Im Hebräischen steht nur „Morgen“, ohne „am“. Mosche verschiebt die Entscheidung. Raschi: Vielleicht besinnen sie sich bis dahin.
+- **„Am Morgen“** (boker, בֹּקֶר): Im Hebräischen steht nur „Morgen“, ohne „am“.
 - **„Er lässt ihn sich nahen“** (jakriw, יַקְרִיב): Dasselbe Wort wie „darbringen“. Bei Menschen heißt es: Gott gibt ihnen Zutritt.
 
 **Für Fortgeschrittene**
@@ -150,7 +149,6 @@
 **Für Anfänger**
 
 - **„Mosche entbrannte sehr“** (wajichar, וַיִּחַר): In dem Wort steckt „heiß werden“. Meist ist das Zorn. Raschi versteht hier Schmerz: Es tat ihm sehr weh.
-- **„Nicht einen Esel“** (lo chamor echad, לֹא חֲמוֹר אֶחָד): Das kleinste Beispiel genügt. Könige nehmen ihren Untertanen die Esel weg (1 Samuel 8,16). Mosche hat nicht einmal das getan.
 
 **Für Fortgeschrittene**
 
@@ -242,7 +240,7 @@
 
 **Für Anfänger**
 
-- **„Mosche stand auf und ging“** (wajakom … wajelech, וַיָּקָם … וַיֵּלֶךְ): Sie weigerten sich zu kommen, also geht er zu ihnen. Raschbam: Vielleicht kehren sie doch noch um.
+- **„Mosche stand auf und ging“** (wajakom … wajelech, וַיָּקָם … וַיֵּלֶךְ): Sie weigerten sich zu kommen, also geht er zu ihnen.
 
 ## Numeri 16,26
 
@@ -277,10 +275,6 @@
 - **Welche Taten?** (ha-ma'assim ha-elle, הַמַּעֲשִׂים הָאֵלֶּה) Raschi: die Einsetzung von Aharon, seinen Söhnen und Elizafan. Ibn Esra: der Tausch der Erstgeborenen gegen die Lewiten. Ramban: alles seit dem Dornbusch, auch den Auszug selbst.
 
 ## Numeri 16,29
-
-**Für Anfänger**
-
-- **„Wie alle Menschen sterben“** (ke-mot kol ha-adam, כְּמוֹת כָּל־הָאָדָם): Ein gewöhnlicher Tod würde Mosche widerlegen. Er setzt alles auf ein einziges Zeichen.
 
 **Für Fortgeschrittene**
 

@@ -46,7 +46,6 @@ Schlagworte: Wunsch · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Worin besteht die Prüfung?** (anassennu, אֲנַסֶּנּוּ) Raschi zur Stelle: im Halten der Regeln für das Manna, also nichts übrig lassen und am Schabbat nicht sammeln. Raschbam: in der Abhängigkeit selbst. Weil sie jeden Tag auf Gott schauen müssen, lernen sie, ihm zu vertrauen.
 - **„Meine Weisung“** (torati, תוֹרָתִי): *Tora* ist hier noch kein Buchtitel, sondern „Weisung, Lehre“. Sarna lässt offen, ob nur die Regeln für das Manna gemeint sind oder Gottes Gesetze überhaupt. Die NJPS übersetzt in der Mehrzahl: „Anweisungen“.
 
 Schlagworte: Frage
@@ -235,19 +234,11 @@ Schlagworte: Zahlen und Maße
 
 - **„Der viel und der wenig“** (ha-marbe we-ha-mamʿit, הַמַּרְבֶּה וְהַמַּמְעִיט): Wörtlich „der viel Machende und der wenig Machende“. In den Wörtern stecken „viel“ (רבה) und „wenig“ (מעט).
 
-**Für Fortgeschrittene**
-
-- **Ohne Maß:** Raschbam ergänzt: Sie sammelten, ohne zu messen. Gemessen wird erst in Vers 18.
-
 ## Exodus 16,18
 
 **Für Anfänger**
 
 - **„Er hatte zu viel … zu wenig“** (heʿdif, הֶעְדִּיף; hechsir, הֶחְסִיר): Zwei Gegenstücke, „Überschuss haben“ und „Mangel haben“. Beide sind verneint: Es passt genau.
-
-**Für Fortgeschrittene**
-
-- **Wunder oder gutes Maß?** Raschi zu Vers 17 versteht ein Wunder: Manche sammelten viel, manche wenig, und zu Hause hatte jeder genau einen Omer je Person. Luzzatto und Cassuto erklären es ohne Wunder: „Viel“ sammelte, wer viele im Zelt hatte. **Davon hängt ab, ob der Schlusssatz „jeder nach seinem Essen hatten sie gesammelt“ ein Staunen ausdrückt oder nur den Gehorsam feststellt.**
 
 Schlagworte: Verbstämme
 
@@ -297,7 +288,7 @@ Schlagworte: Tempus · Wortgeschlecht · Textvarianten
 
 **Für Anfänger**
 
-- **„Doppeltes Brot“** (lechem mischne, לֶחֶם מִשְׁנֶה): „Brot, ein Doppeltes“. Zwei Nomen stehen einfach nebeneinander. Die Wendung steht im Tanach nur hier. Nach Sarna geht auf sie der Brauch der zwei Brote am Schabbattisch zurück.
+- **„Doppeltes Brot“** (lechem mischne, לֶחֶם מִשְׁנֶה): „Brot, ein Doppeltes“. Zwei Nomen stehen einfach nebeneinander. Die Wendung steht im Tanach nur hier.
 - **„Die Fürsten“** (nesiʾe, נְשִׂיאֵי): Von „erheben“ (נשא), also „die Erhobenen“.
 
 **Für Fortgeschrittene**
@@ -442,7 +433,7 @@ Schlagworte: Seltenes Wort · Pflanzen · Textvarianten
 
 **Für Anfänger**
 
-- **„Zur Aufbewahrung“** (le-mischmeret, לְמִשְׁמֶרֶת): Von „hüten“ (שמר). Das Wort stand schon in Vers 23. Dort hielt sich das Manna eine Nacht, hier hält es sich für alle Zeit.
+- **„Zur Aufbewahrung“** (le-mischmeret, לְמִשְׁמֶרֶת): Von „hüten“ (שמר). Das Wort stand schon in Vers 23.
 - **„Ich gab zu essen“** (heʾechalti, הֶאֱכַלְתִּי): Wörtlich „ich ließ essen“. In dem Wort steckt „essen“ (אכל).
 
 **Für Fortgeschrittene**
@@ -473,7 +464,6 @@ Schlagworte: Textvarianten · Redewechsel
 
 - **Was für ein Gefäß?** (zinzenet, צִנְצֶנֶת) Das Wort steht nur hier, seine Herkunft ist unsicher. HALOT nennt zwei Möglichkeiten: Korb oder Krug. Die alten Übersetzungen sprechen für den Krug. Raschi zur Stelle denkt an Ton, die Septuaginta sogar an Gold (στάμνον χρυσοῦν). Luzzatto wendet gegen den Korb ein, dass die Körnchen durchfallen würden.
 - **Übersetzungen:** „Krug“: Alter, NJPS. „*Kühl*flasche“: Hirsch. Propp nennt den Anklang an „kühl sein“ ebenfalls, leitet das Wort aber von einem arabischen Verb für „aufbewahren“ ab und sagt „Behälter“.
-- **Vorgriff:** „Vor den EWIGEN“ setzt das Heiligtum voraus. Raschi und Raschbam erklären: Gesagt wurde es erst, als das Zelt stand. Aufgeschrieben ist es hier, beim Manna.
 
 Schlagworte: Seltenes Wort
 

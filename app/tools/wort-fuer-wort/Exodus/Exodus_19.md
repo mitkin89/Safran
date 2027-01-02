@@ -66,7 +66,6 @@ Schlagworte: Parallelismus · Leitwort · Textvarianten
 
 - **Adler oder Geier?** (nescher, נֶשֶׁר) HALOT nennt beide Vögel und denkt an den Gänsegeier. In Micha 1,16 ist die Glatze sein Kennzeichen. Das passt zum Geier, dessen Kopf fast kahl ist. Für das Bild zählen Kraft und Höhe des Flugs.
 - **Übersetzungen:** „Adler“: Hirsch, Alter, NJPS. „*Geier*“: Propp. Er beruft sich auf das verwandte arabische Wort und auf die Vogelkunde. Dass der Geier Aas frisst, habe die Erzähler nicht gestört. Sie bewunderten seinen Flug und seine Sorge für die Jungen.
-- **Was sagt das Bild?** Raschi zur Stelle: Dieser Vogel trägt die Jungen *auf* den Flügeln, damit ein Pfeil eher ihn trifft als sie. Raschbam: Er überfliegt das Meer, und so kam Jisrael hindurch. Deuteronomium 32,11 führt das Bild aus.
 - **„Zu mir“** (elaj, אֵלָי): Entweder an den Ort, an diesen Berg. So Cassuto und Daʿat Mikra. Oder in eine neue Bindung. Raschbam erklärt: „damit ich euch Gott sei“. Auch Luzzatto denkt nicht an den Ort, sondern an den Wechsel des Herrn. Targum Onkelos sagt: „zu meinem Dienst“. **Davon hängt ab, ob das Ziel des Auszugs hier ein Ort ist oder ein Verhältnis.**
 
 Schlagworte: Bildsprache · Tiere
@@ -103,7 +102,6 @@ Schlagworte: Seltenes Wort · Bedingung · Übersetzungsfrage
   - *Kohanim heißt hier „Fürsten“:* So Raschi und Raschbam. Sie belegen es mit 2 Samuel 8,18, wo Dawids Söhne *kohanim* heißen, obwohl sie nicht von Aharon stammen.
   - **Davon hängt ab, ob der Satz dem ganzen Volk einen heiligen Dienst gibt oder einen hohen Rang.**
 - **Übersetzungen:** Ein Reich, *das aus Priestern besteht*: Hirsch, Alter, NJPS. Propp meint ebenfalls das ganze Volk: Wie der Priester für Jisrael, so stehe Jisrael für alle Völker vor Gott. „*Königliche* Priesterschaft“ (βασίλειον ἱεράτευμα): Septuaginta. Zwei Titel, „Könige, Priester“: Targum Onkelos.
-- **Wozu Priester?** Sarna erklärt beide Wörter: Der Priester ist Gott geweiht und für die Menschen da. Ein „Reich“ ist selbständig.
 
 Schlagworte: Status constructus · Übersetzungsfrage
 
@@ -149,7 +147,6 @@ Schlagworte: Verstummte Endung · Textvarianten
 **Für Fortgeschrittene**
 
 - **„In der Dichte der Wolke“** (be-aw he-anan, בְּעַב הֶעָנָן): *Aw* und *anan* heißen beide „Wolke“. Zusammen steigern sie einander: die dichteste Wolke. Raschbam nennt den Zweck: Niemand soll die göttliche Gegenwart anstarren. Die Septuaginta sagt „Wolken*säule*“ (στύλῳ νεφέλης), wohl nach 13,21.
-- **Zweimal dieselbe Meldung?** Schon Vers 8 sagte, dass Mosche die Worte des Volkes überbrachte. Raschi zur Stelle denkt an eine zweite Antwort: Das Volk will Gott selbst hören, nicht nur einen Boten. Raschbam versteht Vers 8 als Überschrift, die nun ausgeführt wird. Sarna erklärt ähnlich: Nach einem Einschub nimmt der Erzähler den Faden wieder auf.
 
 Schlagworte: Wiederholung · Textvarianten
 
@@ -259,7 +256,6 @@ Schlagworte: Mehrdeutiges Wort
 
 **Für Anfänger**
 
-- **„Gott entgegen“** (likrat ha-elohim, לִקְרַאת הָאֱלֹהִים): Raschi zur Stelle: Die göttliche Gegenwart kam ihnen entgegen wie ein Bräutigam der Braut.
 - **„Sie stellten sich auf“** (wajitjazzewu, וַיִּתְיַצְּבוּ): Ein bewusstes Hintreten, wie in 14,13.
 
 **Für Fortgeschrittene**
@@ -337,7 +333,6 @@ Schlagworte: Einzahl und Mehrzahl
 **Für Fortgeschrittene**
 
 - **„Damit er nicht losbricht“** (jifroz, יִפְרֹץ): Dieselbe Form stand in 1,12: Dort „bricht“ Jisrael nach allen Seiten hervor. Mit *be-* und Gott als Subjekt ist es ein plötzlicher Schlag. Sarna vergleicht Usa in 2 Samuel 6.
-- **Welche Priester?** Aharons Söhne sind noch nicht eingesetzt. Raschi und Raschbam denken an die Erstgeborenen, die vorher den Dienst taten. Daʿat Mikra schließt aus dem Vers, dass es schon vor dem Sinai Priester gab.
 
 Schlagworte: Recht und Kult
 
@@ -350,7 +345,7 @@ Schlagworte: Recht und Kult
 
 **Für Fortgeschrittene**
 
-- **Widerspricht Mosche Gott?** Raschbam versteht den Satz als Frage: Bisher war das *Hinaufsteigen* verboten. Meinst du jetzt auch das *Näherkommen*, um zu schauen? Raschi zu Vers 24 erklärt den Sinn der Wiederholung: Man mahnt einmal vorher und noch einmal, wenn es so weit ist.
+- **Widerspricht Mosche Gott?** Raschbam versteht den Satz als Frage: Bisher war das *Hinaufsteigen* verboten. Meinst du jetzt auch das *Näherkommen*, um zu schauen?
 
 Schlagworte: Einmalige Form
 
@@ -372,7 +367,7 @@ Schlagworte: Akzente · Satzbau
 
 - **„Er sagte zu ihnen“, aber was?** (wajomer, וַיֹּאמֶר) Auf dieses Verb folgt sonst fast immer die Rede selbst. Hier fehlt sie, ähnlich wie in Genesis 4,8 (HALOT). Raschi zur Stelle ergänzt: die Warnung aus den Versen davor.
 - **Übersetzungen:** „Er sagte *es* ihnen“: Hirsch, Alter. „Er *redete* mit ihnen“: NJPS. „Er sagte zu ihnen –“, mit offenem Ende: Propp. Dann könnten die Zehn Worte in Kapitel 20 Mosches Rede an das Volk sein.
-- **Ein anderes Verb für Gott:** Hier „sagte“ Mosche, in 20,1 „redet“ Gott (*dibber*). Alter vermutet, dass die Tora das zweite Verb für Gott aufspart. Von 19,6 bis 20,1 stehen „reden“ und „Wort“, beide von derselben Wurzel, zusammen zehnmal. Cassuto hält das nicht für Zufall: Es folgen die Zehn Worte.
+- **Ein anderes Verb für Gott:** Hier „sagte“ Mosche, in 20,1 „redet“ Gott (*dibber*). Alter vermutet, dass die Tora das zweite Verb für Gott aufspart.
 
 Schlagworte: Leitwort · Übersetzungsfrage
 

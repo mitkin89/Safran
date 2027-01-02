@@ -3,7 +3,6 @@
 **Für Anfänger**
 
 - **„Dort … dort“** (scham, שָׁם): „Dort starb Mirjam, und dort wurde sie begraben.“ Der ganze Bericht über ihren Tod braucht nur zwei Verben.
-- **„Im ersten Monat“** (ba-chodesch ha-rischon, בַּחֹדֶשׁ הָרִאשׁוֹן): Das Jahr fehlt. Raschbam und Ibn Esra: Es ist das vierzigste, das letzte in der Wüste.
 
 **Für Fortgeschrittene**
 
@@ -17,10 +16,6 @@ Schlagworte: Zeitangaben
 **Für Anfänger**
 
 - **„Sie versammelten sich gegen Mosche“** (wajikkahalu al, וַיִּקָּהֲלוּ עַל): *Al* heißt „auf“ und „gegen“. Genau so begann auch Korachs Aufstand (16,3).
-
-**Für Fortgeschrittene**
-
-- **Zwei Leitwörter:** Die Wurzel „versammeln“ (קהל) steht in den Versen 2 bis 12 siebenmal, als Verb und als „Versammlung“ (kahal). Auch „Wasser“ (majim) steht in den Versen 2 bis 13 siebenmal. Hier rottet sich das Volk zusammen, in Vers 8 soll Mosche es selbst versammeln.
 
 Schlagworte: Leitwörter
 
@@ -80,7 +75,6 @@ Schlagworte: Wunsch · Masora
 
 **Für Anfänger**
 
-- **„Redet zu dem Felsen“** (we-dibbartem el ha-sela, וְדִבַּרְתֶּם אֶל־הַסֶּלַע): Reden, nicht schlagen. In Exodus 17,6 lautete der Befehl: „Schlag an den Felsen!“
 - **„Er wird sein Wasser geben“** (we-natan memaw, וְנָתַן מֵימָיו): „Er“ ist der Fels. Es heißt „*sein* Wasser“, als hätte er es schon in sich.
 
 **Für Fortgeschrittene**
@@ -114,7 +108,6 @@ Schlagworte: Präpositionen
   - *Eine zornige, unsichere:* „Meint ihr, wir könnten …?“ Raschbam: Mosche wusste selbst nicht genau, ob das Wort genügt.
   - *Eine, die „Nein“ erwartet:* Luzzatto: „Können etwa *wir* das? Nein. Also erkennt, dass Gott es tut.“
   - *Ein Ausruf:* „Aus diesem Felsen bringen wir euch Wasser!“ So Joüon (S. 574), mit „wahrscheinlich“. Milgrom ist ähnlicher Ansicht.
-- **Das Wort „wir“:** Für Milgrom ist es das verhängnisvolle Wort, denn es schreibt das Wunder Menschen zu. **Davon hängt ab, ob Mosche Gott die Ehre gibt oder sich selbst.**
 - **„Widerspenstige“** (ha-morim, הַמֹּרִים): Von מרה, „sich auflehnen“. Luzzatto schwächt ab: Gegen ein Gebot haben sie nicht verstoßen, sie haben mit ihren Worten gereizt. Raschi nennt daneben zwei Deutungen nach dem Klang: „Narren“, nach dem Griechischen, und solche, die ihre *Lehrer belehren* wollen.
 
 Schlagworte: Fragesatz · Ausruf
@@ -140,10 +133,6 @@ Schlagworte: Fragesatz · Ausruf
 **Für Fortgeschrittene**
 
 - **„Weil … darum“** (ja'an … lachen, יַעַן … לָכֵן): Der Grund steht voran, die Folge danach (Joüon S. 600 f.). Raschi hört in *lachen* sogar einen Schwur, wie in 1 Samuel 3,14.
-- **Was war der Fehler?** Der Vers nennt nur das Ergebnis.
-  - *Das Schlagen statt des Redens:* Raschi. Raschbam nennt es einen ehrlichen Irrtum: Mosche dachte an das erste Mal.
-  - *Das Wort „wir“ in Vers 10:* Rabbenu Chananel und Milgrom. Ramban findet das am überzeugendsten unter den Vorschlägen anderer. Ibn Esra wendet gegen Erklärungen aus Mosches Worten ein: Warum wurde dann Aharon bestraft?
-- **Zweifelte Mosche?** Luzzatto: Nein, sonst hätte er das Volk nicht vor den Felsen gerufen. Gemeint ist: Ihr habt *gehandelt*, als trautet ihr mir nicht.
 - **„Ihr werdet *nicht* hineinbringen“** (lo tawi'u, לֹא תָבִיאוּ): Das Volk klagte in Vers 4, wohin sie es „gebracht“ hätten. Mit demselben Verb lautet das Urteil.
 
 Schlagworte: Begründung

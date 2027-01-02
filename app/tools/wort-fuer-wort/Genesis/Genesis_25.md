@@ -8,15 +8,11 @@
 **Für Fortgeschrittene**
 
 - **Erst jetzt oder schon früher?** „Nahm *wieder*“ eine Frau: Hirsch, Alter, Wenham. So versteht man die Verbform gewöhnlich. „*Hatte* noch genommen“: Buber-Rosenzweig, auch Hamilton erwägt es. Sein Grund: Wenn Ketura Nebenfrau war, lebte Sara wohl noch.
-- **„Frau“ oder „Nebenfrau“?** Hier heißt Ketura *ischa* (אִשָּׁה). 1 Chronik 1,32 nennt sie „Nebenfrau“ (pilegesch). Raschi zur Stelle setzt sie mit Hagar gleich und deutet den Namen als Beinamen. Der Vers selbst führt sie wie eine neue Person ein.
+- **„Frau“ oder „Nebenfrau“?** Hier heißt Ketura *ischa* (אִשָּׁה). 1 Chronik 1,32 nennt sie „Nebenfrau“ (pilegesch).
 
 Schlagworte: Namen
 
 ## Genesis 25,2
-
-**Für Anfänger**
-
-- **„Midjan“** (מִדְיָן): Der bekannteste der sechs Söhne. Mosche findet später bei den Midjanitern Zuflucht.
 
 **Für Fortgeschrittene**
 
@@ -107,10 +103,6 @@ Schlagworte: Tod und Begräbnis · Redewendung · Textvarianten
 
 ## Genesis 25,9
 
-**Für Anfänger**
-
-- **„Jizchak und Jischmael, seine Söhne“** (banaw, בָּנָיו): Der Jüngere steht zuerst. Die Söhne der Ketura werden beim Begräbnis nicht genannt.
-
 **Für Fortgeschrittene**
 
 - **Formel aus Kapitel 23:** Höhle, Feld, Efron, „der Chittiter“, „gegenüber Mamre“. Die Worte des Kaufs kehren wie in einer Urkunde wieder.
@@ -128,10 +120,6 @@ Schlagworte: Tod und Begräbnis · Redewendung · Textvarianten
 Schlagworte: Passiv · Kongruenz
 
 ## Genesis 25,11
-
-**Für Anfänger**
-
-- **„Nach dem Tod Awrahams“** (achare mot, אַחֲרֵי מוֹת): Der Segen geht weiter. „Gott segnete“ steht zwischen Awrahams Tod und Jizchaks Wohnort.
 
 **Für Fortgeschrittene**
 
@@ -208,10 +196,6 @@ Schlagworte: Übersetzungsfrage
 **Für Anfänger**
 
 - **„Er zeugte“** (holid, הוֹלִיד): Wörtlich „er ließ gebären“. Dasselbe wird in beiden Richtungen gesagt: Jizchak ist Awrahams Sohn, Awraham ist Jizchaks Vater.
-
-**Für Fortgeschrittene**
-
-- **Vater statt Söhne:** Nach der Überschrift erwartet man die Söhne. Der Vers nennt erst den Vater.
 
 Schlagworte: Toledot
 

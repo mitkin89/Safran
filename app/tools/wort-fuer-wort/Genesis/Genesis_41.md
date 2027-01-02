@@ -530,7 +530,7 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Dreißig Jahre alt“** (ben scheloschim schana, בֶּן־שְׁלֹשִׁים שָׁנָה): Wörtlich „Sohn von dreißig Jahr“ (siehe Karte „Zahlen und Alter“). In 37,2 war Josef siebzehn.
+- **„Dreißig Jahre alt“** (ben scheloschim schana, בֶּן־שְׁלֹשִׁים שָׁנָה): Wörtlich „Sohn von dreißig Jahr“ (siehe Karte „Zahlen und Alter“).
 
 **Für Fortgeschrittene**
 

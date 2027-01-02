@@ -66,7 +66,6 @@
 **Für Anfänger**
 
 - **„Schicken, ja wegschicken sollst du“** (schalleach teschallach, שַׁלֵּחַ תְּשַׁלַּח): Die Mutter kommt frei, und zwar zuerst.
-- **„Damit es dir gut geht“** (lema'an jitaw lach, לְמַעַן יִיטַב לָךְ): Gutes Leben und lange Tage verspricht die Tora auch dem, der Vater und Mutter ehrt (5,16).
 
 **Für Fortgeschrittene**
 
@@ -106,10 +105,6 @@
 **Für Anfänger**
 
 - **„Schaatnes“** (scha'atnes, שַׁעַטְנֵז): Ein fremdes Wort, sonst nur in Levitikus 19,19 (siehe dort). Nur hier wird es erklärt: Wolle und Leinen „zusammen“ (jachdaw, יַחְדָּו). Auch dieser Vers endet mit dem letzten Wort von Vers 10.
-
-**Für Fortgeschrittene**
-
-- **„Anziehen“** (tilbasch, תִלְבַּשׁ): Hoffmann grenzt das Verbot mit diesem Verb ab. Eine Decke ist nur verboten, wenn sie wärmt wie ein Kleid.
 
 ## Deuteronomium 22,12
 
@@ -191,10 +186,6 @@
 
 - **„Wahrheit war diese Sache“** (emet haja ha-dawar, אֱמֶת הָיָה הַדָּבָר): Das Hebräische sagt „Wahrheit“, wo das Deutsche „wahr“ sagt. Das Wort steht betont vorn.
 
-**Für Fortgeschrittene**
-
-- **Wann ist es „wahr“?** (emet, אֱמֶת) Raschi: erst, wenn Zeugen es bestätigen und die Frau vorher gewarnt war. Das fehlende Tuch allein genügt nicht.
-
 ## Deuteronomium 22,21
 
 **Für Anfänger**
@@ -252,7 +243,7 @@
 
 **Für Anfänger**
 
-- **„Nichts sollst du ihr tun“** (lo ta'ase dawar, לֹא־תַעֲשֶׂה דָבָר): Wörtlich „keine Sache“. Die Frau ist Opfer. Das sagt auch der Vergleich: Es ist wie bei einem Überfall, der mit Mord endet.
+- **„Nichts sollst du ihr tun“** (lo ta'ase dawar, לֹא־תַעֲשֶׂה דָבָר): Wörtlich „keine Sache“.
 
 **Für Fortgeschrittene**
 

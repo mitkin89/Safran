@@ -174,7 +174,6 @@ Schlagworte: Schabbat · Übersetzungsfrage · Omer · Textvarianten
 **Für Fortgeschrittene**
 
 - **He statt Waw** (nisko, נִסְכֹּה): „Sein“ schreibt man am Wortende sonst mit Waw, hier mit He. Nach der Masora ist das einmalig (Vatikan, hebr. Hs. 14). In Numeri 28 und 29 stehen dieselben Buchstaben mehrmals, dort aber gelesen *niska*, „*ihr* Gussopfer“.
-- **Warum zwei Zehntel?** (schene esronim, שְׁנֵי עֶשְׂרֹנִים) Zu einem Lamm gehört sonst ein Zehntel (Numeri 15,4 und 5). Raschi bemerkt: Hier ist das Mehl verdoppelt, der Wein nicht.
 
 Schlagworte: Schreibung · Masora
 
@@ -188,7 +187,6 @@ Schlagworte: Schreibung · Masora
 **Für Fortgeschrittene**
 
 - **Brot, *kali* und *karmel*** (we-lechem we-kali we-charmel, וְלֶחֶם וְקָלִי וְכַרְמֶל): *Kali* kommt von „rösten“. Es sind geröstete Körner, die Kost der Ernte in Rut 2,14. So auch Hoffmann, Buber-Rosenzweig und die NJPS. *Karmel* ist eben gereiftes, frisches Korn, siehe 2,14. Raschi verteilt die Wörter anders, ihm folgt Hirsch: *kali* ist Mehl aus gedörrtem weichem Korn, *karmel* sind die gerösteten Körner. Milgrom erkennt drei Stufen der Reife: milchige Körner röstet man, halbreife isst man frisch, trockene werden gemahlen.
-- **Zweimal „bis“** (ad, עַד): Der Vers nennt erst den Tag, dann die Darbringung. Hoffmann schließt: Der Tag gibt das neue Getreide auch dann frei, wenn kein Omer gebracht werden kann.
 
 Schlagworte: Seltene Wörter · Zeitangabe
 

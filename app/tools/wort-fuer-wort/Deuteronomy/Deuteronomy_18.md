@@ -30,7 +30,7 @@ Schlagworte: Priester und Leviten
 
 **Für Fortgeschrittene**
 
-- **„Magen“** (kewa, קֵּבָה): Als Stück vom Opfertier nur hier genannt. HALOT: der Labmagen, der vierte Magen des Rindes. Luzzatto sieht in den drei Stücken das ganze Tier vertreten: Kopf, Inneres, Glieder.
+- **„Magen“** (kewa, קֵּבָה): Als Stück vom Opfertier nur hier genannt. HALOT: der Labmagen, der vierte Magen des Rindes.
 - **Opfer oder Schlachtfleisch?** (sowche ha-sewach, זֹבְחֵי הַזֶּבַח) Hirsch und Hoffmann verstehen jedes Schlachten zum Essen. Die NJPS liest „wer ein *Opfer* darbringt“. Ebenso Tigay, denn das Hauptwort *sewach* meine sonst immer ein Opfer. **Davon hängt ab, ob die Abgabe auch daheim gilt.**
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
@@ -64,7 +64,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Wer ist „der Levit“?** (ha-lewi, הַלֵּוִי) Raschi und Raschbam: ein *Priester*. Denn er „dient“, und das steht einfachen Leviten nicht zu. Raschbam denkt an einen, dessen Abteilung gerade nicht an der Reihe ist.
+- **Wer ist „der Levit“?** (ha-lewi, הַלֵּוִי) Raschi und Raschbam: ein *Priester*. Denn er „dient“, und das steht einfachen Leviten nicht zu.
 - **Wo endet das „Wenn“?** (uwa, וּבָא) Hirsch und Hoffmann ziehen „und kommt“ noch zur Bedingung, der Hauptsatz folgt in Vers 7. Die NJPS beginnt ihn hier: „so *darf* er kommen“. Auch im ersten „kommt“ hört Joüon schon den Willen: „wenn er kommen *will*“ (S. 344).
 
 Schlagworte: Priester und Leviten
@@ -93,10 +93,6 @@ Schlagworte: Übersetzungsfrage · Ausleger
 **Für Anfänger**
 
 - **„Du sollst nicht lernen zu tun“** (lo tilmad la'asot, לֹא־תִלְמַד לַעֲשׂוֹת): In 17,19 soll der König lernen, Gott zu fürchten. Hier gibt es etwas, das man *nicht* lernen soll.
-
-**Für Fortgeschrittene**
-
-- **Verboten ist das Lernen „zum Tun“:** Raschi nimmt den Zusatz genau. Lernen, um zu verstehen und die Kinder zu warnen, ist erlaubt.
 
 ## Deuteronomium 18,10
 
@@ -243,7 +239,7 @@ Schlagworte: Prophet
 
 **Für Fortgeschrittene**
 
-- **Gilt das immer?** Raschbam schränkt ein: nur, wenn niemand umkehrt. Ninwe wurde verschont, *weil* es umkehrte. Der Prophet war darum kein Lügner.
 - **„Vor ihm“** (mimmennu, מִמֶּנּוּ): Raschi: Scheue dich nicht, gegen ihn vor Gericht zu sprechen.
 
 Schlagworte: Prophet · Recht
+

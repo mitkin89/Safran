@@ -74,7 +74,7 @@ Schlagworte: Suffix
 
 **Für Fortgeschrittene**
 
-- **„*Deine Magd*“:** In Vers 3 war Hagar Awram „zur Frau“ gegeben. Er nennt sie wieder Sarajs Magd. „In deiner Hand“ heißt: in deiner Gewalt.
+- **„In deiner Hand“:** Das heißt: in deiner Gewalt.
 
 Schlagworte: Leitwort
 
@@ -205,7 +205,7 @@ Schlagworte: Gottesname · Wortspiel · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Beer Lachaj Ro'i“** (בְּאֵר לַחַי רֹאִי): „Brunnen des Lebendigen, der mich sieht“. Dort wohnt später Jizchak (25,11).
+- **„Beer Lachaj Ro'i“** (בְּאֵר לַחַי רֹאִי): „Brunnen des Lebendigen, der mich sieht“.
 - **„Man nannte“** (kara, קָרָא): Wörtlich „er nannte“, ohne dass gesagt wird, wer. So sagt das Hebräische „man“.
 
 **Für Profis**

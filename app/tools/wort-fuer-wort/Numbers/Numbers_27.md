@@ -31,7 +31,6 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Wozu gehört „in seiner Sünde starb er“?** (ki we-chet'o met, כִּי בְחֶטְאוֹ מֵת) Meist zieht man es zum Vorigen: nicht mit Korach, *sondern* für die eigene Sünde. Raschi: Er hat niemanden mitgerissen. Ibn Esra überliefert von Jehuda ha-Lewi eine andere Teilung: „*Um seiner Sünde willen* starb er und hatte keine Söhne.“ Dann ist die Sünde der Grund für das fehlende Erbe. Ibn Esra hält das für nicht abwegig. **Davon hängt ab, ob der Satz den Vater entlastet oder sein Unglück erklärt.**
-- **Welche Sünde?** Luzzatto denkt an die Schuld der ganzen Generation, die in der Wüste sterben musste. Raschi nennt zwei Meinungen: Er war der Holzsammler vom Schabbat (Rabbi Akiwa) oder einer von denen, die eigenmächtig hinaufzogen (Rabbi Schimon).
 
 Schlagworte: Satzbau · Streitfrage
 
@@ -123,7 +122,6 @@ Schlagworte: Wortbedeutung
 **Für Anfänger**
 
 - **„Auf diesen Berg der Awarim“** (har ha-Awarim, הַר הָעֲבָרִים): In dem Namen steckt „hinübergehen“ (עבר). Gerade das darf Mosche nicht.
-- **„Sieh“** (u-re'e, וּרְאֵה): Im nächsten Vers kommt das Verb gleich wieder. Sehen ist alles, was ihm bleibt.
 
 **Für Fortgeschrittene**
 
@@ -224,7 +222,7 @@ Schlagworte: Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **Das kleine „von“:** Raschi hört es genau: „*von* deiner Hoheit, nicht deine ganze“. Er denkt an Mosches strahlendes Gesicht und führt den Satz der Weisen an: Mosches Gesicht war wie die Sonne, das Jehoschuas wie der Mond. Ibn Esra versteht es nüchtern: Erweise ihm vor allen Ehre, dann tun sie es auch. Auch in 11,17 wird etwas „von“ Mosche genommen und auf andere gelegt.
+- **Das kleine „von“:** Raschi hört es genau: „*von* deiner Hoheit, nicht deine ganze“. Ibn Esra versteht es nüchtern: Erweise ihm vor allen Ehre, dann tun sie es auch. Auch in 11,17 wird etwas „von“ Mosche genommen und auf andere gelegt.
 
 Schlagworte: Wortbedeutung
 

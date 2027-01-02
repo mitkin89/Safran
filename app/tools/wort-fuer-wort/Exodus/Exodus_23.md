@@ -26,7 +26,7 @@ Schlagworte: Übersetzungsfrage · Recht
 
 - **Zweimal dieselbe Wurzel** (lintot, לִנְטֹת; lehattot, לְהַטֹּת): Beide kommen von נטה, „neigen“. Im Kal neigt man *sich*, im Hifil *beugt* man etwas, hier das Recht. Das Wort „Recht“ fehlt und muss ergänzt werden. Wer sich der Menge zuneigt, verbiegt das Urteil.
 - **Die Mehrheit: Warnung oder Regel?** Die Weisen lesen das Ende für sich: „nach der Mehrheit soll man neigen“. Daraus lernen sie, dass die Mehrheit der Richter entscheidet. Raschi zur Stelle berichtet das und sagt offen, der Wortlaut füge sich dem nicht glatt. Er erklärt nach dem einfachen Sinn: Beugen viele das Recht, geh nicht mit, nur weil sie viele sind. Ebenso Raschbam. **Davon hängt ab, ob der letzte Teil verbietet oder gebietet.** Sarna hört in *rabbim* zuerst „Große, Mächtige“. Dann stünde der „Arme“ in Vers 3 als Gegenstück daneben.
-- **„Streit“ ohne Jod** (riw, רִב): So geschrieben kann man auch *raw* lesen, „der Oberste“. Die Weisen leiten daraus ab: Man widerspricht dem Obersten nicht. Darum stimmen die Jüngeren zuerst ab.
+- **„Streit“ ohne Jod** (riw, רִב): So geschrieben kann man auch *raw* lesen, „der Oberste“. Die Weisen leiten daraus ab: Man widerspricht dem Obersten nicht.
 - **Übersetzungen:** Warnung vor der *Mehrheit*: Buber-Rosenzweig, Alter, Propp. Warnung vor den *Mächtigen*: die NJPS, passend zum „Armen“ in Vers 3. Am Ende die *Regel*, dass die Mehrheit den „Ausschlag“ gibt: Targum Onkelos, Hirsch.
 
 Schlagworte: Übersetzungsfrage · Recht · Wortspiel
@@ -147,10 +147,6 @@ Schlagworte: Fremder
 
 - **„Du sammelst ein“** (we-asafta, וְאָסַפְתָּ): Raschi zur Stelle: ins Haus bringen. Davon kommt der Name „Fest der Einsammlung“ in Vers 16.
 - **„Ihren Ertrag“** (tewu'atah, תְּבוּאָתָהּ): In dem Wort steckt „kommen“: was hereinkommt. „Ihren“ meint das Land, das im Hebräischen weiblich ist.
-
-**Für Fortgeschrittene**
-
-- **Sechs und sieben:** „Sechs Jahre“ hier, „sechs Tage“ in Vers 12, „sechs Jahre“ beim Knecht in 21,2. Jedes Mal bringt das Siebte Ruhe oder Freiheit.
 
 ## Exodus 23,11
 
@@ -274,7 +270,7 @@ Schlagworte: Pessach
 **Für Fortgeschrittene**
 
 - **Das „Erste“ oder das „Beste“?** (reschit, רֵאשִׁית) Das Wort kommt von „Kopf“ und kann beides heißen. HALOT, Luzzatto und Cassuto verstehen „das Beste“, ebenso Alter und die NJPS. Beim „Ersten“ oder „Anfang“ bleiben Hirsch und Buber-Rosenzweig.
-- **„In der Milch seiner Mutter“** (ba-chalew immo, בַּחֲלֵב אִמּוֹ): Der Satz steht wörtlich gleich in 34,26 und Deuteronomium 14,21, nie mit einer Begründung. Raschi zur Stelle: *Gedi* allein ist jedes junge Tier, auch Kalb und Lamm. Sonst stünde „Ziegenböcklein“, wie in Genesis 38,17. Die drei Stellen verbieten nacheinander Essen, Nutzen und Kochen. Raschbam sucht den Grund in der Sitte: Es sei gierig, die Milch der Mutter mit dem Jungen zu essen. Er vergleicht das Vogelnest.
+- **„In der Milch seiner Mutter“** (ba-chalew immo, בַּחֲלֵב אִמּוֹ): Der Satz steht wörtlich gleich in 34,26 und Deuteronomium 14,21, nie mit einer Begründung. Raschi zur Stelle: *Gedi* allein ist jedes junge Tier, auch Kalb und Lamm. Sonst stünde „Ziegenböcklein“, wie in Genesis 38,17.
 - **Übersetzungen:** „Zicklein“: Alter, Propp, NJPS. „Lamm“ (ἄρνα): Septuaginta. „Tierfleisch“, nach der Auslegung der Weisen: Hirsch. „Esst nicht Fleisch mit Milch“: Targum Onkelos.
 
 **Für Profis**
@@ -469,7 +465,6 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Vier Richtungen:** Raschbam verteilt sie: Schilfmeer im Osten, Meer der Philister, also das Mittelmeer, im Westen, Wüste im Süden, Strom im Norden.
 - **„Du vertreibst sie“** (we-geraschtamo, וְגֵרַשְׁתָּמוֹ): Die Endung *-mo* für „sie“ ist alt und dichterisch. So steht sie im Lied am Meer in 15,17. Der samaritanische Text hat die gewöhnliche Form. Zur Septuaginta siehe unten.
 
 **Für Profis**

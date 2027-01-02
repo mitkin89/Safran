@@ -6,7 +6,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Und zu Elasar“** (we-el El'asar, וְאֶל אֶלְעָזָר): Er steht dort, wo bei der ersten Zählung sein Vater Aharon stand (1,3). Hat Gott zu ihm selbst gesprochen? Ibn Esra versteht: durch Mosche. Milgrom nimmt den Satz wörtlich.
+- **„Und zu Elasar“** (we-el El'asar, וְאֶל אֶלְעָזָר): Hat Gott zu ihm selbst gesprochen? Ibn Esra versteht: durch Mosche. Milgrom nimmt den Satz wörtlich.
 
 Schlagworte: Satzbau
 
@@ -51,7 +51,7 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Ein Buchstabe vorn, einer hinten:** Der Artikel ist ein He, die Endung ein Jod. Raschi hört darin zwei Buchstaben des Gottesnamens. Gott bezeugt damit, dass diese Familien wirklich von ihren Vätern abstammen.
+- **Ein Buchstabe vorn, einer hinten:** Der Artikel ist ein He, die Endung ein Jod.
 
 Schlagworte: Namen
 
@@ -134,7 +134,7 @@ Schlagworte: Textzeugen · Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **Lücke oder Absicht?** Die Septuaginta ergänzt „nach ihrer Musterung“ (ἐκ τῆς ἐπισκέψεως αὐτῶν). Der Netziv lässt die Lücke sprechen: Die Plage habe die Ordnung des Stammes zerstört.
+- **Lücke:** Die Septuaginta ergänzt „nach ihrer Musterung“ (ἐκ τῆς ἐπισκέψεως αὐτῶν).
 
 ## Numeri 26,15
 
@@ -232,10 +232,6 @@ Schlagworte: Textzeugen · Wortbedeutung
 
 - **„Menasche und Efrajim“** (Menasche we-Efrajim, מְנַשֶּׁה וְאֶפְרָיִם): In Kapitel 1 stand Efrajim zuerst (1,32–35), wie Jaakow es in Genesis 48,20 festgelegt hatte. Hier geht der ältere Bruder voran.
 
-**Für Fortgeschrittene**
-
-- **Warum der Wechsel?** Ibn Esra rechnet nach: Am Sinai war Efrajim um 8.300 Mann größer, jetzt ist es Menasche um 20.200. Die Reihenfolge folgt nach ihm der Zahl.
-
 ## Numeri 26,29
 
 **Für Anfänger**
@@ -311,10 +307,6 @@ Schlagworte: Namen
 
 - **Achiram** (אֲחִירָם): „Mein Bruder ist erhaben“. In Genesis 46,21 steht kürzer *Echi*. Raschi denkt beim „Bruder“ an Josef: Nach ihm sei der Mann benannt, weil Josef Binjamins Bruder war und höher stand als er.
 
-**Für Fortgeschrittene**
-
-- **Nur noch fünf:** Genesis 46,21 zählt zehn Namen für Binjamin. Raschi schließt daraus, dass fünf Sippen fehlen. Einen Achiram gab es auch außerhalb Jisraels: So hieß ein König von Byblos.
-
 ## Numeri 26,39
 
 **Für Anfänger**
@@ -375,10 +367,6 @@ Schlagworte: Namen
 
 - **Serach, Tochter Aschers** (בַּת אָשֵׁר שָׂרַח): Anders geschrieben als der Männername Serach in Vers 13 und 20: hier mit Sin, dort mit Sajin. Der Vers nennt nur ihren Namen, keine Sippe.
 
-**Für Fortgeschrittene**
-
-- **Warum steht sie hier?** Raschi: Sie lebte noch. Luzzatto gibt Ramban wieder, der einer Fassung des Targum Onkelos folgt: Sie war eine Tochter von Aschers Frau aus anderer Ehe und erbte eigenes Land.
-
 ## Numeri 26,47
 
 **Für Anfänger**
@@ -401,7 +389,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Die Sippen Naftalis nach ihren Sippen“** (mischpechot … le-mischpechotam, מִשְׁפְּחֹת נַפְתָּלִי לְמִשְׁפְּחֹתָם): Das Wort steht doppelt, wie bei Dan in Vers 42. Das zweite sagt: Sippe für Sippe. Naftali hat 8.000 Mann weniger als in 1,43.
+- **„Die Sippen Naftalis nach ihren Sippen“** (mischpechot … le-mischpechotam, מִשְׁפְּחֹת נַפְתָּלִי לְמִשְׁפְּחֹתָם): Das Wort steht doppelt, wie bei Dan in Vers 42. Das zweite sagt: Sippe für Sippe.
 
 ## Numeri 26,51
 

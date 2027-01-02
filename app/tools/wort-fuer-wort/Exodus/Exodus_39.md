@@ -407,8 +407,8 @@ Schlagworte: Licht
 
 **Für Fortgeschrittene**
 
-- **Noch einmal die Schöpfung:** In Genesis 1,31 heißt es: „Gott *sah* alles, was er *gemacht* hatte, *und siehe*, es war sehr gut.“ Dieselben drei Wörter stehen hier, darauf achtet Cassuto. Dann folgt „er segnete sie“ (wajewarech otam, וַיְבָרֶךְ אֹתָם), genau wie in Genesis 1,22 und 1,28. Ein Unterschied bleibt: Gott sieht sein eigenes Werk. Mosche sieht das der anderen und misst es am Gebot. An der Stelle von „sehr gut“ steht „wie der EWIGE geboten hatte“.
-- **Was er sagte,** steht nicht im Vers. Raschi führt den Segen an: „Möge die Schechina auf dem Werk eurer Hände ruhen.“ A. B. Ehrlich (bei Propp) versteht „segnen“ hier als „danken“. Propp zieht den Segen vor.
+- **Noch einmal die Schöpfung:** In Genesis 1,31 heißt es: „Gott *sah* alles, was er *gemacht* hatte, *und siehe*, es war sehr gut.“ Dieselben drei Wörter stehen hier, darauf achtet Cassuto. Dann folgt „er segnete sie“ (wajewarech otam, וַיְבָרֶךְ אֹתָם), genau wie in Genesis 1,22 und 1,28.
+- **Was er sagte,** steht nicht im Vers. A. B. Ehrlich (bei Propp) versteht „segnen“ hier als „danken“. Propp zieht den Segen vor.
 
 Schlagworte: Schöpfung · Segen
 

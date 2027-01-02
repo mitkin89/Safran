@@ -111,7 +111,7 @@ Schlagworte: Seltenes Wort · Wortbildung
 
 **Für Anfänger**
 
-- **„Der sie trägt“** (ha-nosse otam, הַנּוֹשֵׂא אוֹתָם): Von נשׂא, „heben, tragen“. Tragen wiegt schwerer als Berühren: Wer trägt, muss auch die Kleider waschen.
+- **„Der sie trägt“** (ha-nosse otam, הַנּוֹשֵׂא אוֹתָם): Von נשׂא, „heben, tragen“.
 
 **Für Fortgeschrittene**
 
@@ -366,7 +366,6 @@ Schlagworte: Bezugswort · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Wenn sie rein geworden ist“** (im tahara, אִם־טָהֲרָה): Das Perfekt blickt auf etwas Abgeschlossenes: Die Blutung *hat* aufgehört. Erst danach beginnt das Zählen, und am Ende steht: „dann *wird* sie rein“ (tithar, תִּטְהָר). „Rein“ hat also zwei Bedeutungen wie in Vers 13.
-- **Was hier fehlt:** Vom Bad ist nicht die Rede. Beim Mann verlangte Vers 13 „lebendiges Wasser“. Nach den Weisen genügt hier ein gewöhnliches Tauchbad. Hoffmann nennt als Stütze die Worte „*danach* wird sie rein“ (we-achar tithar, וְאַחַר תִּטְהָר), die sonst überflüssig wären.
 
 Schlagworte: Wortbedeutung
 

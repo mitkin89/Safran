@@ -91,7 +91,7 @@ Schlagworte: Zeitangabe · Leitwort · Textvarianten
 **Für Anfänger**
 
 - **„Der Erstgeborene“** (bechor, בְּכוֹר): Viermal in diesem Vers, von Pharaos Sohn bis zum Vieh. „Von … bis“ (min … ad) meint alle dazwischen.
-- **„Hinter der Handmühle“** (achar ha-rechajim, אַחַר הָרֵחָיִם): Das Wort steht in der Zweizahl, denn die Mühle besteht aus zwei Steinen. Mahlen war die niedrigste Arbeit.
+- **„Hinter der Handmühle“** (achar ha-rechajim, אַחַר הָרֵחָיִם): Das Wort steht in der Zweizahl, denn die Mühle besteht aus zwei Steinen.
 
 **Für Fortgeschrittene**
 

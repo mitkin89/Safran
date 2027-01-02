@@ -80,7 +80,6 @@ Schlagworte: Eid · Seltene Wörter
 
 - **Endlich der Hauptsatz** (we-haja ki je'scham, וְהָיָה כִי־יֶאְשַׁם): „Und es soll sein, wenn er schuldig ist“ nimmt die lange Kette der „Wenn“-Sätze noch einmal auf. Mit „so bekenne er“ beginnt das, was zu tun ist.
 - **Was wird bekannt?** (ascher chata aleha, אֲשֶׁר חָטָא עָלֶיהָ) Das Verb verlangt eine bestimmte Tat: „das, worin er gesündigt hat“. Milgrom beobachtet, dass in der Tora immer dabeisteht, *was* bekannt wird. In späten Büchern kann „bekennen“ allein stehen.
-- **Wann?** (we-hitwadda, וְהִתְוַדָּה) Luzzatto: beim Aufstützen der Hand auf das Tier. Weil das bei Vögeln und Mehl wegfällt, steht das Bekennen hier vorweg. Milgrom liest die Reihenfolge wörtlich: erst bekennen, dann opfern.
 
 **Für Profis**
 
@@ -121,7 +120,6 @@ Schlagworte: Opfer · Schuld · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Seinen *ascham*, den er gesündigt hat“** (aschamo ascher chata, אֲשָׁמוֹ אֲשֶׁר חָטָא): Man sündigt keine Buße. Gemeint ist: „als Buße *für* seine Sünde“. In Vers 11 steht dieselbe Kürze bei *korban*.
-- **Warum zwei Vögel?** (echad le-chattat we-echad le-ola, אֶחָד לְחַטָּאת וְאֶחָד לְעֹלָה) Beim Sündopfer aus dem Vieh kommt das Fett auf den Altar, das Fleisch bekommt der Priester. Der Vogel wird nicht so geteilt. Darum ist nach Ibn Esra und Luzzatto der eine Vogel für den Altar da, der andere für den Priester.
 
 Schlagworte: Bild · Opfer
 
@@ -129,7 +127,6 @@ Schlagworte: Bild · Opfer
 
 **Für Anfänger**
 
-- **„Den für das Sündopfer zuerst“** (et ascher la-chattat rischona, אֶת־אֲשֶׁר לַחַטָּאת רִאשׁוֹנָה): Raschi vergleicht: Erst tritt der Fürsprecher ein, dann folgt das Geschenk.
 - **„Er kneift ab“** (u-malak, וּמָלַק): Siehe 1,15.
 
 **Für Fortgeschrittene**
@@ -225,7 +222,6 @@ Schlagworte: Opfer · Wortbedeutung · Geld
 
 **Für Fortgeschrittene**
 
-- **Fünftel wovon?** (chamischito, חֲמִישִׁתוֹ) Schon die Weisen stritten darüber. Bei 20 Schekel Schaden rechnet der eine ein Fünftel des *Schadens*: 4, zusammen 24. Der andere rechnet ein Fünftel der *ganzen Zahlung*: 5, zusammen 25. So wurde entschieden (Hoffmann).
 - **„Was er vom Heiligen gesündigt hat“** (ascher chata min ha-kodesch, אֲשֶׁר חָטָא מִן־הַקֹּדֶשׁ): *Chata* heißt „verfehlen“. Hier ist gemeint, was dem Heiligtum durch ihn fehlt. Hoffmann übersetzt „veruntreut“.
 - **Was gibt er dem Priester?** (we-natan oto, וְנָתַן אֹתוֹ) „Es“ oder „ihn“. Nach dem Satzbau sind es Betrag und Fünftel. Raschbam denkt an den Widder aus Vers 15.
 

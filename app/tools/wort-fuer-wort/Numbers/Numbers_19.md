@@ -176,7 +176,6 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Vom Schwert Durchbohrter“** (chalal cherew, חֲלַל־חֶרֶב): *Chalal* heißt eigentlich „durchbohrt“ und ist zum Nomen geworden: „Opfer des Schwertes“. Die Verbindung gibt die Ursache an (Joüon S. 439).
-- **Warum neben dem „Toten“ auch der Erschlagene?** Ramban vergleicht die Tiere: Ein geschlachtetes ist rein, ein verendetes nicht. Beim Menschen gilt dieser Unterschied nicht.
 
 ## Numeri 19,17
 
@@ -225,10 +224,6 @@ Schlagworte: Piel
 - **Umgekehrte Reihenfolge:** In Vers 13 kommt zuerst das Vergehen, dann die Strafe. Hier steht die Strafe vorn, und „denn“ (ki, כִּי) liefert den Grund nach. So beobachtet es Milgrom. Die Weisen beziehen „Wohnung“ auf das Zelt und „Heiligtum“ auf den späteren Tempel.
 
 ## Numeri 19,21
-
-**Für Anfänger**
-
-- **„Wer das Wasser sprengt“** (masse me ha-nidda, מַזֵּה מֵי־הַנִּדָּה): Das Wasser macht den Unreinen rein und den, der damit umgeht, unrein. Das hat schon die Weisen beschäftigt.
 
 **Für Fortgeschrittene**
 

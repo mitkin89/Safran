@@ -261,7 +261,7 @@ Schlagworte: Namen
 **Für Anfänger**
 
 - **„Er gelobte ein Gelübde“** (wajiddar jaakow neder, וַיִּדַּר יַעֲקֹב נֶדֶר): Zweimal dieselbe Wurzel, wie im Deutschen. Es ist das erste Gelübde, das so heißt.
-- **Gottes Worte aus Vers 15:** „Mit mir sein“, „behüten“ und „zurückkehren“ sind Gottes eigene Worte. Brot und Kleidung fügt Jaakow hinzu.
+- **Gottes Worte aus Vers 15:** „Mit mir sein“, „behüten“ und „zurückkehren“ sind Gottes eigene Worte.
 
 **Für Fortgeschrittene**
 

@@ -78,7 +78,6 @@ Schlagworte: Textvarianten
   - *Sie beten:* Targum Onkelos, Peschitta. Die Septuaginta sagt „die *fasteten*“ (αἳ ἐνήστευσαν; siehe unten).
   - *Scharen von Kindern:* Raschi hört *zewa'ot*. Diese Frauen brachten sie in Mizrajim zur Welt.
   - **Davon hängt ab, ob der Vers eine Versammlung meint oder ein Amt der Frauen.**
-- **Welches Zelt?** Die Wohnung steht noch nicht. Luzzatto und Cassuto denken an das Zelt, das Mosche in 33,7 außerhalb des Lagers aufschlug. Es hieß auch „Zelt der Begegnung“.
 
 **Für Profis**
 
@@ -210,10 +209,6 @@ Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 
 - **„Bezalel … machte“** (asa, עָשָׂה): Der Satz blickt zurück: „Bezalel *hatte* gemacht“ (siehe Karte „Das Subjekt vor dem Verb“).
 
-**Für Fortgeschrittene**
-
-- **„Was der EWIGE *dem Mosche* geboten hatte“:** Raschi zur Stelle achtet auf den Wortlaut. Es heißt nicht: was *Mosche ihm* geboten hatte. Bezalel traf also auch dort Gottes Auftrag, wo Mosche ihn anders weitergab.
-
 ## Exodus 38,23
 
 **Für Anfänger**
@@ -233,7 +228,7 @@ Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Gold der *tenufa*“** (sehaw ha-tenufa, זְהַב הַתְּנוּפָה): *Tenufa* kommt von „schwingen“ oder „hochheben“ (29,24). Hier ist es einfach die geweihte Gabe, wie in 35,22.
-- **Die Rechnung:** Ein Talent hat 3000 Schekel. Das ergibt sich aus Vers 25 und 26. Beim Gold sind es zusammen 87 730 Schekel. Alter versteht anders: „29 Talente *oder* 730 Schekel“, dasselbe Gewicht in der bekannteren Einheit. Dann wäre ein Talent aber nur etwa 25 Schekel schwer.
+- **Die Rechnung:** Beim Gold sind es zusammen 87 730 Schekel. Alter versteht anders: „29 Talente *oder* 730 Schekel“, dasselbe Gewicht in der bekannteren Einheit.
 
 ## Exodus 38,25
 
@@ -250,12 +245,11 @@ Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Ein *beka*“** (beka, בֶּקַע): Von „spalten“ (בקע), also „das Abgespaltene, die Hälfte“. Der Vers erklärt das Wort gleich selbst: „die Hälfte des Schekels“. Es steht nur noch in Genesis 24,22, dort wiegt Riwkas Ring ein *beka*. Man hat Gewichtssteine mit diesem Namen gefunden, sie wiegen um 6 Gramm.
+- **„Ein *beka*“** (beka, בֶּקַע): Von „spalten“ (בקע), also „das Abgespaltene, die Hälfte“. Der Vers erklärt das Wort gleich selbst: „die Hälfte des Schekels“. Es steht nur noch in Genesis 24,22, dort wiegt Riwkas Ring ein *beka*.
 - **„Auf den Kopf“** (la-gulgolet, לַגֻּלְגֹּלֶת): *Gulgolet* ist der Schädel, so in Richter 9,53. Beim Zählen heißt es „pro Kopf“, wie beim Manna in 16,16.
 
 **Für Fortgeschrittene**
 
-- **Die Rechnung geht auf:** 603 550 Männer geben je einen halben Schekel. Das sind 301 775 Schekel. Zieht man die 1775 aus Vers 25 ab, bleiben 300 000 für hundert Talente. So weiß man, dass ein Talent 3000 Schekel hat. So rechnen auch Raschi und Raschbam. Dieselbe Zahl von Männern nennt Numeri 1,46.
 - **Neu gegenüber 30,13:** Dort hieß es nur „die Hälfte des Schekels“. Zu „wer hinübergeht zu den Gemusterten“ siehe dort.
 
 Schlagworte: Maße · Zahlen

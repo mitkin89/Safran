@@ -26,19 +26,11 @@
 
 - **„Jissachar“** (יִשָּׂשכָר): Geschrieben stehen zwei Buchstaben ש, gelesen wird nur der erste, als s. Der zweite hat keinen Vokal.
 
-**Für Fortgeschrittene**
-
-- **Binjamin neben den Söhnen Leas:** Er ist Rachels Sohn. Sein Bruder Josef fehlt in der Reihe. Vers 5 sagt, warum: Er war schon in Mizrajim.
-
 ## Exodus 1,4
 
 **Für Anfänger**
 
 - **Zwei Paare:** „Dan *und* Naftali, Gad *und* Ascher“. Das erste Paar sind die Söhne Bilhas, das zweite die Söhne Silpas.
-
-**Für Fortgeschrittene**
-
-- **Die Reihenfolge der Mütter:** Lea, Rachel, Bilha, Silpa. So ordnet auch Genesis 35,23–26. Es ist also nicht die Reihenfolge der Geburt.
 
 ## Exodus 1,5
 
@@ -219,7 +211,6 @@ Schlagworte: Wortwahl
 - **Ein *et* ohne Verb** (et kol awodatam, אֵת כָּל־עֲבֹדָתָם):
   - *Zusammenfassung:* „*kurz*, all ihre Arbeit“, so Joüon (S. 417), Buber-Rosenzweig, Alter, Propp.
   - *„Samt“:* Raschbam. Dann kommt zur Feldarbeit noch weitere Arbeit hinzu.
-- **Siebenmal Zwang:** In den Versen 13 und 14 steht die Wurzel „arbeiten“ fünfmal, „Härte“ zweimal. Cassuto hört das wie Hammerschläge.
 
 Schlagworte: Leitwort · Satzbau
 
@@ -273,7 +264,6 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **Mehr als Nichtstun:** Die Form kann auch „am Leben *erhalten*“ bedeuten. Darauf stützt sich der Midrasch, den Raschi zur Stelle anführt: Sie versorgten die Kinder mit Wasser und Nahrung.
-- **„Den Gott“** (ha-elohim, הָאֱלֹהִים): Gottesfurcht ist in der Genesis auch von Menschen außerhalb Jisraels zu erwarten, so in Genesis 20,11. Luzzatto folgert: Das Wort beweist nicht, dass die Hebammen Jisraelitinnen waren.
 
 Schlagworte: Wortspiel
 

@@ -58,7 +58,7 @@ Schlagworte: Textvarianten
   - **Davon hängt ab, ob Aharon das Bild selbst gestaltet oder nur das Gold einsammelt.**
 - **„Diese sind deine Götter“** (elle elohecha, אֵלֶּה אֱלֹהֶיךָ): Ein Kalb, aber Fürwort und Verb stehen in der Mehrzahl. Nechemja 9,18 erzählt denselben Ausruf in der Einzahl. In 1 Könige 12,28 kehrt er fast wörtlich wieder, dort bei *zwei* Kälbern. Raschi achtet auf „*deine*“ statt „unsere“: Hier sprächen Fremde, die mitzogen, zu Jisrael.
 - **Übersetzungen:** „Dein Gott“: Peschitta, NJPS. „Götter“: Septuaginta (θεοί), Hirsch, Buber-Rosenzweig, Alter. Propp vermutet hinter der Mehrzahl eine Absicht: Die Bibel lasse Götzendiener so reden, auch wenn sie nur ein Bild meinen.
-- **Gegossen oder überzogen?** Propp sagt „metallenes Kalb“ statt „gegossenes“. Er denkt wie Cassuto an Holz, das mit Gold überzogen war. Dann konnte Mosche es in Vers 20 verbrennen.
+- **Gegossen oder überzogen?** Propp sagt „metallenes Kalb“ statt „gegossenes“. Er denkt wie Cassuto an Holz, das mit Gold überzogen war.
 
 **Für Profis**
 
@@ -73,7 +73,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Mehrzahl · Textvarianten
 
 **Für Anfänger**
 
-- **„Ein Fest für den EWIGEN“** (chag la-, חַג לַיהוָה): Aharon nennt den Gottesnamen, nicht das Kalb. „Morgen“ (machar, מָחָר) schiebt das Fest auf. Raschi zur Stelle: vielleicht käme Mosche noch rechtzeitig.
+- **„Ein Fest für den EWIGEN“** (chag la-, חַג לַיהוָה): Aharon nennt den Gottesnamen, nicht das Kalb.
 
 **Für Fortgeschrittene**
 
@@ -231,7 +231,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 
 **Für Fortgeschrittene**
 
-- **Umständlich mit Absicht:** Zweimal „beschrieben“ (ketuwim, כְּתֻבִים), zweimal die beiden Seiten. Die Erzählung hält an, kurz bevor die Tafeln zerbrechen. Raschi zur Stelle: Die Schrift war von beiden Seiten lesbar, ein Wunder.
+- **Umständlich mit Absicht:** Zweimal „beschrieben“ (ketuwim, כְּתֻבִים), zweimal die beiden Seiten. Die Erzählung hält an, kurz bevor die Tafeln zerbrechen.
 
 ## Exodus 32,16
 
@@ -306,8 +306,7 @@ Schlagworte: Leitwort · Schreibung
 
 **Für Fortgeschrittene**
 
-- **Verbrennen und zermahlen?** Gold brennt nicht. Cassuto denkt an einen Kern aus Holz. Nach Sarna gehört diese Reihe von Verben zu einem festen Bild für völlige Vernichtung.
-- **Wozu das Trinken?** Raschi und Raschbam vergleichen die Frau unter Verdacht in Numeri 5: Das Wasser soll die Schuldigen erkennen lassen. Dort steht dasselbe Verb „trinken lassen“ (5,24).
+- **Verbrennen und zermahlen?** Gold brennt nicht. Nach Sarna gehört diese Reihe von Verben zu einem festen Bild für völlige Vernichtung.
 
 Schlagworte: Wortwahl
 

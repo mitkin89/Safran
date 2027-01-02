@@ -170,7 +170,7 @@ Schlagworte: Redewendung
 
 **Für Fortgeschrittene**
 
-- **Ein neues Subjekt:** Hier wird zum ersten Mal erzählt, was in 4,21 angekündigt war: Gott selbst handelt an Pharaos Herz. Bis zur fünften Plage war es das Herz oder Pharao selbst. Der Schluss passt dazu. Zum gewohnten „wie der EWIGE geredet hatte“ kommt „*zu Mosche*“ hinzu. Alter bemerkt die Stelle: Eben sind die Zauberer ausgefallen, auf die sich Pharao stützte.
+- **Ein neues Subjekt:** Hier wird zum ersten Mal erzählt, was in 4,21 angekündigt war: Gott selbst handelt an Pharaos Herz. Bis zur fünften Plage war es das Herz oder Pharao selbst. Der Schluss passt dazu. Zum gewohnten „wie der EWIGE geredet hatte“ kommt „*zu Mosche*“ hinzu.
 
 Schlagworte: Leitwort · Stammformen
 
@@ -222,7 +222,7 @@ Schlagworte: Zeitformen · Übersetzungsfrage
 
 - **„Stehen lassen“ oder „hinstellen“?** Das Verb kann beides heißen. Der Zusammenhang spricht für „bestehen lassen“: Vers 15 sagte, dass Pharao schon tot sein könnte. So HALOT mit 1 Könige 15,4, wo Gott Jerusalem „bestehen lässt“, und die meisten Übersetzungen. Pharao lebt also nicht, weil er stark ist, sondern weil er noch etwas sehen soll.
 - **Wer zeigt, wer erzählt?** (har'otecha, הַרְאֹתְךָ; sapper, סַפֵּר): Beide Infinitive nennen kein Subjekt. Beim ersten ist Gott gemeint: „damit *ich* dir zeige“ (Waltke S. 603). Beim zweiten ist es ein allgemeines „man“ (Joüon S. 409). So wechselt der Blick vom König zu allen, die davon hören.
-- **„Auf der ganzen Erde“** (be-chol ha-arez, בְּכָל־הָאָרֶץ): *Arez* könnte auch „Land“ heißen. Alter und Propp verstehen hier die Erde. In 5,2 kannte Pharao den Namen nicht. Am Ende sollen ihn alle kennen.
+- **„Auf der ganzen Erde“** (be-chol ha-arez, בְּכָל־הָאָרֶץ): *Arez* könnte auch „Land“ heißen. Alter und Propp verstehen hier die Erde.
 
 **Für Profis**
 
@@ -375,7 +375,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **Ein stiller Satz:** Ort und Ausnahme stehen vorn, das Verb erst fast am Ende. Kein Handelnder, kein „alles“ mehr. Cassuto zählt: Nach fünfmal „Land Mizrajim“ und einmal „zur Erde“ ist Goschen das siebte, wie der Ruhetag nach sechs Tagen.
+- **Ein stiller Satz:** Ort und Ausnahme stehen vorn, das Verb erst fast am Ende. Kein Handelnder, kein „alles“ mehr.
 
 ## Exodus 9,27
 

@@ -293,10 +293,6 @@ Schlagworte: Schuld · Satzbau
 
 ## Numeri 18,26
 
-**Für Anfänger**
-
-- **„Einen Zehnten vom Zehnten“** (ma'aser min ha-ma'aser, מַעֲשֵׂר מִן־הַמַּעֲשֵׂר): Auch wer empfängt, gibt ab. Vom Zehnten bekommt der Priester wieder ein Zehntel.
-
 **Für Fortgeschrittene**
 
 - **Wie viel genau?** Luzzatto warnt vor einem Missverständnis in deutschen Übersetzungen. Gemeint ist ein volles Zehntel von dem, was die Leviten empfangen, nicht ein Hundertstel davon.
@@ -359,4 +355,4 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Zusage oder Verbot?** (lo techallelu, לֹא תְחַלְּלוּ) Dreimal „nicht“, dreimal dieselbe Verbform. „Ihr tragt keine Sünde“ ist eine Zusage. „Ihr sollt nicht entweihen“ ist ein Verbot, und „ihr sollt nicht sterben“ nennt den Zweck: *damit* ihr nicht sterbt. Raschi dreht beides um und gewinnt die Warnung: Hebt ihr nichts ab, tragt ihr Sünde. Entweiht ihr, sterbt ihr.
-- **Womit entweiht man?** Ibn Esra: wenn die Leviten essen, bevor sie den heiligen Teil abgegeben haben. Raschbam: wenn man die Gaben unrein isst.
+

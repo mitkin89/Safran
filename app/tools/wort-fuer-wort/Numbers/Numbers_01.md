@@ -97,7 +97,6 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Für die Söhne Josefs“** (liwne Josef, לִבְנֵי יוֹסֵף): Nur Josef steht für zwei Stämme. Weil Lewi nicht mitgezählt wird, bleibt es bei zwölf.
 - **Gamliel** (גַּמְלִיאֵל): „Gott hat mir Gutes getan“.
 
 **Für Fortgeschrittene**
@@ -140,7 +139,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **Die Liste im Ganzen:** Achira (אֲחִירַע) enthält *ach*, „Bruder“. Den zweiten Teil deutet HALOT mit Vorbehalt als „Freund“. Milgrom beobachtet: Keiner der vierundzwanzig Namen enthält den vierbuchstabigen Gottesnamen. Stattdessen stehen *El*, *Schaddaj* und *Zur*. Er hält die Liste deshalb für sehr alt.
+- **Die Liste im Ganzen:** Achira (אֲחִירַע) enthält *ach*, „Bruder“. Den zweiten Teil deutet HALOT mit Vorbehalt als „Freund“. Milgrom beobachtet: Keiner der vierundzwanzig Namen enthält den vierbuchstabigen Gottesnamen. Stattdessen stehen *El*, *Schaddaj* und *Zur*.
 
 Schlagworte: Namen
 

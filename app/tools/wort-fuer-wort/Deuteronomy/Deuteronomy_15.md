@@ -39,7 +39,6 @@
 **Für Fortgeschrittene**
 
 - **„Nur dass“** (efes ki, אֶפֶס כִּי): Schränkt ein, was eben gesagt wurde (Joüon S. 603). Ibn Esra: Das Gesetz über Schulden wäre gar nicht nötig, wenn alle auf Gott hörten.
-- **Widerspruch zu Vers 11?** Hier „wird kein Bedürftiger sein“, dort „wird er nicht aufhören“. Raschi: Es hängt davon ab, ob ihr Gottes Willen tut.
 - **Übersetzungen:** Eine *Zusage*, „es wird keiner sein“: Hoffmann, NJPS. Eine *Aufgabe*, „es soll keiner sein“: Hirsch, Buber-Rosenzweig („sollte“).
 
 ## Deuteronomium 15,5
@@ -235,6 +234,3 @@ Schlagworte: Seltene Wörter
 
 - **„Nur *sein* Blut“** (rak et damo, רַק אֶת־דָּמוֹ): Der Vers wiederholt 12,16. Neu ist „sein“: Es geht um dieses eine Tier.
 
-**Für Fortgeschrittene**
-
-- **Warum noch einmal?** (damo, דָּמוֹ) Raschi: Bei diesem Tier wurde schon viel erlaubt. Es war heilig und darf doch zu Hause geschlachtet werden. Man könnte also denken, auch das Blut sei nun frei.

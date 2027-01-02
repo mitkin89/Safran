@@ -14,7 +14,6 @@
 **Für Fortgeschrittene**
 
 - **„Monat“ oder „Neumond“?** (chodesch, חֹדֶשׁ) Das Wort gehört zu *chadasch*, „neu“, und kann beides heißen. Die erste Angabe lautet wörtlich „am Tag des ersten *chodesch*“. „Monat“: Alter. Dann nennt erst der Zusatz den Tag. „Neumond“: Hirsch, Buber-Rosenzweig, Propp. Dann sagen beide Angaben dasselbe. Propp verweist auf Jecheskel 46,1: Dort heißt „Tag des *chodesch*“ der Neumondstag. **Davon hängt ab, ob der Vers den Tag einmal nennt oder zweimal.**
-- **Derselbe Kalendertag:** In Genesis 8,13 ist am ersten Tag des ersten Monats die Erde nach der Flut wieder frei vom Wasser.
 
 Schlagworte: Kalender · Übersetzungsfrage
 
@@ -82,10 +81,6 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Hochheilig“** (kodesch kodaschim, קֹדֶשׁ קָדָשִׁים): „Heiliges der Heiligen“, die höchste Stufe, wie in 30,10.
-
-**Für Fortgeschrittene**
-
-- **Warum gerade der Altar?** Die Wohnung hieß in Vers 9 nur *kodesch*. In 30,29 galt „hochheilig“ für alle gesalbten Geräte. Cassuto erklärt: Niemand soll den Altar für weniger heilig halten, weil er im Hof steht. Das Wort „Altar“ steht dreimal im Vers.
 
 ## Exodus 40,11
 
@@ -261,7 +256,6 @@ Schlagworte: Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **Auch Mosche:** 30,19 nannte nur Aharon und seine Söhne. Raschi zur Stelle: An diesem Tag waren alle im Priesterdienst gleich.
 - **Übersetzungen:** Einmal, „sie wuschen“: Hirsch, Alter. Immer wieder: Propp, die NJPS, ebenso Daʿat Mikra. Als Zweck des Beckens, „*daß* daraus badeten“: Buber-Rosenzweig.
 
 **Für Profis**
@@ -319,7 +313,7 @@ Schlagworte: Wolke · Sinai
 
 **Für Fortgeschrittene**
 
-- **Nie oder nur jetzt?** In Numeri 7,89 geht Mosche sehr wohl hinein. Raschi zur Stelle löst den Widerspruch mit dem Wort „denn“: Solange die Wolke darauf lag, konnte er nicht. Wich sie, ging er hinein. Raschbam: nur in der Stunde der Aufstellung. Er vergleicht Schlomos Tempel: Auch dort konnten die Priester vor der Wolke nicht stehen (1 Könige 8,11). Cassuto und Daʿat Mikra sagen: Mosche muss gerufen werden, wie am Sinai. Dieser Ruf eröffnet das nächste Buch: „Und er *rief* Mosche“ (Levitikus 1,1). **Davon hängt ab, ob der Vers einen Augenblick beschreibt oder eine Regel.**
+- **Nie oder nur jetzt?** In Numeri 7,89 geht Mosche sehr wohl hinein. Raschi zur Stelle löst den Widerspruch mit dem Wort „denn“: Solange die Wolke darauf lag, konnte er nicht. Wich sie, ging er hinein. Raschbam: nur in der Stunde der Aufstellung. Cassuto und Daʿat Mikra sagen: Mosche muss gerufen werden, wie am Sinai. **Davon hängt ab, ob der Vers einen Augenblick beschreibt oder eine Regel.**
 - **Wiederholung:** Der Satz über die Herrlichkeit steht hier noch einmal wie in Vers 34. Beim ersten Mal erzählt er, jetzt begründet er.
 
 Schlagworte: Leitwort · Wolke
@@ -355,7 +349,7 @@ Schlagworte: Leitwort · Wolke
 **Für Fortgeschrittene**
 
 - **Feuer *worin*?** (bo, בּוֹ) „In ihm“ ist männlich. *Anan*, „Wolke“, und *mischkan*, „Wohnung“, sind es beide. Entweder glüht die Wolke nachts von innen, oder das Feuer ist in der Wohnung oder an ihr. Numeri 9,15 beschreibt es „*über* der Wohnung, wie das Aussehen von Feuer“. Das passt besser zur Wolke. **Davon hängt ab, ob es *ein* Zeichen ist, das am Abend aufleuchtet, oder zwei.** Hirsch, Buber-Rosenzweig („darin“) und die NJPS lassen es offen. Propp hält die Wolke für wahrscheinlicher.
-- **Das letzte Wort** (mass'ehem, מַסְעֵיהֶם): „Ihre Züge“, von נסע, „aufbrechen“, dem Verb aus Vers 36. Raschi stutzt: Die Wolke ruhte doch dort, wo man *lagerte*. Er antwortet: Auch der Lagerplatz heißt *massa*, denn von ihm bricht man wieder auf. So in Genesis 13,3 und Numeri 33,1. Das Buch endet also nicht mit dem fertigen Bau, sondern mit dem Weg. Propp vergleicht das Ende der Genesis: „in Mizrajim“ (Genesis 50,26).
+- **Das letzte Wort** (mass'ehem, מַסְעֵיהֶם): „Ihre Züge“, von נסע, „aufbrechen“, dem Verb aus Vers 36. Raschi stutzt: Die Wolke ruhte doch dort, wo man *lagerte*. Er antwortet: Auch der Lagerplatz heißt *massa*, denn von ihm bricht man wieder auf. So in Genesis 13,3 und Numeri 33,1.
 
 **Für Profis**
 

@@ -57,10 +57,6 @@
 - **„*Ihr* habt getötet“** (attem hamittem, אַתֶּם הֲמִתֶּם): Das „ihr“ steckt schon im Verb. Dass es noch einmal eigens dasteht, macht es zur Anklage.
 - **„Das Volk des EWIGEN“** (am adonaj, עַם יְהוָה): So nennen sie die Toten. Mosche und Aharon stehen damit auf der anderen Seite.
 
-**Für Fortgeschrittene**
-
-- **Womit getötet?** (hamittem, הֲמִתֶּם) Raschbam: Bei Datan und Awiram geben sie die Schuld zu. Ihr Vorwurf gilt den zweihundertfünfzig, denn *ihr* habt ihnen das Räuchern befohlen. So auch Luzzatto. Ibn Esra denkt auch an Gebet oder geheimes Wissen, mit dem die beiden das Feuer gelenkt hätten.
-
 ## Numeri 17,7
 
 **Für Anfänger**
@@ -105,15 +101,11 @@
 
 **Für Fortgeschrittene**
 
-- **„Die Pfanne“** (ha-machta, הַמַּחְתָּה): Mit Artikel. Ibn Esra: die bekannte. Zweihundertfünfzig Pfannen brachten den Tod, diese eine rettet. Raschbam sieht darin den Sinn der Szene: Dasselbe Räucherwerk tötet in fremder Hand und gibt Leben in der Hand der Priester.
+- **„Die Pfanne“** (ha-machta, הַמַּחְתָּה): Mit Artikel. Ibn Esra: die bekannte.
 - **„Bring!“** (holech, הוֹלֵךְ): Kein Partizip „gehend“, sondern Hifil: „lass gehen“. Ibn Esra vergleicht andere Befehle mit diesem Anfang, etwa *hoschew*, „lass wohnen“.
 - **„Der Zorn ist ausgegangen“** (jaza ha-kezef, יָצָא הַקֶּצֶף): Für Milgrom erscheint der Zorn hier fast als eigene Macht. Luzzatto versteht ihn als Bild für die Plage selbst. „Ausgehen“ sagt man auch von einem Beschluss.
 
 ## Numeri 17,12
-
-**Für Anfänger**
-
-- **„Er lief“** (wajaroz, וַיָּרָץ): Aharon ist ein alter Mann und der Hohepriester. Er läuft trotzdem, mitten hinein.
 
 **Für Fortgeschrittene**
 
@@ -150,7 +142,7 @@
 
 **Für Anfänger**
 
-- **Eine andere Art Beweis:** Der Abschnitt über die Stäbe beginnt. Raschbam: Das Räucherwerk hatte das Volk nicht überzeugt, es hatte sogar neuen Streit gebracht. Nun folgt ein Zeichen, gegen das niemand etwas sagen kann.
+- **Neue Rede:** Der Abschnitt über die Stäbe beginnt.
 
 ## Numeri 17,17
 
@@ -162,13 +154,8 @@
 **Für Fortgeschrittene**
 
 - **Leitwort „matte“** (matte, מַטֶּה): In den Versen 17 bis 25 steht es siebzehnmal.
-- **Zwölf mit oder ohne Lewi?** (schenem asar mattot, שְׁנֵים עָשָׂר מַטּוֹת) Ibn Esra zählt Lewi zu den zwölf. Dann hat Josef nur *einen* Stab für Efrajim und Menasche zusammen.
 
 ## Numeri 17,18
-
-**Für Anfänger**
-
-- **„Den Namen Aharons“** (schem aharon, שֵׁם אַהֲרֹן): Auf den anderen Stäben steht der Name des Stammesfürsten. Aharon war keiner. Darum muss Gott es eigens sagen (Luzzatto).
 
 **Für Fortgeschrittene**
 
@@ -222,7 +209,6 @@
 
 **Für Fortgeschrittene**
 
-- **Drei Stufen zugleich?** (perach, פֶרַח; ziz, צִיץ; schekedim, שְׁקֵדִים) Trieb, Blüte, Frucht kommen sonst nacheinander. Raschbam: Mosche fand nur den Trieb, das Übrige geschah vor aller Augen. Luzzatto gibt die Antwort eines Schülers weiter: Der Stab trug alles *gleichzeitig*, an verschiedenen Stellen.
 - **Was ist „ziz“?** (ziz, צִיץ) HALOT: „Blüte“. Raschi: schon der *Fruchtansatz*, wenn die Blüte abfällt. Ebenso heißt das goldene Stirnblatt des Hohepriesters in Exodus 28,36.
 - **„Er reifte Mandeln“** (wajigmol, וַיִּגְמֹל): Die Wurzel גמל heißt hier „fertig, reif werden lassen“. Raschi und Ibn Esra vergleichen Genesis 21,8, wo Jizchak „entwöhnt“ wird. Kind und Frucht sind dann so weit, dass sie sich lösen können.
 
@@ -258,7 +244,7 @@
 
 **Für Anfänger**
 
-- **„Wir vergehen, wir sind verloren“** (gawa'nu awadnu, גָּוַעְנוּ אָבַדְנוּ): Kurze Ausrufe, einer nach dem anderen, und „verloren“ gleich zweimal. Das Zeichen sollte Leben retten. Das Volk hört nur den Tod.
+- **„Wir vergehen, wir sind verloren“** (gawa'nu awadnu, גָּוַעְנוּ אָבַדְנוּ): Kurze Ausrufe, einer nach dem anderen, und „verloren“ gleich zweimal.
 
 **Für Fortgeschrittene**
 

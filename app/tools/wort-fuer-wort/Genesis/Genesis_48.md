@@ -7,7 +7,6 @@
 **Für Fortgeschrittene**
 
 - **„Man sagte zu Josef“** (wajomer, וַיֹּאמֶר): Der Form nach „er sagte“, aber niemand wird genannt. So drückt das Hebräische „man“ aus (Joüon S. 544, Merwe S. 312): Buber-Rosenzweig, Alter, Wenham. Hirsch versteht „*er ließ* Josef sagen“. **Davon hängt ab, ob Jaakow selbst nach Josef schickt oder andere die Nachricht bringen.**
-- **Menasche vor Efrajim:** Hier noch nach dem Alter. In Vers 5 dreht Jaakow die Reihenfolge um.
 - **„Nach diesen Dingen“** (achare, אַחֲרֵי): Mit *achare* steht die Eröffnung nur dreimal: hier, in 22,20 und in Josua 24,29. Die Masora hält das eigens fest (Vatikan, hebr. Hs. 14). Mit der kurzen Form *achar* steht sie fünfmal, zum Beispiel in 22,1 und 39,7.
 
 ## Genesis 48,2
@@ -57,7 +56,6 @@ Schlagworte: Segen
 **Für Fortgeschrittene**
 
 - **„*Mir* gehören sie“** (li hem, לִי־הֵם): „Mir“ steht vorn und trägt den Ton. Erst sagt Jaakow „deine zwei Söhne“, dann: Sie sind *mein*.
-- **„Wie Reuwen und Schimon“:** Die beiden Enkel rücken in den Rang der ältesten Söhne. Efrajim steht nun vor Menasche.
 
 Schlagworte: Wortstellung · Familienrecht
 

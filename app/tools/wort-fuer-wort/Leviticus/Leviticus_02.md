@@ -151,7 +151,7 @@ Schlagworte: Verneinung · Wortbedeutung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„*Sie* dürft ihr darbringen“** (otam, אֹתָם): „Sie“ sind Sauerteig und Honig aus Vers 11. Raschi nennt Beispiele: die zwei gesäuerten Brote am Wochenfest (23,17) und süße Früchte wie Feigen und Datteln.
+- **„*Sie* dürft ihr darbringen“** (otam, אֹתָם): „Sie“ sind Sauerteig und Honig aus Vers 11.
 - **„Erstes“ oder „Bestes“?** (reschit, רֵאשִׁית) Das *Erste*: Hirsch, Hoffmann, Buber-Rosenzweig. Milgrom genauer: das Erste, was aus der Ernte *hergestellt* wird, etwa Wein, Öl oder Teig. Das zuerst *Gereifte* heißt *bikkurim* wie in Vers 14. Das *Ausgewählte*: NJPS.
 
 Schlagworte: Opfer · Übersetzungsfrage
@@ -165,7 +165,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Salz des Bundes“** (melach berit, מֶלַח בְּרִית): Umgekehrt heißt es in Numeri 18,19 „Salzbund“ (*berit melach*), ein Bund für immer. Salz bewahrt vor dem Verderben, erklären Daʿat Mikra und Milgrom. Luzzatto verweist auf arabische Fürsten, die beim Bundesschluss gemeinsam Brot mit Salz essen. Ibn Esra denkt an die Achtung vor Gott: Eine Speise ohne Salz wäre eine Beleidigung.
+- **„Salz des Bundes“** (melach berit, מֶלַח בְּרִית): Umgekehrt heißt es in Numeri 18,19 „Salzbund“ (*berit melach*), ein Bund für immer.
 - **Übersetzungen:** Das Salz *gehört zum* Bund: Targum Onkelos, Buber-Rosenzweig, NJPS. Das Salz *ist* der Bund: Hirsch, Hoffmann. Sie lesen „Bund“ als Erklärung zu „Salz“.
 - **„Zu *all* deinem Opfer“** (al kol korbancha, עַל כָּל־קָרְבָּנְךָ): Der Vers beginnt beim Speiseopfer. Am Schluss steht das weitere Wort *korban*. Raschi und Hoffmann schließen daraus, dass auch Tieropfer gesalzen werden. Andere bezogen den Satz nur auf Speiseopfer. **Davon hängt ab, ob der Schluss wiederholt oder die Regel ausdehnt.**
 

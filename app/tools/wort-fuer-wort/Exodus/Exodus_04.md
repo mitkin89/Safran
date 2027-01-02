@@ -42,10 +42,6 @@ Schlagworte: Schreibung · Wortspiel
 - **„Wirf ihn hin!“** (haschlichehu, הַשְׁלִיכֵהוּ): Das „ihn“ steckt in der Endung *-ehu*. Im selben Vers folgt die Ausführung mit demselben Verb.
 - **„Er wurde zur Schlange“** (wajehi le-nachasch, וַיְהִי לְנָחָשׁ): Wörtlich „er *war zu* einer Schlange“. In Vers 4 geht es mit derselben Wendung zurück: „er wurde zum Stab“.
 
-**Für Fortgeschrittene**
-
-- **Warum eine Schlange?** Raschi zur Stelle hört einen Wink: Mosche hat schlecht über Jisrael geredet und damit das Handwerk der Schlange ergriffen.
-
 ## Exodus 4,4
 
 **Für Anfänger**

@@ -118,7 +118,6 @@
 **Für Fortgeschrittene**
 
 - **Was wurde unrein?** (nisro, נִזְרוֹ) *Neser* kann die Zeit der Weihe sein. So Hirsch („sein Nasirtum“). Oder es ist das Haar. So die NJPS und die Septuaginta, die „Haupt“ einfügt.
-- **Warum zählt es nicht weiter?** Ibn Esra: Er hatte Tage gelobt, die *zusammenhängen*. Eine Unterbrechung kann man nicht anstückeln.
 
 ## Numeri 6,13
 
@@ -224,7 +223,6 @@
 **Für Fortgeschrittene**
 
 - **„Sprecht!“** (amor, אָמוֹר): Ein Infinitivus absolutus als Befehl. Er erklärt das „so sollt ihr segnen“ (Joüon S. 399). Raschi achtet auf die volle Schreibung mit Waw: Segnet nicht hastig, sondern mit Bedacht und ganzem Herzen.
-- **Wer segnet?** (tewarachu, תְבָרֲכוּ) Raschbam: Die Priester segnen nicht aus eigener Kraft. Sie beten, *dass Gott* segne. Darum nennt jeder Satz den EWIGEN als den, der handelt, und Vers 27 sagt „ich werde sie segnen“.
 
 ## Numeri 6,24
 

@@ -144,7 +144,6 @@
 
 **Für Fortgeschrittene**
 
-- **Warum sagt Balak das erst jetzt?** Luzzatto: Beim ersten Mal ließ er Bilam glauben, er sehe das ganze Volk. Nun gibt er zu, dass es nur ein Teil ist, und zeigt ihm noch weniger.
 - **„Und verwünsche es“** (we-kawno, וְקָבְנוֹ): Ibn Esra nennt das Wort „fremdartig“. Joüon (S. 212) erklärt das *n*: Es ist vor der Endung „ihn“ eingeschoben. Ein Befehl bleibt es, so auch Raschi.
 
 ## Numeri 23,14
@@ -183,11 +182,6 @@
 **Für Anfänger**
 
 - **„Und siehe, er“** (we-hinno, וְהִנּוֹ): „Siehe“ und „er“ in einem Wort. In dieser Form nur dreimal im Tanach.
-- **„Die Fürsten Moaws“** (we-sare mo'aw, וְשָׂרֵי מוֹאָב): In Vers 6 waren es „*alle* Fürsten“. Nach Raschi sind einige schon enttäuscht gegangen.
-
-**Für Fortgeschrittene**
-
-- **„Was hat der EWIGE geredet?“** (ma dibber, מַה־דִּבֶּר): Balak fragt zum ersten Mal und nennt dabei den Gottesnamen. Milgrom hört Einsicht, Raschi Spott: „Du bist ja nicht dein eigener Herr.“ Der Satz selbst verrät den Ton nicht.
 
 ## Numeri 23,18
 

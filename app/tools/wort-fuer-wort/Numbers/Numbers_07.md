@@ -89,7 +89,7 @@ Schlagworte: Seltene Wörter · Herkunft
 
 **Für Anfänger**
 
-- **„Einweihung“** (chanukka, חֲנֻכַּת): Hier steht das Wort zum ersten Mal im Tanach. Daher hat das Chanukkafest seinen Namen. An seinen acht Tagen liest man dieses Kapitel.
+- **„Einweihung“** (chanukka, חֲנֻכַּת): Hier steht das Wort zum ersten Mal im Tanach. Daher hat das Chanukkafest seinen Namen.
 - **„Sie brachten dar“** (wajakriwu, וַיַּקְרִיבוּ): Das Verb steht zweimal im Vers. Erst heißt die Gabe „Einweihung“, dann „ihre Gabe“.
 
 **Für Fortgeschrittene**
@@ -118,7 +118,7 @@ Schlagworte: Feste · Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **Der Titel fehlt:** Nur bei Nachschon steht nicht „Fürst“ (*nassi*), obwohl er es nach 2,3 ist. Die Septuaginta ergänzt das Wort (ἄρχων). Ein Midrasch, den Milgrom anführt, hört darin eine Mahnung zur Bescheidenheit: Als Erster soll er sich nicht über die anderen stellen.
+- **Der Titel fehlt:** Nur bei Nachschon steht nicht „Fürst“ (*nassi*), obwohl er es nach 2,3 ist. Die Septuaginta ergänzt das Wort (ἄρχων).
 
 Schlagworte: Namen
 
@@ -138,7 +138,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Löffel“** (kaf, כַּף): Eigentlich die hohle Hand. In Hazor und En Gev fand man steinerne Löffel, die wie eine Hand geformt sind. Darauf weist Olam ha-Tanach hin.
+- **„Löffel“** (kaf, כַּף): Eigentlich die hohle Hand.
 - **„Zehn Gold“** (assara sahaw, עֲשָׂרָה זָהָב): Das Wort „Schekel“ fehlt, man ergänzt es. Genauso stehen in Genesis 24,22 die Armreifen für Riwka: „zehn Gold ihr Gewicht“.
 
 ## Numeri 7,15
@@ -158,15 +158,10 @@ Schlagworte: Namen
 
 - **„Ziegenbock“** (se'ir issim, שְׂעִיר עִזִּים): *Sa'ir* ist eigentlich „der Haarige“. Dazu kommt „der Ziegen“, damit das Tier eindeutig ist.
 
-**Für Fortgeschrittene**
-
-- **Sündopfer ohne Sünde** (le-chattat, לְחַטָּאת): Der Vers nennt keinen Anlass. Raschi denkt an Unreinheit, von der niemand weiß, etwa durch ein unbekanntes Grab.
-
 ## Numeri 7,17
 
 **Für Anfänger**
 
-- **„Friedensopfer“** (sewach ha-schelamim, זֶבַח הַשְּׁלָמִים): Davon essen auch die Menschen (siehe Levitikus 3,1). Darum sind es hier viel mehr Tiere als beim Ganzopfer.
 - **„Böcke“** (attudim, עַתּוּדִים): Ein anderes Wort als der „haarige“ Bock im Vers davor.
 
 **Für Fortgeschrittene**
@@ -608,7 +603,7 @@ Schlagworte: Masora · Zahlen
 
 **Für Anfänger**
 
-- **„Die Gabe Achiras“** (korban achira, קָרְבַּן אֲחִירַע): Mit dieser Unterschrift endet die letzte der zwölf Listen. Seit Vers 25 wechseln nur noch Tag, Stamm und Name.
+- **„Die Gabe Achiras“** (korban achira, קָרְבַּן אֲחִירַע): Mit dieser Unterschrift endet die letzte der zwölf Listen.
 
 ## Numeri 7,84
 

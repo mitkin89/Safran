@@ -90,7 +90,7 @@ Schlagworte: Namen · Wortspiel · Passiv
 **Für Anfänger**
 
 - **„Land deines Aufenthalts“** (erez megurecha, אֶרֶץ מְגֻרֶיךָ): In dem Wort steckt „als Fremder wohnen“ (gur).
-- **„Zum Besitz“** (la'achussat, לַאֲחֻזַּת): Fester Besitz an Land. Das Land, in dem Awraham noch Fremder ist, soll seinen Nachkommen gehören.
+- **„Zum Besitz“** (la'achussat, לַאֲחֻזַּת): Fester Besitz an Land.
 
 **Für Fortgeschrittene**
 

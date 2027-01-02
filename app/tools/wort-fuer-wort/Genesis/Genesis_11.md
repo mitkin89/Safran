@@ -277,7 +277,6 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **Drei Söhne statt einem:** Hier bricht die Formel ab. Auch in 5,32 endet die Liste mit drei Söhnen: Schem, Cham und Jefet.
-- **Siebzig Jahre für alle drei?** Der Satz nennt nur ein Alter. Er sagt nicht, dass die Söhne im selben Jahr geboren wurden, und auch nicht, wer der älteste war.
 
 ## Genesis 11,27
 

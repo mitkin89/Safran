@@ -280,7 +280,6 @@ Schlagworte: Übersetzungsfrage
 **Für Anfänger**
 
 - **„Er entblößte sich“** (wajitgal, וַיִּתְגַּל): Von „aufdecken“ (גלה). Er tut es selbst.
-- **Knapp erzählt:** Trinken, betrunken werden, sich entblößen. Der Text urteilt nicht.
 
 **Für Fortgeschrittene**
 

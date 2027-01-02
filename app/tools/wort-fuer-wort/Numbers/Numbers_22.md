@@ -97,11 +97,6 @@ Schlagworte: Imperativ · Passiv
 - **„Übernachtet hier die Nacht“** (linu fo ha-lajla, לִינוּ פֹה הַלַּיְלָה): *Lin* heißt schon allein „über Nacht bleiben“.
 - **„Ich bringe euch ein Wort zurück“** (wahaschiwoti … dawar, וַהֲשִׁבֹתִי אֶתְכֶם דָּבָר): So sagt das Hebräische „antworten“.
 
-**Für Fortgeschrittene**
-
-- **Warum „der EWIGE“?** Luzzatto: Nicht weil Bilam ihm diente. Er kannte den Namen des Gottes Jisraels und suchte bei ihm die Erlaubnis.
-- **Aus „Ältesten“ werden „Fürsten“** (sare moaw, שָׂרֵי מוֹאָב): Von Midjan ist keine Rede mehr. Raschi erklärt: Die Ältesten Midjans seien schon gegangen, weil Bilam sie warten ließ.
-
 ## Numeri 22,9
 
 **Für Anfänger**
@@ -139,10 +134,6 @@ Schlagworte: Wortwahl
 
 - **„Du sollst nicht“** (lo, לֹא): Zweimal hintereinander, ohne „und“: nicht gehen, nicht fluchen.
 - **„Denn gesegnet ist es“** (ki waruch hu, כִּי בָרוּךְ הוּא): „Gesegnet“ steht vorn. Balak hatte gesagt, *Bilam* mache gesegnet (Vers 6). Das Volk ist es schon.
-
-**Für Fortgeschrittene**
-
-- **Warum zwei Verbote?** Raschi macht ein Gespräch daraus. „Geh nicht!“ – „Dann fluche ich von hier.“ – „Fluche nicht!“ – „Dann segne ich sie.“ – „Sie brauchen deinen Segen nicht, sie *sind* gesegnet.“
 
 ## Numeri 22,13
 
@@ -207,7 +198,7 @@ Schlagworte: Verdoppelung
 
 - **„*Selbst wenn* er mir gäbe“** (im jitten, אִם־יִתֶּן): *Im* allein kann „auch wenn“ heißen (Joüon S. 602).
 - **„Kleines oder Großes“** (ketanna o gedola, קְטַנָּה אוֹ גְדוֹלָה): Weibliche Eigenschaftswörter ohne Nomen. Ibn Esra ergänzt „Sache“. Zwei Gegensätze stehen für alles dazwischen: „gar nichts“.
-- **„Mein Gott“** (elohaj, אֱלֹהָי): Luzzatto: Bilam gab sich nur so, als sei der EWIGE sein Gott. In 24,13 wiederholt Bilam den Satz, aber ohne „mein Gott“.
+- **„Mein Gott“** (elohaj, אֱלֹהָי): In 24,13 wiederholt Bilam den Satz, aber ohne „mein Gott“.
 
 ## Numeri 22,19
 
@@ -233,7 +224,6 @@ Schlagworte: Jussiv
 **Für Fortgeschrittene**
 
 - **„Wenn sie gekommen sind, *dich zu rufen*“** (im li-kro lecha, אִם־לִקְרֹא לְךָ): Der Zweck steht vor dem Verb und ist betont (Joüon S. 551). Ramban versteht: wenn sie dich *nur* rufen wollen und den Fluch nicht verlangen. Raschi liest *lecha* als „zu deinem Vorteil“: wenn du daran verdienen willst.
-- **Widerruft Gott sein Verbot?** Nach Ramban nicht. Verboten war die Reise, weil sie dem Fluch dienen sollte. Jetzt ist der Fluch ausgeschlossen. **Davon hängt ab, wie man den Zorn in Vers 22 versteht.**
 
 Schlagworte: Wortstellung
 
@@ -340,7 +330,6 @@ Schlagworte: Der Artikel
 
 - **„Füße“ statt „Male“:** So steht es nur hier, in den Versen 32 und 33 und in Exodus 23,14 (Waltke S. 287 Anm. 30), dort für die drei Wallfahrtsfeste. Raschi hört darum eine Anspielung: Du willst ein Volk ausreißen, das drei Feste im Jahr feiert? In 24,10 sagt Balak das gewöhnliche *pe'amim*.
 - **„*Dies* dreimal“** (se, זֶה): Vor Zahlen heißt *se* „nun schon“ (Joüon S. 498).
-- **Sprach sie wirklich?** Ibn Esra führt ältere Zweifler an und hält dagegen: Sie hat gesprochen. Luzzatto denkt an ein ungewohntes Klagen, das Bilam verstand.
 
 Schlagworte: Zahlen
 
@@ -376,12 +365,11 @@ Schlagworte: Infinitivus absolutus
 
 **Für Anfänger**
 
-- **„Er deckte auf“** (wajegal, וַיְגַל): Die Augen waren nicht blind, sie waren wie verhüllt. Was Bilam dann sieht, steht fast wörtlich in Vers 23. Die Eselin hatte es längst gesehen.
+- **„Er deckte auf“** (wajegal, וַיְגַל): Die Augen waren nicht blind, sie waren wie verhüllt.
 
 **Für Fortgeschrittene**
 
 - **Zwei Stellen mit „er deckte auf“:** Die Masora nennt daneben Jesaja 22,8 (Vatikan, hebr. Hs. 14). Dort wird der „Vorhang Jehudas“ weggezogen.
-- **Wie wurden die Augen geöffnet?** Ibn Esra lässt zwei Wege offen: Gott schärfte Bilams Blick, wie beim Diener Elischas, oder er hatte ihn vorher geblendet.
 - **„Auf sein Gesicht“** (le-appaw, לְאַפָּיו): In *af*, „Nase, Gesicht“, steckt dasselbe Wort wie im „Zorn“ von Vers 27.
 
 Schlagworte: Masora
@@ -471,7 +459,7 @@ Schlagworte: Verdoppelung · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Gott“, nicht „der EWIGE“** (elohim, אֱלֹהִים): Sonst gebraucht Bilam in diesem Kapitel den Namen. Der Netziv vermutet eine Hoffnung auf ein strenges Wort über Jisrael. Milgrom vermerkt nur die Ausnahme.
+- **„Gott“, nicht „der EWIGE“** (elohim, אֱלֹהִים): Sonst gebraucht Bilam in diesem Kapitel den Namen.
 
 Schlagworte: Verdoppelung
 

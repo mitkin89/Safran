@@ -219,7 +219,6 @@ Schlagworte: Pausa · Partizip
 **Für Fortgeschrittene**
 
 - **„Jeder, der … ihr“** (titchatte'u, תִּתְחַטְּאוּ): Der Satz beginnt in der dritten Person und springt in die Anrede: „Jeder, der einen Menschen getötet hat, *ihr* sollt euch entsündigen.“
-- **„Ihr und eure Gefangenen“** (attem u-schewichem, אַתֶּם וּשְׁבִיכֶם): Luzzatto schließt sich Ramban an: Auch die Gefangenen werden entsündigt, damit ihre Kleider die Israeliten nicht unrein machen.
 
 Schlagworte: Hitpael
 
@@ -242,7 +241,6 @@ Schlagworte: Hitpael
 **Für Fortgeschrittene**
 
 - **„Die in den Krieg gekommen waren“** (ha-ba'im la-milchama, הַבָּאִים לַמִּלְחָמָה): In Vers 14 waren es die, die *aus* dem Krieg kamen. Das Partizip zeigt keine Zeit an, hier ist Vergangenes gemeint.
-- **„Die der EWIGE *Mosche* geboten hat“:** Warum der Zusatz? Raschi: Elasar führt die Lehre auf seinen Lehrer zurück. Der Netziv: Niemand soll meinen, Elasar habe sie selbst von Gott empfangen.
 
 ## Numeri 31,22
 
@@ -263,7 +261,6 @@ Schlagworte: Hitpael
 
 **Für Fortgeschrittene**
 
-- **Wozu das Feuer?** Raschi denkt an Speisegeschirr: Was im Gebrauch eingedrungen ist, muss auf demselben Weg hinaus. Luzzatto hält dagegen, dass der Text „es ist *rein*“ sagt und dass Gold und Silber hier Schmuck waren, keine Töpfe. Es gehe allein um Unreinheit.
 - **Übersetzungen zu „jawo“** (jawo wa-esch, יָבֹא בָאֵשׁ): Was *eingedrungen* ist: Hirsch („was durch Feuer eingezogen ist“). Was Feuer *verträgt*: die NJPS, Buber-Rosenzweig. **Davon hängt ab, ob der Vers von verbotenen Speisen im Geschirr oder nur von der Unreinheit spricht.**
 
 ## Numeri 31,24
@@ -386,7 +383,7 @@ Schlagworte: Zahlen · Herkunft
 
 **Für Anfänger**
 
-- **„Sechshundertfünfundsiebzig“** (schesch me'ot chamesch we-schiw'im, שֵׁשׁ מֵאוֹת חָמֵשׁ וְשִׁבְעִים): Dieselben Ziffern wie in Vers 32. Ein Fünfhundertstel der Hälfte ist nämlich genau ein Tausendstel des Ganzen.
+- **„Sechshundertfünfundsiebzig“** (schesch me'ot chamesch we-schiw'im, שֵׁשׁ מֵאוֹת חָמֵשׁ וְשִׁבְעִים): Dieselben Ziffern wie in Vers 32.
 
 ## Numeri 31,38
 

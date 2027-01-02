@@ -3,7 +3,6 @@
 **Für Anfänger**
 
 - **„In Schittim“** (ba-schittim, בַּשִּׁטִּים): Der Ort heißt nach Bäumen: „die Akazien“. In 33,49 steht der volle Name, Awel-Schittim.
-- **„Das Volk begann“** (wajachel, וַיָּחֶל): Kaum sind Bilams Segen verklungen, bringt das Volk sich selbst in Gefahr.
 
 **Für Fortgeschrittene**
 
@@ -55,7 +54,6 @@
 **Für Fortgeschrittene**
 
 - **„Zu den Richtern“** (schofete, שֹׁפְטֵי): Gott sprach von „Häuptern“, Mosche spricht zu „Richtern“. Die Septuaginta las „zu den Stämmen“ (ταῖς φυλαῖς). Im Hebräischen unterscheidet beide ein einziger Buchstabe: *schofete* und *schiwte*.
-- **Wurde der Befehl ausgeführt?** Der Text schweigt. Ibn Esra nimmt es an. Luzzatto (zu Vers 6) meint, Pinchas sei den Richtern zuvorgekommen.
 
 ## Numeri 25,6
 
@@ -141,7 +139,6 @@
 **Für Fortgeschrittene**
 
 - **„Bund ewigen Priestertums“** (berit kehunnat olam, בְּרִית כְּהֻנַּת עוֹלָם): Drei Nomen in einer Kette. „Ewig“ gehört der Stellung nach zu „Priestertum“, die Septuaginta zieht es zu „Bund“ (Joüon S. 436).
-- **War er nicht schon Priester?** Raschi: nein. Gesalbt wurden nur Aharon, seine Söhne und deren spätere Kinder. Pinchas war schon geboren. Ibn Esra und Luzzatto: Gemeint ist das *Hohe*priestertum. Milgrom wendet ein, dass der Text nur „Priestertum“ sagt.
 
 ## Numeri 25,14
 
@@ -152,7 +149,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Fürst eines Vaterhauses“** (nessi wet aw, נְשִׂיא בֵית־אָב): Nicht der Fürst des ganzen Stammes, sondern eines von fünf Vaterhäusern in Schimon, so Raschi und Ibn Esra. Raschi sieht in dem Titel ein Lob für Pinchas: Auch vor einem Fürsten wich er nicht zurück.
+- **„Fürst eines Vaterhauses“** (nessi wet aw, נְשִׂיא בֵית־אָב): Nicht der Fürst des ganzen Stammes, sondern eines von fünf Vaterhäusern in Schimon, so Raschi und Ibn Esra.
 
 ## Numeri 25,15
 

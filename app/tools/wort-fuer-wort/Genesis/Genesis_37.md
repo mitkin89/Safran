@@ -128,8 +128,6 @@ Schlagworte: Frage · Infinitivus absolutus
 **Für Anfänger**
 
 - **„Elf Sterne“** (achad asar kochawim, אַחַד עָשָׂר כּוֹכָבִים): So viele, wie Josef Brüder hat.
-- **„Sie verneigten sich vor *mir*“** (mischtachawim li, מִשְׁתַּחֲוִים לִי): In Vers 7 verneigten sich Garben vor einer Garbe. Der zweite Traum lässt das Bild für Josef weg. Die Sterne verneigen sich vor ihm selbst.
-
 
 ## Genesis 37,10
 
@@ -426,7 +424,6 @@ Schlagworte: Klang · Wortstellung
 **Für Anfänger**
 
 - **„Ziegenbock“** (se'ir issim, שְׂעִיר עִזִּים): Wörtlich „Haariger der Ziegen“.
-- **Kleid und Ziege:** Mit Kleid und Ziegenfell hatte Jaakow in Kapitel 27 seinen Vater getäuscht. Nun wird er selbst mit Kleid und Ziegenblut getäuscht.
 
 Schlagworte: Wiederholung
 

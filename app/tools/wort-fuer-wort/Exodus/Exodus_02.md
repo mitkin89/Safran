@@ -125,7 +125,7 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Deinen Lohn“** (secharech, שְׂכָרֵךְ): Wörtlich „dein Lohn“, also „Lohn für dich“. Die Mutter wird dafür bezahlt, dass sie ihr eigenes Kind stillt.
+- **„Deinen Lohn“** (secharech, שְׂכָרֵךְ): Wörtlich „dein Lohn“, also „Lohn für dich“.
 
 **Für Fortgeschrittene**
 

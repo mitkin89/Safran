@@ -77,7 +77,7 @@ Schlagworte: Wortspiel · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Wer ist schuld?** Am Anfang steht kein Täter. Erst das letzte Wortpaar nennt ihn: „der den Brand entzündet hat“ (ha-maw'ir et ha-be'era, הַמַּבְעִר אֶת־הַבְּעֵרָה). Raschi zur Stelle: Er haftet, auch wenn das Feuer von selbst weiterlief, denn er hat seine Glut nicht gehütet.
+- **Wer ist schuld?** Am Anfang steht kein Täter. Erst das letzte Wortpaar nennt ihn: „der den Brand entzündet hat“ (ha-maw'ir et ha-be'era, הַמַּבְעִר אֶת־הַבְּעֵרָה).
 - **Verb und Nomen aus einer Wurzel:** „Den *Brand brennen* lassen“. *Be'era* steht im Tanach nur hier.
 - **„Das Feld“** (ha-sade, הַשָּׂדֶה): Die NJPS versteht „*wachsendes* Getreide“. Alter erklärt mit Raschi: Auch der gepflügte Boden ist versengt und muss neu gepflügt werden.
 
@@ -88,10 +88,6 @@ Schlagworte: Wortspiel
 **Für Anfänger**
 
 - **„Zum Hüten“** (li-schmor, לִשְׁמֹר): „Hüten“ war auch das Verb beim stößigen Rind in 21,29.
-
-**Für Fortgeschrittene**
-
-- **„Es wird gestohlen *aus dem Haus*“** (we-gunnaw mi-bet ha-isch, וְגֻנַּב מִבֵּית הָאִישׁ): Raschbam achtet auf den Ort. Geld und Geräte legt man ins Haus zu den eigenen Sachen. Mehr war nicht verlangt, also haftet der Verwahrer nicht. Bei den Tieren in Vers 11 ist es anders.
 
 Schlagworte: Recht
 
@@ -269,10 +265,6 @@ Schlagworte: Textvarianten
 
 - **„Jeder, der liegt“** (kol schochew, כָּל־שֹׁכֵב): *Kol* heißt „jeder“, ohne Ausnahme. *Behema* (בְּהֵמָה) ist jedes größere Tier, vor allem das Vieh.
 
-**Für Fortgeschrittene**
-
-- **Warum „jeder“?** Cassuto hört darin eine Absage an fremdes Recht. Hethitische Gesetze machten einen Unterschied, welches Tier es war.
-
 ## Exodus 22,19
 
 **Für Anfänger**
@@ -333,7 +325,7 @@ Schlagworte: Leitwort
   - *Der Satz bricht ab:* Raschi zur Stelle versteht es als Drohung, die offenbleibt, wie bei Kajin in Genesis 4,15. Danach beginnt es neu: „*Denn* wenn er zu mir schreit …“. So auch Hirsch und Buber-Rosenzweig, beide mit „Weh“.
   - *Der Schrei ist ein Einschub:* Propp, nach Luzzatto. Dann steht die Folge erst in Vers 23.
   - *Der Satz läuft durch* bis „höre ich“: Alter, die NJPS.
-- **Worte aus Mizrajim:** „Bedrücken“, „schreien“ und „hören“ stehen auch in 3,7. Alter und Cassuto hören den Anklang. Jetzt kann Jisrael selbst in der Rolle Pharaos sein.
+- **Worte aus Mizrajim:** „Bedrücken“, „schreien“ und „hören“ stehen auch in 3,7. Alter und Cassuto hören den Anklang.
 
 Schlagworte: Verdoppeltes Verb · Abgebrochener Satz
 

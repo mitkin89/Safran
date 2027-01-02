@@ -104,7 +104,6 @@
 **Für Fortgeschrittene**
 
 - **„Du tränktest mit deinem Fuß“** (be-raglecha, בְרַגְלְךָ): Was tut der Fuß? Raschi: Man *lief* und trug das Wasser vom Nil herbei. HALOT nennt zwei Deutungen: Wasser mit dem Fuß leiten oder ein Schöpfwerk treten. Die NJPS sagt allgemein „durch deine eigene Mühe“.
-- **Lob oder Tadel?** „*Nicht* wie Mizrajim“ kann beides sein. Raschi: besser. Raschbam: besser für den, der die Gebote hält, sonst schlechter, denn es hängt am Regen.
 
 ## Deuteronomium 11,11
 
@@ -115,7 +114,6 @@
 **Für Fortgeschrittene**
 
 - **„Vom Regen“** (li-metar, לִמְטַר): Eigentlich „*auf* den Regen *hin*“. *Le-* nennt hier, wonach sich das Trinken richtet.
-- **„Berge und Täler“** (harim, הָרִים; beka'ot, בְקָעֹת): Kein bloßes Landschaftsbild, sondern der Grund. Luzzatto: Selbst ein Strom wie der Nil käme nicht auf die Berge hinauf.
 
 ## Deuteronomium 11,12
 
@@ -236,7 +234,6 @@
 
 **Für Fortgeschrittene**
 
-- **„Und an ihm zu haften“** (uw-ledowka wo, וּלְדָבְקָה בוֹ): Wie kann man sich an Gott heften, der ein „verzehrendes Feuer“ ist (4,24)? So fragt Raschi zur Stelle und antwortet: Hefte dich an die Gelehrten und ihre Schüler. Ibn Esra nennt es „ein großes Geheimnis“.
 - **Lieben, gehen, haften:** Drei Nennformen sagen, worin das „Hüten“ besteht. Hoffmann übersetzt „*indem* ihr … liebet“.
 
 ## Deuteronomium 11,23

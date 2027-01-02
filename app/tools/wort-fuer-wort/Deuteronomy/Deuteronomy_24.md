@@ -89,10 +89,6 @@
 
 - **„Gedenke“** (sachor, זָכוֹר): Ein Wort ohne „du“ und ohne Zeit, einfach „gedenken!“. So klingt es dringender als ein gewöhnlicher Befehl.
 
-**Für Fortgeschrittene**
-
-- **Woran genau?** (le-Mirjam, לְמִרְיָם) Der Vers sagt nur „was der EWIGE Mirjam tat“. Raschi: Sie wurde krank, weil sie übel über ihren Bruder redete. Hüte also deine Zunge. Raschbam: Selbst eine Prophetin musste sieben Tage hinaus. Luzzatto: *Zaraat* ist keine gewöhnliche Krankheit, sie kommt von Gott.
-
 ## Deuteronomium 24,10
 
 **Für Anfänger**
@@ -133,7 +129,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Gerechtigkeit“ oder „Verdienst“?** (zedaka, צְדָקָה) „Gerechtigkeit“: Hirsch, Hoffmann. „Verdienst“: NJPS. Ibn Esra hört „gerecht“ heraus: Du wiegst dich und deinen Nächsten auf einer gerechten Waage. Der Talmud fragt, warum die Rückgabe ein Verdienst ist. Seine Antwort: Das Pfand gehört in gewissem Sinn schon dir.
+- **„Gerechtigkeit“ oder „Verdienst“?** (zedaka, צְדָקָה) „Gerechtigkeit“: Hirsch, Hoffmann. „Verdienst“: NJPS. Ibn Esra hört „gerecht“ heraus: Du wiegst dich und deinen Nächsten auf einer gerechten Waage.
 
 ## Deuteronomium 24,14
 
@@ -167,7 +163,6 @@
 **Für Fortgeschrittene**
 
 - **„Wegen“, „auf das Wort von“ oder „anstelle von“?** (al banim, עַל־בָּנִים) *Wegen* der Schuld der Kinder: Hoffmann, Raschbam, so auch 2 Könige 14,6. Auf die *Aussage* der Kinder hin: Targum Onkelos, Raschi. Die Schuld sei ja schon durch den letzten Satz ausgeschlossen. *Anstelle* der Kinder: Luzzatto. Keiner darf freiwillig für den anderen sterben.
-- **Widerspruch zu 5,9?** Dort „ahndet“ Gott die Schuld der Väter an den Kindern. Ibn Esra und Raschbam: Hier spricht das Gesetz zum menschlichen Gericht, dort Gott von sich selbst.
 
 ## Deuteronomium 24,17
 

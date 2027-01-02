@@ -366,7 +366,6 @@ Schlagworte: Artikel · Vergleich
 
 **Für Fortgeschrittene**
 
-- **„Gott gedachte *Awrahams*“:** Gerettet wird Lot, genannt wird Awraham. So verbindet der Satz die Rettung mit Kapitel 18.
 - **„Die Städte, in denen Lot wohnte“:** Lot wohnte in Sedom. Gesenius nimmt die Mehrzahl dennoch wörtlich, weil Lot in Kapitel 13 in den Städten der Ebene wohnt (vgl. § 124o).
 
 Schlagworte: Zusammenfassung

@@ -37,10 +37,7 @@ Schlagworte: Zweideutigkeit
 
 **Für Fortgeschrittene**
 
-- **Tausend oder zweitausend?** Vers 4 sagt „tausend Ellen“, Vers 5 „zweitausend“. Die Septuaginta gleicht an und schreibt schon hier zweitausend. Die Ausleger suchen zwei verschiedene Maße:
-- **Zwei Ringe:** Raschi nach dem Talmud und Raschbam. Tausend Ellen Weide, dann tausend Ellen Felder und Weinberge.
-- **Streifen und Gesamtseite:** Ramban. Zweitausend Ellen misst jede Seite des äußeren Quadrats, die Stadt eingerechnet.
-- **Zwei Ausgangspunkte:** Luzzatto. Vers 4 misst von der *Mauer*, Vers 5 von der *Stadt*, also von den Häusern. Tausend Ellen liegen frei draußen, tausend drinnen zwischen Häusern und Mauer.
+- **Tausend oder zweitausend?** Vers 4 sagt „tausend Ellen“, Vers 5 „zweitausend“. Die Septuaginta gleicht an und schreibt schon hier zweitausend.
 
 Schlagworte: Zahlen · Zweideutigkeit
 
@@ -53,7 +50,7 @@ Schlagworte: Zahlen · Zweideutigkeit
 
 **Für Fortgeschrittene**
 
-- **Abstand oder Länge?** (pe'at, פְּאַת) Ramban stützt seine Rechnung auf dieses Wort: *Pea* meint auch sonst die ganze Länge einer Seite, wie beim Hof des Stiftszelts (Exodus 27,9). Luzzatto wendet ein: Nirgends steht, dass jede Stadt selbst tausend mal tausend Ellen messen muss.
+- **Abstand oder Länge?** (pe'at, פְּאַת) Ramban: *Pea* meint auch sonst die ganze Länge einer Seite, wie beim Hof des Stiftszelts (Exodus 27,9).
 
 ## Numeri 35,6
 
@@ -83,17 +80,13 @@ Schlagworte: Zahlen
 
 - **„Vom Großen nehmt viel, vom Kleinen wenig“** (ha-raw tarbu … ha-me'at tam'itu, הָרַב תַּרְבּוּ … הַמְעַט תַּמְעִיטוּ): Dasselbe Wortspiel wie in 33,54. Dort bekommt der Große mehr, hier *gibt* er mehr.
 
-**Für Fortgeschrittene**
-
-- **Siebenmal „ihr sollt geben“** (tittenu, תִּתְּנוּ): So oft steht die Form in den Versen 2 bis 8. Davor und danach heißt es „*sie* sollen geben“ (Vers 2) und „*er* soll geben“ (jitten, יִתֵּן). Olam ha-Tanach sieht darin einen Rahmen.
-
 Schlagworte: Wortspiel · Zählung
 
 ## Numeri 35,9
 
 **Für Anfänger**
 
-- **Neue Rede:** „Und der EWIGE redete“ (wajedabber, וַיְדַבֵּר) leitet vom Wohnen der Lewiten zum Schutz der Totschläger über. In Vers 6 war er schon angekündigt.
+- **Neue Rede:** „Und der EWIGE redete“ (wajedabber, וַיְדַבֵּר) leitet vom Wohnen der Lewiten zum Schutz der Totschläger über.
 
 ## Numeri 35,10
 
@@ -170,7 +163,7 @@ Schlagworte: Blickrichtung
 
 **Für Fortgeschrittene**
 
-- **Was beim Eisen fehlt** (bi-chli warsel, בִּכְלִי בַרְזֶל): Bei Stein und Holz heißt es in Vers 17 und 18 „durch das man sterben kann“. Hier fehlt der Zusatz. Raschi: Eisen tötet in jeder Größe, selbst als Nadel.
+- **Was beim Eisen fehlt** (bi-chli warsel, בִּכְלִי בַרְזֶל): Bei Stein und Holz heißt es in Vers 17 und 18 „durch das man sterben kann“. Hier fehlt der Zusatz.
 - **„So dass er starb“** (wajamot, וַיָּמֹת): Die Erzählform in einem Gesetz ist selten. Der angenommene Fall wird dargestellt, als wäre er schon geschehen (Merwe S. 189).
 
 Schlagworte: Infinitivus absolutus · Leitwort
@@ -277,8 +270,7 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Bis zum Tod des Hohenpriesters“** (ad mot ha-kohen ha-gadol, עַד־מוֹת הַכֹּהֵן הַגָּדֹל): Mit Artikel, denn es gibt immer nur einen (Waltke S. 242). Warum gerade sein Tod? Raschbam: Es ist seine ganze Amtszeit, denn er ist der oberste Richter. Ibn Esra: Er soll für Jisrael sühnen, und dieses Unglück geschah in seinen Tagen. Luzzatto erwägt, dass sein Tod selbst sühnt.
-- **Zweimal „die Gemeinde“** (ha-eda, הָעֵדָה): Sie *rettet* und sie *bringt zurück*. Schutz und Strafe kommen aus derselben Hand.
+- **„Bis zum Tod des Hohenpriesters“** (ad mot ha-kohen ha-gadol, עַד־מוֹת הַכֹּהֵן הַגָּדֹל): Mit Artikel, denn es gibt immer nur einen (Waltke S. 242).
 
 Schlagworte: Recht · Satzbau
 
@@ -391,6 +383,6 @@ Schlagworte: Leitwort · Bild
 **Für Fortgeschrittene**
 
 - **„Verunreinige nicht“** (we-lo tetamme, וְלֹא תְטַמֵּא): Plötzlich die Einzahl, obwohl „ihr“ angeredet ist. Ibn Esra lässt zwei Deutungen zu: „*Du* sollst nicht“, oder „*sie*, die Schändung, soll das Land nicht verunreinigen“.
-- **Land und Volk:** Erst wohnt Gott „in ihm“, im Land, dann „inmitten der Söhne Jisraels“. Ibn Esra: Nicht das Land ist der Grund, sondern das Volk. Raschi: Auch wenn sie unrein sind, ist er unter ihnen.
 
 Schlagworte: Leitwort · Singular und Plural
+

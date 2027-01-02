@@ -38,7 +38,6 @@ Schlagworte: Verdoppelung · Gelübde
 
 - **Wer bannt?** (wajacharem, וַיַּחֲרֵם): Der EWIGE „gab“ und „er bannte“ stehen ohne neues Subjekt nebeneinander. Gemeint ist im zweiten Satz Jisrael. Hirsch und Buber-Rosenzweig zeigen es durch ein „es“.
 - **Name oder Wort?** Die Septuaginta übersetzt den Namen: „Bann“ (ἀνάθεμα). HALOT trennt: Ursprünglich komme er von einer gleich klingenden Wurzel mit dem Sinn „Kluft“, erst der Volksmund habe „Bann“ gehört.
-- **Dieselbe Erklärung noch einmal:** Richter 1,17 begründet den Namen ebenso, sagt aber „die Stadt“, hier heißt es „der Ort“. Luzzatto nimmt zwei Ereignisse an: Jetzt fielen einige Städte, die übrigen später.
 
 Schlagworte: Namen · Wortspiel
 
@@ -109,7 +108,6 @@ Schlagworte: Präpositionen
 **Für Fortgeschrittene**
 
 - **„Jeder Gebissene, *und* er sieht es an“** (kol ha-naschuch, כָּל־הַנָּשׁוּךְ): Der Betroffene steht voran, der Satz über ihn folgt mit „und“. Im Deutschen wird daraus: „Jeder, der gebissen ist und es ansieht, bleibt am Leben.“
-- **„Jeder“, von wem auch immer gebissen?** Raschi nimmt das Wort weit: auch wer von Hund oder Esel gebissen war. Die Schlange nennt ausdrücklich erst Vers 9.
 
 Schlagworte: Wortstellung
 
@@ -133,10 +131,6 @@ Schlagworte: Wortspiel · Das Objektzeichen et
 **Für Anfänger**
 
 - **„In Obot“** (be-owot, בְּאֹבֹת): Ein Ortsname. Er erinnert an ein Wort für Wasserschläuche und könnte auf eine Quelle deuten.
-
-**Für Fortgeschrittene**
-
-- **Lücken in der Liste:** Zwischen dem Berg Hor und Obot nennt 33,41–43 noch zwei Stationen, Zalmona und Punon. Ibn Esra ergänzt den Vers danach.
 
 Schlagworte: Namen
 
@@ -344,7 +338,6 @@ Schlagworte: Alte Übersetzungen
 **Für Fortgeschrittene**
 
 - **„Er *hatte* gekämpft“** (wehu nilcham, וְהוּא נִלְחַם): Das Subjekt steht vor dem Verb, und das Verb steht im Perfekt. So tritt der Satz aus der Erzählung heraus und holt Früheres nach. Auch Merwe übersetzt mit Vorvergangenheit (S. 276).
-- **Wozu der Rückblick?** Raschi: Moaw anzugreifen war verboten (Deuteronomium 2,9). Weil Sichon die Stadt schon erobert hatte, durfte Jisrael sie nehmen.
 - **Übersetzungen:** „Früher“: Hirsch, Buber-Rosenzweig, die NJPS. „Der erste“, den Moaw je hatte: Milgrom, Alter.
 
 ## Numeri 21,27

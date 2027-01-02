@@ -196,7 +196,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Wie das erste“** (ka-rischon, כָּרִאשׁוֹן): Gemeint ist Aharons Kalb aus den Versen 8 bis 11 (Raschi, Ibn Esra). Dessen Fleisch wurde verbrannt. Wurde es auch das des Bockes? Hoffmann hört in „wie das erste“ schon den Hinweis darauf. In 10,16 wird Mosche nach diesem Bock suchen.
+- **„Wie das erste“** (ka-rischon, כָּרִאשׁוֹן): Gemeint ist Aharons Kalb aus den Versen 8 bis 11 (Raschi, Ibn Esra).
 - **„Das Opfer des Volkes“** (korban ha-am, קָרְבַּן הָעָם): Eine Überschrift zu den Versen 15 bis 21: Sündopfer, Ganzopfer, Speiseopfer, Friedensopfer.
 - **Einmalig** (wajchatte'ehu, וַיְחַטְּאֵהוּ): Die Form steht nur hier. Auch die Masora zählt sie so (Vatikan, hebr. Hs. 14).
 
@@ -310,7 +310,6 @@ Schlagworte: Geschrieben und gelesen · Segen
 
 **Für Fortgeschrittene**
 
-- **Wozu gehen sie hinein?** (wajawo … el ohel moed, וַיָּבֹא … אֶל־אֹהֶל מוֹעֵד) Der Text nennt keinen Grund. Raschbam: um zu beten, dass das Feuer komme. Ebenso erwägt es Ibn Esra. Luzzatto denkt an einen Diener, der dem König vorgestellt wird. Raschi überliefert, Mosche habe Aharon den Dienst mit dem Räucherwerk gelehrt.
 - **„Es erschien“** (wajera, וַיֵּרָא): Die Ankündigung aus den Versen 4 und 6 ist erfüllt. In Vers 24 steht das Wort noch einmal: „das Volk *sah*“ (wajar, וַיַּרְא). Die Buchstaben sind gleich, nur die Vokale unterscheiden „erscheinen“ und „sehen“.
 
 Schlagworte: Klang

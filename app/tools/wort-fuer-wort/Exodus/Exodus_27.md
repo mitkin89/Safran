@@ -8,7 +8,6 @@
 **Für Fortgeschrittene**
 
 - ***Der* Altar:** Der Artikel steht, obwohl der Altar noch nicht genannt war. Cassuto: Zu einem Heiligtum gehört ein Altar, jeder erwartet ihn. Bei Lade, Tisch und Leuchter fehlte der Artikel. Daʿat Mikra erwägt einen Rückverweis auf den Altar aus Erde in 20,21.
-- **Drei Ellen hoch?** Raschi zur Stelle nennt einen Streit der Weisen. Rabbi Jehuda nimmt die Zahl wörtlich. Rabbi Josse zieht das Wort „viereckig“ heran: Es steht auch beim Räucheraltar in 30,2, der doppelt so hoch wie breit ist. Also sei auch dieser Altar zehn Ellen hoch, und die drei zählten erst ab dem Umgang.
 
 Schlagworte: Stiftszelt · Der Artikel
 
@@ -60,7 +59,6 @@ Schlagworte: Handwerk · Seltene Wörter · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Rand“** (karkow, כַּרְכֹּב): Nur hier und in 38,4. HALOT erklärt „Einfassung, Rand“ und vermutet dahinter eine Wurzel für „rund sein“. Raschi zur Stelle: Alles, was ringsum läuft, heißt so.
-- **Sitzt das Netz außen oder innen?** Raschi beschreibt es als eine Art *Kleid* des Altars: Es umgibt ihn außen. So auch Luzzatto, Cassuto und Daʿat Mikra. Dafür spricht, dass es „unter dem Rand“ liegt und die Ringe für die Stangen an ihm sitzen. Nach einer anderen alten Ansicht liegt es innen als Rost, durch den die Asche fällt. **Davon hängt ab, wozu das Netz dient.** Der Vers sagt es nicht.
 - **Übersetzungen:** *Karkow* als etwas Vorspringendes: Hirsch, Buber-Rosenzweig, Alter („Sims“), NJPS. Als Ring um die Mitte: Propp. Er denkt an einen Kragen auf halber Höhe, der den Altar im Netz festhält.
 
 **Für Profis**
@@ -82,7 +80,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Wenn man ihn trägt“** (bi-se'et oto, בִּשְׂאֵת אֹתוֹ): Wörtlich „beim ihn Tragen“. Bei der Lade blieben die Stangen immer in den Ringen (25,15). Hier ist nur vom Tragen die Rede.
+- **„Wenn man ihn trägt“** (bi-se'et oto, בִּשְׂאֵת אֹתוֹ): Wörtlich „beim ihn Tragen“.
 
 **Für Fortgeschrittene**
 
@@ -192,10 +190,6 @@ Schlagworte: Himmelsrichtungen · Textvarianten
 **Für Anfänger**
 
 - **„Mit Silber umreift“** (mechuschschakim kesef, מְחֻשָּׁקִים כֶּסֶף): Zu den „Reifen“ aus Vers 10. „Silber“ steht ohne „mit“, wie „Gold“ in 26,32.
-
-**Für Fortgeschrittene**
-
-- **Warum noch einmal?** Raschi zur Stelle: Reifen und Kupfersockel waren nur für Norden und Süden genannt. „*Alle* Säulen ringsum“ schließt nun auch Westen und Osten ein.
 
 ## Exodus 27,18
 

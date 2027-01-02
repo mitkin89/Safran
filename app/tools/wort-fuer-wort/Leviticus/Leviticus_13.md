@@ -131,10 +131,6 @@ Schlagworte: Übersetzungsfrage · Satzbau
 
 - **„Alt geworden“** (noschenet, נוֹשֶׁנֶת): In dem Wort steckt „alt werden“ (ישׁן). In 26,10 heißt so der alte Getreidevorrat. Hier ist es ein lange bestehendes Leiden. Raschi: Oben wirkt die Stelle gesund, darunter ist sie voll Flüssigkeit.
 
-**Für Fortgeschrittene**
-
-- **„Er schließt ihn nicht ein“** (lo jasgirennu, לֹא יַסְגִּרֶנּוּ): Die Woche der Absonderung soll einen Zweifel klären. Hier ist nichts mehr zu klären, „denn er ist unrein“.
-
 **Für Profis**
 
 - **„Nicht“ einschließen oder einschließen?**
@@ -399,7 +395,6 @@ Schlagworte: Verbstämme
 **Für Fortgeschrittene**
 
 - **„In seinen Augen ist er geblieben“** (be-enaw amad, בְּעֵינָיו עָמַד): Wie in Vers 5. Luzzatto sieht hier den Beweis, dass die Größe gemeint ist, nicht die Farbe. Der Grund ist wohl: Ist schwarzes Haar gewachsen, sieht die Stelle ja anders aus.
-- **„Rein ist er, und der Priester erklärt ihn für rein“** (tahor hu we-tiharo ha-kohen, טָהוֹר הוּא וְטִהֲרוֹ הַכֹּהֵן): Warum beides? Raschi: Das Urteil gilt nur, wenn er wirklich rein *ist*. Erklärt der Priester einen Unreinen für rein, bleibt dieser unrein.
 
 ## Levitikus 13,38
 

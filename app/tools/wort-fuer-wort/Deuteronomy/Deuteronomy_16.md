@@ -7,7 +7,7 @@
 
 **Für Fortgeschrittene**
 
-- **Was soll man „bewahren“?** Raschi versteht: Sorge dafür, dass der Monat wirklich in die Ährenzeit fällt. Notfalls schalte einen Monat ein.
+- **Was soll man „bewahren“?** Raschi versteht: Sorge dafür, dass der Monat wirklich in die Ährenzeit fällt.
 - **„Monat“ oder „Neumond“?** (chodesch, חֹדֶשׁ) Das Wort kann beides heißen. „Monat“: Hirsch, Hoffmann, die NJPS. „Mondneuung“: Buber-Rosenzweig.
 - **„Nachts“** (lajla, לָיְלָה): Nach Numeri 33,3 zog Jisrael am Tag aus. Raschi: In der Nacht gab Pharao die Erlaubnis.
 
@@ -91,7 +91,6 @@ Schlagworte: Übersetzungsfrage · Feste
 **Für Fortgeschrittene**
 
 - **Wer oder was wird zurückgehalten?** Raschi: „Halte dich selbst von der Arbeit zurück.“ Dafür spricht das Arbeitsverbot im selben Satz. Seine zweite Erklärung ist eine gesellige Zusammenkunft bei Essen und Trinken. Er vergleicht Richter 13,15, wo man einen Gast zum Bleiben drängt.
-- **Sechs oder sieben Tage?** Vers 3 sagt „sieben Tage Mazzot“, dieser Vers sechs. Hoffmann zählt so: erst der Pessachtag, darauf *noch* sechs.
 
 ## Deuteronomium 16,9
 

@@ -72,7 +72,6 @@ Schlagworte: Handwerk · Leitwort
 
 **Für Fortgeschrittene**
 
-- **Weisheit für Weise?** Wer schon „weisen Herzens“ ist, bekommt Weisheit ins Herz. Cassuto erklärt: Sie heißen so im Vorgriff. Nach Daʿat Mikra kann Gott auch eine vorhandene Begabung steigern.
 - **Herkunft von „Oholiaw“** (אָהֳלִיאָב): *Ohel*, „Zelt“, und *aw*, „Vater“: „Zelt des Vaters“ oder „der Vater ist mein Zelt“, also mein Schutz (HALOT). Der Name passt zu einem, der das Zelt baut. Sarna erwägt ein Wortspiel.
 
 **Für Profis**

@@ -433,7 +433,6 @@ Schlagworte: Wortbedeutung · Übersetzungsfrage
 
 - **Wer sühnt?** (jechapper, יְכַפֵּר) Das Verb steht ohne Subjekt. Den Priester ergänzen Ibn Esra und Luzzatto. „Man“ sagen Hoffmann und Buber-Rosenzweig. Der Sifra betont „an diesem Tag“ und schließt: Der Tag selbst sühnt, auch ohne Opfer.
 - **Wohin gehört „von allen euren Sünden“?** (mi-kol chattotechem, מִכֹּל חַטֹּאתֵיכֶם) Die Akzente setzen die große Pause davor. Dann heißt es: „*Von allen euren Sünden* werdet ihr vor dem EWIGEN rein.“ So Hirsch, Hoffmann und Buber-Rosenzweig. Die NJPS zieht die Worte nach vorn: „euch von allen euren Sünden zu reinigen“.
-- **„Vor dem EWIGEN“** (lifne, לִפְנֵי): Luzzatto denkt an Sünden, die der Mensch vergessen oder gar nicht bemerkt hat.
 
 Schlagworte: Subjekt · Satzbau
 

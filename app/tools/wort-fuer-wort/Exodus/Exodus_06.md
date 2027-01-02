@@ -96,7 +96,7 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **Drei Verben der Befreiung** (hozeti, הוֹצֵאתִי; hizzalti, הִצַּלְתִּי; gaalti, גָאַלְתִּי): „Ich führe heraus, ich rette, ich löse aus.“ Mit „ich nehme“ in Vers 7 sind es vier. An sie knüpfen die vier Becher des Seder an.
+- **Drei Verben der Befreiung** (hozeti, הוֹצֵאתִי; hizzalti, הִצַּלְתִּי; gaalti, גָאַלְתִּי): „Ich führe heraus, ich rette, ich löse aus.“ Mit „ich nehme“ in Vers 7 sind es vier.
 - **„Unter den Lasten hervor“** (mi-tachat siwlot, מִתַּחַת סִבְלֹת): Die Last liegt oben, und Jisrael kommt darunter hervor.
 - **„Mit großen Gerichten“** (bi-schfatim, בִּשְׁפָטִים): Von „richten“. Gemeint sind Strafen, die ein Urteil vollziehen.
 
@@ -143,7 +143,6 @@ Schlagworte: Leitwort · Partizip
 **Für Fortgeschrittene**
 
 - **„Als Erbbesitz“** (morascha, מוֹרָשָׁה): Von ירשׁ, „in Besitz nehmen, erben“. Die Masora zählt das Wort „zweimal in der Tora“ (Vatikan, hebr. Hs. 14): hier vom *Land* und in Deuteronomium 33,4 von der *Tora* selbst, „Erbbesitz der Gemeinde Jaakows“.
-- **Der Rahmen:** Die Botschaft an das Volk beginnt in Vers 6 mit „Ich bin der EWIGE“ und endet mit denselben Worten. Cassuto versteht sie am Ende als Bürgschaft.
 
 **Für Profis**
 
@@ -198,7 +197,7 @@ Schlagworte: Befehlsform
 
 **Für Anfänger**
 
-- **„Wie soll Pharao mich hören?“** (we-ech jischmaeni, וְאֵיךְ יִשְׁמָעֵנִי): Mosche schließt vom Leichten auf das Schwere: Wenn nicht einmal das eigene Volk hört, dann erst recht nicht der König. Raschi zur Stelle nennt es einen der zehn Schlüsse dieser Art in der Tora.
+- **„Wie soll Pharao mich hören?“** (we-ech jischmaeni, וְאֵיךְ יִשְׁמָעֵנִי): Mosche schließt vom Leichten auf das Schwere: Wenn nicht einmal das eigene Volk hört, dann erst recht nicht der König.
 
 **Für Fortgeschrittene**
 
@@ -215,7 +214,7 @@ Schlagworte: Bild · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Zu Mosche und zu Aharon“** (el, אֶל): Von hier an richtet sich der Auftrag an beide. Das ist die Antwort auf Vers 12. Raschi zur Stelle: Weil Mosche seine Lippen nannte, gibt Gott ihm Aharon als Sprecher bei.
+- **„Zu Mosche und zu Aharon“** (el, אֶל): Von hier an richtet sich der Auftrag an beide. Das ist die Antwort auf Vers 12.
 
 **Für Fortgeschrittene**
 
@@ -240,17 +239,13 @@ Schlagworte: Präpositionen · Textvarianten
 
 - **„Ihre Vaterhäuser“** (bet awotam, בֵית־אֲבֹתָם): Eine Großfamilie, die sich auf einen Stammvater zurückführt. In der Mehrzahl steht nur das zweite Wort: „Haus ihrer *Väter*“.
 
-**Für Fortgeschrittene**
-
-- **Warum hier eine Liste?** Raschi und Raschbam erklären: Gebraucht wird die Abstammung von Mosche und Aharon. Sie sind Söhne Lewis, des dritten Sohnes. Darum beginnt der Text bei Reuwen und Schimon und bricht nach Lewi ab.
-
 Schlagworte: Namen · Satzbau
 
 ## Exodus 6,15
 
 **Für Anfänger**
 
-- **„Sohn der Kenaanit“** (ben ha-kenaanit, בֶּן־הַכְּנַעֲנִית): Eine Frau aus Kenaan. Nur bei Schaul wird die Mutter genannt. Sarna vermutet, dass man solche Ehen missbilligte. Die Septuaginta sagt „der *Phönizierin*“ (τῆς Φοινίσσης), so hieß das Land zu ihrer Zeit.
+- **„Sohn der Kenaanit“** (ben ha-kenaanit, בֶּן־הַכְּנַעֲנִית): Eine Frau aus Kenaan. Nur bei Schaul wird die Mutter genannt. Die Septuaginta sagt „der *Phönizierin*“ (τῆς Φοινίσσης), so hieß das Land zu ihrer Zeit.
 
 **Für Fortgeschrittene**
 
@@ -264,10 +259,6 @@ Schlagworte: Namen
 
 - **„Hundertsiebenunddreißig Jahre“** (schewa u-schloschim u-meat schana, שֶׁבַע וּשְׁלֹשִׁים וּמְאַת שָׁנָה): Gezählt wird von der kleinen zur großen Zahl, und „Jahr“ steht in der Einzahl (siehe Karte „Zahlen und Alter“).
 - **„Nach ihrer Abstammung“** (le-toldotam, לְתֹלְדֹתָם): Von „gebären, zeugen“ (ילד).
-
-**Für Fortgeschrittene**
-
-- **Warum Lewis Alter?** Lebensjahre stehen in der Liste nur bei Lewi, Kehat und Amram, also in der Linie zu Mosche und Aharon. So wird aus der Namensliste eine Zeitrechnung.
 
 Schlagworte: Zahlen
 
@@ -305,7 +296,7 @@ Schlagworte: Artikel
 
 **Für Fortgeschrittene**
 
-- **Eine später verbotene Ehe:** Levitikus 18,12 verbietet die Ehe mit der Schwester des Vaters. Septuaginta und Peschitta machen aus der Tante eine *Kusine* (θυγατέρα τοῦ ἀδελφοῦ τοῦ πατρός). Targum Onkelos bleibt bei „Schwester seines Vaters“. Daʿat Mikra erklärt: Vor der Tora galt das Verbot noch nicht.
+- **Übersetzungen:** Septuaginta und Peschitta machen aus der Tante eine *Kusine* (θυγατέρα τοῦ ἀδελφοῦ τοῦ πατρός). Targum Onkelos bleibt bei „Schwester seines Vaters“.
 - **Herkunft von „Jochewed“** (יוֹכֶבֶד): HALOT erklärt „der EWIGE ist Macht“, aus der Kurzform *Jo-* und der Wurzel כבד, „schwer, gewichtig sein“. Es wäre vielleicht der älteste Name mit dem Gottesnamen. Das ist für Vers 3 wichtig: Der Name war dann schon vor Mosche in Gebrauch.
 - **Mirjam:** Mehrere alte Zeugen fügen sie hinzu (siehe unten).
 
@@ -342,7 +333,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Schwester Nachschons“** (achot nachschon, אֲחוֹת נַחְשׁוֹן): Nachschon ist in Numeri 1,7 der Fürst des Stammes Jehuda. Aharon heiratet also in diesen Stamm ein. In dem Namen steckt „Schlange“ (nachasch).
+- **„Schwester Nachschons“** (achot nachschon, אֲחוֹת נַחְשׁוֹן): In dem Namen steckt „Schlange“ (nachasch).
 
 **Für Fortgeschrittene**
 
@@ -425,10 +416,6 @@ Schlagworte: Satzbau
 **Für Anfänger**
 
 - **„Alles, was ich zu dir rede“** (ani dower, אֲנִי דֹּבֵר): Wörtlich „ich bin redend“. Gott ist noch mitten in der Rede.
-
-**Für Fortgeschrittene**
-
-- **Neues Gespräch oder Wiederholung?** Raschi zur Stelle: Es ist dieselbe Rede wie in Vers 11. „Ich bin der EWIGE“ fasst dabei nach Cassuto die Verse 2 bis 8 zusammen.
 
 Schlagworte: Wiederholung
 

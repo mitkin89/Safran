@@ -4,10 +4,6 @@
 
 - **„Er meldete“** (wajagged, וַיַּגֵּד): Genau das hatte Josef in 46,31 angekündigt.
 
-**Für Fortgeschrittene**
-
-- **Erst fertige Tatsache, dann Bitte:** Josef sagt nur, dass die Familie schon in Goschen ist. Um Erlaubnis bitten erst die Brüder in Vers 4.
-
 ## Genesis 47,2
 
 **Für Anfänger**
@@ -57,10 +53,6 @@ Schlagworte: Kongruenz · Textvarianten
 Schlagworte: Wortstellung
 
 ## Genesis 47,5
-
-**Für Anfänger**
-
-- **„Dein Vater und deine Brüder“:** Pharao antwortet nicht den Brüdern, sondern Josef. Ihre Bitte aus Vers 4 erfüllt er erst in Vers 6.
 
 **Für Fortgeschrittene**
 
@@ -295,7 +287,6 @@ Schlagworte: Wortwahl
   - „*Stadt für Stadt*“, also jede zusammen: Hirsch, Alter, die NJPS. In den Städten könnten die Bauern keine Felder bestellen.
   - „Er machte sie zu *Knechten*“, nach anderen Textzeugen (siehe unten): Wenham, Hamilton.
   - **Davon hängt ab, ob das Volk den Ort wechselt oder den Stand.**
-- **Warum in Städte?** Raschi zur Stelle versteht: von einer Stadt in die andere, als Zeichen, dass das Land ihnen nicht mehr gehört.
 
 **Für Profis**
 

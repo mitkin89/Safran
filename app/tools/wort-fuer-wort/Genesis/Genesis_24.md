@@ -14,7 +14,6 @@
 
 **Für Anfänger**
 
-- **„Der Älteste seines Hauses“** (sekan beto, זְקַן בֵּיתוֹ): Das Kapitel nennt ihn nur „der Knecht“ oder „der Mann“. Der Name Elieser aus 15,2 kommt hier nicht vor.
 - **„Unter meine Hüfte“** (tachat jerechi, תַּחַת יְרֵכִי): Eine Geste beim Schwur, wieder in 47,29.
 
 **Für Fortgeschrittene**
@@ -150,7 +149,6 @@ Schlagworte: Gebet · Lesezeichen
 **Für Anfänger**
 
 - **„Das Mädchen“** (ha-naara, הַנַּעֲרָ): Geschrieben steht das Wort in diesem Kapitel ohne He am Ende, wie „der Junge“. Gelesen wird „das Mädchen“.
-- **Bitte und Zeichen:** Er bittet nur für sich. Dass sie von selbst auch die Kamele nennt, ist das Zeichen.
 
 **Für Fortgeschrittene**
 
@@ -259,7 +257,6 @@ Schlagworte: Seltene Wörter · Leitwort
 
 **Für Fortgeschrittene**
 
-- **Wie schwer ist ein Beka?** Gefundene Gewichte dieser Art wiegen rund sechs Gramm (HALOT).
 - **„Er nahm“, aber gab er?** Ein Verb des Gebens fehlt. Der samaritanische Text ergänzt eines (siehe unten).
 
 **Für Profis**
@@ -400,19 +397,11 @@ Schlagworte: Ketiv und Qere · Passiv
 
 - **„Knecht Awrahams bin ich“** (ewed awraham anochi, עֶבֶד אַבְרָהָם אָנֹכִי): Wie bei Riwka in Vers 24 steht das Wichtige vorn. Von sich sagt er nur, wem er dient.
 
-**Für Fortgeschrittene**
-
-- **Die Nacherzählung beginnt:** Bis Vers 48 berichtet der Knecht, was wir schon wissen. Lohnend sind die kleinen Änderungen.
-
 ## Genesis 24,35
 
 **Für Anfänger**
 
 - **„Er wurde groß“** (wajigdal, וַיִּגְדָּל): Hier „reich, angesehen“.
-
-**Für Fortgeschrittene**
-
-- **Aus „allem“ wird eine Liste:** Vers 1 sagte nur „mit allem“. Vor der Familie zählt der Knecht auf: Vieh, Silber, Gold, Menschen, Kamele, Esel.
 
 ## Genesis 24,36
 
@@ -596,7 +585,7 @@ Schlagworte: Nacherzählung · Reihenfolge
 **Für Anfänger**
 
 - **„Schmuck aus Silber“** (kele kesef, כְּלֵי־כֶסֶף): *Keli* ist jedes Gerät. Hier sind Schmucksachen gemeint.
-- **„Kostbarkeiten“** (migdanot, מִגְדָּנֹת): Nur viermal im Tanach. Der Bruder und die Mutter bekommen sie. Der Vater wird nicht genannt, so auch in Vers 55.
+- **„Kostbarkeiten“** (migdanot, מִגְדָּנֹת): Nur viermal im Tanach.
 
 **Für Fortgeschrittene**
 
@@ -733,7 +722,7 @@ Schlagworte: Textvarianten
 - **Ein ungeklärtes Verb** (la-suach, לָשׂוּחַ): Es steht nur hier.
   - *Umhergehen:* HALOT, Peschitta, Alter, Hamilton. Denn in Vers 65 heißt Jizchak „der Mann, der auf dem Feld *geht*“.
   - *Nachsinnen,* von *siach*, „Rede“: Septuaginta (ἀδολεσχῆσαι), Hirsch, Wenham.
-  - *Beten:* Targum Onkelos, Raschi zur Stelle. Der Talmud (Berachot 26b) leitet daraus das Nachmittagsgebet Jizchaks ab.
+  - *Beten:* Targum Onkelos, Raschi zur Stelle.
   - *Nach der Arbeit sehen:* Raschbam denkt ans Pflanzen (bei Daʿat Mikra).
   - *Klagen:* nennt Mathews, denn in Vers 67 trauert Jizchak um seine Mutter.
 

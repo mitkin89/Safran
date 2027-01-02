@@ -191,7 +191,6 @@ Schlagworte: Übersetzungsfrage · Seltenes Wort · Textvarianten
 
 **Für Anfänger**
 
-- **„An den Weinstock“** (la-gefen, לַגֶּפֶן): Ein Esel würde die Reben abfressen. Wer ihn dort anbindet, hat Wein im Überfluss.
 - **„Blut der Trauben“** (dam anawim, דַם עֲנָבִים): Dichterisch für roten Wein.
 
 **Für Fortgeschrittene**
@@ -560,7 +559,7 @@ Schlagworte: Relativsatz
 
 **Für Fortgeschrittene**
 
-- **„Er verschied“** (wajigwa, וַיִּגְוַע): Bei Awraham, Jischmael und Jizchak folgt darauf „und er starb“ (25,8; 25,17; 35,29). Hier fehlt das Wort. Der Talmud (Taanit 5b) knüpft daran den Satz, Jaakow sei nicht gestorben. In 50,15 heißt es dann aber: „Ihr Vater war tot.“
+- **„Er verschied“** (wajigwa, וַיִּגְוַע): Bei Awraham, Jischmael und Jizchak folgt darauf „und er starb“ (25,8; 25,17; 35,29). Hier fehlt das Wort.
 
 Schlagworte: Wortspiel · Wortwahl
 

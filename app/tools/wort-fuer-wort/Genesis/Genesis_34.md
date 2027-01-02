@@ -316,7 +316,6 @@ Schlagworte: Wortstellung · Seltene Wörter
 
 - **Drei Wörter für Besitz:** *Mikne* sind die Herden, *kinjan* ist alles Erworbene. *Behema* meint hier neben den Herden wohl die Zug- und Lasttiere.
 - **Das Wichtige zuerst:** Die drei Besitzwörter stehen vorn. „Sie“ am Ende der Frage fasst sie zusammen (Joüon S. 538).
-- **Ein neues Versprechen:** Vor Jaakow war davon nicht die Rede. Dort hieß es, *Jaakows* Leute sollten im Land Besitz erwerben.
 
 ## Genesis 34,24
 
@@ -352,7 +351,6 @@ Schlagworte: Kongruenz · Textvarianten
   - *Die Stadt,* sorglos und ahnungslos: Targum Onkelos, Hirsch, Buber-Rosenzweig, Wenham.
   - *Die Brüder,* ungehindert: HALOT, Alter („ohne Widerstand“), Hamilton („ohne Furcht“).
   - Raschi zur Stelle nennt beides: Die Männer der Stadt lagen in Schmerzen. Nach dem Midrasch aber fühlten sich die Brüder sicher, weil sie auf die Kraft ihres Vaters vertrauten.
-- **„Zwei Söhne Jaakows, … Dinas Brüder“:** Alle Söhne sind Dinas Brüder. Schimon und Lewi sind es auch durch dieselbe Mutter, Lea. Der Zusatz nennt den Beweggrund.
 
 Schlagworte: Übersetzungsfrage
 
@@ -417,7 +415,6 @@ Schlagworte: Betonung · Textvarianten
 
 - **„Ihr habt mich ins Unglück gebracht“** (achartem, עֲכַרְתֶּם): *Achar* heißt nach HALOT „in Unordnung bringen, Unheil stiften“. Es kehrt in Josua 7,25 wieder. Dort erklärt es den Namen des Tals Achor.
 - **Übersetzungen:** „*Getrübt*“: Hirsch. Raschi zur Stelle nennt dasselbe Bild: aufgewühltes, trübes Wasser. „*Ärger* gemacht“: Hamilton, Alter. „Ins *Verderben* gebracht“: Wenham. Das Verb meine sonst ein wirkliches Unglück für einen Menschen oder ein Volk.
-- **Acht Hinweise auf „ich“:** „mich“, „mich“, „ich“, „gegen mich“ und so weiter. Jaakow spricht von der Gefahr. Zu Dina und zur Tat selbst sagt er nichts.
 
 ## Genesis 34,31
 
@@ -428,7 +425,6 @@ Schlagworte: Betonung · Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Darf* man so behandeln?“** (ja'ase, יַעֲשֶׂה): Die Form fragt, ob es so sein durfte (Joüon S. 344). „*Er*“, Schechem: Hirsch, Wenham, Hamilton. Nach Hamilton ekelt es die Brüder so sehr, dass sie seinen Namen nicht aussprechen. „*Man*“: Targum Onkelos, Buber-Rosenzweig, Alter. Der samaritanische Text hat „sie“ (siehe unten).
-- **„*Unsere Schwester*“** (achotenu, אֲחוֹתֵנוּ): Das letzte Wort des Kapitels. Die Brüder antworten auf Jaakows „ich“ mit Dina. Eine Antwort Jaakows steht nicht da.
 
 **Für Profis**
 

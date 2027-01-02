@@ -23,7 +23,7 @@ Schlagworte: Fachwort · Verbstämme
 
 **Für Anfänger**
 
-- **„Außerhalb des Lagers“** (el mi-chuz la-machane, אֶל־מִחוּץ לַמַּחֲנֶה): *Chuz* ist das „Draußen“. Dort wohnt der Kranke nach 13,46. Der Priester geht zu ihm hinaus.
+- **„Außerhalb des Lagers“** (el mi-chuz la-machane, אֶל־מִחוּץ לַמַּחֲנֶה): *Chuz* ist das „Draußen“.
 
 **Für Fortgeschrittene**
 
@@ -388,7 +388,7 @@ Schlagworte: Satzbau · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Und ich gebe einen Befall“** (we-natatti, וְנָתַתִּי): Dasselbe Verb steht zweimal, für das Land und für den Befall. Das fällt Alter auf. Ibn Esra schließt daraus: Die Sache hängt allein an Gottes Geben. Ramban noch schärfer: Es ist Gottes Hand und gar keine Natur. Hoffmann bleibt vorsichtiger: kein alltäglicher Vorgang, aber vielleicht auch kein Wunder.
+- **„Und ich gebe einen Befall“** (we-natatti, וְנָתַתִּי): Dasselbe Verb steht zweimal, für das Land und für den Befall. Das fällt Alter auf.
 - **Bedingung oder Ankündigung?** (we-natatti, וְנָתַתִּי)
   - *Bedingung:* „Wenn ihr kommt *und wenn* ich gebe“. Dann folgt der Hauptsatz erst in Vers 35. So Hirsch, Hoffmann, Buber-Rosenzweig, NJPS.
   - *Ankündigung:* „Wenn ihr kommt, *werde* ich geben“. So klingt es bei Raschi. Er nennt den Satz eine gute Botschaft, denn in den Wänden seien Schätze versteckt, die beim Abreißen ans Licht kommen.
@@ -489,7 +489,7 @@ Schlagworte: Seltenes Wort · Satzbau
 
 **Für Fortgeschrittene**
 
-- **„*Sie* nehmen … *er* nimmt“** (we-lakechu … jikkach, וְלָקְחוּ … יִקַּח): Mitten im Vers wechselt die Zahl. Ibn Esra: Bei den Steinen helfen viele, damit es schnell geht. Verputzen lässt der Besitzer. Die Mischna erklärt es ähnlich mit einer gemeinsamen Wand: Der Nachbar hilft bei den Steinen, nicht beim Putz (Milgrom).
+- **„*Sie* nehmen … *er* nimmt“** (we-lakechu … jikkach, וְלָקְחוּ … יִקַּח): Mitten im Vers wechselt die Zahl. Ibn Esra: Bei den Steinen helfen viele, damit es schnell geht. Verputzen lässt der Besitzer.
 - **Langes oder kurzes a?** (we-tach, וְטָח) Die Masora hält fest: hier mit langem *a* (Kamez), in Jesaja 44,18 mit kurzem, *tach* (טַח): „verklebt“ sind dort die Augen (Vatikan, hebr. Hs. 14).
 
 **Für Profis**
@@ -626,10 +626,6 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„*Mit* dem Blut …“** (be-dam, בְּדַם): *Be-* heißt hier „mit, durch“. Es steht sechsmal, vor jedem der sechs Mittel.
-
-**Für Fortgeschrittene**
-
-- **Wozu die Liste?** (we-chitte, וְחִטֵּא) Der Vers bringt keine neue Handlung. Er fasst zusammen: *So* entsündigt er das Haus. Hoffmann und Milgrom hören in der vollen Aufzählung: Jedes Stück ist nötig.
 
 ## Levitikus 14,53
 

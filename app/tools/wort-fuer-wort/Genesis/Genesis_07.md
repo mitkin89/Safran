@@ -134,12 +134,10 @@ Schlagworte: Zahlen · Textvarianten
 - **„Fenster des Himmels“** (arubbot ha-schamajim, אֲרֻבֹּת הַשָּׁמַיִם): *Arubba* ist eine Luke oder ein Gitter.
 - **„Urflut“** (tehom, תְּהוֹם): Das Wort aus 1,2. Es steht ohne Artikel, wie ein Eigenname.
 - **„Sie wurden gespalten … geöffnet“** (niwke'u … niftachu, נִבְקְעוּ … נִפְתָּחוּ): Wer es tut, wird nicht gesagt.
-- **Die Schöpfung läuft zurück:** In 1,7 trennte Gott die Wasser oben und unten. Jetzt kommen sie wieder zusammen.
 
 **Für Fortgeschrittene**
 
 - **Das genaue Datum:** Jahr, Monat, Tag, vom Großen zum Kleinen. Über zehn hat das Hebräische keine eigenen Ordnungszahlen. „Siebzehn Tag“ heißt „der siebzehnte Tag“ (Gesenius § 134o).
-- **Welcher Monat?** Zählt man das Jahr ab Herbst, ist der zweite Monat Cheschwan. Zählt man ab Frühling, ist es Ijar. Raschi zur Stelle nennt beide Ansichten aus dem Talmud (Rosch Haschana 11b).
 - **Über Kreuz gebaut:** Verb und Quellen, dann Fenster und Verb. Von unten und von oben zugleich.
 
 **Für Profis**

@@ -95,7 +95,7 @@ Schlagworte: Trauer · Ketiv und Qere · Textvarianten
 
 **Für Anfänger**
 
-- **„Heilig“** (kedoschim, קְדֹשִׁים): Das Wort steht betont am Anfang. In den Versen 6 bis 8 kommt seine Wurzel (קדשׁ) siebenmal vor (Milgrom).
+- **„Heilig“** (kedoschim, קְדֹשִׁים): Das Wort steht betont am Anfang.
 - **„Die Speise ihres Gottes“** (lechem elohehem, לֶחֶם אֱלֹהֵיהֶם): *Lechem* meint hier die Opfer, siehe 3,11.
 
 **Für Fortgeschrittene**
@@ -179,7 +179,7 @@ Schlagworte: Gleiche Wurzel · Verbform · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Titel oder Beschreibung?** (ha-gadol me-echaw, הַגָּדוֹל מֵאֶחָיו) Hoffmann sieht hier den vollen Titel des Hohepriesters, Milgrom eine Beschreibung. Was folgt, gilt für jeden neuen Hohepriester. Mit Aharon beginnt es in 8,12.
+- **Titel oder Beschreibung?** (ha-gadol me-echaw, הַגָּדוֹל מֵאֶחָיו) Hoffmann sieht hier den vollen Titel des Hohepriesters, Milgrom eine Beschreibung.
 - **„Er lasse sein Haar nicht wild“** (lo jifra, לֹא יִפְרָע): Beide Trauerzeichen, Haar und Kleid, stehen auch in 10,6. *Para* heißt „frei lassen, loslassen“. Beim Haar kann es das *Wachsen* meinen: Targum Onkelos, Raschi, Hirsch, Hoffmann. Oder das *Lösen*: HALOT, Buber-Rosenzweig. *Param* (jifrom, יִפְרֹם), „einreißen“, steht nur dreimal im Tanach, immer neben *para*: in 10,6, in 13,45 und hier.
 
 Schlagworte: Priester · Trauer
@@ -359,8 +359,4 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Mosche redete“** (wajedabber Mosche, וַיְדַבֵּר מֹשֶׁה): *Was* er redete, steht nicht da. Gemeint ist das eben Gesagte: „diese Vorschrift“ (Raschi).
-
-**Für Fortgeschrittene**
-
-- **„Und zu allen Kindern Jisraels“** (we-el kol bene Jisrael, וְאֶל־כָּל־בְּנֵי יִשְׂרָאֵל): Der Auftrag in Vers 17 lautete nur: „Rede zu Aharon.“ Nun hören alle zu. Raschi schließt daraus, dass das Gericht über die Priester wachen soll. Das passt zum „du“ in Vers 8.
 
