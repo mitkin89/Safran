@@ -470,11 +470,6 @@ window.LibraryWordCards = (() => {
       (r.kopf.querySelector(`.psFilter[data-ps-i="${+wen}"]`) || r.sec?.querySelector(`.psOther[data-ps-i="${+wen}"] > summary`))?.click();
       if (rest && rest.book !== '*') wcBookRefs(rest.book || null);
     });
-    // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
-    info?.syntax?.then(context => {
-      if (family || !context || token !== wcToken || isName(lemma)) return; // Eigennamen: ohne Grammatik (steht im Wortfenster)
-      const sx = host.syntaxSection(context); if (sx) card.prepend(sx);
-    });
     fmTrInit(token);
     p.scrollTop = 0;
     if (rest) fmRestBase(rest);

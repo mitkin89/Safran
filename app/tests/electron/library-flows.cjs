@@ -131,7 +131,7 @@ module.exports=async function setup({profile,docs,handlers}){
     await js(`document.querySelectorAll('#rOut .row[data-l="5"] .cell[data-mt] .w[data-m]')[5].click()`);
     await waitFor("document.querySelector('#wpop .wcard')",'Wort-Popup nach Sprung');
     await js("document.querySelector('#wpop .wcard').click()");
-    await waitFor("document.querySelector('#wcBody .macula-roles')",'MACULA-Satzrolle in der Wortkarte');
+    await waitFor("document.querySelector('#wcBody #wcDist')",'Wortkarte aus dem Wort-Popup');assert.equal(await js("document.querySelectorAll('#wcBody .macula-roles').length"),0,'Satzrolle steht nur im Wortfenster, nicht in der allgemeinen Wortkarte');
     await js("document.querySelector('#formsPanel').hidden=true");
     console.log('Electron: MACULA-Wortklick, Bezugswortmarkierung und Wortkarte bestanden.');
 

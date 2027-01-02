@@ -1243,7 +1243,6 @@
       if (dictOpen) toggleDict(false); if (cmtOpen) toggleCmt(false);
       showTab('search'); searchUI.clearSelection(); searchUI.apply({ q: String(q || '').replace(/[\u0591-\u05C7]/g, ''), l: 'auto' }); searchUI.run();
     },
-    syntaxSection: context => wordPopupUI.syntaxSection(context),
     // Fassung zu einer Belegstelle; „merged“ (Sammelfassung) fehlt oft, dann eine andere hebräische. n: nächste Fassung, wenn die Wörter nicht passen
     academyEntries(hit){
       const he=entries.filter(e=>e.kind==='he'&&e.title===hit.title),exact=he.filter(e=>hit.rel?e.rel===hit.rel:e.versionTitle===hit.version);

@@ -529,38 +529,6 @@ window.LibraryWordPopup = (() => {
     }
   }
 
-  function syntaxSection(context) {
-    const section = document.createElement('section');
-    section.className = 'wcSec macula-roles';
-    if (context.roles.length) section.innerHTML = `<h4>${esc(I18N.t('Satzrolle'))} <small>MACULA Hebrew · <bdi>${esc(context.ref)}</bdi></small></h4>`;
-    for (const { role, group, referents } of context.roles) {
-      const line = document.createElement('div');
-      line.textContent = I18N.t(SYNTAX_ROLE[role]);
-      for (const target of group.filter(item => item.ref !== context.ref)) addSyntaxLink(line, context, target, false);
-      for (const target of referents) addSyntaxLink(line, context, target, true);
-      section.appendChild(line);
-    }
-    if (context.bhsa) {
-      const { domain, depth, resumes, parent } = context.bhsa;
-      const names = { N: 'Erzählung', D: 'Erläuterung des Erzählers', Q: 'Direkte Rede' };
-      const labels = [names[domain], depth > 1 && 'Verschachtelte Rede', resumes && 'Wiederaufnahme'].filter(Boolean);
-      if (labels.length) {
-        const line = document.createElement('div');
-        line.className = 'bhsa-context';
-        line.innerHTML = `<small>ETCBC BHSA</small> · ${labels.map(label => esc(I18N.t(label))).join(' · ')}`;
-        if (parent) {
-          const button = document.createElement('button');
-          button.type = 'button';
-          button.textContent = parent.join(' ');
-          button.addEventListener('click', () => jumpTo(parent.join(' ')));
-          line.append(' ', button);
-        }
-        section.appendChild(line);
-      }
-    }
-    return section;
-  }
-
   // Bezüge (MACULA): worauf dieses Wort verweist bzw. was im Kapitel dasselbe meint; Klick markiert alle Stellen im Kapitel
   let refMarks = null;
   const refMarker = () => refMarks || (refMarks = window.LibraryReferents.shared({
@@ -789,7 +757,7 @@ window.LibraryWordPopup = (() => {
     if(shown){e.preventDefault();e.stopImmediatePropagation();}
   },true);
 
-    return { decorateTargumJonathan, targumInterlinearWords, tjVerse: async (title, ch, v) => { const D = TJ_BOOKS.has(title) ? await loadTj(title) : null, x = D?.V[ch - 1]?.[v - 1]; return x ? x.split(' ').map(w => w.split('+').map(p => { const [len, lex] = p.split('/').map(Number); return [len, TJ.lexId(D.L[lex])]; })) : null; }, syntaxSection, openPreferred, openQumranWord(w) { gTok++; closeWpop(); return showQumranWord(w); }, openGreekApparatus(w,source) { return showGreekWord(w,w,null,source); }, openSyriacApparatus(w,source) { return showSyriacWord(w,source); }, openSamaritanWord(w) { gTok++; closeWpop(); return showSamaritanWord(w); }, close: closeWpop, loadGM, greekWordAt, decorateBavliReader, openBavliAnchor };
+    return { decorateTargumJonathan, targumInterlinearWords, tjVerse: async (title, ch, v) => { const D = TJ_BOOKS.has(title) ? await loadTj(title) : null, x = D?.V[ch - 1]?.[v - 1]; return x ? x.split(' ').map(w => w.split('+').map(p => { const [len, lex] = p.split('/').map(Number); return [len, TJ.lexId(D.L[lex])]; })) : null; }, openPreferred, openQumranWord(w) { gTok++; closeWpop(); return showQumranWord(w); }, openGreekApparatus(w,source) { return showGreekWord(w,w,null,source); }, openSyriacApparatus(w,source) { return showSyriacWord(w,source); }, openSamaritanWord(w) { gTok++; closeWpop(); return showSamaritanWord(w); }, close: closeWpop, loadGM, greekWordAt, decorateBavliReader, openBavliAnchor };
   }
   return { create, dress, row, more };
 })();

@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Word card:** without the syntactic role, which belongs to a single passage; it stays in the word window under “More on grammar”.
 - **Pictures for “Urim” on Ezekiel (German):** 56 free pictures in 40 chapters, e.g. the ruins of Nippur near the canal Chebar, the wall painting of Til Barsip, the lion released from its cage, the Dura Europos synagogue painting of chapter 37 and an Egyptian cubit rod
 - **Word card, tidier:** the usual meaning stands at the top (“segnen, preisen”, base meaning smaller), words spelled the same are folded, the choice of corpus sits with “Occurrences”, all searches are behind one button. Words now start with the translations, names with the person. Rare words (up to three occurrences) show their verses at once.
 - **Word card, translations:** new overview by verb stem (“Pi‘el: segnen”); the filters are folded. Renderings like “sageen” are repaired; singular and plural (Haus, Häuser) and spellings of a name (Jisraél’s, Jisraël) count together. Nouns with a suffix (“sein Name”) no longer count as construct pairs.
