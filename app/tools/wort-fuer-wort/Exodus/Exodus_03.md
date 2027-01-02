@@ -2,14 +2,16 @@
 
 **Für Anfänger**
 
-- **„Mosche war Hirte“** (haja ro'e, הָיָה רֹעֶה): „Sein“ mit Partizip beschreibt, was jemand über längere Zeit tat (Joüon S. 382). „Mosche“ steht vorn: Eine neue Szene beginnt.
-- **„Nach Chorew“** (chorewa, חֹרֵבָה): Mit der Endung „nach“ (siehe Karte „Die Richtungsendung -a“). Der Name klingt nach „trocken sein“ (חרב).
+- **„Mosche war Hirte“** (haja ro'e, הָיָה רֹעֶה): Die Form beschreibt, was er über längere Zeit tat. „Mosche“ steht vorn: Eine neue Szene beginnt.
+- **„Nach Chorew“** (chorewa, חֹרֵבָה): Das „nach“ steckt in der Endung *-a* (siehe Karte „Die Richtungsendung -a“). Der Name klingt nach „trocken sein“ (חרב).
 
 **Für Fortgeschrittene**
 
-- **„Hinter die Wüste“** (achar ha-midbar, אַחַר הַמִּדְבָּר): *Achar* heißt sonst „nach, hinter“. Wer nach Osten blickt, hat den Westen hinter sich. Darum versteht Sarna „westlich“. Raschi zur Stelle: Mosche ging weit hinaus, um nicht auf fremden Feldern zu weiden.
-- **Übersetzungen:** „*Hinter* die Wüste“: Buber-Rosenzweig, Propp. Propp stellt sich vor, dass Mosche die Wüste Jitros ganz durchquert und in eine andere Gegend kommt. „*In* die Wüste“: Alter, die NJPS, ähnlich die Peschitta. Alter denkt an „tief hinein“; „westlich“ findet er gezwungen. „Der Trift nach“, also zur Weide: Hirsch, ähnlich Targum Onkelos.
-- **„Jitro, sein Schwiegervater, der Priester von Midjan“:** Drei Angaben zu einer Person stehen ohne „und“ nebeneinander (Waltke S. 226).
+- **„Hinter die Wüste“** (achar ha-midbar, אַחַר הַמִּדְבָּר):
+  - *Auf die andere Seite:* Propp stellt sich vor, dass Mosche die Wüste Jitros ganz durchquert.
+  - *Westlich:* Sarna, denn wer nach Osten blickt, hat den Westen hinter sich. Alter findet das gezwungen und denkt an „tief hinein“.
+  - *Zur Weide:* Hirsch, ähnlich Targum Onkelos.
+  - *Weit hinaus:* Raschi zur Stelle: um nicht auf fremden Feldern zu weiden.
 - **„Berg Gottes“:** Der Name greift nach Raschi zur Stelle auf das Kommende voraus.
 
 Schlagworte: Ortsnamen · Übersetzungsfrage
@@ -18,16 +20,16 @@ Schlagworte: Ortsnamen · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Da erschien“** (wajera, וַיֵּרָא): Nifal von „sehen“ (ראה): „er ließ sich sehen“. Danach steht der Kal, „er sah“ (wajar, וַיַּרְא).
-- **„Er wurde nicht verzehrt“** (enennu ukkal, אֵינֶנּוּ אֻכָּל): Passives Partizip von „essen“ (אכל). Das Feuer „isst“ den Busch nicht. Die Form ist selten (Joüon S. 156, Gesenius § 52s).
+- **„Da erschien“** (wajera, וַיֵּרָא): In dem Wort steckt „sehen“ (ראה): „er ließ sich sehen“. Danach steht das einfache „er sah“ (wajar, וַיַּרְא).
+- **„Er wurde nicht verzehrt“** (enennu ukkal, אֵינֶנּוּ אֻכָּל): In dem Wort steckt „essen“ (אכל). Das Feuer „isst“ den Busch nicht.
 
 **Für Fortgeschrittene**
 
-- **„In einer Flamme von Feuer“** (be-labbat esch, בְּלַבַּת־אֵשׁ): *Labbat* steht nur hier. Es gibt zwei Ableitungen. Die erste ist *lehawa*, „Flamme“, mit ausgefallenem He. So schreibt der samaritanische Text. Auch HALOT versteht „Flamme“. Die zweite ist *lew*, „Herz“: „im Herzen des Feuers“. Raschi zur Stelle nennt beide.
-- **Übersetzungen:** „Flamme“ oder „Lohe“: Targum Onkelos, Buber-Rosenzweig, Alter, Propp, ähnlich die NJPS. „Im *Herzen* eines Feuers“: Hirsch.
-- **Engel oder Bote?** (malach, מַלְאַךְ) Das Wort heißt einfach „Bote“. „Engel“: Hirsch, die NJPS. „Bote“: Buber-Rosenzweig, Alter, Propp. Propp erklärt, warum gleich danach Gott selbst spricht: Ein Bote redet mit der Stimme dessen, der ihn schickt.
-- **„Der Dornbusch“** (ha-sene, הַסְּנֶה): Fünfmal in den Versen 2 bis 4. Sonst steht das Wort nur noch in Deuteronomium 33,16. HALOT denkt an eine Art Brombeere, ebenso Cassuto. Sarna nennt auch den Sennesstrauch, der im Arabischen ähnlich heißt. Alter und Sarna hören in *sene* den Namen „Sinai“ mit.
-- **„*Der* Busch“ schon bei der ersten Nennung:** Das Deutsche sagt hier „ein“ (Joüon S. 479). So übersetzt die NJPS.
+- **„In einer Flamme von Feuer“** (be-labbat esch, בְּלַבַּת־אֵשׁ): *Labbat* steht nur hier. Raschi zur Stelle nennt beide Ableitungen.
+  - *Flamme* (lehawa): HALOT, Targum Onkelos, Alter. So schreibt auch der samaritanische Text.
+  - *Herz* (lew), „im Herzen des Feuers“: Hirsch.
+- **Engel oder Bote?** (malach, מַלְאַךְ) Das Wort heißt einfach „Bote“. Propp erklärt, warum gleich danach Gott selbst spricht: Ein Bote redet mit der Stimme dessen, der ihn schickt.
+- **„Der Dornbusch“** (ha-sene, הַסְּנֶה): Fünfmal in den Versen 2 bis 4, sonst nur noch in Deuteronomium 33,16. HALOT und Cassuto denken an eine Art Brombeere. Alter und Sarna hören in *sene* den Namen „Sinai“ mit.
 
 Schlagworte: Nur hier im Tanach · Wortspiel
 
@@ -35,14 +37,12 @@ Schlagworte: Nur hier im Tanach · Wortspiel
 
 **Für Anfänger**
 
-- **„Ich will doch hingehen“** (asura na, אָסֻרָה־נָּא): Von *sur*, „vom Weg abbiegen“. Die Endung -a drückt einen Entschluss aus. Mosche redet mit sich selbst. *Na* ist darum keine Bitte (Joüon S. 322).
-- **„Diese große Erscheinung“** (ha-mar'e, הַמַּרְאֶה): Ein Nomen von „sehen“: „was zu sehen ist, Anblick“.
+- **„Ich will doch hingehen“** (asura na, אָסֻרָה־נָּא): Wörtlich „ich will *abbiegen*“, weg vom eigenen Weg. Mosche redet mit sich selbst.
+- **„Diese große Erscheinung“** (ha-mar'e, הַמַּרְאֶה): In dem Wort steckt „sehen“ (ראה), das in den Versen 2 bis 4 immer wiederkehrt.
 
 **Für Fortgeschrittene**
 
-- **„Warum *brennt* er nicht?“** (jiw'ar, יִבְעַר): In Vers 2 „brennt“ der Busch (bo'er, בֹּעֵר). Hier heißt es mit demselben Verb, dass er *nicht* brennt. *Ba'ar* muss hier also „*ver*brennen“ meinen. Cassuto sieht deshalb keinen Widerspruch: Gerade das ist das Wunder.
-- **Übersetzungen:** „Nicht *verbrennt*“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „Nicht *brennt*“: Propp. Er findet Mosches Worte schlecht gewählt und lässt sie so stehen. Aus dem Zusammenhang versteht man sie.
-- **„… *und* sehen“:** „Ich will hingehen und sehen“ heißt „*um zu* sehen“. Vers 4 bestätigt es: „dass er hinging, *um zu* sehen“ (Joüon S. 354).
+- **„Warum *brennt* er nicht?“** (jiw'ar, יִבְעַר): In Vers 2 „brennt“ der Busch (bo'er, בֹּעֵר). Hier heißt es mit demselben Verb, dass er *nicht* brennt. Es muss hier also „*ver*brennen“ meinen. Cassuto sieht keinen Widerspruch: Gerade das ist das Wunder. Propp lässt Mosches ungeschickte Worte so stehen.
 
 Schlagworte: Wortwahl
 
@@ -50,7 +50,7 @@ Schlagworte: Wortwahl
 
 **Für Anfänger**
 
-- **„Hier bin ich“** (hinneni, הִנֵּנִי): „Siehe“ mit der Endung „ich“. So antworten auch Awraham in Genesis 22,11 und Jaakow in Genesis 46,2.
+- **„Hier bin ich“** (hinneni, הִנֵּנִי): Wörtlich „siehe, ich“. So antworten auch Awraham in Genesis 22,11 und Jaakow in Genesis 46,2.
 
 **Für Fortgeschrittene**
 
@@ -70,13 +70,12 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Tritt nicht näher!“** (al tikraw, אַל־תִּקְרַב): *Al* mit dieser Verbform ist ein Verbot für den Augenblick.
-- **„Zieh aus!“** (schal, שַׁל): Befehl von נשל, „lösen, abstreifen“. Das Nun am Anfang fällt weg.
+- **„Tritt nicht näher!“** (al tikraw, אַל־תִּקְרַב): Das Verbot gilt für diesen Augenblick. Eben wollte Mosche noch hingehen, um zu sehen.
+- **„Zieh aus!“** (schal, שַׁל): Ein Befehl aus nur zwei Buchstaben. Das Verb heißt „lösen, abstreifen“ (נשל).
 
 **Für Fortgeschrittene**
 
-- **„Der Ort, auf dem du stehst“** (ha-makom ascher …, הַמָּקוֹם אֲשֶׁר): Wörtlich „der Ort, *welcher* du stehst *auf ihm*“. *Ascher* selbst ändert sich nicht. Ein Fürwort nimmt den Ort wieder auf (Merwe S. 298). Am Ende folgt noch ein „er“: „Boden der Heiligkeit *ist er*.“
-- **„Boden von Heiligkeit“** (admat kodesch, אַדְמַת־קֹדֶשׁ): „Heiligkeit“ ist im Hebräischen ein Nomen und dient als Beiwort. Buber-Rosenzweig ahmen es nach: „Boden der Heiligung“.
+- **„Boden von Heiligkeit“** (admat kodesch, אַדְמַת־קֹדֶשׁ): „Heiligkeit“ ist ein Nomen und dient als Beiwort. Buber-Rosenzweig ahmen es nach: „Boden der Heiligung“.
 - **„Deine Schuhe“ und „deinen Schuh“** (ne'alecha, נְעָלֶיךָ): Jehoschua hört in Josua 5,15 fast denselben Satz, dort in der Einzahl. Die Masora fragt, warum, und antwortet: Mosche war ein Hirte, Jehoschua aber ein Reiter oder wie ein Fürst (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Satzbau
@@ -85,13 +84,15 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Ich bin der Gott deines Vaters“** (anochi, אָנֹכִי): Ein Satz ohne Verb. „Bin“ steht nicht da.
-- **„Er verbarg“** (wajaster, וַיַּסְתֵּר): Hifil von סתר, „verstecken“.
+- **„Ich bin der Gott deines Vaters“** (anochi, אָנֹכִי): „Bin“ steht nicht da.
+- **„Er verbarg“** (wajaster, וַיַּסְתֵּר): Von „verstecken“ (סתר). In Vers 3 wollte Mosche noch „sehen“, jetzt verbirgt er sein Gesicht.
 
 **Für Fortgeschrittene**
 
-- **„Dein Vater“ oder „deine Väter“?** (awicha, אָבִיךָ) Es steht die Einzahl, dann folgen drei Namen. „Dein Vater“ kann Mosches eigener Vater sein oder für die Vorfahren stehen. Der samaritanische Text hat „deine Väter“ (siehe unten). Propp denkt am ehesten an Mosches eigenen Vater, den er lange nicht gesehen hat. Sarna verweist auf eine alte Redeweise des Orients: „Gott meines Vaters“ drückt eine persönliche Bindung aus. **Davon hängt ab, ob Gott zuerst an Mosches Familie anknüpft oder gleich an die Stammväter.**
-- **„Er fürchtete sich hinzublicken“** (me-habbit, מֵהַבִּיט): *Min* vor dem Infinitiv sagt, *wovor* jemand zurückweicht. In Vers 3 wollte Mosche noch „sehen“.
+- **„Dein Vater“ oder „deine Väter“?** (awicha, אָבִיךָ) Es steht die Einzahl, dann folgen drei Namen.
+  - *Mosches eigener Vater:* Propp. Sarna verweist auf eine alte Redeweise des Orients, die eine persönliche Bindung ausdrückt.
+  - *Die Vorfahren:* So schreibt der samaritanische Text „deine Väter“ (siehe unten).
+  - **Davon hängt ab, ob Gott zuerst an Mosches Familie anknüpft oder gleich an die Stammväter.**
 
 **Für Profis**
 
@@ -107,14 +108,12 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Gesehen, ja gesehen habe ich“** (rao raiti, רָאֹה רָאִיתִי): Doppeltes Verb als Verstärkung (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
-- **„Seine Antreiber“** (nogesaw, נֹגְשָׂיו): Partizip von נגשׂ, „drängen, eintreiben“.
+- **„Seine Antreiber“** (nogesaw, נֹגְשָׂיו): Wörtlich „seine Dränger“, von „drängen, eintreiben“ (נגשׂ).
 
 **Für Fortgeschrittene**
 
-- **„*Ihr* Schrei“, „*seine* Antreiber“, „*seine* Schmerzen“:** „Volk“ ist Einzahl, meint aber viele. Darum wechseln die Endungen im selben Satz (Joüon S. 516).
 - **Sehen, hören, kennen:** Dieselben drei Verben standen in 2,24 und 2,25 beim Erzähler. Dort blieb „er wusste“ ohne Objekt. Hier folgt es: „seine Schmerzen“ (mach'owaw, מַכְאֹבָיו). Raschi zur Stelle verweist selbst auf diesen Zusammenhang.
-- **„Denn“ oder „ja“?** (ki, כִּי) Das kleine Wort kann begründen oder bekräftigen.
-- **Übersetzungen:** „Denn“: Hirsch, Alter. „Ja“: Buber-Rosenzweig, die NJPS, ähnlich Propp. Propp begründet es: Gott nimmt das Leid nicht wahr, weil er es kennt. Er kennt es, weil er es wahrnimmt.
+- **„Denn“ oder „ja“?** (ki, כִּי) „Denn ich kenne“: Hirsch, Alter. „Ja, ich kenne“: Buber-Rosenzweig, Propp. Propp begründet es: Gott nimmt das Leid nicht wahr, weil er es kennt. Er kennt es, weil er es wahrnimmt.
 
 Schlagworte: Verdoppeltes Verb · Kongruenz
 
@@ -123,11 +122,10 @@ Schlagworte: Verdoppeltes Verb · Kongruenz
 **Für Anfänger**
 
 - **„Ich bin herabgestiegen“** (wa'ered, וָאֵרֵד) und **„hinaufzuführen“** (u-lehaaloto, וּלְהַעֲלֹתוֹ): Gott steigt *hinab*, damit das Volk *hinauf* kommt. Alter hebt das hervor.
-- **„Ein Land, das von Milch und Honig fließt“** (sawat, זָבַת): Partizip von „fließen“ (זוב).
+- **„Ein Land, das von Milch und Honig fließt“** (sawat, זָבַת): Ein Wort für „von“ steht nicht da. Was fließt, folgt direkt.
 
 **Für Fortgeschrittene**
 
-- **Die Bauart von „fließend von Milch“:** „Fließend“ steht im Status constructus. Was fließt, folgt direkt (Joüon S. 386, vgl. Karte „Status constructus: zwei Nomen in einem Zug“).
 - **„Honig“** (dewasch, דְבָשׁ): Nicht nur von Bienen. Sarna denkt vor allem an Sirup aus Datteln, denn Deuteronomium 8,8 zählt den Honig unter den Früchten des Bodens auf. Daʿat Mikra schließt Bienenhonig ein.
 - **Die Völker in der Einzahl:** „Der Kenaani, der Chiti …“. Ein Name mit Artikel steht für das ganze Volk. Der hebräische Text nennt sechs Völker, andere Texte sieben (siehe unten).
 
@@ -148,12 +146,12 @@ Schlagworte: Status constructus · Textvarianten
 
 **Für Anfänger**
 
-- **„Und nun“** (we-atta, וְעַתָּה): Leitet vom Bericht zu dem über, was daraus folgt (Merwe S. 454). In Vers 10 steht es noch einmal.
-- **„Die Bedrängnis, mit der sie bedrängen“** (ha-lachaz, הַלַּחַץ; lochazim, לֹחֲצִים): Nomen und Verb von derselben Wurzel, „drücken“.
+- **„Und nun“** (we-atta, וְעַתָּה): Leitet vom Bericht zu dem über, was daraus folgt. In Vers 10 steht es noch einmal.
+- **„Die Bedrängnis, mit der sie bedrängen“** (ha-lachaz, הַלַּחַץ; lochazim, לֹחֲצִים): Zweimal dieselbe Wurzel, „drücken“.
 
 **Für Fortgeschrittene**
 
-- **„Der Schrei ist gekommen“** (baa, בָּאָה): Das Verb richtet sich nach „Schrei“, nicht nach „Söhne Jisraels“. In Vers 7 „hörte“ Gott den Schrei. Hier ist es der Schrei selbst, der sich auf den Weg macht.
+- **„Der Schrei ist gekommen“** (baa, בָּאָה): In Vers 7 „hörte“ Gott den Schrei. Hier ist es der Schrei selbst, der sich auf den Weg macht.
 
 Schlagworte: Gleiche Wurzel
 
@@ -161,12 +159,11 @@ Schlagworte: Gleiche Wurzel
 
 **Für Anfänger**
 
-- **„Geh!“** (lecha, לְכָה): Eine verlängerte Befehlsform von „gehen“. Sie klingt wie „auf denn!“. Mit denselben Worten, „geh, ich will dich senden“, schickt Jaakow in Genesis 37,13 Josef los.
+- **„Geh!“** (lecha, לְכָה): Es klingt wie „auf denn!“. Mit denselben Worten, „geh, ich will dich senden“, schickt Jaakow in Genesis 37,13 Josef los.
 
 **Für Fortgeschrittene**
 
 - **„Und führe heraus!“** (we-hoze, וְהוֹצֵא): Der Form nach ein Befehl. Nach „ich will dich senden“ nennt er das Ziel: „*damit* du herausführst“ (Gesenius § 110i).
-- **Übersetzungen:** Ein eigener Auftrag, „führe“: Hirsch, Buber-Rosenzweig, Alter, Propp. „Du *sollst* … befreien“: die NJPS.
 
 **Für Profis**
 
@@ -182,12 +179,10 @@ Schlagworte: Befehlsform · Textvarianten
 **Für Anfänger**
 
 - **„Wer bin ich?“** (mi anochi, מִי אָנֹכִי): Eine Frage der Bescheidenheit. David sagt dasselbe in 1 Samuel 18,18 und 2 Samuel 7,18.
-- **„Dass ich gehe“** (ki elech, כִּי אֵלֵךְ): *Ki* nennt nach einer Frage die Folge (Joüon S. 598).
 
 **Für Fortgeschrittene**
 
-- **„Dass ich gehen *sollte*“ oder „*könnte*“?** Das Imperfekt lässt beides zu (Gesenius § 107u). Cassuto hört nur Demut, noch keine Weigerung.
-- **Zwei Einwände:** Der Satz hat zwei Teile mit *ki*: „dass ich gehe“ und „dass ich herausführe“. Raschbam trennt sie genau: Ist einer wie ich würdig, vor Pharao zu treten? Und wenn ja, womit sollte ich ihn überzeugen? Raschi zur Stelle bezieht den zweiten Teil auf das Volk: Womit hat Jisrael das Wunder verdient? **Davon hängt ab, worauf Gott in Vers 12 antwortet.**
+- **Zwei Einwände:** „Dass ich gehe“ und „dass ich herausführe“. Cassuto hört nur Demut, noch keine Weigerung. Raschbam trennt genau: Ist einer wie ich würdig, vor Pharao zu treten? Und wenn ja, womit sollte ich ihn überzeugen? Raschi zur Stelle bezieht den zweiten Teil auf das Volk: Womit hat Jisrael das Wunder verdient? **Davon hängt ab, worauf Gott in Vers 12 antwortet.**
 
 Schlagworte: Frage
 
@@ -196,12 +191,14 @@ Schlagworte: Frage
 **Für Anfänger**
 
 - **„Ich werde mit dir sein“** (ehje immach, אֶהְיֶה עִמָּךְ): *Immach* sieht weiblich aus, meint aber Mosche (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Das Wort *ehje* kehrt in Vers 14 wieder.
-- **„Wenn du herausführst“** (be-hoziacha, בְּהוֹצִיאֲךָ): *Be-* mit Infinitiv (Joüon S. 588).
 
 **Für Fortgeschrittene**
 
-- **Was ist „dies“, das Zeichen?** (we-se lecha ha-ot, וְזֶה־לְּךָ הָאוֹת) „Dies“ kann zurückweisen: auf Gottes Beistand oder auf den brennenden Busch. An den Busch denken Raschi an erster Stelle und Raschbam. Oder es weist voraus: Das Zeichen ist der künftige Gottesdienst am Berg. Dann kommt die Bestätigung erst nach der Tat. Ein solches Zeichen steht auch in Jesaja 37,30, das Raschi zum Vergleich anführt. **Davon hängt ab, ob Mosche das Zeichen schon sieht oder darauf vertrauen muss.**
-- **Übersetzungen:** Das Zeichen *folgt*, mit Doppelpunkt davor: Buber-Rosenzweig. Es *steht schon da*, danach beginnt ein neuer Satz: Hirsch, die NJPS. Alter hält den Satz für mehrdeutig, vielleicht mit Absicht. Auch Propp legt sich nicht fest. Kommt das Zeichen erst am Berg, dann versteht er gut, dass Mosche weiter zweifelt.
+- **Was ist „dies“, das Zeichen?** (we-se lecha ha-ot, וְזֶה־לְּךָ הָאוֹת)
+  - *Es ist schon da:* Gottes Beistand oder der brennende Busch. An den Busch denken Raschi an erster Stelle und Raschbam. Ähnlich Hirsch, die NJPS.
+  - *Es kommt erst:* der Gottesdienst am Berg, so Buber-Rosenzweig. Raschi vergleicht Jesaja 37,30.
+  - *Offen:* Alter, Propp. Kommt das Zeichen erst am Berg, dann versteht Propp gut, dass Mosche weiter zweifelt.
+  - **Davon hängt ab, ob Mosche das Zeichen schon sieht oder darauf vertrauen muss.**
 - **„Ihr werdet dienen“** (taawdun, תַּעַבְדוּן): Eben noch „du“, jetzt „ihr“. Das Verb ist dasselbe wie für die Fron in 1,13 und 1,14. Sarna hört darin: Wer Gott dient, kann nicht zugleich Pharao gehören.
 
 Schlagworte: Übersetzungsfrage · Leitwort
@@ -210,12 +207,14 @@ Schlagworte: Übersetzungsfrage · Leitwort
 
 **Für Anfänger**
 
-- **„Siehe, ich komme“** (hinne anochi wa, הִנֵּה אָנֹכִי בָא): Hier so viel wie „angenommen, ich komme“. Zwei weitere Verben mit „und“ führen es fort: „… und ich sage …, und sie sagen“ (Gesenius § 112t).
+- **„Siehe, ich komme“** (hinne anochi wa, הִנֵּה אָנֹכִי בָא): Hier so viel wie „angenommen, ich komme“.
 
 **Für Fortgeschrittene**
 
-- **„*Was* ist sein Name?“** (ma schemo, מַה־שְּׁמוֹ): *Ma* heißt „was“. So fragt man auch in Genesis 32,28 einfach nach dem Namen (vgl. Joüon S. 501). Waltke vermutet hier mehr: Gefragt ist, was der Name *bedeutet* (Kapitel 18, Anm. 11). So auch Cassuto. Raschbam versteht es schlicht: Mosche kennt den Namen nicht. Luzzatto hört in „Name“ die Eigenschaft, mit der Gott handeln will.
-- **Übersetzungen:** „Wie“ oder „was“ ist sein Name: Hirsch, Alter, Propp, die NJPS. „Was ists um seinen Namen?“: Buber-Rosenzweig. **Davon hängt ab, ob Vers 14 einen Namen nennt oder einen Namen erklärt.**
+- **„*Was* ist sein Name?“** (ma schemo, מַה־שְּׁמוֹ):
+  - *Wie heißt er?* Raschbam: Mosche kennt den Namen nicht. So fragt man auch in Genesis 32,28.
+  - *Was bedeutet er?* Waltke (Kapitel 18, Anm. 11), Cassuto, Buber-Rosenzweig („Was ists um seinen Namen?“). Luzzatto hört in „Name“ die Eigenschaft, mit der Gott handeln will.
+  - **Davon hängt ab, ob Vers 14 einen Namen nennt oder einen Namen erklärt.**
 
 Schlagworte: Namen · Frage
 
@@ -223,16 +222,15 @@ Schlagworte: Namen · Frage
 
 **Für Anfänger**
 
-- **„Ehje“** (אֶהְיֶה): Erste Person von „sein“ (היה), Imperfekt. Die Form heißt meist „ich werde sein“. Dasselbe Wort stand in Vers 12: „Ich *werde* mit dir *sein*.“
+- **„Ehje“** (אֶהְיֶה): Von „sein“ (היה), meist „ich werde sein“. Dasselbe Wort stand in Vers 12: „Ich *werde* mit dir *sein*.“
 - **„Ehje ascher ehje“** (אֶהְיֶה אֲשֶׁר אֶהְיֶה): Zweimal dasselbe Verb, dazwischen *ascher*. Das heißt „der“, „was“ oder „als der“.
 
 **Für Fortgeschrittene**
 
 - **Wie der Satz gebaut ist:** Das Verb kehrt im Nebensatz wieder. Ebenso sagt Gott in 33,19: „Ich begnade, wen ich begnade.“ Das kann offenlassen, was genau gemeint ist. Es kann auch bekräftigen: „Ich werde *wirklich* da sein.“
-- **Welche Zeit?** Alter zieht „ich werde sein“ vor, hält „ich bin“ aber für möglich. Nach Cassuto kann die Form jede Zeit bezeichnen.
 - **Wovon spricht der Satz?** Raschi zur Stelle knüpft an Vers 12 an: Ich bin mit ihnen in dieser Not und in späteren. Raschbam versteht: „Ich bin für immer“ und kann darum halten, was ich zusage. HALOT umschreibt: Es wird sich zeigen, wer ich bin. **Davon hängt ab, ob der Satz Gottes Nähe zusagt, seine Dauer oder seine Freiheit.** Die Grammatik entscheidet das nicht.
-- **Übersetzungen:** Zukunft: Hirsch („der Ich sein will“), Buber-Rosenzweig („dasein“), Alter, Propp, ebenso die griechischen Übersetzer Aquila und Theodotion (ἔσομαι). Propps Grund: Diese Verbform von „sein“ meine immer die Zukunft. Er hört darin zuerst ein Ausweichen, etwa: „Ich werde sein, wer ich eben sein werde.“ Gegenwart: die AV („Ich bin, der ich bin“) und die Septuaginta: „Ich bin der Seiende“ (ἐγώ εἰμι ὁ ὤν). Targum Onkelos, die Peschitta und die NJPS lassen die hebräischen Worte stehen.
-- **„*Ehje* hat mich gesandt“** (schelachani, שְׁלָחַנִי): Das Verb „ich werde sein“ ist nun selbst Subjekt, wie ein Name. „Hat gesandt“ steht deshalb in der dritten Person. In Hosea 1,9 klingt das Wort wohl noch einmal an: *lo ehje*, „ich bin nicht (für euch da)“.
+- **Übersetzungen:** *Zukunft*: Hirsch („der Ich sein will“), Buber-Rosenzweig („dasein“), Alter, Propp, Aquila und Theodotion (ἔσομαι). Propp hört zuerst ein Ausweichen: „Ich werde sein, wer ich eben sein werde.“ *Gegenwart*: die Septuaginta, „Ich bin der Seiende“ (ἐγώ εἰμι ὁ ὤν). Nach Cassuto kann die Form jede Zeit bezeichnen.
+- **„*Ehje* hat mich gesandt“** (schelachani, שְׁלָחַנִי): Das Verb „ich werde sein“ ist nun selbst Subjekt, wie ein Name. In Hosea 1,9 klingt es wohl noch einmal an: *lo ehje*, „ich bin nicht (für euch da)“.
 
 Schlagworte: Gottesname · Übersetzungsfrage
 
@@ -241,13 +239,12 @@ Schlagworte: Gottesname · Übersetzungsfrage
 **Für Anfänger**
 
 - **Der Name mit vier Buchstaben** (יְהוָה): Gelesen wird er „Adonai“. In Vers 14 spricht Gott von sich: *ehje*, „*ich* werde sein“. Der vierbuchstabige Name klingt dazu wie die dritte Person desselben Verbs: „*er* ist“ oder „*er* wird sein“.
-- **„Von Geschlecht zu Geschlecht“** (le-dor dor, לְדֹר דֹּר): Das doppelte Nomen steigert: bis in die fernsten Generationen (Gesenius § 133l).
+- **„Von Geschlecht zu Geschlecht“** (le-dor dor, לְדֹר דֹּר): Das doppelte Wort steigert: bis in die fernsten Generationen.
 
 **Für Fortgeschrittene**
 
-- **„Mein Name“ und „mein Gedenken“** (schemi, שְּׁמִי; sichri, זִכְרִי): *Secher* ist hier das Nennen im Gebet (HALOT). Beide Wörter stehen oft für dasselbe, so in Psalm 135,13. Raschbam trennt sie: „Mein Name“ sei *ehje* aus Vers 14, „mein Gedenken“ der vierbuchstabige Name. Raschi zur Stelle achtet auf die Schreibung: *Le-olam* (לְעֹלָם) steht ohne Waw, als hieße es „verbergen“. Der Name wird anders gelesen als geschrieben.
-- **Übersetzungen:** Für den Namen aus vier Buchstaben setzt Hirsch „Gott“, Buber-Rosenzweig „ER“. Alter und die NJPS sagen „der Herr“, wie man ihn liest. Propp schreibt den Namen selbst, mit vermuteten Vokalen.
-- **„Mein Gedenken“ übersetzen:** „Gedenken“ oder „Gedächtnis“: Buber-Rosenzweig, Hirsch. „Benennung“: Propp, ähnlich die NJPS. „So werde ich *angerufen*“: Alter. Er wählt das Verb, weil die englischen Wörter für „Benennung“ zu schwer für diese kleine Verszeile sind.
+- **„Mein Name“ und „mein Gedenken“** (schemi, שְּׁמִי; sichri, זִכְרִי): *Secher* ist hier das Nennen im Gebet (HALOT), ähnlich Alter: „So werde ich *angerufen*“. Raschbam trennt beides: „Mein Name“ sei *ehje* aus Vers 14, „mein Gedenken“ der vierbuchstabige Name. Raschi zur Stelle achtet auf die Schreibung: *Le-olam* (לְעֹלָם) steht ohne Waw, als hieße es „verbergen“. Der Name wird anders gelesen als geschrieben.
+- **Übersetzungen:** Für den Namen aus vier Buchstaben setzt Hirsch „Gott“, Buber-Rosenzweig „ER“, Alter „der Herr“, wie man ihn liest.
 - **Ein neuer Name?** Der Vers nennt ihn „Gott eurer Väter“. Cassuto folgert: Der Name war alt, aber vergessen. Sarna: Ein unbekannter Name hätte Mosche vor dem Volk nicht geholfen. Neu ist nach Daʿat Mikra, dass Mosche die Bedeutung erfährt.
 
 Schlagworte: Gottesname
@@ -256,14 +253,13 @@ Schlagworte: Gottesname
 
 **Für Anfänger**
 
-- **„Geh und versammle!“** (lech we-asafta, לֵךְ וְאָסַפְתָּ): Erst ein Befehl, dann Perfekt mit „und“. Auch das zweite Verb ist ein Auftrag (Joüon S. 371).
+- **„Geh und versammle!“** (lech we-asafta, לֵךְ וְאָסַפְתָּ): Auch das zweite Verb ist ein Auftrag, obwohl es nicht die Befehlsform hat.
 - **„Die Ältesten“** (sikne, זִקְנֵי): Von „alt“. Gemeint sind Männer mit einem Amt. Schon Raschi zur Stelle bemerkt: nicht einfach alle Alten.
 
 **Für Fortgeschrittene**
 
 - **„Beachtet, ja beachtet habe ich euch“** (pakod pakadti, פָּקֹד פָּקַדְתִּי): *Pakad* heißt „sich um jemanden kümmern, prüfend hinsehen“. Mit diesem Doppelverb hatte Josef in Genesis 50,24 und 50,25 den Auszug angekündigt. Die Ältesten sollen den Satz also wiedererkennen. So erklärt Raschi zu Vers 18, warum sie hören werden.
-- **Übersetzungen:** „Bedacht“: Hirsch, ähnlich Targum Onkelos. „Zugeordnet“: Buber-Rosenzweig. „Zur Kenntnis genommen“ oder „vermerkt“: die NJPS, Alter. „Ich *erkenne* euch *an*“: Propp. Er sucht ein Wort für beides: das Wahrnehmen und das Handeln, das daraus folgt.
-- **„Und das euch Angetane“** (he-asuj, הֶעָשׂוּי): Passives Partizip von „tun“. Es ist ein zweites Objekt zu „beachtet“.
+- **Übersetzungen:** „Bedacht“: Hirsch, Targum Onkelos. Nur „zur Kenntnis genommen“: die NJPS. „Ich *erkenne* euch *an*“: Propp. Er sucht ein Wort für beides: das Wahrnehmen und das Handeln, das daraus folgt.
 
 Schlagworte: Verdoppeltes Verb
 
@@ -271,7 +267,7 @@ Schlagworte: Verdoppeltes Verb
 
 **Für Anfänger**
 
-- **„Ich sagte“** (wa-omar, וָאֹמַר): „Sagen“ kann „zu sich sagen, beschließen“ heißen. So versteht es Daʿat Mikra hier.
+- **„Ich sagte“** (wa-omar, וָאֹמַר): „Sagen“ kann auch „zu sich sagen, beschließen“ heißen. So versteht es Daʿat Mikra hier.
 - **„Aus dem Elend“** (me-oni, מֵעֳנִי): Verwandt mit „bedrücken“ in 1,11 und 1,12.
 
 **Für Fortgeschrittene**
@@ -283,13 +279,16 @@ Schlagworte: Verdoppeltes Verb
 **Für Anfänger**
 
 - **„Sie werden auf deine Stimme hören“** (we-schame'u le-kolecha, וְשָׁמְעוּ לְקֹלֶךָ): „Auf jemandes Stimme hören“ heißt „ihm folgen“.
-- **„Lass uns doch gehen“** (nelacha na, נֵלֲכָה־נָּא): Der Form nach „wir wollen gehen“. Vor einem König ist es die Bitte um Erlaubnis (Joüon S. 347).
+- **„Lass uns doch gehen“** (nelacha na, נֵלֲכָה־נָּא): Wörtlich „wir wollen doch gehen“. Vor einem König ist es die Bitte um Erlaubnis.
 
 **Für Fortgeschrittene**
 
-- **„Er ist uns begegnet“** (nikra alenu, נִקְרָה עָלֵינוּ): Nifal von קרה, „zustoßen, begegnen“. Raschi zur Stelle hört „wie zufällig“ und vergleicht Bilam in Numeri 23. Dort steht dasselbe Verb. Sarna betont das Plötzliche: So sei erklärt, warum das Volk erst jetzt bittet. Luzzatto hört dagegen etwas Ersehntes.
+- **„Er ist uns begegnet“** (nikra alenu, נִקְרָה עָלֵינוּ):
+  - *Wie zufällig:* Raschi zur Stelle, wie bei Bilam in Numeri 23. Alter vermutet: Pharao soll hören, dass sie diese Begegnung nicht gesucht haben.
+  - *Plötzlich:* Sarna. So sei erklärt, warum das Volk erst jetzt bittet.
+  - *Ersehnt:* Luzzatto.
+  - *Gefügt:* Hirsch, Buber-Rosenzweig.
 - **Mit He oder mit Alef?** In 5,3 steht derselbe Satz mit Alef: נִקְרָא. Mit Alef schreibt man auch „rufen“ (siehe unten). Die Masora sichert die Schreibung: „einmalig, mit He“ (London, Add. Ms. 15282).
-- **Übersetzungen:** „Begegnet“, wie zufällig: Alter, Propp. Alter vermutet: Pharao soll hören, dass sie diese Begegnung nicht gesucht haben. „Über uns gefügt“: Hirsch, Buber-Rosenzweig. „Hat sich *gezeigt*“ oder „offenbart“: die NJPS, die Peschitta.
 
 **Für Profis**
 
@@ -304,14 +303,17 @@ Schlagworte: Textvarianten · Schreibung
 
 **Für Anfänger**
 
-- **„Er wird euch nicht geben zu gehen“** (lo jitten … lahaloch, לֹא־יִתֵּן … לַהֲלֹךְ): „Geben“ mit Infinitiv heißt „erlauben“.
-- **„*Ich* aber weiß“** (wa'ani jadati, וַאֲנִי יָדַעְתִּי): Das Fürwort betont den Gegensatz. Das Perfekt meint die Gegenwart (siehe Karte „Perfekt mit Gegenwartssinn“).
+- **„Er wird euch nicht geben zu gehen“** (lo jitten … lahaloch, לֹא־יִתֵּן … לַהֲלֹךְ): „Geben“ heißt hier „erlauben“.
+- **„*Ich* aber weiß“** (wa'ani jadati, וַאֲנִי יָדַעְתִּי): Das „ich“ wäre nicht nötig. Es betont den Gegensatz (siehe Karte „Perfekt mit Gegenwartssinn“).
 
 **Für Fortgeschrittene**
 
-- **„Und nicht durch starke Hand“** (we-lo be-jad chasaka, וְלֹא בְּיָד חֲזָקָה): Drei Deutungen stehen nebeneinander. Erstens: „*auch nicht* durch starke Hand“, also nicht einmal unter Zwang. Dagegen spricht 6,1: Durch eine starke Hand *wird* er sie ziehen lassen. Zweitens: „*außer* durch starke Hand“ (ἐὰν μὴ μετὰ χειρὸς κραταιᾶς). So die Septuaginta, der HALOT folgt. Ähnlich erklärt Raschi zur Stelle zuerst: solange ich ihm nicht *meine* starke Hand zeige. Dazu passen auch andere Texte (siehe unten). Drittens: „und zwar nicht, *weil seine Hand stark wäre*“. So Raschbam und eine zweite Erklärung bei Raschi: Pharao hat keine Macht gegen Gott.
-- **Übersetzungen:** „*Selbst nicht*“: Hirsch. „*Wenn nicht*“ oder „*außer*“: Buber-Rosenzweig, Alter, Propp, HALOT, ähnlich die NJPS: „*nur* wegen einer größeren Macht“. Propp sagt „starker *Arm*“, denn *jad* meine meist den ganzen Arm, also Gewalt. „Nicht, *weil* er stark und gefürchtet wäre“: Targum Onkelos.
-- **Wessen Hand?** Der Satz sagt es nicht. Cassuto denkt an die Hand Jisraels, Sarna an die Hand Gottes, als Gegenstück zur „Hand Mizrajims“ in Vers 8. **Davon hängt ab, ob der Vers sagt, dass Zwang nichts nützt, oder dass nur Zwang hilft.**
+- **„Und nicht durch starke Hand“** (we-lo be-jad chasaka, וְלֹא בְּיָד חֲזָקָה):
+  - *„Auch nicht durch starke Hand“,* also nicht einmal unter Zwang: Hirsch. Dagegen spricht 6,1: Durch eine starke Hand *wird* er sie ziehen lassen.
+  - *„Außer durch starke Hand“:* Septuaginta (ἐὰν μὴ μετὰ χειρὸς κραταιᾶς), HALOT, Buber-Rosenzweig, Alter, Propp. Ähnlich Raschi zur Stelle zuerst: solange ich ihm nicht *meine* starke Hand zeige.
+  - *„Nicht, weil seine Hand stark wäre“:* Raschbam, Targum Onkelos, eine zweite Erklärung bei Raschi. Pharao hat keine Macht gegen Gott.
+  - **Davon hängt ab, ob der Vers sagt, dass Zwang nichts nützt, oder dass nur Zwang hilft.**
+- **Wessen Hand?** Der Satz sagt es nicht. Cassuto denkt an die Hand Jisraels, Sarna an die Hand Gottes, als Gegenstück zur „Hand Mizrajims“ in Vers 8.
 
 **Für Profis**
 
@@ -326,12 +328,12 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Mit all meinen Wundern“** (be-chol nifleotaj, בְּכֹל נִפְלְאֹתַי): Partizip Nifal von פלא, „außergewöhnlich sein“.
-- **„Ich werde schlagen“** (we-hikketi, וְהִכֵּיתִי): Hifil von נכה, dasselbe Verb wie in 2,11 bis 2,13.
+- **„Mit all meinen Wundern“** (be-chol nifleotaj, בְּכֹל נִפְלְאֹתַי): In dem Wort steckt „außergewöhnlich sein“ (פלא).
+- **„Ich werde schlagen“** (we-hikketi, וְהִכֵּיתִי): Dasselbe Verb wie in 2,11 bis 2,13. Dort schlugen Menschen.
 
 **Für Fortgeschrittene**
 
-- **Zweimal „schicken“** (we-schalachti, וְשָׁלַחְתִּי; jeschallach, יְשַׁלַּח): Gott „schickt“ seine Hand aus, dann „schickt“ Pharao das Volk weg. Beim ersten Mal steht der Kal, beim zweiten der Piel, der auch „freilassen“ heißt. Buber-Rosenzweig bilden es nach („Ausschicken“, „schickt“).
+- **Zweimal „schicken“** (we-schalachti, וְשָׁלַחְתִּי; jeschallach, יְשַׁלַּח): Gott „schickt“ seine Hand aus, dann „schickt“ Pharao das Volk weg. Das zweite Mal heißt das Verb „freilassen“.
 - **„Danach“** (achare chen, אַחֲרֵי כֵן): Die kleine Wendung beantwortet Vers 19. Erst nach Gottes Eingreifen lässt Pharao das Volk ziehen.
 
 Schlagworte: Wortspiel
@@ -345,7 +347,7 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Die Gunst *dieses Volkes*“** (chen ha-am, חֵן הָעָם): Gemeint ist die Gunst, die das Volk *bekommt* (Joüon S. 438). Hirsch hört dagegen, dass das Volk seine Gunst *wert* ist: „Gewährungswürdigkeit dieses Volkes“.
+- **„Die Gunst *dieses Volkes*“** (chen ha-am, חֵן הָעָם): Die Gunst, die das Volk *bekommt* (Joüon S. 438). Hirsch hört dagegen, dass das Volk sie *wert* ist.
 - **Von „ihm“ zu „ihr“:** Erst „dieses Volk“, dann plötzlich „wenn *ihr* geht“. Mosche und das Volk werden zusammen angesprochen.
 - **Ein Wort aus dem Recht:** „Nicht mit leeren Händen“ darf man nach Deuteronomium 15,13 einen Knecht freilassen. Luzzatto und Cassuto verbinden die beiden Stellen.
 
@@ -355,15 +357,18 @@ Schlagworte: Status constructus · Recht
 
 **Für Anfänger**
 
-- **„Von ihrer Nachbarin“** (mi-schechentah, מִשְּׁכֶנְתָּהּ): Von „wohnen“ (שכן). Die Endung heißt „ihre“.
+- **„Von ihrer Nachbarin“** (mi-schechentah, מִשְּׁכֶנְתָּהּ): In dem Wort steckt „wohnen“ (שכן).
 - **„Die in ihrem Haus wohnt“** (garat betah, גָּרַת בֵּיתָהּ): Von *gur*, „als Fremder wohnen“, wie *ger* in 2,22.
 
 **Für Fortgeschrittene**
 
-- **„Erbitten“ oder „leihen“?** (we-schaala, וְשָׁאֲלָה) *Schaal* heißt „fragen, bitten“, manchmal auch „ausleihen“. HALOT nennt hier beides. Raschbam besteht auf „erbitten“, als Geschenk. Er belegt es mit Psalm 2,8, wo dasselbe Verb steht. Auch Sarna übersetzt „erbitten“. Luzzatto entscheidet sich für „leihen“. **Davon hängt ab, ob die Ägypter etwas zurückerwarten durften.**
-- **Übersetzungen:** „Fordern“ oder „verlangen“: Hirsch, Buber-Rosenzweig. „Bitten“: Alter, Propp. „*Leihen*“: die NJPS. Sarna, der diese Übersetzung auslegt, widerspricht ihr hier. Auch Propp sagt: Ans Zurückgeben denkt niemand.
-- **„Ihr werdet Mizrajim ausräumen“** (we-nizzaltem, וְנִצַּלְתֶּם): Piel von נצל. Im Hifil heißt die Wurzel „retten“, wie in Vers 8. Im Piel steht sie im Tanach nur viermal. Raschi zur Stelle begründet ausführlich, dass das Nun zur Wurzel gehört, und erklärt mit Targum Onkelos: „leer machen“. Objekt sind nicht die Dinge, sondern Mizrajim selbst.
-- **Übersetzungen:** „Leeren“: Targum Onkelos. „Sich entleeren *lassen*“: Hirsch. „Einstreichen“: Buber-Rosenzweig. „*Ausplündern*“ oder „berauben“: Alter, Propp, HALOT, ähnlich die NJPS. Propp vergleicht ein siegreiches Heer, das mit Beute heimkehrt. Er hört auch ein Wortspiel: Dieselbe Form könnte „ihr werdet gerettet“ heißen.
+- **„Erbitten“ oder „leihen“?** (we-schaala, וְשָׁאֲלָה)
+  - *Erbitten,* als Geschenk: Raschbam mit Psalm 2,8, Sarna, Alter, Propp.
+  - *Leihen:* Luzzatto, die NJPS.
+  - **Davon hängt ab, ob die Ägypter etwas zurückerwarten durften.**
+- **„Ihr werdet Mizrajim ausräumen“** (we-nizzaltem, וְנִצַּלְתֶּם): Sonst heißt die Wurzel „retten“, wie in Vers 8. In der Form hier steht sie im Tanach nur viermal.
+  - *Leer machen:* Targum Onkelos, ihm folgt Raschi zur Stelle.
+  - *Ausplündern:* HALOT, Alter, Propp. Er vergleicht ein siegreiches Heer, das mit Beute heimkehrt, und hört ein Wortspiel mit „ihr werdet gerettet“.
 - **„Jeder Mann … und jede Frau“:** So der samaritanische Text (siehe unten). Im hebräischen Text bitten hier nur die Frauen.
 
 **Für Profis**

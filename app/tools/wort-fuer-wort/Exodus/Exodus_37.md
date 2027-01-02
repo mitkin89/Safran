@@ -2,7 +2,7 @@
 
 **Für Anfänger**
 
-- **„Bezalel machte die Lade“** (wajaas bezal'el et ha-aron, וַיַּעַשׂ בְּצַלְאֵל אֶת־הָאָרֹן): Erzählform statt „*sie* sollen machen“ wie in 25,10. Aus „eine Lade“ wird „*die* Lade“. Holz und Maße sind dort erklärt.
+- **„Bezalel machte die Lade“** (wajaas bezal'el et ha-aron, וַיַּעַשׂ בְּצַלְאֵל אֶת־הָאָרֹן): In 25,10 hieß es „*sie* sollen *eine* Lade machen“. Jetzt ist es „*die* Lade“, und einer macht sie. Holz und Maße sind dort erklärt.
 
 **Für Fortgeschrittene**
 
@@ -14,30 +14,29 @@ Schlagworte: Stiftszelt · Namen
 
 **Für Anfänger**
 
-- **„Und er überzog sie“** (wajezappehu, וַיְצַפֵּהוּ): Verb und Objekt in einem Wort, die Endung *-hu* heißt „ihn“. In 25,11 stand *oto* als eigenes Wort, und das Verb kam zweimal vor. Hier genügt einmal. Auch „*auf* ihr ein Kranz“ ist verkürzt: „machte *ihr* (lo, לוֹ) einen Kranz“. Zu *ser* (זֵר) siehe 25,11.
+- **„Und er überzog sie“** (wajezappehu, וַיְצַפֵּהוּ): Das „sie“ steckt in der Endung *-hu*. In 25,11 stand es als eigenes Wort (oto), und das Verb kam zweimal vor. Hier genügt einmal. Zu *ser* (זֵר), „Kranz“, siehe 25,11.
 
 ## Exodus 37,3
 
 **Für Anfänger**
 
-- **„Und er goss“** (wajizok, וַיִּצֹק): Wie 25,12, aber ohne „und du sollst sie *geben*“ dazwischen. „Er goss vier Ringe an ihre vier Füße“ steht in einem Zug.
+- **„Und er goss“** (wajizok, וַיִּצֹק): Wie 25,12, nur kürzer: „Er goss vier Ringe an ihre vier Füße“ steht in einem Zug.
 
 **Für Fortgeschrittene**
 
-- **Füße oder Ecken?** (paamotaw, פַּעֲמֹתָיו) Die Frage ist in 25,12 erklärt.
-- **Übersetzungen:** „Füße“: Alter, Propp, die NJPS. „Ecken“: Hirsch. Buber-Rosenzweig verbinden beides zu „Trittecken“.
+- **Füße oder Ecken?** (paamotaw, פַּעֲמֹתָיו) Die Frage ist in 25,12 erklärt. „Füße“: Alter, Propp, die NJPS. „Ecken“: Hirsch. Buber-Rosenzweig verbinden beides zu „Trittecken“.
 
 ## Exodus 37,4
 
 **Für Anfänger**
 
-- **„Er überzog“** (wajezaf, וַיְצַף): Erzählform zu „du sollst überziehen“ in 25,13, von צפה. Das He am Ende fällt weg. In Vers 2 blieb die volle Silbe *-pe-* stehen, weil eine Endung folgte: *wajezappehu*. Zu „Stangen“ (badde, בַּדֵּי) siehe 25,13.
+- **„Er überzog“** (wajezaf, וַיְצַף): Dasselbe Verb wie *wajezappehu* in Vers 2. Ohne die Endung „sie“ wird das Wort ganz kurz. Zu „Stangen“ (badde, בַּדֵּי) siehe 25,13.
 
 ## Exodus 37,5
 
 **Für Anfänger**
 
-- **„Er brachte hinein“** (wajawe, וַיָּבֵא): Hifil von „kommen“, „kommen lassen“. Mit einem anderen Vokal, *wajawo*, hieße es „er *kam*“. Die Buchstaben können dieselben sein.
+- **„Er brachte hinein“** (wajawe, וַיָּבֵא): Wörtlich „er ließ kommen“. Mit einem anderen Vokal, *wajawo*, hieße es „er *kam*“.
 
 **Für Fortgeschrittene**
 
@@ -57,23 +56,23 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Ihre Länge“** (orkah, אָרְכָּהּ): Nur das Verb ist anders als in 25,17: „er machte“ (wajaas, וַיַּעַשׂ). Der Punkt im letzten He zeigt „*ihre*“ an, denn *kapporet* (כַּפֹּרֶת) ist weiblich. In Vers 1 stand für die Lade *orko*, „seine“. Zum Wort *kapporet* siehe 25,17.
+- **„Ihre Länge“** (orkah, אָרְכָּהּ): Der Punkt im letzten He zeigt „*ihre*“ an, denn *kapporet* (כַּפֹּרֶת) ist weiblich. In Vers 1 stand für die Lade *orko*, „seine“. Zum Wort *kapporet* siehe 25,17.
 
 ## Exodus 37,7
 
 **Für Anfänger**
 
-- **„Zwei Kruwim“** (schne keruwim, שְׁנֵי כְרֻבִים): Hier ist „zwei“ ein Status constructus, eng ans Nomen gelehnt. In 25,18 stand die selbständige Form *schnajim*, mit demselben Sinn. „Getriebene Arbeit“ (mikscha, מִקְשָׁה) ist dort erklärt.
+- **„Zwei Kruwim“** (schne keruwim, שְׁנֵי כְרֻבִים): In 25,18 stand die längere Form *schnajim*, mit demselben Sinn. „Getriebene Arbeit“ (mikscha, מִקְשָׁה) ist dort erklärt.
 
 ## Exodus 37,8
 
 **Für Anfänger**
 
-- **Geschrieben und gelesen:** Im Text steht קצוותו, gelesen wird *kezotaw* (קְצוֹתָיו), „seine Enden“. HALOT versteht die geschriebene Form als seltenere Mehrzahl mit derselben Bedeutung (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
+- **Geschrieben und gelesen:** Im Text steht קצוותו, gelesen wird *kezotaw* (קְצוֹתָיו), „seine Enden“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
 
 **Für Fortgeschrittene**
 
-- **Einzahl:** In 25,19 wechselte der Befehl von „mache!“ zu „ihr sollt machen“. Der Bericht hat nur „er machte“. Auch heißt es jetzt „*aus* seinen zwei Enden“ (mi-schne, מִשְּׁנֵי) statt „auf“. Das unterstreicht: alles aus einem Stück.
+- **„*Aus* seinen zwei Enden“** (mi-schne, מִשְּׁנֵי): In 25,19 hieß es „auf“. Das „aus“ unterstreicht: alles aus einem Stück.
 
 Schlagworte: Ketiv und Qere
 
@@ -81,11 +80,11 @@ Schlagworte: Ketiv und Qere
 
 **Für Anfänger**
 
-- **„Und die Kruwim waren Ausbreitende“** (wajihju … porese, וַיִּהְיוּ … פֹּרְשֵׂי): „Sein“ mit Partizip für einen Zustand, wie in 25,20. Dort stand „sie *sollen* sein“.
+- **„Und die Kruwim waren Ausbreitende“** (wajihju … porese, וַיִּהְיוּ … פֹּרְשֵׂי): Nicht „sie breiteten aus“, sondern „sie *waren* ausbreitend“: ein Zustand, der bleibt. In 25,20 stand „sie *sollen* sein“.
 
 **Für Fortgeschrittene**
 
-- **Zweimal „Gesichter“** (u-fnehem, וּפְנֵיהֶם; pene ha-keruwim, פְּנֵי הַכְּרֻבִים): Erst schauen sie einander an, dann „zur Kapporet hin waren die Gesichter“. Olam ha-Tanach sieht darin eine Stilform: Der letzte Satzteil wird zu einem eigenen Satz ausgebaut, wie „männlich und weiblich erschuf er sie“ in Genesis 1,27.
+- **Zweimal „Gesichter“** (u-fnehem, וּפְנֵיהֶם; pene ha-keruwim, פְּנֵי הַכְּרֻבִים): Erst schauen sie einander an, dann „zur Kapporet hin waren die Gesichter“. Olam ha-Tanach sieht darin eine Stilform: Der letzte Satzteil wird zu einem eigenen Satz ausgebaut, wie in Genesis 1,27.
 
 **Für Profis**
 
@@ -100,15 +99,11 @@ Schlagworte: Kruwim · Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„*Den* Tisch“** (et ha-schulchan, אֶת־הַשֻּׁלְחָן): In 25,23 hieß es „mache *einen* Tisch“. Der Bericht spricht vom Tisch, den man schon kennt. Ebenso wechselt der Artikel bei der Lade in Vers 1. Maße und Holz sind unverändert.
+- **„*Den* Tisch“** (et ha-schulchan, אֶת־הַשֻּׁלְחָן): In 25,23 hieß es „mache *einen* Tisch“. Der Bericht spricht vom Tisch, den man schon kennt. Maße und Holz sind unverändert.
 
 ## Exodus 37,11
 
 **Für Anfänger**
-
-- **„Er überzog ihn mit reinem Gold“** (wajezaf oto, וַיְצַף אֹתוֹ): Zwei Objekte ohne „mit“, wie in 25,24 und schon in 25,11 erklärt. Geändert sind nur die zwei Verben.
-
-**Für Fortgeschrittene**
 
 - **Drei Stücke mit Kranz:** *Ser* (זֵר) steht im Bericht bei der Lade (Vers 2), hier beim Tisch und beim Räucheraltar (Vers 26). Leuchter und Kapporet, die ganz aus Gold sind, haben keinen.
 
@@ -116,7 +111,7 @@ Schlagworte: Kruwim · Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„An seinen Rahmen“** (le-misgarto, לְמִסְגַּרְתּוֹ): *Misgeret* (מִסְגֶּרֶת) mit der Endung „sein“. Vor der Endung verschwindet das zweite e, und das erste wird zu a. So geht es vielen weiblichen Wörtern auf *-eret*.
+- **„An seinen Rahmen“** (le-misgarto, לְמִסְגַּרְתּוֹ): Die Grundform ist *misgeret* (מִסְגֶּרֶת). Kommt die Endung „sein“ dazu, rücken die Vokale zusammen.
 
 **Für Fortgeschrittene**
 
@@ -126,20 +121,19 @@ Schlagworte: Kruwim · Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Er goss“** (wajizok, וַיִּצֹק): In 25,26 hieß es nur „*mache* ihm vier Ringe“. Der Bericht nennt die Technik. Darauf weist Cassuto hin.
-- **„Und er gab“** (wajitten, וַיִּתֵּן): Von „geben“ (נתן), hier „anbringen“.
+- **„Er goss“** (wajizok, וַיִּצֹק): In 25,26 hieß es nur „*mache* ihm vier Ringe“. Der Bericht nennt die Technik.
 
 ## Exodus 37,14
 
 **Für Anfänger**
 
-- **„Als Häuser für *die* Stangen“** (battim la-baddim, בָּתִּים לַבַּדִּים): In 25,27 reimte sich der Ausdruck: *le-wattim le-waddim*. Hier fehlt das erste „zu“, und die Stangen haben den Artikel. Ein Vokal macht den Unterschied: *le-* heißt „für“, *la-* „für die“. Zu „neben“ (le'ummat, לְעֻמַּת) siehe 25,27.
+- **„Als Häuser für *die* Stangen“** (battim la-baddim, בָּתִּים לַבַּדִּים): Ein „Haus“ ist hier die Hülse, in der die Stange steckt. In 25,27 reimte sich der Ausdruck: *le-wattim le-waddim*. Zu „neben“ (le'ummat, לְעֻמַּת) siehe dort.
 
 ## Exodus 37,15
 
 **Für Anfänger**
 
-- **„Um den Tisch zu tragen“** (laset et ha-schulchan, לָשֵׂאת אֶת־הַשֻּׁלְחָן): In 25,28 stand ein schwieriges Passiv mit Objektzeichen: „es werde getragen den Tisch“. Der Bericht hat den einfachen Infinitiv. „Der Tisch“ ist jetzt ganz gewöhnlich Objekt.
+- **„Um den Tisch zu tragen“** (laset et ha-schulchan, לָשֵׂאת אֶת־הַשֻּׁלְחָן): In 25,28 hieß es schwieriger „es werde getragen den Tisch“. Der Bericht sagt es einfach.
 
 ## Exodus 37,16
 
@@ -149,8 +143,7 @@ Schlagworte: Kruwim · Satzbau · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Eine andere Reihenfolge:** In 25,29 standen die Kannen an dritter, hier stehen sie an letzter Stelle (ha-kesawot, הַקְּשָׂוֺת). Damit rückt „mit denen *jussach*“ (אֲשֶׁר יֻסַּךְ) direkt an sie heran. Das passt zu „ausgießen“, denn Numeri 4,7 nennt „Kannen des Gussopfers“. Ganz entschieden ist es nicht: Raschis Deutung „bedecken“ meint dieselben Geräte als hohle Rohre.
-- **Übersetzungen:** „Bedeckt“: Hirsch. „Gegossen“: Targum Onkelos, Septuaginta (σπείσει), Buber-Rosenzweig, Alter, Propp, die NJPS.
+- **Eine andere Reihenfolge:** In 25,29 standen die Kannen an dritter, hier stehen sie an letzter Stelle (ha-kesawot, הַקְּשָׂוֺת). Damit rückt „mit denen *jussach*“ (אֲשֶׁר יֻסַּךְ) direkt an sie heran. Das passt zu „ausgießen“, denn Numeri 4,7 nennt „Kannen des Gussopfers“. So Targum Onkelos, Septuaginta (σπείσει), Buber-Rosenzweig, Alter. „*Bedeckt*“ versteht Hirsch, wie Raschi: Er denkt an hohle Rohre.
 
 Schlagworte: Wortfolge · Übersetzungsfrage
 
@@ -158,12 +151,11 @@ Schlagworte: Wortfolge · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Getrieben machte er den Leuchter“** (mikscha asa, מִקְשָׁה עָשָׂה): In 25,31 stand das rätselhafte Passiv *te'asse*, „er soll gemacht *werden*“. Der Bericht sagt schlicht, dass jemand ihn machte. Die Teile sind dort erklärt.
+- **„Getrieben machte er den Leuchter“** (mikscha asa, מִקְשָׁה עָשָׂה): In 25,31 hieß es rätselhaft, er „soll gemacht *werden*“. Der Bericht sagt schlicht, dass jemand ihn machte. Die Teile sind dort erklärt.
 
 **Für Fortgeschrittene**
 
-- **„Sie waren aus ihm“** (mimmenna haju, מִמֶּנָּה הָיוּ): Auch hier ist offen, ob „Fuß und Schaft“ zum ersten oder zum zweiten Satz gehören.
-- **Übersetzungen:** Er machte „seinen Fuß und seinen Schaft“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Alle fünf Teile „aus ihm“: Propp.
+- **„Sie waren aus ihm“** (mimmenna haju, מִמֶּנָּה הָיוּ): Gehören „Fuß und Schaft“ noch zum ersten Satz? Dann machte er „seinen Fuß und seinen Schaft“. So Hirsch, Buber-Rosenzweig, Alter. Oder beginnt damit der zweite Satz, und alle fünf Teile sind „aus ihm“? So Propp.
 
 Schlagworte: Leuchter · Satzbau
 
@@ -171,17 +163,13 @@ Schlagworte: Leuchter · Satzbau
 
 **Für Anfänger**
 
-- **Kein Buchstabe anders als 25,32:** „Gehen hervor“ (joz'im, יֹצְאִים) ist ein Partizip. Es hat keine eigene Zeit und passt darum zum Befehl wie zum Bericht. Hirsch wählt hier „gingen“, Buber-Rosenzweig bleiben bei „gehen“.
-
-**Für Fortgeschrittene**
-
-- **„Seite“ ist männlich** (mi-ziddah ha-echad, מִצִּדָּהּ הָאֶחָד): *Zad* hat die weibliche Endung „ihre“, für die Menora. Das Zahlwort richtet sich aber nach *zad* selbst.
+- **Kein Buchstabe anders als 25,32:** „Gehen hervor“ (joz'im, יֹצְאִים) hat im Hebräischen keine eigene Zeit. Es passt darum zum Befehl wie zum Bericht.
 
 ## Exodus 37,19
 
 **Für Anfänger**
 
-- **„An *einem* Rohr“** (be-kane echad, בְּקָנֶה אֶחָד): In 25,33 hieß es zweimal „an *dem* einen Rohr“. Hier fehlt beim zweiten Mal der Artikel. Der Sinn „an jedem Rohr“ wird dadurch deutlicher: erst an diesem einen, dann an einem weiteren. „Mandelförmig“ (meschukkadim, מְשֻׁקָּדִים) ist in 25,33 erklärt.
+- **„An *einem* Rohr“** (be-kane echad, בְּקָנֶה אֶחָד): In 25,33 hieß es zweimal „an *dem* einen Rohr“. Hier fehlt beim zweiten Mal der Artikel: erst an diesem einen, dann an einem weiteren. „Mandelförmig“ (meschukkadim, מְשֻׁקָּדִים) ist in 25,33 erklärt.
 
 ## Exodus 37,20
 
@@ -205,15 +193,11 @@ Schlagworte: Leuchter · Satzbau
 
 - **„*Ihre* Knäufe“** (kaftorehem, כַּפְתֹּרֵיהֶם): „Ihre“ in der Mehrzahl, also die Knäufe *der Arme*. In Vers 20 hieß es *kaftoreha* (כַּפְתֹּרֶיהָ), „*seine* Knäufe“, die des Leuchters. Die Endung zeigt, welche gemeint sind.
 
-**Für Fortgeschrittene**
-
-- **„Waren“ statt „sollen sein“** (haju, הָיוּ): Sonst gleicht der Vers 25,36. Dort ist auch die seltene Mehrzahl *kenotam* (קְנֹתָם) erklärt.
-
 ## Exodus 37,23
 
 **Für Anfänger**
 
-- **„Seine Lampen, sieben“** (neroteha schiw'a, נֵרֹתֶיהָ שִׁבְעָה): Die Zahl steht nach, wie in 25,37. Lampen, Zangen und Pfannen standen dort in zwei Versen, hier hängen sie an einem Verb.
+- **„Seine Lampen, sieben“** (neroteha schiw'a, נֵרֹתֶיהָ שִׁבְעָה): Die Zahl steht nach, wie in 25,37.
 
 **Für Fortgeschrittene**
 
@@ -223,11 +207,11 @@ Schlagworte: Leuchter · Satzbau
 
 **Für Anfänger**
 
-- **„Ein Talent“** (kikkar, כִּכָּר): Das Zahlwort „ein“ steht nicht da, die Einzahl genügt (Joüon S. 480).
+- **„Ein Talent“** (kikkar, כִּכָּר): Das Zahlwort „ein“ steht nicht da, die Einzahl genügt.
 
 **Für Fortgeschrittene**
 
-- **Eine Frage wird beantwortet** (we-et kol keleha, וְאֵת כָּל־כֵּלֶיהָ): In 25,39 stand „*et* alle diese Geräte“ ohne „und“. Offen war, wie sie zum Talent gehören. Jetzt steht „*und* alle *seine* Geräte“: Er machte beides aus demselben Talent. So übersetzen Hirsch, Buber-Rosenzweig, Alter und die NJPS.
+- **Eine Frage wird beantwortet** (we-et kol keleha, וְאֵת כָּל־כֵּלֶיהָ): In 25,39 stand „*et* alle diese Geräte“ ohne „und“. Offen war, wie sie zum Talent gehören. Jetzt steht „*und* alle *seine* Geräte“: Er machte beides aus demselben Talent.
 
 Schlagworte: Maße · Satzbau
 
@@ -235,8 +219,7 @@ Schlagworte: Maße · Satzbau
 
 **Für Anfänger**
 
-- **„Den Altar des Räucherwerks“** (misbach ha-ketoret, מִזְבַּח הַקְּטֹרֶת): Jetzt ein fester Name im Status constructus. In 30,1 hieß es noch umständlich „ein Altar, eine Räucherstätte für Räucherwerk“.
-- **„Aus ihm *waren* seine Hörner“** (mimmennu haju, מִמֶּנּוּ הָיוּ): In 30,2 fehlte das Verb.
+- **„Den Altar des Räucherwerks“** (misbach ha-ketoret, מִזְבַּח הַקְּטֹרֶת): Jetzt ein fester Name. In 30,1 hieß es noch umständlich „ein Altar, eine Räucherstätte für Räucherwerk“.
 
 **Für Fortgeschrittene**
 
@@ -248,33 +231,29 @@ Schlagworte: Stiftszelt
 
 **Für Anfänger**
 
-- **„Seine Wände“** (kirotaw, קִירֹתָיו): Einzahl *kir*, „Wand“ eines Hauses. Das Wort ist männlich, trotz der Mehrzahl auf *-ot*. „Dach“ (gaggo, גַּגּוֹ) und „Hörner“ (karnotaw, קַרְנֹתָיו) stehen wie in 30,3. Nur die zwei Verben sind neu: „er überzog“ und „er machte“.
+- **„Seine Wände“** (kirotaw, קִירֹתָיו): Einzahl *kir*, „Wand“ eines Hauses. Auch „Dach“ (gaggo, גַּגּוֹ) sagt man vom Haus. Der Altar ist benannt wie ein kleines Gebäude.
 
 ## Exodus 37,27
 
-**Für Anfänger**
-
-- **„Mit ihnen“** (bahem, בָּהֶם): Die gewöhnliche Form. In 30,4 stand die seltene lange Form *bahemma*.
-
 **Für Fortgeschrittene**
 
-- **Knapper als der Befehl:** In 30,4 kam „du sollst machen“ zweimal vor, dazu der Satz „und es soll sein“. Beides fällt weg. „An seinen zwei Rippen, an seinen zwei Seiten“ (zal'otaw, צַלְעֹתָיו; ziddaw, צִדָּיו) rückt damit zusammen. Ob das zweite Wort das erste erklärt, bleibt auch hier offen.
+- **Knapper als der Befehl:** In 30,4 kam „du sollst machen“ zweimal vor, dazu „und es soll sein“. Beides fällt weg. So rückt „an seinen zwei Rippen, an seinen zwei Seiten“ (zal'otaw, צַלְעֹתָיו; ziddaw, צִדָּיו) zusammen. Ob das zweite Wort das erste erklärt, bleibt auch hier offen.
 
 ## Exodus 37,28
 
 **Für Anfänger**
 
-- **„Und er machte die Stangen“** (wajaas et ha-baddim, וַיַּעַשׂ אֶת־הַבַּדִּים): Wie 30,5, mit den Verben im Bericht. Im selben Kapitel steht der Satz fast gleich in Vers 4, aber dort ohne Artikel und im Status constructus: „Stangen *von* Akazienholz“. Hier folgt der Stoff lose: „*die* Stangen, Akazienholz“ (aze schittim, עֲצֵי שִׁטִּים).
+- **„Und er machte die Stangen“** (wajaas et ha-baddim, וַיַּעַשׂ אֶת־הַבַּדִּים): Wie 30,5. In Vers 4 steht fast derselbe Satz: „Stangen *von* Akazienholz“. Hier folgt der Stoff lose: „*die* Stangen, Akazienholz“ (aze schittim, עֲצֵי שִׁטִּים).
 
 ## Exodus 37,29
 
 **Für Anfänger**
 
-- **„Arbeit des Salbenmischers“** (maase rokeach, מַעֲשֵׂה רֹקֵחַ): Partizip von רקח, siehe 30,25. Der Vers fasst zwei lange Rezepte (30,23 bis 30,25 und 30,34 bis 30,35) in einer Zeile zusammen.
+- **„Arbeit des Salbenmischers“** (maase rokeach, מַעֲשֵׂה רֹקֵחַ): Siehe 30,25. Der Vers fasst zwei lange Rezepte (30,23 bis 30,25 und 30,34 bis 30,35) in einer Zeile zusammen.
 
 **Für Fortgeschrittene**
 
-- **„Heilig“ und „rein“** (kodesch, קֹדֶשׁ; tahor, טָהוֹר): *Kodesch* ist ein Nomen, „Heiliges“, und steht lose hinter dem Öl. *Tahor* ist männlich, *ketoret* aber weiblich. Es passt also nicht als einfaches Beiwort. So stand es schon in 30,35. Daʿat Mikra bezieht beide Wörter auf beides, wie in einem Doppelvers der Dichtung.
-- **Übersetzungen:** „Das *reine* Räucherwerk“: Alter, die NJPS. „Rein“ als Zusatz für sich: Hirsch, Buber-Rosenzweig, Propp.
+- **„Heilig“ und „rein“** (kodesch, קֹדֶשׁ; tahor, טָהוֹר): *Kodesch* ist ein Nomen, „Heiliges“, und steht lose hinter dem Öl. *Tahor* ist männlich, *ketoret* aber weiblich. „Das *reine* Räucherwerk“ (Alter, die NJPS) glättet das. Hirsch, Buber-Rosenzweig und Propp lassen „rein“ für sich stehen. Daʿat Mikra bezieht beide Wörter auf beides, wie in einem Doppelvers der Dichtung.
 
 Schlagworte: Satzbau · Genus
+

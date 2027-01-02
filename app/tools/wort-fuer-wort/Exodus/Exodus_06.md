@@ -3,12 +3,15 @@
 **Für Anfänger**
 
 - **„Jetzt wirst du sehen“** (atta tir'e, עַתָּה תִרְאֶה): Das „jetzt“ antwortet auf Mosches Vorwurf: „Du hast nicht gerettet.“ Mit Ajin heißt *atta* „jetzt“, mit Alef „du“. Beide werden verwechselt (siehe unten).
-- **„Er wird sie vertreiben“** (jegarschem, יְגָרְשֵׁם): Piel von גרשׁ. Es steigert „er wird sie wegschicken“ (jeschallechem, יְשַׁלְּחֵם). In 12,39 geschieht genau das: Mit demselben Verb heißt es, dass sie „vertrieben wurden“.
+- **„Er wird sie vertreiben“** (jegarschem, יְגָרְשֵׁם): Es steigert „er wird sie wegschicken“ (jeschallechem, יְשַׁלְּחֵם). In 12,39 geschieht genau das: Mit demselben Verb heißt es, dass sie „vertrieben wurden“.
 
 **Für Fortgeschrittene**
 
-- **Wessen starke Hand?** (be-jad chasaka, בְיָד חֲזָקָה) Die Worte stehen zweimal, ein Fürwort fehlt. Erste Deutung: *Gottes* Hand zwingt Pharao. So HALOT und Sarna. Zweite Deutung: *Pharaos* Hand, mit der er Jisrael gewaltsam hinausdrängt. So Raschbam, und Propp stimmt ihm zu: In 12,33 drängen die Ägypter das Volk mit derselben Wurzel „stark sein“. Cassuto teilt auf: zuerst Gottes Hand, dann Pharaos. Raschi zur Stelle erklärt ähnlich: „wegen *meiner* starken Hand“, und dann treibt er sie *gegen ihren Willen* hinaus. **Davon hängt ab, ob der Vers Gottes Macht zweimal nennt oder zeigt, wie der Zwang von Gott auf Pharao und von Pharao auf Jisrael übergeht.**
-- **Übersetzungen:** „*Durch* starke Hand“: Hirsch, Alter, Propp. „*Unter* starker Hand“: Buber-Rosenzweig. „*Wegen* einer größeren Macht“, also durch Gottes Zwang: NJPS.
+- **Wessen starke Hand?** (be-jad chasaka, בְיָד חֲזָקָה): Die Worte stehen zweimal, ein Fürwort fehlt.
+  - *Gottes Hand* zwingt Pharao: HALOT, Sarna, NJPS („wegen einer größeren Macht“).
+  - *Pharaos Hand,* mit der er Jisrael gewaltsam hinausdrängt: Raschbam, Propp. In 12,33 drängen die Ägypter das Volk mit derselben Wurzel „stark sein“.
+  - *Zuerst Gottes, dann Pharaos Hand:* Cassuto. Ähnlich Raschi zur Stelle: „wegen *meiner* starken Hand“, und dann treibt er sie *gegen ihren Willen* hinaus.
+  - **Davon hängt ab, ob der Vers Gottes Macht zweimal nennt oder zeigt, wie der Zwang von Gott auf Pharao und von Pharao auf Jisrael übergeht.**
 
 **Für Profis**
 
@@ -27,13 +30,13 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Ich bin der EWIGE“** (ani jhwh, אֲנִי יְהוָה): Ein Satz ohne Verb. Subjekt und Name stehen nebeneinander, beide meinen denselben (Waltke S. 131). Fünfmal steht dieser Satz im Kapitel: in den Versen 2, 6, 7, 8 und 29.
+- **„Ich bin der EWIGE“** (ani jhwh, אֲנִי יְהוָה): Ein Satz ohne Verb, das „bin“ fehlt. Fünfmal steht er im Kapitel: in den Versen 2, 6, 7, 8 und 29.
 
 **Für Fortgeschrittene**
 
 - **Selbstvorstellung oder Zusage?** Mosche kennt den Namen seit 3,15. Der Satz stellt also niemanden vor. Raschi zur Stelle hört eine Bürgschaft: Ich bin der, der sein Wort hält. Cassuto vergleicht Inschriften, in denen Könige so beginnen: „Ich bin …“ Auch ihren Namen kannte jeder.
 - **Von „Gott“ zu „der EWIGE“:** Der Erzähler sagt *elohim*, die Rede nennt den Namen. So tritt der Name stärker hervor. Der samaritanische Text hat schon am Anfang „der EWIGE sprach“.
-- **Übersetzungen:** Als eigener Satz: Buber-Rosenzweig („ICH bins“), Alter, Propp, NJPS. Hirsch zieht ihn zu Vers 3: Gott war der EWIGE „*auch da*“, als er den Vätern nur als der „allgenügende Gott“ sichtbar wurde.
+- **Übersetzungen:** Die meisten lassen einen eigenen Satz stehen. Hirsch zieht ihn zu Vers 3: Gott war der EWIGE „*auch da*“, als er den Vätern nur als der „allgenügende Gott“ sichtbar wurde.
 
 Schlagworte: Gottesname
 
@@ -41,15 +44,15 @@ Schlagworte: Gottesname
 
 **Für Anfänger**
 
-- **„Ich ließ mich sehen“** (wa'era, וָאֵרָא): Nifal von „sehen“ (ראה), erste Person. Nach diesem Wort heißt der Wochenabschnitt.
-- **„Als El Schaddai“** (be-el schaddaj, בְּאֵל שַׁדָּי): *Be-* heißt hier nicht „in“, sondern „*als*, in der Eigenschaft von“ (Gesenius § 119i, Waltke S. 198). So stellt Gott sich in Genesis 17,1 vor. Die Herkunft des Namens ist unklar.
+- **„Ich ließ mich sehen“** (wa'era, וָאֵרָא): In dem Wort steckt „sehen“ (ראה). Nach ihm heißt der Wochenabschnitt.
+- **„Als El Schaddai“** (be-el schaddaj, בְּאֵל שַׁדָּי): *Be-* heißt hier nicht „in“, sondern „*als*“. So stellt Gott sich in Genesis 17,1 vor. Die Herkunft des Namens ist unklar.
 
 **Für Fortgeschrittene**
 
 - **Der Satzbau:** Wörtlich steht da: „Und mein Name, der EWIGE, *ich* war ihnen nicht bekannt.“ „Mein Name“ ist nicht das Subjekt, denn das Verb steht in der ersten Person (nodati, נוֹדַעְתִּי, Nifal von „kennen“). Er sagt, *in welcher Hinsicht* Gott unbekannt war: „was meinen Namen betrifft“ (Joüon S. 428). Oder das *be-* von vorhin gilt weiter: „*als* El Schaddai …, *als* der EWIGE nicht“. So Ibn Esra.
 - **Das Problem:** In Genesis 15,7 sagt Gott zu Awram: „Ich bin der EWIGE.“ Das Wort selbst kannten die Väter also. Raschi zur Stelle achtet auf die Form: Es heißt nicht „ich habe *nicht mitgeteilt*“ (lo hodati), sondern „ich *wurde nicht erkannt*“. Die Väter bekamen Zusagen, erlebten aber deren Erfüllung nicht. Ähnlich Raschbam, Cassuto und Sarna: „Den Namen kennen“ heißt erfahren, wofür er steht. In Ezechiel 20,9 macht sich Gott mit demselben Verb durch den Auszug bekannt. **Davon hängt ab, ob den Vätern ein Wort fehlte oder eine Erfahrung.**
-- **Übersetzungen:** *Ich* wurde nicht bekannt, nämlich mit oder nach meinem Namen: Buber-Rosenzweig, Alter. „*Ich*, mein Name“: Propp. Er lässt beides nebeneinander, denn der Name ist fast Gott selbst. Mein *Wesen* wurde nicht erkannt: Hirsch („der, den mein Name bedeutet“). Ich habe mich oder den Namen *nicht bekannt gemacht*: Targum Onkelos, Septuaginta (οὐκ ἐδήλωσα), Peschitta, NJPS.
-- **Übersetzungen zu „Schaddai“** (שַׁדָּי): „Allgenügend“, nach *daj*, „genug“: Hirsch. „Gewaltig“: Buber-Rosenzweig. Nur „ihr Gott“ (θεὸς ὢν αὐτῶν): Septuaginta. Als Name stehen gelassen: Alter, NJPS, Propp. Propp hält den Sinn des Namens für nicht mehr erkennbar. Er schreibt auch nicht „*als*“, sondern „*in* Gott Schaddai“: Die Väter sahen nur einen Teil von dem, was Gott ist.
+- **Übersetzungen:** *Ich* wurde nicht bekannt, nämlich mit meinem Namen: Buber-Rosenzweig, Alter. Mein *Wesen* wurde nicht erkannt: Hirsch („der, den mein Name bedeutet“). Ich habe den Namen *nicht bekannt gemacht*: Septuaginta (οὐκ ἐδήλωσα), NJPS.
+- **Was heißt „Schaddai“?** (שַׁדָּי): „Allgenügend“, nach *daj*, „genug“: Hirsch. „Gewaltig“: Buber-Rosenzweig. Propp hält den Sinn für nicht mehr erkennbar. Er schreibt auch nicht „*als*“, sondern „*in* Gott Schaddai“: Die Väter sahen nur einen Teil von dem, was Gott ist.
 
 **Für Profis**
 
@@ -68,9 +71,8 @@ Schlagworte: Gottesname · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Einen Bund *aufrichten*“** (hakimoti et beriti, הֲקִמֹתִי אֶת־בְּרִיתִי): Hifil von „aufstehen“ (קום). Der übliche Ausdruck für den Abschluss ist „einen Bund *schneiden*“. Cassuto unterscheidet: „Aufrichten“ heißt, einen bestehenden Bund *in Kraft halten*. Daʿat Mikra hört beides, Begründen und Bestätigen.
+- **„Einen Bund *aufrichten*“** (hakimoti et beriti, הֲקִמֹתִי אֶת־בְּרִיתִי): Von „aufstehen“ (קום). Der übliche Ausdruck für den Abschluss ist „einen Bund *schneiden*“. Cassuto unterscheidet: „Aufrichten“ heißt, einen bestehenden Bund *in Kraft halten*. Daʿat Mikra und Propp hören beides, Begründen und Erfüllen.
 - **„Und auch … und auch“** (we-gam, וְגַם): So beginnen die Verse 4 und 5. Propp verbindet sie: „*sowohl* habe ich den Bund aufgerichtet, *als auch* das Stöhnen gehört“. Sarna hört im *gam* eine Bekräftigung: „ja, gewiss“.
-- **Übersetzungen:** „*Geschlossen*“: Buber-Rosenzweig. „*Errichtet*“: Hirsch, Alter, NJPS. „*Stehen gemacht*“: Propp, ganz wörtlich. Er erklärt, dass das Wort beides umfasst: einen Bund begründen und ihn erfüllen.
 
 Schlagworte: Bund
 
@@ -83,8 +85,10 @@ Schlagworte: Bund
 
 **Für Fortgeschrittene**
 
-- **„Welche“ oder „wie“?** (ascher mizrajim maawidim otam, אֲשֶׁר מִצְרַיִם מַעֲבִדִים אֹתָם) *Ascher* kann sich auf die „Söhne Jisraels“ beziehen: „*welche* die Ägypter arbeiten lassen“. Es kann auch sagen, was Gott im Stöhnen hört: „*wie* die Ägypter sie knechten“. Oder es nennt den Grund: „*weil*“. Das Fürwort *otam* am Ende passt zur ersten Lesung. Es nimmt die Söhne Jisraels wieder auf.
-- **Übersetzungen:** „*Welche*“: Hirsch, Buber-Rosenzweig, Alter. „*Weil*“: Propp, NJPS. Propp hält „welche“ für möglich, aber für kein natürliches Hebräisch.
+- **„Welche“, „wie“ oder „weil“?** (ascher mizrajim maawidim otam, אֲשֶׁר מִצְרַיִם מַעֲבִדִים אֹתָם):
+  - *„Welche“* die Ägypter arbeiten lassen: Hirsch, Buber-Rosenzweig, Alter. Dazu passt das Fürwort *otam* am Ende, es nimmt die Söhne Jisraels wieder auf.
+  - *„Wie“* die Ägypter sie knechten: Dann sagt der Satz, was Gott im Stöhnen hört.
+  - *„Weil“:* Propp, NJPS. Propp hält „welche“ für möglich, aber für kein natürliches Hebräisch.
 
 Schlagworte: Satzbau
 
@@ -92,15 +96,15 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **Drei Verben der Befreiung** (hozeti, הוֹצֵאתִי; hizzalti, הִצַּלְתִּי; gaalti, גָאַלְתִּי): „Ich führe heraus, ich rette, ich löse aus.“ Das Perfekt mit „und“ spricht von der Zukunft. Mit „ich nehme“ in Vers 7 sind es vier. An sie knüpfen die vier Becher des Seder an.
+- **Drei Verben der Befreiung** (hozeti, הוֹצֵאתִי; hizzalti, הִצַּלְתִּי; gaalti, גָאַלְתִּי): „Ich führe heraus, ich rette, ich löse aus.“ Mit „ich nehme“ in Vers 7 sind es vier. An sie knüpfen die vier Becher des Seder an.
 - **„Unter den Lasten hervor“** (mi-tachat siwlot, מִתַּחַת סִבְלֹת): Die Last liegt oben, und Jisrael kommt darunter hervor.
+- **„Mit großen Gerichten“** (bi-schfatim, בִּשְׁפָטִים): Von „richten“. Gemeint sind Strafen, die ein Urteil vollziehen.
 
 **Für Fortgeschrittene**
 
 - **„Auslösen“** (gaal, גאל): Ein Wort aus dem Familienrecht. Der nächste Verwandte löst einen Angehörigen aus, der in Knechtschaft geraten ist. Gott tritt also in die Rolle des Verwandten. Sarna hebt das hervor.
 - **„Darum“** (lachen, לָכֵן): Zieht die Folge aus dem Bund in Vers 5. Raschi zur Stelle hört einen Schwur: „aufgrund jenes Eides“. Die Septuaginta hat ein anderes Wort (siehe unten).
 - **„Ich bin der EWIGE, *und so* führe ich heraus“:** Das „und“ macht aus dem Namen den Grund für alles, was folgt (Joüon S. 368, vgl. Waltke S. 534).
-- **„Mit großen Gerichten“** (bi-schfatim, בִּשְׁפָטִים): Von „richten“. Gemeint sind Strafen, die ein Urteil vollziehen.
 
 **Für Profis**
 
@@ -125,8 +129,7 @@ Schlagworte: Recht · Befreiung · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Ich nehme euch“** (we-lakachti, וְלָקַחְתִּי): „Nehmen“ und „jemandem sein“ sagt man auch von der Heirat, etwa in Vers 20: „Amram nahm … sich zur Frau“. Sarna hört darum die Sprache der Ehe.
-- **„Der euch herausführt“** (ha-mozi, הַמּוֹצִיא): Partizip mit Artikel. Es nennt keine Zeit. Man kann „herausführen wird“ oder „herausgeführt hat“ verstehen. Das Erkennen kommt erst, wenn es geschehen ist.
-- **Übersetzungen:** Der euch *führt*: Hirsch, Buber-Rosenzweig, Alter, Propp. Der euch *befreit hat*: NJPS.
+- **„Der euch herausführt“** (ha-mozi, הַמּוֹצִיא): Das Partizip nennt keine Zeit. Man kann „herausführt“ verstehen, so die meisten, oder „befreit *hat*“, so die NJPS. Denn das Erkennen kommt erst, wenn es geschehen ist.
 
 Schlagworte: Leitwort · Partizip
 
@@ -134,12 +137,12 @@ Schlagworte: Leitwort · Partizip
 
 **Für Anfänger**
 
-- **„Ich habe meine Hand erhoben“** (nasati et jadi, נָשָׂאתִי אֶת־יָדִי): Die Gebärde beim Schwören. Sie steht für den Schwur selbst (Joüon S. 582, Merwe S. 488).
+- **„Ich habe meine Hand erhoben“** (nasati et jadi, נָשָׂאתִי אֶת־יָדִי): Die Gebärde beim Schwören. Sie steht für den Schwur selbst.
+- **Den Vätern versprochen, euch gegeben:** „Geben“ steht zweimal. Beim ersten Mal ist es der Inhalt des Schwurs an Awraham, Jizchak und Jaakow, beim zweiten die Tat an „euch“.
 
 **Für Fortgeschrittene**
 
 - **„Als Erbbesitz“** (morascha, מוֹרָשָׁה): Von ירשׁ, „in Besitz nehmen, erben“. Die Masora zählt das Wort „zweimal in der Tora“ (Vatikan, hebr. Hs. 14): hier vom *Land* und in Deuteronomium 33,4 von der *Tora* selbst, „Erbbesitz der Gemeinde Jaakows“.
-- **Den Vätern versprochen, euch gegeben:** „Geben“ steht zweimal. Beim ersten Mal ist es der Inhalt des Schwurs an Awraham, Jizchak und Jaakow, beim zweiten die Tat an „euch“.
 - **Der Rahmen:** Die Botschaft an das Volk beginnt in Vers 6 mit „Ich bin der EWIGE“ und endet mit denselben Worten. Cassuto versteht sie am Ende als Bürgschaft.
 
 **Für Profis**
@@ -160,7 +163,7 @@ Schlagworte: Schwur · Rahmen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Aus Kürze der *ruach*“** (mi-kozer ruach, מִקֹּצֶר רוּחַ): *Ruach* ist Atem, Wind und Geist. *Kozer*, „Kürze“, steht nur hier. Raschi zur Stelle versteht es körperlich: Wer bedrängt ist, atmet kurz. Cassuto denkt an die Stimmung: Verzagtheit. HALOT stellt den „langen Geist“ gegenüber, also Gelassenheit. Ähnlich wird in Numeri 21,4 dem Volk „die Seele kurz“, es verliert die Geduld. **Davon hängt ab, ob das Volk nicht hören *kann* oder nicht mehr hören *will*.**
-- **Übersetzungen:** „Kürze“ des *Geistes*: Hirsch, Buber-Rosenzweig, Propp. Propp denkt an Verzweiflung, Ungeduld oder bloße Müdigkeit. „Kurzer *Atem*“: Alter, nach Raschi. Ihr Geist war *zerbrochen*: NJPS. Sarna erklärt: Ihr Wille war gelähmt.
+- **Übersetzungen:** „Kürze“ des *Geistes*: Hirsch, Buber-Rosenzweig, Propp. „Kurzer *Atem*“: Alter, nach Raschi. Ihr Geist war *zerbrochen*: NJPS. Sarna erklärt: Ihr Wille war gelähmt.
 - **Ein längerer Text:** Im samaritanischen Text gibt das Volk eine Antwort (siehe unten).
 
 **Für Profis**
@@ -176,14 +179,14 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Und der EWIGE redete zu Mosche, indem er sprach“** (lemor, לֵּאמֹר): *Lemor*, „zu sagen“, leitet die wörtliche Rede ein. Es wirkt wie unser Doppelpunkt (HALOT). In dieser Form beginnen später viele Abschnitte der Tora.
+- **„Und der EWIGE redete zu Mosche, indem er sprach“** (lemor, לֵּאמֹר): *Lemor*, „zu sagen“, wirkt wie unser Doppelpunkt. So beginnen später viele Abschnitte der Tora.
 
 ## Exodus 6,11
 
 **Für Anfänger**
 
 - **„Geh hin, rede!“** (bo dabber, בֹּא דַבֵּר): Zwei Befehle ohne „und“. *Bo* heißt eigentlich „*komm*, geh hinein“, nämlich in den Palast.
-- **„Damit er wegschickt“** (wi-schallach, וִישַׁלַּח): „Und“ mit dem Verb in der dritten Person nennt das Ziel der Rede.
+- **„Damit er wegschickt“** (wi-schallach, וִישַׁלַּח): Wieder das Verb aus 5,1. Wörtlich „*und* er schicke weg“. Das „und“ nennt hier das Ziel der Rede.
 
 **Für Fortgeschrittene**
 
@@ -199,8 +202,11 @@ Schlagworte: Befehlsform
 
 **Für Fortgeschrittene**
 
-- **„Unbeschnitten an Lippen“** (aral sefatajim, עֲרַל שְׂפָתָיִם): Gebaut wie „schwer von Mund“ in 4,10: ein Beiwort im Status constructus, und das Nomen sagt, woran es liegt. Was meint das Bild? Raschi: „Unbeschnitten“ heißt immer „verschlossen“. So ist in Jeremia 6,10 das *Ohr* unbeschnitten und kann nicht hören. Die Lippen geben die Worte also nicht frei. HALOT versteht: ungeübt im Reden. Alter hört mehr: Beschneidung macht fähig für Heiliges. Mosche hält seine Lippen für *untauglich*, Gottes Wort zu tragen. Er vergleicht die „unreinen Lippen“ in Jesaja 6,5. **Davon hängt ab, ob Mosche über seine Redekunst spricht oder über seine Würdigkeit.**
-- **Übersetzungen:** „Unbeschnitten“ oder „vorhautig“: Buber-Rosenzweig, Alter, Propp. „Ungefügig“: Hirsch. *Gehemmt* im Reden: NJPS. „Schwer im Reden“, wie in 4,10: Targum Onkelos, ähnlich die Peschitta. „*Nicht rein* im Reden“ (οὐκ εἰμὶ καθαρὸς τῷ φθέγματι): Symmachus. Alter hält „gehemmt“ für falsch, weil dann die Würdigkeit verloren geht. Auch Propp denkt vor allem an sie: Diese Lippen lassen Gottes Wort nicht frei hindurch.
+- **„Unbeschnitten an Lippen“** (aral sefatajim, עֲרַל שְׂפָתָיִם): Gebaut wie „schwer von Mund“ in 4,10. Was meint das Bild?
+  - *Verschlossen:* So Raschi. In Jeremia 6,10 ist das *Ohr* unbeschnitten und kann nicht hören. Die Lippen geben die Worte also nicht frei. Ähnlich HALOT: ungeübt im Reden.
+  - *Untauglich für Heiliges:* So Alter, denn dafür macht die Beschneidung fähig. Er vergleicht die „unreinen Lippen“ in Jesaja 6,5.
+  - **Davon hängt ab, ob Mosche über seine Redekunst spricht oder über seine Würdigkeit.**
+- **Übersetzungen:** *Gehemmt* im Reden: NJPS, ähnlich Targum Onkelos („schwer im Reden“, wie in 4,10). „*Nicht rein* im Reden“ (οὐκ εἰμὶ καθαρὸς τῷ φθέγματι): Symmachus. Auch Propp denkt vor allem an die Würdigkeit: Diese Lippen lassen Gottes Wort nicht frei hindurch.
 - **„Und *ich* bin …“** (wa'ani, וַאֲנִי): Das „und“ hängt einen Umstand an: „wo ich doch …“. Der eigentliche Grund für Mosches Angst kommt erst hier, am Schluss. In Vers 30 steht er vorn.
 
 Schlagworte: Bild · Übersetzungsfrage
@@ -213,8 +219,11 @@ Schlagworte: Bild · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Er befahl sie an …“** (wajezawwem el, וַיְצַוֵּם אֶל): „Sie“ sind Mosche und Aharon. Was heißt aber „*zu* den Söhnen Jisraels und *zu* Pharao“? Man kann verstehen: Er schickte sie mit einem Auftrag *zu* ihnen. Oder: Er gab ihnen Befehle, die Jisrael und Pharao *betreffen*. Raschi zitiert daneben den Midrasch: Er gebot ihnen, das Volk geduldig zu führen und Pharao mit Achtung zu begegnen.
-- **Übersetzungen:** „Entbot sie *zu*“: Buber-Rosenzweig. „*In bezug auf*“: Hirsch, Alter, NJPS. „Befahl sie *an* die Söhne Jisraels“: Propp. Er hält den Satz für verkürzt: Sie sollten Jisrael und Pharao Gottes Befehl *weitergeben*.
+- **„Er befahl sie an …“** (wajezawwem el, וַיְצַוֵּם אֶל): „Sie“ sind Mosche und Aharon. Was heißt aber „*zu* den Söhnen Jisraels und *zu* Pharao“?
+  - *Er schickte sie zu ihnen:* „entbot sie *zu*“, Buber-Rosenzweig.
+  - *Er gab Befehle, die Jisrael und Pharao betreffen:* „*in bezug auf*“, Hirsch, Alter, NJPS.
+  - *Sie sollten den Befehl weitergeben:* Propp, der den Satz für verkürzt hält.
+  - Raschi zitiert daneben den Midrasch: Er gebot ihnen, das Volk geduldig zu führen und Pharao mit Achtung zu begegnen.
 
 **Für Profis**
 
@@ -229,7 +238,7 @@ Schlagworte: Präpositionen · Textvarianten
 
 **Für Anfänger**
 
-- **„Ihre Vaterhäuser“** (bet awotam, בֵית־אֲבֹתָם): Eine Großfamilie, die sich auf einen Stammvater zurückführt. In die Mehrzahl gesetzt wird nur das zweite Wort: „Haus ihrer *Väter*“. „Haus“ bleibt Einzahl (Joüon S. 472).
+- **„Ihre Vaterhäuser“** (bet awotam, בֵית־אֲבֹתָם): Eine Großfamilie, die sich auf einen Stammvater zurückführt. In der Mehrzahl steht nur das zweite Wort: „Haus ihrer *Väter*“.
 
 **Für Fortgeschrittene**
 
@@ -266,13 +275,13 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Nach ihren Familien“** (le-mischpechotam, לְמִשְׁפְּחֹתָם): *Le-* teilt hier ein: „Familie für Familie“ (Merwe S. 353). *Mischpacha* ist größer als unsere „Familie“, eher eine Sippe.
+- **„Nach ihren Familien“** (le-mischpechotam, לְמִשְׁפְּחֹתָם): *Mischpacha* ist größer als unsere „Familie“, eher eine Sippe. *Le-* teilt hier ein: „Familie für Familie“.
 
 ## Exodus 6,18
 
 **Für Anfänger**
 
-- **„Amram“ und „Usiel“** (amram, עַמְרָם; ussiel, עֻזִּיאֵל): Beide Namen sind kleine Sätze. Amram heißt nach HALOT „der Bruder des Vaters ist erhaben“ (ram). In Usiel stecken „Stärke“ (os) und „Gott“ (el).
+- **„Amram“ und „Usiel“** (amram, עַמְרָם; ussiel, עֻזִּיאֵל): In beiden Namen stecken Wörter. In Amram hört man „erhaben“ (ram), in Usiel „Stärke“ (os) und „Gott“ (el).
 
 **Für Fortgeschrittene**
 
@@ -292,7 +301,7 @@ Schlagworte: Artikel
 
 **Für Anfänger**
 
-- **„Seine Tante“** (dodato, דֹּדָתוֹ): Die weibliche Form von *dod*, „Onkel“. Hier ist es die Schwester des Vaters (HALOT). Nach Numeri 26,59 war Jochewed eine Tochter Lewis. Erst jetzt erfährt man den Namen der Frau, die in 2,1 nur „die Tochter Lewis“ heißt.
+- **„Seine Tante“** (dodato, דֹּדָתוֹ): Die weibliche Form von *dod*, „Onkel“. Hier ist es die Schwester des Vaters. Nach Numeri 26,59 war Jochewed eine Tochter Lewis. Erst jetzt erfährt man den Namen der Frau, die in 2,1 nur „die Tochter Lewis“ heißt.
 
 **Für Fortgeschrittene**
 
@@ -333,7 +342,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Schwester Nachschons“** (achot nachschon, אֲחוֹת נַחְשׁוֹן): Nachschon ist in Numeri 1,7 der Fürst des Stammes Jehuda. Aharon heiratet also in diesen Stamm ein. HALOT erklärt den Namen als „kleine Schlange“.
+- **„Schwester Nachschons“** (achot nachschon, אֲחוֹת נַחְשׁוֹן): Nachschon ist in Numeri 1,7 der Fürst des Stammes Jehuda. Aharon heiratet also in diesen Stamm ein. In dem Namen steckt „Schlange“ (nachasch).
 
 **Für Fortgeschrittene**
 
@@ -346,7 +355,7 @@ Schlagworte: Namen
 **Für Anfänger**
 
 - **„Die Familien des Korchi“** (ha-korchi, הַקָּרְחִי): Die Endung -i macht aus dem Namen eine Zugehörigkeit: „der Korachit“. Die Einzahl steht für alle.
-- **„Assir“** (assir, אַסִּיר): Das Wort heißt „Gefangener“. HALOT erwägt daneben den ägyptischen Gott Osiris.
+- **„Assir“** (assir, אַסִּיר): Das Wort heißt „Gefangener“.
 
 **Für Fortgeschrittene**
 
@@ -358,11 +367,10 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Eine von den Töchtern“** (mi-bnot, מִבְּנוֹת): *Min* allein kann „*eine* von“ heißen, das Wort „eine“ fehlt (HALOT).
+- **„Eine von den Töchtern“** (mi-bnot, מִבְּנוֹת): Wörtlich nur „von den Töchtern“. Das Wort „eine“ fehlt und ist mitgemeint.
 
 **Für Fortgeschrittene**
 
-- **Zweimal „sich“** (lo, לוֹ): „Er nahm *sich* von den Töchtern Putiels, *sich* zur Frau.“ Hirsch und Propp bilden beide nach. Buber-Rosenzweig, Alter und die NJPS lassen eines weg.
 - **Herkunft von „Pinchas“ und „Putiel“** (פִּינְחָס; פּוּטִיאֵל): Pinchas ist ägyptisch, „der Nubier, der Dunkelhäutige“ (HALOT). Putiel verbindet ein ägyptisches „der, den … gegeben hat“ mit dem hebräischen *el*, „Gott“. Raschi zur Stelle deutet den Namen hebräisch und hört darin Jitro und Josef.
 - **„Häupter der Väter“** (rasche awot, רָאשֵׁי אֲבוֹת): Eine Abkürzung für „Häupter der *Vaterhäuser*“ aus Vers 14 (HALOT). Damit schließt sich der Rahmen um die Liste.
 
@@ -385,11 +393,11 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Sie sind es, die redeten“** (hem ha-medabberim, הֵם הַמְדַבְּרִים): Partizip mit Artikel. Es sagt nicht, *dass* sie redeten, sondern *wer* die Redenden sind.
+- **„Sie sind es, die redeten“** (hem ha-medabberim, הֵם הַמְדַבְּרִים): Wörtlich „sie, *die Redenden*“. Der Satz sagt nicht, *dass* sie redeten, sondern *wer* es war.
 
 **Für Fortgeschrittene**
 
-- **Der Rahmen:** Der Vers beginnt mit „sie“ und endet mit „das ist Mosche und Aharon“ (hu, הוּא; Waltke S. 131). Mit Vers 26 zusammen stehen die Namen über Kreuz: Aharon und Mosche, Mosche und Aharon. In der Septuaginta geht die Figur verloren (siehe unten).
+- **Der Rahmen:** Der Vers beginnt mit „sie“ und endet mit „das ist Mosche und Aharon“ (hu, הוּא). Mit Vers 26 zusammen stehen die Namen über Kreuz: Aharon und Mosche, Mosche und Aharon. In der Septuaginta geht die Figur verloren (siehe unten).
 
 **Für Profis**
 
@@ -404,12 +412,11 @@ Schlagworte: Rahmen · Textvarianten
 
 **Für Anfänger**
 
-- **„An dem Tag, als er redete“** (be-jom dibber, בְּיוֹם דִּבֶּר): „Am Tag von: er redete“. „Tag“ steht im Status constructus, und dahinter folgt ein ganzer Satz (Joüon S. 442).
+- **„An dem Tag, als er redete“** (be-jom dibber, בְּיוֹם דִּבֶּר): Wörtlich „am Tag von: er redete“. Nach „Tag von“ folgt hier ein ganzer Satz.
 
 **Für Fortgeschrittene**
 
-- **Ein Satz ohne Ende?** „Es geschah am Tag, als der EWIGE redete …“ Was geschah? Raschi zur Stelle verbindet den Vers mit dem folgenden. Dann ist er ein Vordersatz, und Vers 29 setzt ihn fort: „… da redete er“. So nimmt der Text den Faden wieder auf, den die Liste unterbrochen hat.
-- **Übersetzungen:** Mit dem *nächsten* Vers verbunden: Alter, Propp, NJPS. Mit dem *vorigen* verbunden: Hirsch. Als eigener Satz: Buber-Rosenzweig.
+- **Ein Satz ohne Ende?** „Es geschah am Tag, als der EWIGE redete …“ Was geschah? Raschi zur Stelle verbindet den Vers mit dem *folgenden*: „… da redete er“. So auch Alter, Propp und die NJPS. Der Text nimmt dann den Faden wieder auf, den die Liste unterbrochen hat. Hirsch verbindet mit dem *vorigen* Vers. Buber-Rosenzweig lassen einen eigenen Satz stehen.
 
 Schlagworte: Satzbau
 
@@ -417,7 +424,7 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Alles, was ich zu dir rede“** (ani dower, אֲנִי דֹּבֵר): Partizip Kal von „reden“. Gebeugte Formen bildet dieses Verb sonst fast nur im Piel, wie den Befehl „rede!“ (dabber, דַּבֵּר) davor.
+- **„Alles, was ich zu dir rede“** (ani dower, אֲנִי דֹּבֵר): Wörtlich „ich bin redend“. Gott ist noch mitten in der Rede.
 
 **Für Fortgeschrittene**
 
@@ -429,10 +436,11 @@ Schlagworte: Wiederholung
 
 **Für Anfänger**
 
-- **„Siehe, ich bin unbeschnitten an Lippen“** (hen ani, הֵן אֲנִי): *Hen* nennt eine Tatsache, aus der das Folgende sich ergibt: „*und wie* soll …?“ (Merwe S. 477).
+- **„Siehe, ich bin unbeschnitten an Lippen“** (hen ani, הֵן אֲנִי): *Hen* nennt eine Tatsache, aus der das Folgende sich ergibt: „*und wie* soll …?“
 
 **Für Fortgeschrittene**
 
 - **Dieselbe Klage in umgekehrter Folge:** In Vers 12 kam erst das Volk, dann Pharao, dann die Lippen. Hier stehen die Lippen vorn, und das Volk fehlt. Raschi zur Stelle vergleicht es mit einem Erzähler, der sagt: „Kehren wir zum Anfang zurück.“ Raschbam ergänzt: Vorher blieb die Rede abgekürzt, bis man wusste, wer Mosche und Aharon sind. Nun kann in 7,1 Gottes Antwort folgen.
 
 Schlagworte: Wiederholung
+

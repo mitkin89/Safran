@@ -3,7 +3,7 @@
 **Für Anfänger**
 
 - **„Altar“** (misbeach, מִזְבֵּחַ): Von „schlachten, opfern“ (זבח), mit der Vorsilbe *mi-* für den Ort. Buber-Rosenzweig bilden es nach: „Schlachtstatt“.
-- **„Viereckig“** (rawua, רָבוּעַ): Passives Partizip, „mit vier Ecken gemacht“, verwandt mit *arba*, „vier“.
+- **„Viereckig“** (rawua, רָבוּעַ): Verwandt mit *arba*, „vier“, also etwa „geviert“.
 
 **Für Fortgeschrittene**
 
@@ -21,8 +21,7 @@ Schlagworte: Stiftszelt · Der Artikel
 
 **Für Fortgeschrittene**
 
-- **Horn oder Ecke?** HALOT belegt für die Wurzel in verwandten Sprachen beides, dazu „Kraft“. Alter und Sarna erwägen darum ein Sinnbild der Stärke.
-- **Übersetzungen:** „Hörner“: Buber-Rosenzweig, Alter, Propp, die NJPS. Aufragende Winkel: Hirsch („Höhenwinkel“). Propp denkt an den praktischen Zweck: Die Spitzen hielten Holz und Fleisch fest, ohne die Luft abzusperren.
+- **Horn oder Ecke?** HALOT belegt für die Wurzel in verwandten Sprachen beides, dazu „Kraft“. Alter und Sarna erwägen darum ein Sinnbild der Stärke. Propp denkt an den praktischen Zweck: Die Spitzen hielten Holz und Fleisch fest, ohne die Luft abzusperren.
 
 ## Exodus 27,3
 
@@ -33,9 +32,7 @@ Schlagworte: Stiftszelt · Der Artikel
 
 **Für Fortgeschrittene**
 
-- **„Um ihn zu entaschen“** (le-daschscheno, לְדַשְּׁנוֹ): Piel zu *deschen*, „Fett, fettige Asche“. In Psalm 23,5 macht Gott das Haupt mit Öl „fett“, da wird Fett *hinzugetan*. Hier heißt es Fett *wegnehmen* (Waltke S. 412). Raschi zur Stelle kennt mehrere Verben, die zugleich das Tun und sein Gegenteil bezeichnen. So heißt סקל in 1 Könige 21,13 „mit Steinen bewerfen“, in Jesaja 62,10 „von Steinen räumen“.
-- **Übersetzungen:** „Entaschen“: Hirsch, Buber-Rosenzweig, Propp. Als Nomen, „für ihre Asche“: Alter. Allgemein „zu seinem Dienst“: Peschitta.
-- **„Alle seine Geräte“** (le-chol kelaw, לְכָל־כֵּלָיו): Das *le-* ist überraschend. Die Masora zählt den Vers mit Vers 19 zu den Stellen, an denen man nur „alle“ erwartet (München, Cod. hebr. 2). Raschi erklärt: Es bedeutet hier dasselbe.
+- **„Um ihn zu entaschen“** (le-daschscheno, לְדַשְּׁנוֹ): Piel zu *deschen*, „Fett, fettige Asche“. In Psalm 23,5 macht Gott das Haupt mit Öl „fett“, da wird Fett *hinzugetan*. Hier heißt es *wegnehmen* (Waltke S. 412). Raschi zur Stelle kennt mehrere Verben, die das Tun und sein Gegenteil bezeichnen. So heißt סקל in 1 Könige 21,13 „mit Steinen bewerfen“, in Jesaja 62,10 „von Steinen räumen“.
 
 **Für Profis**
 
@@ -53,10 +50,6 @@ Schlagworte: Handwerk · Seltene Wörter · Textvarianten
 - **„Gitter“** (michbar, מִכְבָּר): Verwandt mit *kewara*, „Sieb“, wie in Amos 9,9. So erklären auch Raschi und Raschbam zur Stelle. Es steht nur bei diesem Altar.
 - **„Netzarbeit“** (maase reschet, מַעֲשֵׂה רֶשֶׁת): *Reschet* ist sonst meist das Netz des Jägers. Hier ist das Muster gemeint: Metall mit Löchern.
 
-**Für Fortgeschrittene**
-
-- **Wortfolge:** „Ein Gitter, Netzarbeit, Kupfer.“ Drei Nomen stehen nebeneinander. Raschi ordnet um: „ein Gitter *aus Kupfer*, in Netzarbeit“.
-
 ## Exodus 27,5
 
 **Für Anfänger**
@@ -67,8 +60,8 @@ Schlagworte: Handwerk · Seltene Wörter · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Rand“** (karkow, כַּרְכֹּב): Nur hier und in 38,4. HALOT erklärt „Einfassung, Rand“ und vermutet dahinter eine Wurzel für „rund sein“. Raschi zur Stelle: Alles, was ringsum läuft, heißt so.
-- **Sitzt das Netz außen oder innen?** Raschi beschreibt es als eine Art *Kleid* des Altars: Es umgibt ihn außen. So auch Luzzatto, Cassuto und Daʿat Mikra. Dafür spricht der Text, denn das Netz liegt „unter dem Rand“, und an ihm sitzen die Ringe für die Stangen. Nach einer anderen alten Ansicht liegt es innen als Rost, durch den die Asche fällt. **Davon hängt ab, wozu das Netz dient.** Der Vers sagt es nicht.
-- **Übersetzungen:** *Karkow* als etwas Vorspringendes: Hirsch („Vorsprung“), Buber-Rosenzweig („Umragung“), Alter und die NJPS („Sims“). Als Ring um die Mitte: Propp („Rand“). Er denkt an einen Kragen auf halber Höhe, der den Altar im Netz festhält. Etwas, das ringsum führt: Targum Onkelos.
+- **Sitzt das Netz außen oder innen?** Raschi beschreibt es als eine Art *Kleid* des Altars: Es umgibt ihn außen. So auch Luzzatto, Cassuto und Daʿat Mikra. Dafür spricht, dass es „unter dem Rand“ liegt und die Ringe für die Stangen an ihm sitzen. Nach einer anderen alten Ansicht liegt es innen als Rost, durch den die Asche fällt. **Davon hängt ab, wozu das Netz dient.** Der Vers sagt es nicht.
+- **Übersetzungen:** *Karkow* als etwas Vorspringendes: Hirsch, Buber-Rosenzweig, Alter („Sims“), NJPS. Als Ring um die Mitte: Propp. Er denkt an einen Kragen auf halber Höhe, der den Altar im Netz festhält.
 
 **Für Profis**
 
@@ -89,11 +82,11 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Wenn man ihn trägt“** (bi-se'et oto, בִּשְׂאֵת אֹתוֹ): Infinitiv von „tragen“ mit *be-*, „beim Tragen“ (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“). Bei der Lade blieben die Stangen immer in den Ringen (25,15). Hier ist nur vom Tragen die Rede.
+- **„Wenn man ihn trägt“** (bi-se'et oto, בִּשְׂאֵת אֹתוֹ): Wörtlich „beim ihn Tragen“. Bei der Lade blieben die Stangen immer in den Ringen (25,15). Hier ist nur vom Tragen die Rede.
 
 **Für Fortgeschrittene**
 
-- **„Man bringe seine Stangen hinein“** (we-huwa et baddaw, וְהוּבָא אֶת־בַּדָּיו): Wie in 25,28 folgt auf ein Passiv das Objektzeichen *et*. Das Verb steht in der Einzahl, obwohl es viele Stangen sind. Der Satz ist also unpersönlich (Joüon S. 432). Der samaritanische Text hat das gewöhnliche „*du* sollst bringen“. So auch der Bericht in 38,7: „er brachte“.
+- **„Man bringe seine Stangen hinein“** (we-huwa et baddaw, וְהוּבָא אֶת־בַּדָּיו): Wie in 25,28 folgt auf ein Passiv das Objektzeichen *et*. Das Verb steht in der Einzahl, obwohl es viele Stangen sind. Der Satz ist also unpersönlich (Joüon S. 432).
 
 Schlagworte: Passiv
 
@@ -106,8 +99,7 @@ Schlagworte: Passiv
 **Für Fortgeschrittene**
 
 - **„Hohl“** (newuw, נְבוּב): Das Wort steht viermal. Raschbam zur Stelle vergleicht Ijob 11,12, wo ein *nawuw* ein hohler Kopf ist. Raschi: Der Altar sei kein massiver Holzblock. Raschbam fügt hinzu, dass man ihn beim Lagern mit Erde füllte. Das verbindet ihn mit dem „Altar aus Erde“ in 20,21.
-- **„Wie *man* dir gezeigt hat“** (her'a, הֶרְאָה): Hifil, dritte Person, ohne genanntes Subjekt (Waltke S. 442). Daʿat Mikra hält es für möglich, dass bewusst offenbleibt, wer zeigt.
-- **Übersetzungen:** „Wie *man* dir gezeigt hat“: Hirsch, Buber-Rosenzweig. „Wie *Er* dir gezeigt hat“, also Gott: Alter. Auch Propp schreibt „er“, hält „man“ aber für möglich. Passiv, „wie dir gezeigt wurde“: Septuaginta (κατὰ τὸ παραδειχθέν σοι), NJPS.
+- **„Wie *man* dir gezeigt hat“** (her'a, הֶרְאָה): Dritte Person, ohne genanntes Subjekt. So bleibt offen, wer zeigt. Daʿat Mikra hält das für möglicherweise gewollt. „*Man*“: Hirsch, Buber-Rosenzweig. „*Er*“, also Gott: Alter. Passiv, „wie dir gezeigt wurde“: Septuaginta (κατὰ τὸ παραδειχθέν σοι), NJPS.
 - **Von „du“ zu „sie“:** Erst „*du* sollst ihn machen“, am Ende „so sollen *sie* machen“. Alter erklärt: Mosche hat das Vorbild gesehen, ausführen werden es andere.
 
 ## Exodus 27,9
@@ -119,8 +111,7 @@ Schlagworte: Passiv
 
 **Für Fortgeschrittene**
 
-- **„Umhänge“** (kela'im, קְלָעִים): Raschi zur Stelle: geflochten, nicht gewebt, mit Löchern wie ein Schiffssegel. Im späteren Hebräisch und in verwandten Sprachen heißt das Wort „Segel“ (HALOT). Raschbam denkt dagegen an gemusterten Stoff. Er vergleicht ein gleich klingendes Verb für Schnitzwerk in 1 Könige 6. **Davon hängt ab, ob man durch die Hofwand hindurchsehen konnte.**
-- **Übersetzungen:** „Umhänge“ oder „Behänge“: Hirsch, Alter, die NJPS. „Matten“: Buber-Rosenzweig. „Tücher“: Propp, der wie Raschi an ein Schiffssegel erinnert, ebenso die Septuaginta (ἱστία). Dieses Wort heißt im Griechischen auch „Segel“.
+- **„Umhänge“** (kela'im, קְלָעִים): Raschi zur Stelle: geflochten, nicht gewebt, mit Löchern wie ein Schiffssegel. Im späteren Hebräisch und in verwandten Sprachen heißt das Wort „Segel“ (HALOT), ebenso im Griechischen das Wort der Septuaginta (ἱστία). Raschbam denkt dagegen an gemusterten Stoff. Er vergleicht ein gleich klingendes Verb für Schnitzwerk in 1 Könige 6. **Davon hängt ab, ob man durch die Hofwand hindurchsehen konnte.**
 
 Schlagworte: Handwerk
 
@@ -132,8 +123,10 @@ Schlagworte: Handwerk
 
 **Für Fortgeschrittene**
 
-- **„Reifen“ oder „Stangen“?** (chaschukehem, חֲשֻׁקֵיהֶם) Von חשק, „an etwas hängen“. In Genesis 34,8 „hängt“ Schechems Seele an Dina. Raschi versteht Bänder aus Silber, die um die Säulen laufen wie ein Gürtel. Ob oben, in der Mitte oder ganz herum, wisse er nicht. Andere denken an Stangen, die Säule mit Säule verbinden. HALOT nennt beides. **Davon hängt ab, ob das Silber schmückt oder die Säulen zusammenhält.**
-- **Übersetzungen:** Reifen oder Bänder: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Stangen: Cassuto. Propp entscheidet nicht und lässt das hebräische Wort stehen.
+- **„Reifen“ oder „Stangen“?** (chaschukehem, חֲשֻׁקֵיהֶם) Von חשק, „an etwas hängen“. In Genesis 34,8 „hängt“ Schechems Seele an Dina.
+  - *Reifen:* Raschi versteht Bänder aus Silber, die um die Säulen laufen wie ein Gürtel. Ob oben, in der Mitte oder ganz herum, wisse er nicht. So auch die meisten Übersetzungen.
+  - *Stangen,* die Säule mit Säule verbinden: Cassuto. HALOT nennt beides.
+  - **Davon hängt ab, ob das Silber schmückt oder die Säulen zusammenhält.**
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -141,7 +134,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Und ebenso“** (we-chen, וְכֵן): Die Nordseite wiederholt die Südseite. Bei „hundert lang“ (mea orech, מֵאָה אֹרֶךְ) fehlt das Wort „Ellen“, man ergänzt es (Joüon S. 495).
+- **„Und ebenso“** (we-chen, וְכֵן): Die Nordseite wiederholt die Südseite. Bei „hundert lang“ (mea orech, מֵאָה אֹרֶךְ) fehlt das Wort „Ellen“, man ergänzt es.
 
 **Für Fortgeschrittene**
 
@@ -153,19 +146,14 @@ Schlagworte: Schreibung
 
 **Für Anfänger**
 
-- **„Zur Westseite“** (li-fe'at jam, לִפְאַת־יָם): *Jam*, „Meer“, steht für den Westen, wie in 26,22. Hier fehlt die Richtungsendung.
-- **„Ihre Säulen: zehn“** (ammudehem asara, עַמֻּדֵיהֶם עֲשָׂרָה): Ein ganzer Satz ohne Verb. Die Zahl ist das Prädikat (Waltke S. 134).
+- **„Zur Westseite“** (li-fe'at jam, לִפְאַת־יָם): *Jam*, „Meer“, steht für den Westen, wie in 26,22.
+- **„Ihre Säulen: zehn“** (ammudehem asara, עַמֻּדֵיהֶם עֲשָׂרָה): Ein ganzer Satz ohne Verb. Das „sind“ denkt man sich dazu.
 
 ## Exodus 27,13
 
 **Für Anfänger**
 
 - **„Nach vorn, zum Aufgang“** (kedma misracha, קֵדְמָה מִזְרָחָה): Zwei Wörter für Osten. *Kedem* ist „das, was vorn liegt“, *misrach* der „Aufgang“ der Sonne. Raschi zur Stelle: Der Osten heißt „vorn“, der Westen „hinten“. Man stellt sich also mit dem Gesicht zur Sonne.
-
-**Für Fortgeschrittene**
-
-- **Status constructus vor einem Adverb:** „Seite“ steht in der Verbindungsform, obwohl danach „ostwärts“ folgt und kein gewöhnliches Nomen. Das ist sehr selten (Joüon S. 441).
-- **Übersetzungen:** Beide Bilder hören Hirsch („vorne nach Osten“), Propp („vorn, Sonnenaufgang“) und die NJPS. Buber-Rosenzweig geben nur das zweite wieder („aufgangwärts“). Alter macht aus den zwei Wörtern eine Steigerung: „ganz im Osten“.
 
 **Für Profis**
 
@@ -180,7 +168,7 @@ Schlagworte: Himmelsrichtungen · Textvarianten
 
 **Für Anfänger**
 
-- **„Für die Schulter“** (la-katef, לַכָּתֵף): Das Stück Wand neben dem Tor heißt wie der Körperteil. So sprechen auch wir vom „Flügel“ eines Hauses. Propp übersetzt wörtlich „Schulter“. Buber-Rosenzweig, Alter und die NJPS schreiben „Flanke“, Hirsch „Nebenseite“.
+- **„Für die Schulter“** (la-katef, לַכָּתֵף): Das Stück Wand neben dem Tor heißt wie der Körperteil. So sprechen auch wir vom „Flügel“ eines Hauses.
 
 **Für Fortgeschrittene**
 
@@ -190,7 +178,7 @@ Schlagworte: Himmelsrichtungen · Textvarianten
 
 **Für Anfänger**
 
-- **„Fünfzehn Umhänge“** (chamesch esre kela'im, חְמֵשׁ עֶשְׂרֵה קְלָעִים): Es sind nicht fünfzehn Stück, sondern fünfzehn *Ellen*. Das Wort „Elle“ ist weggelassen (Joüon S. 495). Vers 14 und der samaritanische Text haben es.
+- **„Fünfzehn Umhänge“** (chamesch esre kela'im, חְמֵשׁ עֶשְׂרֵה קְלָעִים): Es sind nicht fünfzehn Stück, sondern fünfzehn *Ellen*. Das Wort „Elle“ ist weggelassen. In Vers 14 steht es.
 
 ## Exodus 27,16
 
@@ -203,7 +191,7 @@ Schlagworte: Himmelsrichtungen · Textvarianten
 
 **Für Anfänger**
 
-- **„Mit Silber umreift“** (mechuschschakim kesef, מְחֻשָּׁקִים כֶּסֶף): Partizip Pual zu den „Reifen“ aus Vers 10. „Silber“ steht ohne „mit“ (Waltke S. 421), wie „Gold“ in 26,32.
+- **„Mit Silber umreift“** (mechuschschakim kesef, מְחֻשָּׁקִים כֶּסֶף): Zu den „Reifen“ aus Vers 10. „Silber“ steht ohne „mit“, wie „Gold“ in 26,32.
 
 **Für Fortgeschrittene**
 
@@ -213,8 +201,10 @@ Schlagworte: Himmelsrichtungen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Fünfzig in fünfzig“** (chamischschim ba-chamischschim, חֲמִשִּׁים בַּחֲמִשִּׁים): Für eine bloße Breite genügte *ein* „fünfzig“. Cassuto versteht: fünfzig hier und fünfzig dort, der Hof ist überall gleich breit. Raschi und Raschbam zur Stelle hören ein Quadrat: Vor dem Zelt liegt ein freier Platz von fünfzig mal fünfzig Ellen. Dann folgen dreißig Ellen Zelt und zwanzig Ellen dahinter. Der samaritanische Text hat etwas anderes (siehe unten). **Davon hängt ab, ob der Vers verrät, wo im Hof das Zelt steht.**
-- **Übersetzungen:** Wörtlich „auf“ oder „gegen fünfzig“: Hirsch, Buber-Rosenzweig, Propp. Hirsch ergänzt „die *freie* Breite“, ähnlich wie Raschi. „Durchgehend fünfzig“, also überall gleich breit: Alter, NJPS.
+- **„Fünfzig in fünfzig“** (chamischschim ba-chamischschim, חֲמִשִּׁים בַּחֲמִשִּׁים): Für eine bloße Breite genügte *ein* „fünfzig“.
+  - *Überall gleich breit:* Cassuto versteht „fünfzig hier und fünfzig dort“. So auch Alter und die NJPS.
+  - *Ein Quadrat:* Nach Raschi und Raschbam zur Stelle liegt vor dem Zelt ein freier Platz von fünfzig mal fünfzig Ellen. Dann folgen dreißig Ellen Zelt und zwanzig Ellen dahinter. Ähnlich ergänzt Hirsch „die *freie* Breite“.
+  - **Davon hängt ab, ob der Vers verrät, wo im Hof das Zelt steht.** Zum samaritanischen Text siehe unten.
 
 **Für Profis**
 
@@ -233,8 +223,7 @@ Schlagworte: Zahlen · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Welche „Geräte der Wohnung“?** (kele ha-mischkan, כְּלֵי הַמִּשְׁכָּן) Die Geräte im Innern sind aus Gold, hier geht es aber um Kupfer. Raschi denkt an Werkzeug zum Auf- und Abbauen, etwa Hämmer. Sarna löst es am Wort *mischkan*: Hier meine es die ganze Anlage mit dem Hof. **Davon hängt ab, ob „Geräte“ Werkzeuge sind oder die Ausstattung.**
-- **Übersetzungen:** „Werkzeuge“: Hirsch. Alles übrige Gerät: Buber-Rosenzweig („Gerät sonst“). Propp versteht den Vers als Zusammenfassung („kurz gesagt, alle Geräte“). Ob Werkzeug oder heiliges Gerät gemeint ist, lässt er offen.
+- **Welche „Geräte der Wohnung“?** (kele ha-mischkan, כְּלֵי הַמִּשְׁכָּן) Die Geräte im Innern sind aus Gold, hier geht es aber um Kupfer. Raschi denkt an Werkzeug zum Auf- und Abbauen, etwa Hämmer, ebenso Hirsch. Sarna löst es am Wort *mischkan*: Hier meine es die ganze Anlage mit dem Hof. **Davon hängt ab, ob „Geräte“ Werkzeuge sind oder die Ausstattung.**
 
 **Für Profis**
 
@@ -253,14 +242,16 @@ Schlagworte: Stiftszelt · Textvarianten
 
 **Für Anfänger**
 
-- **„Und du, gebiete!“** (we-atta tezawwe, וְאַתָּה תְּצַוֶּה): „Du“ steckt schon im Verb. Das eigene Fürwort hebt es hervor und eröffnet ein neues Thema. Nach diesem Wort heißt der Wochenabschnitt *Tezawe*. Die Verbindung gibt es nur noch in Josua 3,8, die Masora stellt beide Stellen zusammen (Vatikan, hebr. Hs. 14).
+- **„Und du, gebiete!“** (we-atta tezawwe, וְאַתָּה תְּצַוֶּה): „Du“ steckt schon im Verb. Das eigene Wort für „du“ hebt es hervor und eröffnet ein neues Thema. Nach diesem Wort heißt der Wochenabschnitt *Tezawe*.
 - **„Reines Olivenöl, gestoßen“** (schemen sajit sach katit, שֶׁמֶן זַיִת זָךְ כָּתִית): *Katit* kommt von „zerstoßen“ (כתת). Raschi zur Stelle: Die Oliven werden im Mörser gestoßen, nicht gemahlen, damit kein Satz im Öl ist.
 
 **Für Fortgeschrittene**
 
-- **„Beständig“** (tamid, תָּמִיד): Das Wort kann „ohne Unterbrechung“ oder „regelmäßig, immer wieder“ heißen. Raschi versteht: jede Nacht. Er vergleicht das „ständige“ Opfer, das auch nur zweimal am Tag dargebracht wird (29,38 bis 29,42). Dafür spricht Vers 21: „vom Abend bis zum Morgen“. Für die andere Bedeutung gibt es ebenfalls ein Beispiel: Das *tamid*-Feuer in Levitikus 6,6 darf nie ausgehen. Ramban lässt wenigstens *eine* Lampe auch am Tag brennen. **Davon hängt ab, ob das Licht nie erlischt oder jeden Abend neu angezündet wird.**
-- **„Lampe“ oder „Licht“?** (ner, נֵר) Der Leuchter hat sieben Lampen, hier steht die Einzahl. Meist versteht man sie zusammenfassend als „Licht“. *Tamid* kann zum Verb gehören: „*beständig* Licht aufsteigen lassen“. Es kann auch zum Nomen gehören: „ein *beständiges* Licht“. Aus dieser Verbindung, *ner tamid*, wurde der Name des Ewigen Lichts in der Synagoge.
-- **Übersetzungen:** *Tamid* beim Verb: Hirsch, Alter, die NJPS. *Tamid* beim Licht: Buber-Rosenzweig („ein stetes Licht“), Propp, HALOT. Die NJPS sagt „regelmäßig“. Propp denkt wie Ramban an ein Licht, das nie ausgeht: Unter den dichten Decken sei es im Zelt auch am Tag dunkel gewesen.
+- **„Beständig“** (tamid, תָּמִיד): Das Wort kann „ohne Unterbrechung“ oder „regelmäßig, immer wieder“ heißen.
+  - *Regelmäßig:* Raschi versteht: jede Nacht. Er vergleicht das „ständige“ Opfer, das auch nur zweimal am Tag dargebracht wird (29,38 bis 29,42). Dafür spricht Vers 21: „vom Abend bis zum Morgen“. So auch die NJPS.
+  - *Ununterbrochen:* Das *tamid*-Feuer in Levitikus 6,6 darf nie ausgehen. Ramban lässt wenigstens *eine* Lampe auch am Tag brennen. Propp ergänzt: Unter den dichten Decken sei es im Zelt auch am Tag dunkel gewesen.
+  - **Davon hängt ab, ob das Licht nie erlischt oder jeden Abend neu angezündet wird.**
+- **„Lampe“ oder „Licht“?** (ner, נֵר) Der Leuchter hat sieben Lampen, hier steht die Einzahl. Meist versteht man sie zusammenfassend als „Licht“. *Tamid* kann zum Verb gehören, „*beständig* Licht aufsteigen lassen“: Hirsch, Alter, NJPS. Oder zum Nomen, „ein *stetes* Licht“: Buber-Rosenzweig, Propp, HALOT. Aus dieser Verbindung, *ner tamid*, wurde der Name des Ewigen Lichts in der Synagoge.
 
 Schlagworte: Licht · Übersetzungsfrage
 
@@ -268,15 +259,14 @@ Schlagworte: Licht · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Zelt der Begegnung“** (ohel moed, אֹהֶל מוֹעֵד): Der Name steht hier zum ersten Mal. *Moed* gehört zu „ich werde dir begegnen“ in 25,22. Der Name hat keinen Artikel, obwohl ein ganz bestimmtes Zelt gemeint ist (Joüon S. 476).
+- **„Zelt der Begegnung“** (ohel moed, אֹהֶל מוֹעֵד): Der Name steht hier zum ersten Mal. *Moed* gehört zu „ich werde dir begegnen“ in 25,22.
 - **„Er soll es herrichten“** (ja'aroch, יַעֲרֹךְ): „Ordnen, zurechtlegen“. Man sagt es auch vom Tisch, so in Psalm 23,5. Davon kommt der Buchtitel *Schulchan Aruch*, „Gedeckter Tisch“.
 
 **Für Fortgeschrittene**
 
 - **Einzahl für mehrere:** „Es richte her Aharon und seine Söhne.“ Das Verb steht vorn und richtet sich nach dem ersten Namen. Levitikus 24,3 nennt nur Aharon. Daʿat Mikra versteht „und“ deshalb als „oder“: er oder einer seiner Söhne.
-- **„Von den Söhnen Jisraels“** (me'et bene jisrael, מֵאֵת בְּנֵי יִשְׂרָאֵל): Wozu gehört der Schluss? Cassuto: Der Dienst geschieht *im Namen* des Volkes. Luzzatto vergleicht Deuteronomium 18,3: Dort bezeichnet *me'et* das, was den Priestern *vom Volk her* zusteht. Propp verbindet es mit dem Öl aus Vers 20.
-- **Übersetzungen:** Der Vorhang hängt wörtlich „*über*“ dem Zeugnis (al ha-edut, עַל־הָעֵדֻת): Hirsch, Buber-Rosenzweig, Alter, die NJPS. „*Vor*“ dem Zeugnis: Propp, weil der Vorhang vor der Lade hängt.
-- **Übersetzungen:** Beim Schluss („von den Söhnen Jisraels“) hört Alter eine Pflicht, die auf Jisrael *liegt*. Die NJPS hört eine Abgabe, die *von* Jisrael kommt.
+- **„Von den Söhnen Jisraels“** (me'et bene jisrael, מֵאֵת בְּנֵי יִשְׂרָאֵל): Wozu gehört der Schluss? Cassuto: Der Dienst geschieht *im Namen* des Volkes. Luzzatto vergleicht Deuteronomium 18,3: Dort bezeichnet *me'et* das, was den Priestern *vom Volk her* zusteht, ähnlich die NJPS. Alter hört eine Pflicht, die auf Jisrael *liegt*. Propp verbindet es mit dem Öl aus Vers 20.
+- **Übersetzungen:** Der Vorhang hängt wörtlich „*über*“ dem Zeugnis (al ha-edut, עַל־הָעֵדֻת). Propp übersetzt „*vor*“, weil der Vorhang vor der Lade hängt.
 
 **Für Profis**
 

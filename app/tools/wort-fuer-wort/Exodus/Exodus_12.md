@@ -14,8 +14,7 @@
 
 **Für Fortgeschrittene**
 
-- **Monat oder Mond?** Raschi zur Stelle nennt beides. Nach dem Midrasch zeigt Gott auf den neuen Mond: „*Diese Erneuerung* sei euch der Monatsanfang.“ Der einfache Wortsinn aber meint den Monat, der später Nisan heißt. Von ihm an zählt die Tora die Monate.
-- **Übersetzungen:** „Monat“: Alter, die NJPS, Propp. „Mondeserneuerung“, „Mondneuung“: Hirsch, Buber-Rosenzweig. Auch Propp hört den *neuen Mond* noch mit, denn Gott spricht wohl am Ersten des Monats.
+- **Monat oder Mond?** Raschi zur Stelle nennt beides. Nach dem Midrasch zeigt Gott auf den neuen Mond: „*Diese Erneuerung* sei euch der Monatsanfang.“ So auch Hirsch und Buber-Rosenzweig („Mondneuung“). Der einfache Wortsinn aber meint den Monat, der später Nisan heißt. Von ihm an zählt die Tora die Monate.
 - **Zweimal „euch“** (lachem, לָכֶם): Raschbam betont das Wort. Andere Völker beginnen das Jahr anders. *Ihr* zählt von diesem Monat an, weil ihr in ihm ausgezogen seid.
 
 Schlagworte: Kalender · Übersetzungsfrage
@@ -24,13 +23,12 @@ Schlagworte: Kalender · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Gemeinde“** (adat, עֲדַת): Status constructus von *eda*. So heißt Jisrael hier zum ersten Mal in der Tora.
-- **„Am zehnten“** (be-asor, בֶּעָשֹׂר): Eigentlich „am Zehner“. Für den zehnten Tag gibt es neben der Ordnungszahl dieses eigene Wort (Joüon S. 496).
+- **„Gemeinde“** (adat, עֲדַת): So heißt Jisrael hier zum ersten Mal in der Tora. Allein lautet das Wort *eda*. Das t erscheint, weil „Jisrael“ folgt: „Gemeinde *von* Jisrael“.
+- **„Am zehnten“** (be-asor, בֶּעָשֹׂר): Eigentlich „am Zehner“. Der zehnte Tag hat dieses eigene Wort.
 - **„Ein Lamm“** (se, שֶׂה): Ein einzelnes Tier, Schaf oder Ziege. Vers 5 sagt es ausdrücklich.
 
 **Für Fortgeschrittene**
 
-- **„Dann sollen sie nehmen, jeder“** (we-jikchu … isch, וְיִקְחוּ … אִישׁ): Das „und“ leitet nach der Zeitangabe den Hauptsatz ein (Joüon S. 609). „Sie“ ist die Gruppe, „jeder“ verteilt.
 - **„Für ein Vaterhaus, für das Haus“** (le-wet awot, לְבֵית־אָבֹת; la-bajit, לַבָּיִת): Raschi versteht das zweite als Klärung. Ein großes Vaterhaus muss nicht mit *einem* Lamm auskommen. Jeder Haushalt nimmt eines.
 
 Schlagworte: Recht · Zahlen
@@ -39,15 +37,14 @@ Schlagworte: Recht · Zahlen
 
 **Für Anfänger**
 
-- **„Wenn das Haus zu klein ist“** (jim'at mi-, יִמְעַט … מִ): Von „wenig sein“ (מעט). *Mi-* vergleicht: „weniger, als dass“, also „*zu* klein für ein Lamm“ (Waltke S. 266).
+- **„Wenn das Haus zu klein ist“** (jim'at mi-, יִמְעַט … מִ): In dem Wort steckt „wenig“ (מעט). *Mi-* vergleicht: „weniger, als dass“, also „*zu* klein für ein Lamm“.
 - **„Sein Nachbar“** (schecheno, שְׁכֵנוֹ): Von „wohnen“ (שכן), wie die „Nachbarin“ in 3,22.
 
 **Für Fortgeschrittene**
 
 - **„Nach der Zahl der Personen“** (be-michsat nefaschot, בְּמִכְסַת נְפָשֹׁת): *Michsa* steht nur noch in Levitikus 27,23, dort für einen berechneten Betrag. Es ist verwandt mit *meches*, einer Abgabe in Numeri 31,28. Man kann also „Zahl“ hören oder „Beitrag“.
-- **„Sollt ihr zuteilen“** (tachossu, תָּכֹסּוּ): Das Verb כסס steht nur hier. HALOT gibt als Grundsinn an: in gleiche Teile teilen. Hier heißt es also „die Anteile berechnen“. Raschbam trennt beide Wörter genau: In *michsat* gehört das Mem zur Wurzel, das Verb kommt von einer anderen. HALOT leitet *michsa* dagegen von diesem Verb her. **Davon hängt ab, ob der Vers vom *Zählen* der Esser spricht oder vom *Bezahlen* ihrer Anteile.** Für das Zählen spricht der Zusatz „jeder nach seinem Essen“ (lefi ochlo, לְפִי אָכְלוֹ).
-- **Übersetzungen:** „Zahl“, „zählen“: Targum Onkelos, die Septuaginta (ἀριθμόν), Hirsch. „Beitrag“, „beisteuern“: Buber-Rosenzweig, die NJPS. „Anteil“, „zuteilen“: Alter, Propp. Propp denkt dabei an die *Kosten*: Zwei Haushalte teilen sie nach ihrer Größe.
-- **Von „er“ zu „ihr“:** Erst „nehme *er* und sein Nachbar“, dann „sollt *ihr* zuteilen“. Das Gesetz spricht am Ende alle an.
+- **„Sollt ihr zuteilen“** (tachossu, תָּכֹסּוּ): Das Verb כסס steht nur hier. HALOT gibt als Grundsinn an: in gleiche Teile teilen, und leitet *michsa* davon her. Raschbam trennt beide Wörter: In *michsat* gehört das Mem zur Wurzel. **Davon hängt ab, ob der Vers vom *Zählen* der Esser spricht oder vom *Bezahlen* ihrer Anteile.** Für das Zählen spricht der Zusatz „jeder nach seinem Essen“ (lefi ochlo, לְפִי אָכְלוֹ).
+- **Übersetzungen:** „Zahl“, „zählen“: Targum Onkelos, die Septuaginta (ἀριθμόν), Hirsch. „Beitrag“, „beisteuern“: Buber-Rosenzweig, die NJPS. Ähnlich Propp: Zwei Haushalte teilen die *Kosten* nach ihrer Größe.
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
 
@@ -56,7 +53,7 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Ohne Fehler“** (tamim, תָמִים): „Ganz, vollständig“. Raschi: ohne Körperfehler. Das Wort beschreibt auch Noach in Genesis 6,9.
-- **„Einjährig“** (ben schana, בֶּן־שָׁנָה): Wörtlich „Sohn eines Jahres“. So gibt das Hebräische das Alter an (Gesenius § 128v, Joüon S. 440).
+- **„Einjährig“** (ben schana, בֶּן־שָׁנָה): Wörtlich „Sohn eines Jahres“. So gibt das Hebräische das Alter an.
 
 **Für Fortgeschrittene**
 
@@ -70,15 +67,14 @@ Schlagworte: Opfer · Zahlen
 **Für Anfänger**
 
 - **„Zur Verwahrung“** (le-mischmeret, לְמִשְׁמֶרֶת): Von „hüten“ (שמר). Diese Wurzel zieht sich durch das Kapitel, bis zur „Nacht des Hütens“ in Vers 42.
-- **„Die ganze Versammlung der Gemeinde Jisrael“** (kol kehal adat jisrael, כֹּל קְהַל עֲדַת יִשְׂרָאֵל): Vier Nomen in einer Kette.
 
 **Für Fortgeschrittene**
 
-- **„Zwischen den Abenden“** (ben ha-arbajim, בֵּין הָעַרְבָּיִם): Die Form sieht wie eine Zweizahl von „Abend“ (erew) aus. Gemeint ist eine Zeitspanne. Zwei Erklärungen stehen nebeneinander.
-- **Erstens die Dämmerung:** die Zeit zwischen Sonnenuntergang und Nacht. So Ibn Esra, Luzzatto und HALOT. Dafür spricht 16,12: Dort verspricht Gott Fleisch „zwischen den Abenden“, und in 16,13 kommt es „am Abend“.
-- **Zweitens der Nachmittag:** Raschi rechnet von der sechsten Stunde an, wenn die Sonne sich neigt. Der erste „Abend“ ist nach ihm das Sinken des Tages, der zweite der Anbruch der Nacht. So die Halacha. Luzzatto verbindet beides: Zu Hause genügte die Dämmerung. Im Tempel drängten sich viele, darum begann man früher.
+- **„Zwischen den Abenden“** (ben ha-arbajim, בֵּין הָעַרְבָּיִם): Die Form sieht wie eine Zweizahl von „Abend“ (erew) aus. Gemeint ist eine Zeitspanne.
+  - *Die Dämmerung* zwischen Sonnenuntergang und Nacht: Ibn Esra, Luzzatto, HALOT, Alter, NJPS. Dafür spricht 16,12: Dort verspricht Gott Fleisch „zwischen den Abenden“, und in 16,13 kommt es „am Abend“.
+  - *Der Nachmittag:* Raschi rechnet von der sechsten Stunde an, wenn die Sonne sich neigt. Der erste „Abend“ ist das Sinken des Tages, der zweite der Anbruch der Nacht. So die Halacha.
+  - Luzzatto verbindet beides: Zu Hause genügte die Dämmerung. Im Tempel drängten sich viele, darum begann man früher.
 - **Ist es überhaupt eine Zweizahl?** Gesenius erwägt, dass man ein Wort für „am Abend“ irrtümlich für eine Zweizahl hielt (§ 88c). Auch HALOT spricht von einer scheinbaren Zweizahl. **Davon hängt ab, ob man zwei Abende suchen muss oder nur einen.**
-- **Übersetzungen:** „Zwischen den beiden Abenden“: Hirsch, Propp. „Zwischen den Abendstunden“: Buber-Rosenzweig. „In der Dämmerung“: Alter, die NJPS. „Gegen Abend“: die Septuaginta (πρὸς ἑσπέραν). „Beim Sonnenuntergang“: Peschitta.
 
 Schlagworte: Zeitangabe · Zweizahl · Übersetzungsfrage
 
@@ -107,7 +103,7 @@ Schlagworte: Seltenes Wort · Haus
 
 - **„*Auf* Bitterkräutern“** (al merorim, עַל־מְרֹרִים): *Al* heißt „auf“, aber auch „zusätzlich zu“. HALOT wählt hier das zweite. Ebenso Hirsch, Buber-Rosenzweig, die NJPS und Propp: „mit“. „*Auf*“ sagen die Septuaginta (ἐπὶ πικρίδων) und Alter.
 - **Herkunft von „Mazza“** (mazzot, מַצּוֹת): Unklar. HALOT nennt „saugen“ (מצץ), ein arabisches Wort für „geschmacklos“ und die Möglichkeit eines Fremdworts.
-- **Übersetzungen:** *Mazzot* als „ungesäuerte Brote“: Hirsch, die NJPS, Propp. „Fladen“ oder „Fladenbrot“: Buber-Rosenzweig, Alter. Alters Grund: „Ungesäuert“ sagt, was dem Brot *fehlt*, das hebräische Wort aber nicht. *Merorim* nennt Propp „bitteren *Lattich*“, eine Salatpflanze. Er vergleicht ein verwandtes akkadisches Wort.
+- **Übersetzungen:** „Fladen“ statt „ungesäuerte Brote“: Buber-Rosenzweig, Alter. Alters Grund: „Ungesäuert“ sagt, was dem Brot *fehlt*, das hebräische Wort aber nicht. *Merorim* nennt Propp „bitteren *Lattich*“, eine Salatpflanze. Er vergleicht ein akkadisches Wort.
 
 Schlagworte: Speisen · Seltene Wörter
 
@@ -115,13 +111,15 @@ Schlagworte: Speisen · Seltene Wörter
 
 **Für Anfänger**
 
-- **„Gekocht“** (baschel mewuschal, בָשֵׁל מְבֻשָּׁל): Zweimal dieselbe Wurzel, erst ein Beiwort, dann ein Partizip Pual. Das verstärkt: „irgendwie gekocht“.
+- **„Gekocht“** (baschel mewuschal, בָשֵׁל מְבֻשָּׁל): Zweimal dieselbe Wurzel, „kochend gekocht“. Das verstärkt: „irgendwie gekocht“.
 - **„Seine Schenkel“** (kera'aw, כְּרָעָיו): Die Unterschenkel eines Tieres, in der Zweizahl.
 
 **Für Fortgeschrittene**
 
-- **„Halbgar“ oder „roh“?** (na, נָא) Dieses Wort steht nur hier. Mit dem häufigen *na*, „bitte“, hat es nichts zu tun. HALOT vergleicht ein arabisches Wort für „roh“ und übersetzt „roh, nicht gar“. Auch Raschi beruft sich auf das Arabische, versteht aber „nicht ganz durchgebraten“. Raschbam denkt an Fleisch, das ohne Wasser im Topf gart.
-- **Übersetzungen:** „Halbgar“: Hirsch. „Roh“: Targum Onkelos, Buber-Rosenzweig, Alter, die NJPS, Propp.
+- **„Halbgar“ oder „roh“?** (na, נָא): Dieses Wort steht nur hier. Mit dem häufigen *na*, „bitte“, hat es nichts zu tun.
+  - *„Roh“:* HALOT vergleicht ein arabisches Wort. So auch Targum Onkelos und die meisten.
+  - *„Halbgar“:* Raschi, der sich ebenfalls auf das Arabische beruft, und Hirsch.
+  - *Ohne Wasser im Topf gegart:* Raschbam.
 - **Darf man das Pessach „kochen“?** In Deuteronomium 16,7 steht dafür *baschal*, dasselbe Verb. Es heißt allgemein „garen“. In 2 Chronik 35,13 „gart“ man das Pessach sogar „*im Feuer*“. Darum steht hier genauer: „*in Wasser*“ (ba-majim).
 - **„Sein Kopf *auf* seinen Schenkeln“** (al, עַל): Raschi versteht „mit, samt“: Man brät das Tier ganz, wie es ist.
 
@@ -131,7 +129,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ihr sollt nicht übrig lassen“** (lo totiru, לֹא־תוֹתִירוּ): Hifil von יתר. Das Verb kehrt gleich im Nifal wieder: „das Übriggebliebene“ (ha-notar, הַנֹּתָר).
+- **„Ihr sollt nicht übrig lassen“** (lo totiru, לֹא־תוֹתִירוּ): Dieselbe Wurzel (יתר) kehrt gleich wieder: „das Übriggebliebene“ (ha-notar, הַנֹּתָר).
 
 **Für Fortgeschrittene**
 
@@ -150,7 +148,7 @@ Schlagworte: Verbot
 **Für Fortgeschrittene**
 
 - **„Ein Pessach ist es“** (pessach hu, פֶּסַח הוּא): Hier fällt der Name zum ersten Mal, ohne Erklärung. Er meint das *Opfer*, noch nicht das Fest. Raschi leitet ihn vom „Überspringen“ her: Gott sprang über Jisraels Häuser. Auch alles, was Jisrael dabei tut, soll „im Sprung“ geschehen. HALOT hält die Verbindung mit dem Verb *passach* aus Vers 13 dagegen für unsicher. Sarna schließt aus der fehlenden Erklärung: Die Hörer kannten das Wort schon.
-- **Übersetzungen:** Der Name bleibt stehen: Hirsch, Propp. „Übersprungsmahl“: Buber-Rosenzweig. „Opfer des Vorübergehens“ (*passover*): Alter, die NJPS. Von den alten griechischen Übersetzern sagt Aquila „Überschreitung“ (ὑπέρβασις), Symmachus „Verteidigung“ (ὑπερμάχησις). Auch Propp vermutet „Schutz“ als Grundsinn, übersetzt den Namen aber nicht, weil die Herkunft unsicher ist.
+- **Übersetzungen:** „Übersprungsmahl“: Buber-Rosenzweig. „Opfer des Vorübergehens“ (*passover*): Alter, die NJPS. Aquila sagt „Überschreitung“ (ὑπέρβασις), Symmachus „Verteidigung“ (ὑπερμάχησις). Auch Propp vermutet „Schutz“ als Grundsinn, lässt den Namen aber stehen, weil die Herkunft unsicher ist.
 
 Schlagworte: Namen · Pessach
 
@@ -177,10 +175,11 @@ Schlagworte: Gottesname
 **Für Fortgeschrittene**
 
 - **„Ich will passach machen über euch“** (u-fasachti alechem, וּפָסַחְתִּי עֲלֵכֶם): Mit diesem Verb erklärt die Tora den Namen „Pessach“. Seine Bedeutung ist umstritten.
-- **Erstens „überspringen, vorbeigehen“:** So Raschi nach eigener Meinung, Raschbam und Alter. Die Wurzel heißt sonst „hinken, hüpfen“. In 1 Könige 18,21 „hinkt“ das Volk zwischen zwei Seiten, in 18,26 hüpfen die Baalspriester. Der „Lahme“ heißt *pisseach*.
-- **Zweitens „schonen, sich erbarmen“:** So Targum Onkelos. Auch Raschi nennt es zuerst. Dafür spricht Jesaja 31,5: Dort schirmt Gott Jerusalem wie ein Vogel, und *passoach* steht neben „schirmen“ und „retten“. Sarna hält dies für die älteste Überlieferung.
-- **Und der Name?** Cassuto vermutet, „Pessach“ sei älter, und die Tora gebe ihm durch ein Wortspiel neuen Sinn. **Davon hängt ab, ob Gott an den Häusern *vorübergeht* oder ob er sie *beschützt*.** HALOT nennt beides: vorbeigehen und schonen.
-- **Übersetzungen:** „Hinschreiten über“: Hirsch. „Überspringen“: Buber-Rosenzweig. „Vorübergehen“: Alter, die NJPS. „*Schützen*“: Propp, der sich auf Jesaja 31,5 stützt. Die Septuaginta kennt beides: hier „beschirmen“ (σκεπάσω), in Vers 23 „vorübergehen“ (παρελεύσεται).
+  - *„Überspringen, vorbeigehen“:* So Raschi nach eigener Meinung, Raschbam, Alter. Die Wurzel heißt sonst „hinken, hüpfen“. In 1 Könige 18,21 „hinkt“ das Volk zwischen zwei Seiten, in 18,26 hüpfen die Baalspriester. Der „Lahme“ heißt *pisseach*.
+  - *„Schonen, schützen“:* So Targum Onkelos und Propp. Auch Raschi nennt es zuerst. Dafür spricht Jesaja 31,5: Dort schirmt Gott Jerusalem wie ein Vogel, und *passoach* steht neben „schirmen“ und „retten“. Sarna hält dies für die älteste Überlieferung.
+  - Die Septuaginta kennt beides: hier „beschirmen“ (σκεπάσω), in Vers 23 „vorübergehen“ (παρελεύσεται). Ebenso HALOT.
+  - **Davon hängt ab, ob Gott an den Häusern *vorübergeht* oder ob er sie *beschützt*.**
+- **Und der Name?** Cassuto vermutet, „Pessach“ sei älter, und die Tora gebe ihm durch ein Wortspiel neuen Sinn.
 - **„Schlag zum Verderben“** (negef le-maschchit, נֶגֶף לְמַשְׁחִית): *Maschchit* kann „Verderben“ heißen oder „Verderber“ wie in Vers 23. Buber-Rosenzweig und Alter wählen „Verderber“. Propp versteht hier das Verderben und erst in Vers 23 den Verderber.
 
 Schlagworte: Pessach · Übersetzungsfrage
@@ -194,9 +193,8 @@ Schlagworte: Pessach · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Als ewige Satzung“** (chukkat olam, חֻקַּת עוֹלָם): *Olam* ist eine Zeit, deren Ende man nicht sieht. Der Ausdruck steht ohne „als“ im Satz und gibt an, in welcher Weise man feiert.
+- **„Als ewige Satzung“** (chukkat olam, חֻקַּת עוֹלָם): *Olam* ist eine Zeit, deren Ende man nicht sieht.
 - **Welcher Tag?** Raschi liest den Fünfzehnten: In Numeri 33,3 zieht Jisrael am Tag *nach* dem Pessach aus.
-- **Ein o, kein a** (techogguhu, תְּחָגֻּהוּ): Das Kamez unter dem Chet ist hier ein kurzes o. Gewöhnlich würde es zu u (Joüon S. 209). Raschbam verteidigt das o: So verlangt es die Wurzel חגג.
 
 Schlagworte: Fest
 
@@ -205,14 +203,13 @@ Schlagworte: Fest
 **Für Anfänger**
 
 - **„Sauerteig“ und „Gesäuertes“** (seor, שְּׂאֹר; chamez, חָמֵץ): *Seor* ist das Stück alter Teig, das neuen Teig gären lässt. *Chamez* ist das Ergebnis.
-- **„Ihr sollt wegschaffen“** (taschbitu, תַּשְׁבִּיתוּ): Hifil von „aufhören“ (שבת), der Wurzel von „Schabbat“: „aufhören lassen“.
+- **„Ihr sollt wegschaffen“** (taschbitu, תַּשְׁבִּיתוּ): Wörtlich „aufhören lassen“. In dem Wort steckt die Wurzel von „Schabbat“ (שבת).
 
 **Für Fortgeschrittene**
 
 - **„Am ersten Tag“** (ba-jom ha-rischon, בַּיּוֹם הָרִאשׁוֹן): Räumt man am ersten Tag, dann ist an diesem Tag noch Sauerteig da. Raschi versteht *rischon* deshalb als „der Tag *vorher*“ und belegt es mit Ijob 15,7. Luzzatto sieht dafür keine Stütze: Wenn der erste Tag beginnt, muss alles schon weg sein.
-- **Übersetzungen:** „*Zum* ersten Tag“: Buber-Rosenzweig. „*Am* ersten Tag“: Hirsch, Alter, die NJPS, Propp. „*Vom* ersten Tag an“: die Septuaginta (ἀπὸ … τῆς ἡμέρας τῆς πρώτης). Propp hält auch das für möglich.
-- **„Jeder, der Gesäuertes isst: Diese Seele …“** (kol ochel chamez, כָּל־אֹכֵל חָמֵץ): Der Satz nennt erst die Person und setzt dann neu an. Statt „er“ steht „diese Seele“ (Joüon S. 553).
-- **„Wird abgeschnitten“** (we-nichreta, וְנִכְרְתָה): Nifal von „schneiden“ (כרת). Wer die Strafe vollzieht, sagt die Form nicht. Sarna denkt an Gott, Alter an den Ausschluss aus der Gemeinschaft.
+- **Übersetzungen:** „*Zum* ersten Tag“: Buber-Rosenzweig. „*Am* ersten Tag“: Hirsch, Alter, NJPS. „*Vom* ersten Tag an“: die Septuaginta (ἀπὸ … τῆς ἡμέρας τῆς πρώτης). Propp hält auch das für möglich.
+- **„Wird abgeschnitten“** (we-nichreta, וְנִכְרְתָה): Von „schneiden“ (כרת). Wer die Strafe vollzieht, sagt die Form nicht. Sarna denkt an Gott, Alter an den Ausschluss aus der Gemeinschaft.
 
 Schlagworte: Speisen · Recht
 
@@ -224,10 +221,10 @@ Schlagworte: Speisen · Recht
 
 **Für Fortgeschrittene**
 
-- **„Heilige Berufung“** (mikra kodesch, מִקְרָא־קֹדֶשׁ): *Mikra* kommt von „rufen“ (קרא). Ruft man das *Volk* zusammen, oder ruft man den *Tag* als heilig aus? Luzzatto, Cassuto und HALOT verstehen „Versammlung“. Propp verweist auf den Schabbat in Levitikus 23,3. Er heißt ebenso und wird zu Hause gefeiert.
-- **Übersetzungen:** Der *Tag* wird ausgerufen: Buber-Rosenzweig („Ausrufen von Heiligung“), Propp. „Berufung zum Heiligtum“: Hirsch. „Heilige *Versammlung*“: Alter. „Heiliger Anlass“: die NJPS. Beim ersten Tag sagt die Septuaginta: Er „soll heilig genannt werden“ (κληθήσεται ἁγία).
-- **Männliches Verb zum weiblichen Wort** (je'ase, יֵעָשֶׂה): „Arbeit“ ist weiblich. Das Verb richtet sich nach dem betonten „jede“ (Gesenius § 146c).
-- **„Was *von* jedem gegessen wird“** (le-chol nefesch, לְכָל־נֶפֶשׁ): *Le-* nennt beim Passiv den, der handelt (Joüon S. 455, Waltke S. 385). Hier heißt *nefesch* einfach „Person“.
+- **„Heilige Berufung“** (mikra kodesch, מִקְרָא־קֹדֶשׁ): *Mikra* kommt von „rufen“ (קרא).
+  - *Das Volk wird gerufen:* „Versammlung“, so Luzzatto, Cassuto, HALOT, Alter.
+  - *Der Tag wird ausgerufen:* Buber-Rosenzweig, Propp. Propp verweist auf den Schabbat in Levitikus 23,3. Er heißt ebenso und wird zu Hause gefeiert. Die Septuaginta sagt: Der Tag „soll heilig genannt werden“ (κληθήσεται ἁγία).
+- **„Was *von* jedem gegessen wird“** (le-chol nefesch, לְכָל־נֶפֶשׁ): *Le-* nennt beim Passiv den, der handelt (Joüon S. 455, Waltke S. 385). *Nefesch* heißt hier einfach „Person“.
 
 Schlagworte: Fest · Übersetzungsfrage
 
@@ -241,9 +238,8 @@ Schlagworte: Fest · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Mazzot oder Mizwot?** (ha-mazzot, הַמַּצּוֹת) Ohne Vokale sind „ungesäuerte Brote“ und „Gebote“ fast gleich. Einige alte Zeugen lasen das zweite (siehe unten). Rabbi Joschija spielt bei Raschi damit: Lies nicht *mazzot*, sondern *mizwot*! Wie man den Teig nicht säuern lässt, so lasse man ein Gebot nicht alt werden.
-- **„Hüten“** (u-schemartem, וּשְׁמַרְתֶּם): Raschi: den Teig so bewachen, dass er nicht gärt. Alter und Sarna denken an das *Fest* der Mazzot, das man einhält. Das Verb kehrt im Vers wieder: „hütet diesen Tag“.
+- **„Hüten“** (u-schemartem, וּשְׁמַרְתֶּם): Raschi: den *Teig* so bewachen, dass er nicht gärt. So auch Hirsch und Buber-Rosenzweig. Alter und Sarna denken an das *Fest* der Mazzot, das man einhält, ebenso die NJPS und Propp. Das Verb kehrt im Vers wieder: „hütet diesen Tag“.
 - **„Ich *habe* herausgeführt“** (hozeti, הוֹצֵאתִי): Der Auszug steht noch bevor. Ibn Esra und Sarna verstehen: So gewiss, als wäre es geschehen.
-- **Übersetzungen:** Das *Fest* der Mazzot einhalten: Alter, die NJPS, Propp. Die *Brote* hüten: Hirsch, Buber-Rosenzweig. „Die *Gebote* halten“: die NEB, die anders vokalisiert.
 
 **Für Profis**
 
@@ -265,23 +261,20 @@ Schlagworte: Wortspiel · Textvarianten
 - **„Im ersten“** (ba-rischon, בָּרִאשֹׁן): „Monat“ ist zu ergänzen.
 - **„Am Abend“** (ba-erew, בָּעֶרֶב): Der Vers rechnet von Abend zu Abend. So reichen die sieben Tage vom Abend des Vierzehnten bis zum Abend des Einundzwanzigsten.
 
-**Für Fortgeschrittene**
-
-- **Zwei Bauweisen für das Datum:** Zuerst steht die Zahl *vor* „Tag“, dann dahinter, mit Artikel: „bis zum Tag des Einundzwanzig“ (jom ha-echad we-esrim, יוֹם הָאֶחָד וְעֶשְׂרִים). Beides ist möglich (Joüon S. 496).
-
 Schlagworte: Zahlen · Kalender
 
 ## Exodus 12,19
 
 **Für Anfänger**
 
-- **„Soll nicht gefunden werden“** (lo jimmaze, לֹא יִמָּצֵא): Nifal von „finden“. Vers 15 befahl das Wegschaffen, jetzt ist schon das *Dasein* verboten.
+- **„Soll nicht gefunden werden“** (lo jimmaze, לֹא יִמָּצֵא): Vers 15 befahl das Wegschaffen, jetzt ist schon das *Dasein* verboten.
 - **„Fremder“ und „Einheimischer“** (ger, גֵּר; esrach, אֶזְרַח): Das Gegensatzpaar wird in Vers 48 und 49 wichtig. *Ger* kennen wir aus 2,22.
 
 **Für Fortgeschrittene**
 
-- **„Säuerndes“** (machmezet, מַחְמֶצֶת): Partizip Hifil von „sauer sein“ (חמץ). Es steht nur hier und in Vers 20. HALOT versteht „sauer Schmeckendes“ oder, wie *chamez* in Vers 15, „Gesäuertes“. Raschi unterscheidet: *Chamez* kann man essen. Sauerteig kann man nicht essen, er säuert aber anderes. Beides ist verboten.
-- **Übersetzungen:** „Säuerndes“: Buber-Rosenzweig. „Gesäuertes“: Alter, die NJPS, Propp. „Chamezhaltiges“: Hirsch. Propp erkennt an, dass die Form eigentlich „was säuern *lässt*“ bedeutet. Aber Sauerteig isst man nicht, also müsse gesäuerte Speise gemeint sein.
+- **„Säuerndes“** (machmezet, מַחְמֶצֶת): Von „sauer sein“ (חמץ). Das Wort steht nur hier und in Vers 20.
+  - *Was anderes säuert:* Raschi: *Chamez* kann man essen. Sauerteig kann man nicht essen, er säuert aber anderes. Beides ist verboten. So auch Buber-Rosenzweig.
+  - *„Gesäuertes“:* Alter, NJPS, Propp, ähnlich HALOT. Propp räumt ein, dass die Form „was säuern *lässt*“ bedeutet. Aber Sauerteig isst man nicht.
 
 Schlagworte: Seltenes Wort · Recht
 
@@ -305,8 +298,7 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Zieht und nehmt“** (mischchu u-kechu, מִשְׁכוּ וּקְחוּ): *Maschach* heißt „ziehen“. HALOT versteht es ohne Objekt: „los!“, wie „steht auf“ vor einem zweiten Befehl. Raschi verteilt die Verben: Wer Tiere hat, *ziehe* eines aus seiner Herde. Wer keine hat, *nehme* eines vom Markt.
-- **Übersetzungen:** „Ziehet hinaus“: Hirsch. „Greift heraus“ oder „zieht heraus“, nämlich die Tiere: Buber-Rosenzweig, Alter, Propp. „Geht“: die NJPS, die Septuaginta (ἀπελθόντες). „Schnell“: Peschitta. Propp und Alter halten auch das für möglich.
+- **„Zieht und nehmt“** (mischchu u-kechu, מִשְׁכוּ וּקְחוּ): *Maschach* heißt „ziehen“. HALOT versteht es ohne Objekt: „los!“, wie „steht auf“ vor einem zweiten Befehl. Ähnlich die NJPS und die Septuaginta (ἀπελθόντες). Raschi verteilt die Verben: Wer Tiere hat, *ziehe* eines aus seiner Herde. Wer keine hat, *nehme* eines vom Markt.
 
 Schlagworte: Übersetzungsfrage · Pessach
 
@@ -316,14 +308,15 @@ Schlagworte: Übersetzungsfrage · Pessach
 
 - **„Ein Bündel Ysop“** (aguddat esow, אֲגֻדַּת אֵזוֹב): Ein Kraut, mit dem man sprengt. *Agudda* ist „das Zusammengebundene“.
 - **„Tauchen“** (u-tewaltem, וּטְבַלְתֶּם): Dasselbe Verb steht in Genesis 37,31, als die Brüder Josefs Rock in Blut tauchen.
-- **„Berühren lassen“** (we-higgatem, וְהִגַּעְתֶּם): Hifil von „berühren“ (נגע): Man bringt das Blut an den Türsturz. In 4,25 steht dasselbe Verb bei Zippora und der Beschneidung.
+- **„Berühren lassen“** (we-higgatem, וְהִגַּעְתֶּם): In dem Wort steckt „berühren“ (נגע): Man bringt das Blut an den Türsturz. In 4,25 steht dasselbe Verb bei Zippora und der Beschneidung.
 
 **Für Fortgeschrittene**
 
-- **„Im Becken“ oder „auf der Schwelle“?** (ba-saf, בַּסַּף) Es gibt zwei gleich lautende Wörter: *saf*, „Schale“, und *saf*, „Türschwelle“. Rabbi Akiwa las das erste, Rabbi Jischmael das zweite. Raschi, Raschbam und HALOT entscheiden sich hier für das Gefäß. Luzzatto begründet: Das Blut ist *in* dem *saf*. Außerdem nennen die Verse 7 und 23 keine Schwelle, wie Sarna anmerkt. **Davon hängt ab, ob das Tier irgendwo geschlachtet wurde oder direkt am Eingang.**
+- **„Im Becken“ oder „auf der Schwelle“?** (ba-saf, בַּסַּף): Es gibt zwei gleich lautende Wörter: *saf*, „Schale“, und *saf*, „Türschwelle“.
+  - *„Schale“:* Rabbi Akiwa, Raschi, Raschbam, HALOT und die meisten Übersetzungen. Luzzatto begründet: Das Blut ist *in* dem *saf*. Auch nennen die Verse 7 und 23 keine Schwelle, wie Sarna anmerkt.
+  - *„Schwelle“:* Rabbi Jischmael. So dachte wohl die Septuaginta: „an der *Tür*“ (παρὰ τὴν θύραν).
+  - **Davon hängt ab, ob das Tier irgendwo geschlachtet wurde oder direkt am Eingang.**
 - **Herkunft von „Ysop“** (esow, אֵזוֹב): Das Wort wanderte über das Griechische (ὕσσωπος) ins Deutsche. Die heutige Pflanze Ysop wächst aber nicht im Land Jisrael. HALOT denkt an eine Art Majoran, und so übersetzt auch Propp.
-- **„Ihr sollt nicht hinausgehen, jeder“** (lo teze'u isch, לֹא תֵצְאוּ אִישׁ): „Ein Mann“ mit Verneinung heißt „keiner von euch“ (Joüon S. 512).
-- **Übersetzungen:** „Becken“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „An der *Tür*“: die Septuaginta (παρὰ τὴν θύραν), sie dachte also an die Schwelle. Propp lässt beides stehen, „Schale/Schwelle“, neigt aber zur Schale.
 
 **Für Profis**
 
@@ -339,13 +332,12 @@ Schlagworte: Seltene Wörter · Haus · Textvarianten
 **Für Anfänger**
 
 - **„Um zu schlagen“** (lingof, לִנְגֹּף): Die Wurzel von „Schlag“ (negef) in Vers 13. Sie rahmt den Vers.
-- **„Er lässt nicht zu“** (lo jitten, לֹא יִתֵּן): „Geben“ mit Infinitiv heißt „erlauben“, wie in 3,19.
+- **„Er lässt nicht zu“** (lo jitten, לֹא יִתֵּן): Wörtlich „er gibt nicht“. „Geben“ heißt hier „erlauben“, wie in 3,19.
 
 **Für Fortgeschrittene**
 
-- **„Der Verderber“** (ha-maschchit, הַמַּשְׁחִית): Partizip Hifil von „verderben“ (שחת), hier mit Artikel wie eine Person. HALOT versteht einen verderbenden Boten, wie in 2 Samuel 24,16. In Vers 12 sagte Gott: „*Ich* schlage“. Nun hält er zugleich den zurück, der schlägt.
-- **„Passach über die Tür“** (u-fasach … al ha-petach, וּפָסַח … עַל־הַפֶּתַח): Cassuto hört den Anklang von *passach* und *petach*. Zur Bedeutung siehe Vers 13. Raschi nennt auch hier beides, „er erbarmte sich“ und „er übersprang“.
-- **Übersetzungen:** „Der Verderber“: Buber-Rosenzweig, Alter, die NJPS, Propp, ebenso die Septuaginta (τὸν ὀλεθρεύοντα). „Das Verderbende“: Hirsch. Hirsch hört in *passach* wohl das Hinken: Gott „schreitet zögernd“. Bei Propp „schützt“ Gott *über* der Tür.
+- **„Der Verderber“** (ha-maschchit, הַמַּשְׁחִית): Von „verderben“ (שחת), hier mit Artikel wie eine Person. HALOT versteht einen verderbenden Boten, wie in 2 Samuel 24,16. In Vers 12 sagte Gott: „*Ich* schlage“. Nun hält er zugleich den zurück, der schlägt.
+- **„Passach über die Tür“** (u-fasach … al ha-petach, וּפָסַח … עַל־הַפֶּתַח): Cassuto hört den Anklang von *passach* und *petach*. Zur Bedeutung siehe Vers 13. Hirsch hört in *passach* wohl das Hinken: Gott „schreitet zögernd“.
 
 Schlagworte: Pessach · Klang
 
@@ -353,7 +345,7 @@ Schlagworte: Pessach · Klang
 
 **Für Anfänger**
 
-- **„Hütet dieses Wort“** (ha-dawar, הַדָּבָר): *Dawar* heißt „Wort“ und „Sache“. Hirsch sagt „Wort“, Buber-Rosenzweig „Rede“. Alter und Propp sagen „Sache“.
+- **„Hütet dieses Wort“** (ha-dawar, הַדָּבָר): *Dawar* heißt „Wort“ und „Sache“.
 
 **Für Fortgeschrittene**
 
@@ -383,7 +375,6 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Für *euch*“** (lachem, לָכֶם): Das Wort steht betont am Schluss. Fragt das Kind nach dem Sinn, oder stellt es sich abseits? Die Grammatik lässt beides zu. In manchen alten Zeugen fehlt das Wort (siehe unten).
-- **Übersetzungen:** „Was *soll* euch …?“: Hirsch. „Was *ist* euch …?“: Buber-Rosenzweig, Alter, Propp. „Was *meint* ihr mit …?“: die NJPS.
 
 **Für Profis**
 
@@ -398,21 +389,23 @@ Schlagworte: Kinderfragen · Textvarianten
 
 **Für Anfänger**
 
-- **„Ein Schlachtopfer des Pessach“** (sewach pessach, זֶבַח־פֶּסַח): Status constructus. Die Antwort an die Kinder erklärt das Nomen „Pessach“ durch das Verb *passach* (פָּסַח).
+- **„Ein Schlachtopfer des Pessach“** (sewach pessach, זֶבַח־פֶּסַח): Die Antwort an die Kinder erklärt das Wort „Pessach“ durch das Verb *passach* (פָּסַח).
 - **„Das Volk neigte sich“** (wajikkod, וַיִּקֹּד): Von קדד. Meist folgt „sich niederwerfen“. So hatte das Volk schon in 4,31 geantwortet.
 
 **Für Fortgeschrittene**
 
 - **„*Unsere* Häuser“** (battenu, בָּתֵּינוּ): Erst „die Häuser der Söhne Jisraels“, dann „unsere“. Der Vater, der Generationen später antwortet, zählt sich selbst zu den Geretteten. So hört es Daʿat Mikra.
-- **Übersetzungen:** Hirsch übersetzt *passach* (פָּסַח) mit „zögernd hinschreiten“, Buber-Rosenzweig mit „überspringen“, Alter und die NJPS mit „vorübergehen“. „Schonen“: Targum Onkelos. „Beschirmen“: wohl die Septuaginta (ἐσκέπασεν), ebenso Propp. Mehr dazu bei Vers 13.
 
 Schlagworte: Pessach · Wortspiel
 
 ## Exodus 12,28
 
-**Für Fortgeschrittene**
+**Für Anfänger**
 
 - **„Sie gingen und taten“** (wajelechu wajaasu, וַיֵּלְכוּ וַיַּעֲשׂוּ): Raschi stutzt: Zwischen der Rede und dem Schlachten liegen noch Tage. Er antwortet: Das Volk nahm das Gebot an. Das zählt, als hätte es schon gehandelt.
+
+**Für Fortgeschrittene**
+
 - **Rahmen:** „Sie taten“ steht am Anfang und am Ende: „… *so* taten sie“ (ken asu, כֵּן עָשׂוּ). Dieselbe Formel schließt in Vers 50 den nächsten Abschnitt.
 
 Schlagworte: Formel
@@ -435,7 +428,7 @@ Schlagworte: Zeitstufe
 
 **Für Anfänger**
 
-- **„In der Nacht“** (laila, לַיְלָה): Ohne „in“. Ein Nomen kann allein eine Zeit angeben. „Nacht“ steht in den Versen 29, 30 und 31.
+- **„In der Nacht“** (laila, לַיְלָה): Ohne „in“, das Wort allein nennt die Zeit. „Nacht“ steht in den Versen 29, 30 und 31.
 - **„Kein Haus, in dem nicht ein Toter war“** (en bajit ascher en scham met, אֵין בַּיִת אֲשֶׁר אֵין־שָׁם מֵת): Zweimal *en*, „es gibt nicht“. Die doppelte Verneinung heißt: in jedem Haus.
 
 **Für Fortgeschrittene**
@@ -454,7 +447,7 @@ Schlagworte: Verneinung
 **Für Fortgeschrittene**
 
 - **Ein Punkt, der die Wörter verbindet** (ze'u, צְּאוּ): Das Zade trägt am Wortanfang ein Dagesch. So wird „zieht aus“ eng an „steht auf“ gebunden. Die Masora zählt zwei solche Stellen (Berlin, Ms. or. quart. 9). Die andere ist Genesis 19,14: Dort drängt Lot mit denselben zwei Wörtern zur Flucht aus Sedom.
-- **„Nach eurem Reden“** (ke-dabberchem, כְּדַבֶּרְכֶם): Infinitiv mit Endung. Raschi führt aus: alles, wie *ihr* gesagt habt, nicht wie ich. „Wer und wer geht?“ und „nur eure Schafe bleiben“ sind aufgehoben.
+- **„Nach eurem Reden“** (ke-dabberchem, כְּדַבֶּרְכֶם): Raschi führt aus: alles, wie *ihr* gesagt habt, nicht wie ich. „Wer und wer geht?“ und „nur eure Schafe bleiben“ sind aufgehoben.
 - **„Söhne Jisraels“** (bene jisrael, בְּנֵי יִשְׂרָאֵל): Nach Sarna nennt dieser Pharao das Volk hier zum ersten Mal so.
 
 Schlagworte: Klang · Befehl
@@ -467,7 +460,7 @@ Schlagworte: Klang · Befehl
 
 **Für Fortgeschrittene**
 
-- **„Und segnet auch mich“** (u-werachtem gam oti, וּבֵרַכְתֶּם גַּם־אֹתִי): Perfekt mit „und“ nach Befehlen. Es ist der nächste Schritt: „geht, und *dann* segnet“ (Joüon S. 371). Raschi: „Betet, dass ich nicht sterbe“, denn Pharao war selbst ein Erstgeborener.
+- **„Und segnet auch mich“** (u-werachtem gam oti, וּבֵרַכְתֶּם גַּם־אֹתִי): Der nächste Schritt nach den Befehlen: „geht, und *dann* segnet“ (Joüon S. 371). Raschi: „Betet, dass ich nicht sterbe“, denn Pharao war selbst ein Erstgeborener.
 
 Schlagworte: Segen
 
@@ -475,13 +468,11 @@ Schlagworte: Segen
 
 **Für Anfänger**
 
-- **„Wir alle sterben“** (kullanu metim, כֻּלָּנוּ מֵתִים): Partizip: „Wir sind schon am Sterben“ (Joüon S. 335).
+- **„Wir alle sterben“** (kullanu metim, כֻּלָּנוּ מֵתִים): *Metim* kann „Sterbende“ und „Tote“ heißen: „Wir sind schon am Sterben“ oder „Wir sind alle tot“.
 
 **Für Fortgeschrittene**
 
 - **„Mizrajim drängte“** (wattechesak, וַתֶּחֱזַק): Von „stark sein“ (חזק). Damit war Pharaos Herz „fest“ geworden, um das Volk festzuhalten. Jetzt ist Mizrajim „stark“ darin, es loszuwerden. Cassuto und Alter hören die Umkehrung.
-- **Volk mit weiblichem Verb:** Das Verb steht in der weiblichen Einzahl, weil „Mizrajim“ auch das Land ist (Joüon S. 464, Waltke S. 104). Gleich danach heißt es in der Mehrzahl „sie sagten“.
-- **Übersetzungen:** „Wir *sterben* alle“: Hirsch, Buber-Rosenzweig („müssen sterben“). „Wir sind alle *tot*“: Alter, Propp. „Wir werden alle tot *sein*“: die NJPS. *Metim* kann „Sterbende“ und „Tote“ heißen.
 
 Schlagworte: Leitwort
 
@@ -489,13 +480,16 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Bevor er sauer wurde“** (terem jechmaz, טֶרֶם יֶחְמָץ): Nach *terem* steht das Imperfekt, auch wenn es um Vergangenes geht (Joüon S. 342).
+- **„Bevor er sauer wurde“** (terem jechmaz, טֶרֶם יֶחְמָץ): In dem Verb steckt *chamez*, das „Gesäuerte“ aus Vers 15.
 - **„Auf ihrer Schulter“** (al schichmam, עַל־שִׁכְמָם): *Schechem* ist der obere Rücken. Das Wort steht in der Einzahl, obwohl viele tragen.
 
 **Für Fortgeschrittene**
 
-- **„Backtröge“ oder „Reste“?** (misch'arotam, מִשְׁאֲרֹתָם) Das Wort steht viermal im Tanach. In 7,28 kriechen Frösche hinein. HALOT versteht den Backtrog. So auch Raschbam: In Deuteronomium 28,5 steht das Wort neben dem Korb. Raschi und Targum Onkelos hören „übrig bleiben“ (שאר): die Reste von Mazza und Bitterkraut. Luzzatto wendet gegen die Tröge ein, dass man sie nicht in Kleider wickelt. Er denkt an den Teig selbst. **Davon hängt ab, ob das Volk *Geräte* trägt oder das übrige *Essen*.**
-- **Übersetzungen:** „Tröge“ oder „Backschüsseln“: Hirsch, Buber-Rosenzweig, Alter, die NJPS, Propp. „*Teigstücke*“: die Septuaginta (φυράματα), Peschitta. „Was *übrig* war“: Targum Onkelos.
+- **„Backtröge“ oder „Reste“?** (misch'arotam, מִשְׁאֲרֹתָם): Das Wort steht viermal im Tanach. In 7,28 kriechen Frösche hinein.
+  - *Backtröge:* HALOT, Raschbam und die meisten Übersetzungen. In Deuteronomium 28,5 steht das Wort neben dem Korb.
+  - *Reste* von Mazza und Bitterkraut: Raschi und Targum Onkelos hören „übrig bleiben“ (שאר).
+  - *Der Teig selbst:* Luzzatto, denn Tröge wickelt man nicht in Kleider. So auch die Septuaginta (φυράματα).
+  - **Davon hängt ab, ob das Volk *Geräte* trägt oder das übrige *Essen*.**
 
 Schlagworte: Seltenes Wort · Speisen
 
@@ -503,11 +497,11 @@ Schlagworte: Seltenes Wort · Speisen
 
 **Für Anfänger**
 
-- **„Sie hatten getan“** (asu, עָשׂוּ): Das Subjekt „die Söhne Jisraels“ steht vorn, das Verb im Perfekt. Der Vers trägt etwas nach. „Hatten“ schreiben auch Hirsch, Buber-Rosenzweig, Alter, die NJPS und Propp.
+- **„Sie hatten getan“** (asu, עָשׂוּ): „Die Söhne Jisraels“ steht vor dem Verb. Der Vers trägt etwas nach, das schon vorher geschah.
 
 **Für Fortgeschrittene**
 
-- **„Sie erbaten“** (wajisch'alu, וַיִּשְׁאֲלוּ): Zur Frage „erbitten oder leihen“ siehe 3,22. Alter übersetzt hier „erbaten“, in 11,2 aber „borgen“.
+- **„Sie erbaten“** (wajisch'alu, וַיִּשְׁאֲלוּ): Zur Frage „erbitten oder leihen“ siehe 3,22.
 - **Silber, Gold, Kleider:** Raschi bemerkt die Reihenfolge. Was zuletzt genannt ist, war den Menschen am wertvollsten.
 
 Schlagworte: Zeitstufe
@@ -521,7 +515,7 @@ Schlagworte: Zeitstufe
 **Für Fortgeschrittene**
 
 - **„Sie ließen sich bitten“** (wajasch'ilum, וַיַּשְׁאִלוּם): Hifil von „bitten“ (שאל). Im Hifil steht das Verb nur noch in 1 Samuel 1,28. Wer bittet, steht im Kal. Wer die Bitte gewährt, im Hifil. So erklärt es Raschbam und folgert: ein Geschenk. Raschi geht weiter: Die Ägypter gaben auch, worum niemand gebeten hatte.
-- **Übersetzungen:** „Liehen“: die Septuaginta (ἔχρησαν), Alter, Propp. „Ließen sichs abverlangen“: Buber-Rosenzweig. „Kamen ihren Bitten zuvor“: Hirsch. „Gewährten die Bitte“: die NJPS.
+- **Übersetzungen:** „Liehen“: die Septuaginta (ἔχρησαν), Alter, Propp. „Gewährten die Bitte“: die NJPS. „Kamen ihren Bitten zuvor“: Hirsch.
 
 Schlagworte: Übersetzungsfrage · Seltene Form
 
@@ -530,12 +524,12 @@ Schlagworte: Übersetzungsfrage · Seltene Form
 **Für Anfänger**
 
 - **„Sie brachen auf“** (wajis'u, וַיִּסְעוּ): *Nasa* heißt eigentlich „die Zeltpflöcke ausreißen“. Von nun an ist es das Wort für jede Etappe.
-- **„Zu Fuß“** (ragli, רַגְלִי): Von „Fuß“ (regel). Nach Zahlen meint es oft das Fußvolk eines Heeres (HALOT).
+- **„Zu Fuß“** (ragli, רַגְלִי): Von „Fuß“ (regel). Nach Zahlen meint es oft das Fußvolk eines Heeres.
 - **„Ohne die Kinder“** (lewad mi-taf, לְבַד מִטָּף): Zu *taf* siehe 10,10. Dort wollte Pharao nur „die Männer“ (ha-gewarim) ziehen lassen, jetzt gehen alle.
 
 **Für Fortgeschrittene**
 
-- **„Etwa sechshundert *elef*“** (ke-schesch me'ot elef, כְּשֵׁשׁ־מֵאוֹת אֶלֶף): *Elef* heißt „tausend“. So übersetzen Hirsch, Buber-Rosenzweig, Alter, die NJPS und Propp. *Elef* kann aber auch eine Gruppe sein: eine Tausendschaft, eine Sippe. HALOT belegt das etwa mit Richter 6,15. An unserer Stelle bleibt HALOT bei der Zahl. Dafür spricht 38,26: Dort sind es genau 603 550. **Davon hängt ab, ob der Vers sechshunderttausend Männer zählt oder sechshundert Trupps.**
+- **„Etwa sechshundert *elef*“** (ke-schesch me'ot elef, כְּשֵׁשׁ־מֵאוֹת אֶלֶף): *Elef* heißt „tausend“. So verstehen es hier HALOT und die Übersetzungen. Dafür spricht 38,26: Dort sind es genau 603 550. *Elef* kann aber auch eine Gruppe sein, eine Tausendschaft oder Sippe, etwa in Richter 6,15. **Davon hängt ab, ob der Vers sechshunderttausend Männer zählt oder sechshundert Trupps.**
 - **Herkunft von „Sukkot“** (sukkota, סֻכֹּתָה): Hebräisch „Hütten“. Man vergleicht den ägyptischen Ortsnamen Tjeku an der Ostgrenze. So Cassuto und Sarna. HALOT sucht den Ort östlich von Pitom.
 
 Schlagworte: Zahlen · Ortsnamen
@@ -550,7 +544,7 @@ Schlagworte: Zahlen · Ortsnamen
 
 - **„Viel Mischvolk“** (erew raw, עֵרֶב רַב): Von „sich vermischen“ (ערב). Raschbam vergleicht Psalm 106,35. Von derselben Wurzel kommt *arow*, das „Gemisch“ der Plage in 8,17. HALOT und Raschi verstehen Menschen anderer Herkunft, die sich Jisrael anschlossen. Luzzatto denkt an Angeheiratete. So steht *erew* in Nehemia 13,3.
 - **Ein Wort oder zwei?** Der samaritanische Text schreibt *ein* Wort, das den Schluss verdoppelt: ערברב. Cassuto vergleicht *asafsuf* in Numeri 11,4, das „Gesindel“ (siehe unten). **Davon hängt ab, ob der Text sagt, es seien *viele* gewesen, oder nur, sie seien *bunt gemischt* gewesen.**
-- **Übersetzungen:** „Gemischte Menge“: Hirsch, die NJPS. „Schwarmgemeng“: Buber-Rosenzweig. „Bunter Haufen“: Alter. „*Viele Fremde*“: Propp.
+- **Übersetzungen:** „Gemischte Menge“: Hirsch, die NJPS. „Bunter Haufen“: Alter. „*Viele Fremde*“: Propp.
 
 **Für Profis**
 
@@ -565,12 +559,12 @@ Schlagworte: Seltenes Wort · Textvarianten
 
 **Für Anfänger**
 
-- **„Zu ungesäuerten Kuchen“** (ugot mazzot, עֻגֹת מַצּוֹת): *Uga* ist ein runder Fladen, schnell in der Glut gebacken. Sara buk solche in Genesis 18,6. „Backen“ hat hier zwei Objekte: den Teig *zu* Kuchen (Joüon S. 424).
+- **„Zu ungesäuerten Kuchen“** (ugot mazzot, עֻגֹת מַצּוֹת): *Uga* ist ein runder Fladen, schnell in der Glut gebacken. Sara buk solche in Genesis 18,6.
 - **„Sie konnten nicht zögern“** (lehitmahmeah, לְהִתְמַהְמֵהַּ): Das Verb verdoppelt seine Wurzel (מהמה). So klingt schon das Zögern. In Genesis 19,16 zögert Lot mit demselben Verb.
 
 **Für Fortgeschrittene**
 
-- **„Sie wurden verjagt“** (goreschu, גֹרְשׁוּ): Pual, das Passiv zu „verjagen“. In 11,1 war es vorausgesagt. Andere Zeugen haben das Aktiv: „*Mizrajim* verjagte sie“ (siehe unten).
+- **„Sie wurden verjagt“** (goreschu, גֹרְשׁוּ): Ein Passiv. In 11,1 war es vorausgesagt. Andere Zeugen haben das Aktiv: „*Mizrajim* verjagte sie“ (siehe unten).
 - **Zweimal „denn“** (ki, כִּי): Der Teig war nicht gesäuert, *denn* sie wurden verjagt. Hier hat die Mazza einen anderen Grund als in Vers 8. Dort war sie schon vorher geboten.
 
 **Für Profis**
@@ -632,15 +626,16 @@ Schlagworte: Zeitangabe · Textvarianten
 
 **Für Anfänger**
 
-- **„Eine Nacht des Hütens“** (lel schimmurim, לֵיל שִׁמֻּרִים): Von „hüten“ (שמר). Das Nomen steht im Tanach nur in diesem Vers, zweimal. *Lel* ist Status constructus von *laila*.
+- **„Eine Nacht des Hütens“** (lel schimmurim, לֵיל שִׁמֻּרִים): Von „hüten“ (שמר). Das Wort *schimmurim* steht im Tanach nur in diesem Vers, zweimal.
 
 **Für Fortgeschrittene**
 
-- **Wer hütet wen?** Das Wort kommt erst mit „für den EWIGEN“ vor, dann mit „für alle Söhne Jisraels“.
-- **Erstens „warten auf“:** Raschi erklärt das erste *schimmurim* so: Gott *wartete* auf diese Nacht, um sein Versprechen zu halten. Raschbam vergleicht Genesis 37,11. Dort „hütete“ Jaakow die Sache, das heißt, er wartete ab.
-- **Zweitens „behüten“:** So deutet Raschi das zweite: Die Nacht ist geschützt vor allem Schaden.
-- **Drittens „einhalten, wachen“:** Jisrael begeht die Nacht für Gott. HALOT nennt als Grundsinn „Wache“; erst mit „Nacht“ wird daraus eine „Nachtwache“. Propp verbindet die Deutungen: Gott hat Jisrael behütet, nun hütet Jisrael diese Nacht. **Davon hängt ab, ob der Vers von Gottes Schutz spricht oder von Jisraels Pflicht.**
-- **Übersetzungen:** „Wache“: Buber-Rosenzweig, Alter, die NJPS. „Vielfältige, sorgfältige Hut“, nach der Mehrzahlform: Hirsch. „Einhalten“ einer Pflicht: Propp. Ob die Nacht zu Vers 41 gehört, siehe dort.
+- **Wer hütet wen?** Das Wort steht erst mit „für den EWIGEN“, dann mit „für alle Söhne Jisraels“.
+  - *„Warten auf“:* Raschi erklärt das erste so: Gott *wartete* auf diese Nacht, um sein Versprechen zu halten. Raschbam vergleicht Genesis 37,11: Dort „hütete“ Jaakow die Sache, er wartete ab.
+  - *„Behüten“:* So deutet Raschi das zweite: Die Nacht ist geschützt vor allem Schaden.
+  - *„Einhalten, wachen“:* Jisrael begeht die Nacht für Gott. HALOT nennt als Grundsinn „Wache“, so auch Buber-Rosenzweig, Alter, NJPS.
+  - Propp verbindet die Deutungen: Gott hat Jisrael behütet, nun hütet Jisrael diese Nacht. **Davon hängt ab, ob der Vers von Gottes Schutz spricht oder von Jisraels Pflicht.**
+- **Gehört die Nacht noch zu Vers 41?** Manche alte Zeugen ziehen sie dorthin: Jisrael zog „bei Nacht“ aus (siehe „Für Profis“ bei Vers 41).
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -648,13 +643,13 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Die Satzung über das Pessach“** (chukkat ha-passach, חֻקַּת הַפָּסַח): Das zweite Nomen nennt das Thema: das Gesetz *über* etwas (Joüon S. 438).
-- **„Davon essen“** (jochal bo, יֹאכַל בּוֹ): *Be-* statt „von“ (min) heißt: am Essen *teilnehmen* (Joüon S. 457, ebenso HALOT).
+- **„Die Satzung über das Pessach“** (chukkat ha-passach, חֻקַּת הַפָּסַח): Wörtlich „Satzung *des* Pessach“. Gemeint ist das Gesetz *über* das Opfer.
+- **„Davon essen“** (jochal bo, יֹאכַל בּוֹ): Wörtlich „*in* ihm essen“. Das heißt: am Essen *teilnehmen*.
 
 **Für Fortgeschrittene**
 
 - **„Sohn der Fremde“** (ben nechar, בֶּן־נֵכָר): Dem Wortsinn nach ein Ausländer, wie in Genesis 17,12. So Luzzatto und Cassuto. Raschi hört mehr: einer, dessen Taten dem Vater im Himmel *fremd* wurden. Dann ist auch der Abtrünnige aus Jisrael gemeint. Targum Onkelos sagt *nur* dies.
-- **Übersetzungen:** „Sohn des Fremdentums“: Hirsch, ähnlich Buber-Rosenzweig („Sohn der Fremde“). Einfach „Ausländer“: Alter, die NJPS. „Eines Fremden Sohn“: Propp. Auch er versteht darunter wohl den Ausländer. Denkbar sei aber das Kind einer jisraelitischen Mutter und eines fremden Vaters, wie in Levitikus 24,10.
+- **Ausländer oder Kind eines Ausländers?** Alter und die NJPS übersetzen einfach „Ausländer“. Propp hält auch das Kind einer jisraelitischen Mutter und eines fremden Vaters für denkbar, wie in Levitikus 24,10.
 
 Schlagworte: Recht · Pessach
 
@@ -663,7 +658,7 @@ Schlagworte: Recht · Pessach
 **Für Anfänger**
 
 - **„Mit Geld gekauft“** (miknat kessef, מִקְנַת־כָּסֶף): Wörtlich „Kauf des Silbers“, wie in Genesis 17,12. Dort geht es ebenfalls um die Beschneidung.
-- **„Du sollst beschneiden“** (u-malta, וּמַלְתָּה): Kal von מול.
+- **„Du sollst beschneiden“** (u-malta, וּמַלְתָּה): Erst danach darf der Gekaufte mitessen.
 
 **Für Fortgeschrittene**
 
@@ -687,8 +682,7 @@ Schlagworte: Recht · Bezugswort · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zwei Personen oder eine?** Die beiden Wörter stehen auch in Levitikus 22,10 und 25,40 beisammen. Man kann darum hören: „ein Beisasse, der um Lohn arbeitet“. Beide essen nicht mit. Anders der *ger* in Vers 48: Er kann dazukommen.
-- **Übersetzungen:** „Beisasse“, „Ansässiger“: Hirsch, Buber-Rosenzweig, Alter, Propp. „*Gebundener* Arbeiter“: die NJPS. Sarna versteht beide Wörter als zwei Arten von Lohnarbeitern, die nicht zum Haushalt gehören.
+- **Zwei Personen oder eine?** Die beiden Wörter stehen auch in Levitikus 22,10 und 25,40 beisammen. Man kann darum hören: „ein Beisasse, der um Lohn arbeitet“. Sarna denkt an zwei Arten von Lohnarbeitern. Beide essen nicht mit. Anders der *ger* in Vers 48: Er kann dazukommen.
 
 Schlagworte: Recht
 
@@ -696,7 +690,7 @@ Schlagworte: Recht
 
 **Für Anfänger**
 
-- **„Du sollst nicht hinausbringen“** (lo tozi, לֹא־תוֹצִיא): Hifil von „hinausgehen“. Dasselbe Verb sagt sonst, dass Gott Jisrael aus Mizrajim „herausführt“.
+- **„Du sollst nicht hinausbringen“** (lo tozi, לֹא־תוֹצִיא): Dasselbe Verb sagt sonst, dass Gott Jisrael aus Mizrajim „herausführt“.
 - **„Knochen“** (ezem, עֶצֶם): Hier im wörtlichen Sinn. In Vers 41 und 51 heißt dasselbe Wort „eben dieser“.
 
 **Für Fortgeschrittene**
@@ -723,13 +717,12 @@ Schlagworte: Pessach
 **Für Anfänger**
 
 - **„Wenn ein Fremder bei dir weilt“** (jagur … ger, יָגוּר … גֵּר): Verb und Nomen haben dieselbe Wurzel.
-- **„Und das Pessach machen will“** (we-asa, וְעָשָׂה): „Will“ steht nicht da, ergibt sich aber aus dem Zusammenhang (Joüon S. 374). So auch Hirsch und Buber-Rosenzweig.
+- **„Und das Pessach machen will“** (we-asa, וְעָשָׂה): Das „will“ steht nicht da, ergibt sich aber aus dem Zusammenhang.
 
 **Für Fortgeschrittene**
 
-- **„Beschnitten werden alle Männlichen“** (himmol lo chol sachar, הִמּוֹל לוֹ כָל־זָכָר): Ein Infinitiv steht für den Befehl: „Beschneiden!“ (Joüon S. 399). „Alles Männliche“ kann Subjekt sein oder Objekt eines Passivs (Gesenius § 113gg).
 - **Wer ist der *ger*?** Targum Onkelos und die Rabbinen verstehen einen, der Jisraels Glauben annimmt. Luzzatto widerspricht: Der Mann heißt schon *vor* der Beschneidung *ger*. Das Wort meint also jeden Fremden im Land.
-- **Übersetzungen:** „Fremder“: Hirsch, die NJPS. „Gastsasse“: Buber-Rosenzweig. „Wer sich als Gast aufhält“ (*sojourner*): Alter, Propp. Propp denkt an einen Nichtjisraeliten, der länger unter Jisrael lebt.
+- **Übersetzungen:** „Gastsasse“: Buber-Rosenzweig. „Wer sich als Gast aufhält“ (*sojourner*): Alter, Propp. Propp denkt an einen Nichtjisraeliten, der länger unter Jisrael lebt.
 - **„Kein Unbeschnittener“** (arel, עָרֵל): Raschi und Raschbam denken auch an Jisraeliten, die nicht beschnitten wurden, weil ihre Brüder daran gestorben waren.
 
 Schlagworte: Recht · Übersetzungsfrage
@@ -739,7 +732,7 @@ Schlagworte: Recht · Übersetzungsfrage
 **Für Anfänger**
 
 - **„*Eine* Weisung“** (tora achat, תּוֹרָה אַחַת): *Tora* ist hier die einzelne Vorschrift, nicht das Buch. „Eine“ heißt „ein und dieselbe“.
-- **„Dem Fremden, der weilt“** (la-ger ha-gar, לַגֵּר הַגָּר): Nomen und Partizip derselben Wurzel. Nur ein Vokal unterscheidet sie.
+- **„Dem Fremden, der weilt“** (la-ger ha-gar, לַגֵּר הַגָּר): Zwei Wörter von einer Wurzel. Nur ein Vokal unterscheidet sie.
 
 **Für Fortgeschrittene**
 
@@ -749,7 +742,7 @@ Schlagworte: Recht · Klang
 
 ## Exodus 12,50
 
-**Für Fortgeschrittene**
+**Für Anfänger**
 
 - **Fast wie Vers 28:** Dort „*gingen* und taten“ sie, hier heißt es „*alle* Söhne Jisraels taten“ (kol bene jisrael, כָּל־בְּנֵי יִשְׂרָאֵל). Die Formel schließt den Abschnitt über die Satzung ab.
 
@@ -763,7 +756,8 @@ Schlagworte: Formel
 
 **Für Fortgeschrittene**
 
-- **Erst „sie zogen aus“, dann „er führte hinaus“** (hozi, הוֹצִיא): Vers 41 steht im Kal, Jisrael handelt selbst. Hier steht der Hifil: Der EWIGE lässt sie ausziehen.
+- **Erst „sie zogen aus“, dann „er führte hinaus“** (hozi, הוֹצִיא): In Vers 41 handelt Jisrael selbst. Hier lässt der EWIGE sie ausziehen. Es ist dieselbe Wurzel.
 - **Warum noch einmal?** Raschbam verbindet den Vers mit dem nächsten Kapitel: An eben diesem Tag gebot Gott, ihm jeden Erstgeborenen zu heiligen.
 
 Schlagworte: Leitwort
+

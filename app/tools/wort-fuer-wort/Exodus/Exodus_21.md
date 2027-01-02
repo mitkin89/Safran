@@ -2,13 +2,13 @@
 
 **Für Anfänger**
 
-- **„Und dies sind die Rechtssätze“** (we-elle ha-mischpatim, וְאֵלֶּה הַמִּשְׁפָּטִים): *Mischpat* kommt von „richten“ (שפט). Es ist zuerst das Urteil des Richters, dann auch die Regel, nach der er urteilt. Der Satz hat kein Verb.
+- **„Und dies sind die Rechtssätze“** (we-elle ha-mischpatim, וְאֵלֶּה הַמִּשְׁפָּטִים): In dem Wort steckt „richten“ (שפט). Es ist zuerst das Urteil des Richters, dann auch die Regel, nach der er urteilt.
 - **„Du sollst ihnen vorlegen“** (tasim lifnehem, תָּשִׂים לִפְנֵיהֶם): Wörtlich „vor sie hinstellen“. Raschi zur Stelle denkt an einen gedeckten Tisch: Mosche soll das Recht so erklären, dass man es verstehen kann.
 
 **Für Fortgeschrittene**
 
 - **Das „und“ am Anfang** (we-elle, וְאֵלֶּה): Raschi hört darin eine Verbindung: Wie die Zehn Worte vom Sinai sind, so auch diese Rechtssätze. Der samaritanische Text hat kein „und“.
-- **Übersetzungen:** „Rechtsordnungen“: Hirsch. „Rechtsgeheiße“: Buber-Rosenzweig. „Gesetze“: Alter. „Regeln“: die NJPS. „*Fallgesetze*“: Propp. Er denkt an Urteile in wirklichen Fällen, die dann als Vorbild galten.
+- **Übersetzungen:** „Rechtsordnungen“: Hirsch, ähnlich Alter („Gesetze“) und die NJPS („Regeln“). „*Fallgesetze*“: Propp. Er denkt an Urteile in wirklichen Fällen, die dann als Vorbild galten.
 
 Schlagworte: Recht
 
@@ -16,14 +16,13 @@ Schlagworte: Recht
 
 **Für Anfänger**
 
-- **„Wenn du kaufst“** (ki tikne, כִּי תִקְנֶה): *Kana* heißt „erwerben, kaufen“. Das Imperfekt nennt einen möglichen Fall.
 - **„Zur Freiheit“** (la-chofschi, לַחָפְשִׁי): *Chofschi* heißt „frei“, besonders „aus der Knechtschaft entlassen“. Das Wort steht hier zum ersten Mal im Tanach. *Jaza* (יֵצֵא), „hinausgehen“, ist das Verb des Auszugs aus Mizrajim.
 - **„Umsonst“** (chinnam, חִנָּם): Der Knecht muss für seine Freiheit nichts zahlen.
 
 **Für Fortgeschrittene**
 
 - **Hauptfall und Unterfall:** *Ki* (כִּי) und *im* (אִם) heißen beide „wenn“. In diesen Rechtssätzen haben sie meist verschiedene Aufgaben: *Ki* eröffnet einen neuen Fall, *im* einen Unterfall davon. So folgen auf *ki* in diesem Vers vier *im* in den Versen 3 bis 5. Wer darauf achtet, sieht den Aufbau des ganzen Kapitels.
-- **„Hebräischer Knecht“ oder „Knecht eines Hebräers“?** (ewed iwri, עֶבֶד עִבְרִי) Der Form nach geht beides: Beiwort oder zweites Nomen im Status constructus. Raschi zur Stelle stellt genau diese Frage. Er entscheidet mit Deuteronomium 15,12: Dort heißt der Verkaufte „dein Bruder, der Hebräer“. **Davon hängt ab, ob der Knecht selbst ein Hebräer ist oder nur sein früherer Herr.** Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter, Propp und die NJPS sagen: der Knecht.
+- **„Hebräischer Knecht“ oder „Knecht eines Hebräers“?** (ewed iwri, עֶבֶד עִבְרִי) Der Form nach geht beides. Raschi zur Stelle stellt genau diese Frage. Er entscheidet mit Deuteronomium 15,12: Dort heißt der Verkaufte „dein Bruder, der Hebräer“. So verstehen es auch die Übersetzungen. **Davon hängt ab, ob der Knecht selbst ein Hebräer ist oder nur sein früherer Herr.**
 - **Wer heißt „Hebräer“?** Luzzatto und Daʿat Mikra verstehen: ein Jisraeli. Cassuto vergleicht Wörter aus Keilschrifttexten für eine niedere Schicht von Fremden. Diesen weiteren Sinn hält er für den ursprünglichen.
 
 Schlagworte: Recht · Hauptfall und Unterfall · Übersetzungsfrage
@@ -32,13 +31,11 @@ Schlagworte: Recht · Hauptfall und Unterfall · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Wenn er allein kommt“** (im be-gappo jawo, אִם בְּגַפּוֹ יָבֹא): *Be-gappo* steht im Tanach nur in diesem und im nächsten Vers. HALOT vergleicht das spätere *guf*, „Körper“: „mit seinem Leib“, also mit nichts als sich selbst.
+- **„Wenn er allein kommt“** (im be-gappo jawo, אִם בְּגַפּוֹ יָבֹא): *Be-gappo* steht im Tanach nur in diesem und im nächsten Vers. Das spätere *guf*, „Körper“, klingt ähnlich: „mit seinem Leib“, also mit nichts als sich selbst.
 
 **Für Fortgeschrittene**
 
-- **„Mit seinem Gewandzipfel“?** Raschi zur Stelle hört in *gaf* das Wort *kanaf*, „Zipfel“: Er kommt nur mit dem, was er am Leib trägt. Der Sinn bleibt derselbe: ohne Frau.
-- **Übersetzungen:** „Mit seiner *Person*“: Hirsch, Buber-Rosenzweig. „*Allein*“ oder „ledig“: Septuaginta (μόνος), Alter, die NJPS. Propp lässt das Wort stehen: „mit seinem *gap*“. Am Sinn zweifelt er nicht, nur an der Herkunft.
-- **„Und“ vor der Folge** (we-jaz'a, וְיָצְאָה): „Wenn er verheiratet ist, *und* seine Frau geht mit ihm hinaus.“ Im Deutschen steht hier „so“. Im ersten Halbvers fehlt dieses „und“, denn dort beginnt die Folge nicht mit dem Verb (Joüon S. 608).
+- **„Mit seinem Gewandzipfel“?** Raschi zur Stelle hört in *gaf* das Wort *kanaf*, „Zipfel“: Er kommt nur mit dem, was er am Leib trägt. Der Sinn bleibt derselbe: ohne Frau. Propp lässt das Wort stehen, denn die Herkunft sei unsicher.
 
 Schlagworte: Seltenes Wort
 
@@ -46,12 +43,12 @@ Schlagworte: Seltenes Wort
 
 **Für Anfänger**
 
-- **„Sein Herr“** (adonaw, אֲדֹנָיו): Eine Mehrzahlform für einen einzigen Herrn. Das Verb „gibt“ steht deshalb in der Einzahl (Joüon S. 518, siehe Karte „Mehrzahlform für einen“).
+- **„Sein Herr“** (adonaw, אֲדֹנָיו): Eine Mehrzahlform für einen einzigen Herrn. Das Verb „gibt“ steht deshalb in der Einzahl (siehe Karte „Mehrzahlform für einen“).
 
 **Für Fortgeschrittene**
 
-- **„Die Frau und ihre Kinder, *sie* gehört …“** (tihje, תִּהְיֶה): Das Verb steht in der weiblichen Einzahl. Es richtet sich nach der Frau als Hauptperson (Gesenius § 146e). Joüon versteht das „und“ als „samt“: die Frau *mitsamt* ihren Kindern (S. 520). So übersetzen Hirsch und Buber-Rosenzweig.
-- **„Er aber“** (we-hu, וְהוּא): Das betonte Fürwort stellt ihn der Familie gegenüber. Nach Raschi und Raschbam geht es um eine nichtjüdische Magd, die dem Herrn gehört.
+- **„Die Frau und ihre Kinder, *sie* gehört …“** (tihje, תִּהְיֶה): Das Verb richtet sich nach der Frau als Hauptperson (Gesenius § 146e). Joüon versteht das „und“ als „samt“: die Frau *mitsamt* ihren Kindern (S. 520). So übersetzen Hirsch und Buber-Rosenzweig.
+- **Welche Frau?** Nach Raschi und Raschbam geht es um eine nichtjüdische Magd, die dem Herrn gehört.
 
 Schlagworte: Satzbau
 
@@ -59,13 +56,12 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Ich liebe meinen Herrn“** (ahawti, אָהַבְתִּי): Ein Perfekt, das die Gegenwart meint (siehe Karte „Perfekt mit Gegenwartssinn“). Hirsch lässt die Vergangenheit hören: „lieb gewonnen“.
-- **„Sagt er ausdrücklich“** (amor jomar, אָמֹר יֹאמַר): Das doppelte Verb hebt die neue Möglichkeit nur leicht hervor: „*wenn* der Knecht aber sagt“ (Joüon S. 393).
+- **„Ich liebe meinen Herrn“** (ahawti, אָהַבְתִּי): Der Form nach Vergangenheit, gemeint ist die Gegenwart (siehe Karte „Perfekt mit Gegenwartssinn“). Hirsch lässt die Vergangenheit hören: „lieb gewonnen“.
+- **„Sagt er ausdrücklich“** (amor jomar, אָמֹר יֹאמַר): Wörtlich „sagen, sagt er“. Die Verdopplung hebt sein Wort hervor (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
-- **Gefühl oder Erklärung?** Die Doppelung verlangt nach Alter eine feierliche, bindende Erklärung. Dazu passt eine Auffassung, die Waltke erwähnt (S. 489 Anm.): „Ich liebe“ könne hier selbst eine Handlung sein. Mit diesem Wort erklärt der Knecht seine Treue.
-- **Übersetzungen:** Das doppelte Verb heißt „*wiederholt* sagen“: Hirsch. „*Feierlich* sagen“: Alter. „*Erklären*“: die NJPS. Buber-Rosenzweig und Propp verdoppeln auch im eigenen Satz.
+- **Gefühl oder Erklärung?** Die Doppelung verlangt nach Alter eine feierliche, bindende Erklärung. Ähnlich die NJPS: „erklären“. Dazu passt eine Auffassung, die Waltke erwähnt (S. 489 Anm.): „Ich liebe“ könne hier selbst eine Handlung sein. Mit diesem Wort erklärt der Knecht seine Treue. Joüon hört weniger: „*wenn* der Knecht aber sagt“ (S. 393).
 
 Schlagworte: Verdoppeltes Verb
 
@@ -73,14 +69,18 @@ Schlagworte: Verdoppeltes Verb
 
 **Für Anfänger**
 
-- **„Er bringt ihn heran“** (we-higgischo, וְהִגִּישׁוֹ): Hifil von „herantreten“ (נגש): „nahe kommen lassen“. Im Recht heißt es „vor Gericht vorführen“. Das Verb steht zweimal.
-- **„Er durchbohrt … mit dem Pfriem“** (we-raza … ba-marzea, וְרָצַע … בַּמַּרְצֵעַ): Verb und Werkzeug haben dieselbe Wurzel. Das Verb gibt es im Tanach nur hier. Der Artikel, „mit *dem* Pfriem“, meint das Werkzeug, das man dafür eben nimmt (Joüon S. 479).
+- **„Er bringt ihn heran“** (we-higgischo, וְהִגִּישׁוֹ): Wörtlich „er lässt ihn nahe kommen“. Im Recht heißt es „vor Gericht vorführen“. Das Verb steht zweimal.
+- **„Er durchbohrt … mit dem Pfriem“** (we-raza … ba-marzea, וְרָצַע … בַּמַּרְצֵעַ): Verb und Werkzeug klingen zusammen, sie haben dieselbe Wurzel. Das Verb gibt es im Tanach nur hier.
 
 **Für Fortgeschrittene**
 
-- **„Vor Gott“ oder „vor die Richter“?** (el ha-elohim, אֶל־הָאֱלֹהִים) Das Wort heißt sonst „Gott“. Raschi zur Stelle erklärt: „zum Gericht“, Raschbam: „Richter“. Die andere Deutung bleibt beim gewöhnlichen Sinn: Der Knecht tritt an einem Heiligtum vor Gott. Das hält Sarna für wahrscheinlich, und auch HALOT ordnet die Stelle bei „Gott“ ein. Die Septuaginta verbindet beides: „zum Gerichtsort Gottes“ (πρὸς τὸ κριτήριον τοῦ θεοῦ). **Davon hängt ab, ob der Knecht seinen Entschluss vor einem Gericht erklärt oder an einem heiligen Ort.**
-- **Übersetzungen:** „Richter“ oder „Gericht“: Targum Onkelos, Peschitta, Hirsch. „Gottgericht“: Buber-Rosenzweig. „Gott“: Propp, die NJPS. „Die *Götter*“: Alter. Er vermutet eine sehr alte Rechtsformel aus einer Zeit, als man Erklärungen vor den Hausgöttern an der Tür abgab. Propp widerspricht der Deutung auf Richter: *Elohim* meine nirgends Menschen.
-- **„Für immer“?** (le-olam, לְעֹלָם) Raschbam versteht nach dem einfachen Sinn: sein ganzes Leben lang. Raschi erklärt: bis zum Jowel, dem fünfzigsten Jahr. Die Masora findet dafür einen Hinweis in der Schreibung (Berlin, Ms. or. quart. 9): Das Wort steht ohne Waw, weil es hier nicht „ewig“ heißt, sondern nur „bis zu seinem Jowel“. „Für immer“ sagen Hirsch, Buber-Rosenzweig und Propp, „auf *Lebenszeit*“ die NJPS.
+- **„Vor Gott“ oder „vor die Richter“?** (el ha-elohim, אֶל־הָאֱלֹהִים) Das Wort heißt sonst „Gott“.
+  - *Die Richter:* Targum Onkelos, Raschi zur Stelle („zum Gericht“), Raschbam, Hirsch.
+  - *Gott:* Der Knecht tritt an einem Heiligtum vor ihn. Das hält Sarna für wahrscheinlich. So auch HALOT, die NJPS und Propp: *Elohim* meine nirgends Menschen.
+  - *Die Götter:* Alter. Er vermutet eine sehr alte Rechtsformel aus einer Zeit, als man Erklärungen vor den Hausgöttern an der Tür abgab.
+  - Die Septuaginta verbindet beides: „zum Gerichtsort Gottes“ (πρὸς τὸ κριτήριον τοῦ θεοῦ).
+  - **Davon hängt ab, ob der Knecht seinen Entschluss vor einem Gericht erklärt oder an einem heiligen Ort.**
+- **„Für immer“?** (le-olam, לְעֹלָם) Raschbam versteht nach dem einfachen Sinn: sein ganzes Leben lang, ebenso die NJPS. Raschi erklärt: bis zum Jowel, dem fünfzigsten Jahr. Die Masora findet dafür einen Hinweis in der Schreibung (Berlin, Ms. or. quart. 9): Das Wort steht ohne Waw, weil es hier nicht „ewig“ heißt, sondern nur „bis zu seinem Jowel“.
 
 Schlagworte: Übersetzungsfrage · Schreibung · Recht
 
@@ -92,7 +92,6 @@ Schlagworte: Übersetzungsfrage · Schreibung · Recht
 
 **Für Fortgeschrittene**
 
-- **Ein neuer Fall:** Hier steht wieder *ki* (וְכִי), „und wenn“. Die Verse 8 bis 11 bringen die Unterfälle, jeder mit *im*.
 - **Welche Knechte?** Raschbam: die aus Vers 2, die nach sechs Jahren gehen. Die Tochter soll dagegen geheiratet werden. Raschi zur Stelle: nichtjüdische Knechte, die nach Vers 26 wegen Auge und Zahn freikommen. **Davon hängt ab, ob der Vers der Magd die sechs Jahre abspricht.**
 
 **Für Profis**
@@ -108,16 +107,17 @@ Schlagworte: Recht · Textvarianten
 
 **Für Anfänger**
 
-- **„Er lässt sie loskaufen“** (we-hefdah, וְהֶפְדָּהּ): Hifil von „auslösen“ (פדה). Der Herr kauft nicht selbst frei, er *lässt* es zu.
-- **„Er hat sie bestimmt“** (je'adah, יְעָדָהּ): Von יעד, „festsetzen“. Hier ist es die Bestimmung zur Ehe. Verwandt ist *moed*, die festgesetzte Zeit.
+- **„Er lässt sie loskaufen“** (we-hefdah, וְהֶפְדָּהּ): In dem Wort steckt „auslösen“ (פדה). Der Herr kauft nicht selbst frei, er *lässt* es zu.
+- **„Er hat sie bestimmt“** (je'adah, יְעָדָהּ): Hier ist es die Bestimmung zur Ehe. Verwandt ist *moed*, die festgesetzte Zeit.
 
 **Für Fortgeschrittene**
 
-- **„Nicht“ oder „für sich“?** (lo, לא; lo, לוֹ) Beide Wörter klingen gleich. Geschrieben steht לא, „nicht“: „die er *nicht* bestimmt hat“. Gelesen wird לו, „für sich“: „die er *für sich* bestimmt hatte“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“). Luzzatto hält die Schreibung mit Alef für ursprünglich. Cassuto bemerkt, dass auch sie „für sich“ bedeuten kann. Der Samaritaner hat לא (siehe unten). **Davon hängt ab, ob der Herr sein Wort bricht oder die Ehe nie gewollt hat.**
-- **Übersetzungen:** „*Für sich*“: Targum Onkelos, Septuaginta, Hirsch, Buber-Rosenzweig, die NJPS, ähnlich Alter. „*Nicht*“: Peschitta, Propp („der sich nicht für sie gebunden hat“).
-- **„Fremdes Volk“** (le-am nochri, לְעַם נָכְרִי): Raschi zur Stelle versteht: an keinen anderen. Auch Sarna denkt nicht an ein anderes Volk. *Am* kann „Verwandtschaft“ heißen; gemeint sind Leute außerhalb ihrer Familie. Ramban denkt an Nichtjuden.
-- **Übersetzungen:** „Fremdes *Volk*“: Buber-Rosenzweig. Ein ihr „fremd bleibender *Kreis*“: Hirsch. „*Außenstehende*“: Alter, die NJPS. „Fremde *Sippe*“: Propp. Ihre eigene Familie soll sie auslösen können.
-- **„Da er treulos an ihr war“** (be-wigdo wah, בְּבִגְדוֹ־בָהּ): Infinitiv von בגד, „treulos handeln“ (Gesenius § 61b). Propp übersetzt nüchterner „Vertragsbruch“, als Gegenstück zu „bestimmen“. Dieselben Buchstaben heißen in Genesis 39,12 „an seinem Kleid“. Die Masora hält fest: zweimal, in zwei verschiedenen Bedeutungen (München, Cod. hebr. 2).
+- **„Nicht“ oder „für sich“?** (lo, לא; lo, לוֹ) Beide Wörter klingen gleich (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“).
+  - *Geschrieben* steht לא: „die er *nicht* bestimmt hat“. So der Samaritaner (siehe unten), die Peschitta und Propp. Luzzatto hält diese Schreibung für ursprünglich.
+  - *Gelesen* wird לו: „die er *für sich* bestimmt hatte“. So Targum Onkelos, Septuaginta, Hirsch, die NJPS. Cassuto bemerkt, dass auch die Schreibung mit Alef „für sich“ bedeuten kann.
+  - **Davon hängt ab, ob der Herr sein Wort bricht oder die Ehe nie gewollt hat.**
+- **„Fremdes Volk“** (le-am nochri, לְעַם נָכְרִי): Raschi zur Stelle versteht: an keinen anderen. Auch Sarna denkt nicht an ein anderes Volk. *Am* kann „Verwandtschaft“ heißen; gemeint sind Leute außerhalb ihrer Familie. Ähnlich Alter und die NJPS („Außenstehende“). Ramban denkt an Nichtjuden.
+- **„Da er treulos an ihr war“** (be-wigdo wah, בְּבִגְדוֹ־בָהּ): Von בגד, „treulos handeln“. Propp übersetzt nüchterner „Vertragsbruch“. Dieselben Buchstaben heißen in Genesis 39,12 „an seinem Kleid“. Die Masora hält fest: zweimal, in zwei verschiedenen Bedeutungen (München, Cod. hebr. 2).
 
 **Für Profis**
 
@@ -137,7 +137,7 @@ Schlagworte: Geschrieben und gelesen · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Für seinen Sohn“ steht vorn** (we-im li-wno, וְאִם־לִבְנוֹ): Die Stellung hebt den Gegensatz hervor. In Vers 8 hieß es „für *sich*“. Das spricht für die gelesene Form לו.
-- **Übersetzungen:** „Nach dem Recht der *Töchter*“: Hirsch, Buber-Rosenzweig, Alter, Propp. Wie mit „*freien* Mädchen“: die NJPS. Propp denkt an die Pflichten eines Vaters: Der Herr steht nun an Vaters Stelle und darf sie selbst nicht mehr nehmen.
+- **Übersetzungen:** „Nach dem Recht der *Töchter*“: Hirsch, Alter, Propp. Wie mit „*freien* Mädchen“: die NJPS. Propp denkt an die Pflichten eines Vaters: Der Herr steht nun an Vaters Stelle und darf sie selbst nicht mehr nehmen.
 
 ## Exodus 21,10
 
@@ -148,10 +148,9 @@ Schlagworte: Geschrieben und gelesen · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Ihre Kost“** (sche'erah, שְׁאֵרָהּ): *Scheer* heißt „Fleisch“, auch „leibliche Verwandtschaft“. Hier ist es die Nahrung. Raschbam verweist auf Micha 3,3, wo vom Essen von „Fleisch“ die Rede ist.
-- **„Ihre Kleidung“** (kesutah, כְּסוּתָהּ): Von „bedecken“ (כסה).
 - **„Ihre *ona*“** (onatah, עֹנָתָהּ): Das Wort steht nur hier. Die meisten verstehen die eheliche Gemeinschaft. So Raschi und HALOT. Im späteren Hebräisch heißt das Wort „bestimmte Zeit“. Raschbam und Cassuto verstehen „Wohnung“, von *maon* (מעון). Dann nennt der Vers Kost, Kleidung und Dach. Eine dritte Deutung stützt sich auf babylonische Rechtstexte: Dort stehen Kost, *Öl* und Kleidung als fester Unterhalt beisammen (HALOT). Der Wortlaut entscheidet es nicht. **Davon hängt ab, ob die Tora der Frau ein Recht auf eheliche Nähe zuspricht.**
-- **Übersetzungen:** Eheliche Gemeinschaft: Septuaginta (ὁμιλίαν), Targum Onkelos, Peschitta, Hirsch („Umgang mit ihr“), Buber-Rosenzweig („Eheverkehr“), Alter, die NJPS. Propp übersetzt gar nicht und lässt *ona* stehen. Er hält das Rätsel für ungelöst. Auch Alter hat Zweifel: Warum sollte der Herr zu einer Frau gehen müssen, die er abgelehnt hat?
-- **„Sich“ oder „ihm“?** (jikkach lo, יִקַּח־לוֹ) *Lo* kann beides heißen. Hirsch, Buber-Rosenzweig, Alter und Propp: Der Herr nimmt *sich* eine andere Frau. Nur Mendelssohn und Philippson schreiben „ihm“ und denken wohl an den Sohn aus Vers 9.
+- **Übersetzungen:** Eheliche Gemeinschaft: Septuaginta (ὁμιλίαν), Targum Onkelos, Hirsch, Alter, die NJPS. Propp lässt *ona* stehen, er hält das Rätsel für ungelöst. Auch Alter hat Zweifel: Warum sollte der Herr zu einer Frau gehen müssen, die er abgelehnt hat?
+- **„Sich“ oder „ihm“?** (jikkach lo, יִקַּח־לוֹ) *Lo* kann beides heißen. Der Herr nimmt *sich* eine andere Frau: Hirsch, Alter, Propp. Mendelssohn und Philippson schreiben „ihm“ und denken wohl an den Sohn aus Vers 9.
 
 Schlagworte: Nur hier · Übersetzungsfrage
 
@@ -159,7 +158,7 @@ Schlagworte: Nur hier · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ohne Geld“** (en kasef, אֵין כָּסֶף): *Kesef* heißt „Silber“ und damit „Geld“. Der Satz sagt dasselbe zweimal: „umsonst, ohne Geld“.
+- **„Ohne Geld“** (en kasef, אֵין כָּסֶף): *Kesef* heißt „Silber“ und damit „Geld“. Zusammen mit „umsonst“ sagt der Satz dasselbe zweimal.
 
 **Für Fortgeschrittene**
 
@@ -171,28 +170,27 @@ Schlagworte: Recht
 
 **Für Anfänger**
 
-- **„Wer einen Menschen schlägt“** (makke isch, מַכֵּה אִישׁ): Partizip Hifil von „schlagen“ (נכה). „Der Schlagende“ steht für „wer schlägt“.
-- **„Er muss getötet werden“** (mot jumat, מוֹת יוּמָת): Das zweite Verb ist ein Passiv, der Hofal von „sterben“ (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Wer einen Menschen schlägt“** (makke isch, מַכֵּה אִישׁ): Wörtlich „der Schlagende“. Mit „wer …“ beginnen auch die Verse 15, 16 und 17.
+- **„Er muss getötet werden“** (mot jumat, מוֹת יוּמָת): Wörtlich „sterben, getötet wird er“. Die Verdopplung macht es unausweichlich (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
-- **„Und er stirbt“** (wa-met, וָמֵת): Nach dem Partizip setzt ein Perfekt mit „und“ den Fall fort: „schlägt, *sodass* er stirbt“ (Gesenius § 112n, Joüon S. 372). Hier wechselt das Subjekt. Es stirbt der Geschlagene.
-- **Neuer Satzbau:** Kein „wenn“ mehr, sondern „wer …“. So sind auch die Verse 15, 16 und 17 gebaut.
+- **„Und er stirbt“** (wa-met, וָמֵת): Hier wechselt das Subjekt ohne Hinweis: Es stirbt der Geschlagene.
 
-Schlagworte: Partizip · Recht
+Schlagworte: Recht
 
 ## Exodus 21,13
 
 **Für Anfänger**
 
-- **„Wer ihm nicht aufgelauert hat“** (ascher lo zada, אֲשֶׁר לֹא צָדָה): *Zada* ist ein seltenes Verb. Raschi zur Stelle erklärt „auflauern“ und trennt es von *zud*, „jagen“.
+- **„Wer ihm nicht aufgelauert hat“** (ascher lo zada, אֲשֶׁר לֹא צָדָה): Ein seltenes Verb. Raschi zur Stelle erklärt „auflauern“ und trennt es von *zud*, „jagen“.
 
 **Für Fortgeschrittene**
 
-- **„Gott hat es seiner Hand gefügt“** (inna le-jado, אִנָּה לְיָדוֹ): Piel eines Verbs, das im Tanach nur viermal steht: „zustoßen lassen“. Raschi vergleicht Psalm 91,10: Kein Unglück wird dir *zustoßen*. Das Objekt fehlt. Der Satz nennt weder „Tod“ noch „Opfer“.
-- **„*Ich* bestimme *dir* einen Ort“** (we-samti lecha, וְשַׂמְתִּי לְךָ): Plötzlich spricht Gott selbst und redet Mosche oder das Volk an. Das „und“ davor leitet die Folge ein: „so werde ich …“ (Joüon S. 609).
+- **„Gott hat es seiner Hand gefügt“** (inna le-jado, אִנָּה לְיָדוֹ): Das Verb steht im Tanach nur viermal: „zustoßen lassen“. Raschi vergleicht Psalm 91,10: Kein Unglück wird dir *zustoßen*. Der Satz nennt weder „Tod“ noch „Opfer“.
+- **„*Ich* bestimme *dir* einen Ort“** (we-samti lecha, וְשַׂמְתִּי לְךָ): Plötzlich spricht Gott selbst und redet Mosche oder das Volk an.
 - **Welcher „Ort“?** (makom, מָקוֹם) Raschbam: die späteren Zufluchtsstädte. Sarna hält eine heilige Stätte für wahrscheinlich, denn Vers 14 nennt den Altar.
-- **Übersetzungen:** *Auflauern* oder nachstellen: Buber-Rosenzweig, Propp. *Zielen* oder planen: Hirsch, Alter, die NJPS.
+- **Übersetzungen:** *Auflauern*: Buber-Rosenzweig, Propp. *Zielen* oder planen: Hirsch, Alter, die NJPS.
 
 Schlagworte: Seltenes Wort
 
@@ -201,12 +199,11 @@ Schlagworte: Seltenes Wort
 **Für Anfänger**
 
 - **„Mit List“** (be-orma, בְעָרְמָה): Von derselben Wurzel wie „listig“ (arum), das Wort für die Schlange in Genesis 3,1. In den Sprüchen ist *orma* die gute Klugheit.
-- **„Von meinem Altar weg“** (me-im misbechi, מֵעִם מִזְבְּחִי): Zwei Präpositionen hintereinander: „von … bei“. Der Ausdruck steht betont vor dem Verb.
+- **„Von meinem Altar weg“** (me-im misbechi, מֵעִם מִזְבְּחִי): Wörtlich „von *bei* meinem Altar“. Der Ausdruck steht betont vor dem Verb.
 
 **Für Fortgeschrittene**
 
-- **„Er handelt vermessen“** (jasid, יָזִד): Hifil von זיד. Das Verb heißt auch „kochen“, wie bei Jaakows Gericht in Genesis 25,29. HALOT denkt hier an hitzigen Zorn. Das „mit List“ spricht aber für kalte Absicht.
-- **Übersetzungen:** *Vermessen* sein: Buber-Rosenzweig, Propp. *Planen*: Hirsch („sinnt“), Alter, die NJPS.
+- **„Er handelt vermessen“** (jasid, יָזִד): Das Verb heißt auch „kochen“, wie bei Jaakows Gericht in Genesis 25,29. HALOT denkt hier an hitzigen Zorn. Das „mit List“ spricht aber für kalte Absicht. So übersetzen Hirsch, Alter und die NJPS: Er „plant“ es.
 - **Wer steht am Altar?** Raschi zur Stelle: ein Priester, der gerade dienen will. Die Septuaginta ergänzt wohl „und er flieht“ (καὶ καταφύγῃ). Sie denkt an einen Täter, der dort Schutz sucht.
 
 Schlagworte: Wortwahl
@@ -229,8 +226,7 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **„Und“ oder „oder“?** (u-mecharo we-nimza we-jado, וּמְכָרוֹ וְנִמְצָא בְיָדוֹ) Zweimal „und“ kann „*ob* … *oder*“ heißen: ob er ihn verkauft hat *oder* noch bei sich hat (Joüon S. 605). Raschi zur Stelle versteht beides zusammen: Zeugen sahen, dass er ihn stahl und verkaufte, und schon *vorher* war der Mensch in seiner Hand gefunden worden. **Davon hängt ab, ob schon der Raub allein den Tod bringt oder erst der Verkauf.**
-- **Übersetzungen:** „*Oder*“, „*ob … oder*“ und Ähnliches: Buber-Rosenzweig, HALOT, Alter, die NJPS. Beides zusammen: Hirsch. „*Und/oder*“: Propp. Er lässt auch offen, *wer* oder *was* gefunden wird: der Geraubte, der Räuber oder das Geld aus dem Verkauf.
+- **„Und“ oder „oder“?** (u-mecharo we-nimza we-jado, וּמְכָרוֹ וְנִמְצָא בְיָדוֹ) Zweimal „und“ kann „*ob* … *oder*“ heißen: ob er ihn verkauft hat *oder* noch bei sich hat (Joüon S. 605). So Buber-Rosenzweig, Alter und die NJPS. Raschi zur Stelle versteht beides zusammen, ebenso Hirsch: Zeugen sahen, dass er ihn stahl und verkaufte, und schon *vorher* war der Mensch in seiner Hand gefunden worden. **Davon hängt ab, ob schon der Raub allein den Tod bringt oder erst der Verkauf.**
 - **„Einen Menschen“:** Targum Onkelos und die Septuaginta sagen „einen von den Söhnen Jisraels“ (τινα τῶν υἱῶν Ἰσραήλ). So steht es in Deuteronomium 24,7 (siehe unten).
 
 **Für Profis**
@@ -250,12 +246,12 @@ Schlagworte: Übersetzungsfrage · Recht · Textvarianten
 
 **Für Anfänger**
 
-- **„Wer verflucht“** (mekallel, מְקַלֵּל): Partizip Piel von „leicht sein“ (קלל), wörtlich „leicht machen“. „Ehren“ heißt umgekehrt „schwer machen“ (kabbed) in 20,12.
+- **„Wer verflucht“** (mekallel, מְקַלֵּל): In dem Wort steckt „leicht“ (קלל), wörtlich „leicht machen“. „Ehren“ heißt umgekehrt „schwer machen“ (kabbed) in 20,12.
 
 **Für Fortgeschrittene**
 
 - **Fluchen oder verachten?** Cassuto hört nach dem Gegensatz zu „ehren“ mehr heraus: alles, was die Eltern verächtlich macht. Auch HALOT führt diese Deutung an. **Davon hängt ab, ob ein ausgesprochener Fluch gemeint ist oder das ganze Verhalten.**
-- **Übersetzungen:** „*Fluchen*“ oder „verwünschen“: Hirsch, Buber-Rosenzweig, Propp. „*Verunglimpfen*“: Alter. „*Beleidigen*“: die NJPS. Sarna hält das für zu schwach, denn das Wort ist oft das Gegenteil von „segnen“.
+- **Übersetzungen:** „*Fluchen*“: Hirsch, Propp. „*Verunglimpfen*“: Alter. „*Beleidigen*“: die NJPS. Sarna hält das für zu schwach, denn das Wort ist oft das Gegenteil von „segnen“.
 
 Schlagworte: Wortwahl
 
@@ -263,12 +259,11 @@ Schlagworte: Wortwahl
 
 **Für Anfänger**
 
-- **„Wenn Männer streiten“** (jeriwun, יְרִיבֻן): Von *riw*, „streiten“, zuerst mit Worten. Die Endung *-un* ist eine alte, vollere Form von *-u* (Gesenius § 47m).
+- **„Wenn Männer streiten“** (jeriwun, יְרִיבֻן): Von *riw*, „streiten“, zuerst mit Worten. Die Endung *-un* ist eine alte, vollere Form von *-u*.
 
 **Für Fortgeschrittene**
 
-- **„Mit der Faust“** (we-egrof, בְאֶגְרֹף): Das Wort steht nur noch in Jesaja 58,4. Raschbam denkt wegen „Stein“ daneben an einen Stein oder Ziegel, den man wirft.
-- **Übersetzungen:** „*Faust*“: Septuaginta (πυγμῇ), Hirsch, Buber-Rosenzweig, HALOT, Alter, Propp, die NJPS. Ein *Werkzeug*: die Targume und die englische NEB. Propp verweist dagegen auf Jesaja 58,4: Eine Schaufel wäre dort komisch.
+- **„Mit der Faust“** (we-egrof, בְאֶגְרֹף): Das Wort steht nur noch in Jesaja 58,4. „Faust“ sagen die Septuaginta (πυγμῇ) und die meisten, ein *Werkzeug* die Targume. Propp verweist dagegen auf Jesaja 58,4: Eine Schaufel wäre dort komisch. Raschbam denkt wegen „Stein“ daneben an einen Stein oder Ziegel, den man wirft.
 
 Schlagworte: Seltenes Wort
 
@@ -276,12 +271,11 @@ Schlagworte: Seltenes Wort
 
 **Für Anfänger**
 
-- **„Er lässt ihn heilen“** (we-rappo jerappe, וְרַפֹּא יְרַפֵּא): Doppeltes Verb im Piel. Gemeint ist: Er zahlt die Heilung (HALOT). Raschi zur Stelle: den Lohn des Arztes.
+- **„Er lässt ihn heilen“** (we-rappo jerappe, וְרַפֹּא יְרַפֵּא): „Heilen“ steht doppelt. Gemeint ist: Er zahlt die Heilung. Raschi zur Stelle: den Lohn des Arztes.
 
 **Für Fortgeschrittene**
 
-- **„An seinem Stab“** (al misch'anto, עַל־מִשְׁעַנְתּוֹ): Von „sich stützen“ (שען). Wörtlich ist es ein Stock. Raschi folgt Targum Onkelos: in seiner eigenen Kraft. **Davon hängt ab, ob der Täter schon frei ist, wenn der Verletzte am Stock geht, oder erst, wenn er ihn nicht mehr braucht.**
-- **Übersetzungen:** Ein Stock: Buber-Rosenzweig („Krücke“), Alter, Propp, die NJPS. Seine „frühere Stütze“, also wie vor dem Schlag: Hirsch. Propp begründet den Stock mit Sacharja 8,4, wo ihn die Alten brauchen.
+- **„An seinem Stab“** (al misch'anto, עַל־מִשְׁעַנְתּוֹ): Von „sich stützen“ (שען). Wörtlich ist es ein Stock: Alter, Propp, die NJPS. Propp vergleicht Sacharja 8,4, wo ihn die Alten brauchen. Raschi folgt Targum Onkelos: in seiner eigenen Kraft. Ähnlich Hirsch: wie vor dem Schlag. **Davon hängt ab, ob der Täter schon frei ist, wenn der Verletzte am Stock geht, oder erst, wenn er ihn nicht mehr braucht.**
 - **„Sein Stillsitzen“** (schiwto, שִׁבְתּוֹ): Die Zeit, in der er nicht arbeiten kann. Man kann es von „sitzen“ (ישב) oder von „aufhören“ (שבת) ableiten.
 
 Schlagworte: Übersetzungsfrage
@@ -290,13 +284,13 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Mit dem Stock“** (ba-schewet, בַּשֵּׁבֶט): Der Artikel meint das übliche Gerät, wie „mit dem Pfriem“ in Vers 6 (Joüon S. 479).
+- **„Mit dem Stock“** (ba-schewet, בַּשֵּׁבֶט): „Mit *dem*“ meint das übliche Gerät, wie „mit dem Pfriem“ in Vers 6.
 - **„Unter seiner Hand“** (tachat jado, תַּחַת יָדוֹ): Er stirbt noch während oder gleich nach der Tat.
 
 **Für Fortgeschrittene**
 
-- **„Er muss gerächt werden“** (nakom jinnakem, נָקֹם יִנָּקֵם): Ein Infinitiv im Kal vor einem Verb im Nifal (Waltke S. 582). Das Subjekt ist nicht genannt: „es“ oder „er“, der Knecht. Raschi zur Stelle versteht die Todesstrafe. So steht es ausdrücklich im samaritanischen Text (siehe unten). Sarna erklärt: Das Verb meint keine Rachlust, sondern dass verletztes Recht wiederhergestellt wird.
-- **Übersetzungen:** „*Er*“, der Knecht, wird gerächt: Hirsch, Alter, Propp, die NJPS. „*Es*“, die Tat, wird gesühnt: Buber-Rosenzweig („sühngerecht“). „Er soll *gerichtet* werden“: Peschitta.
+- **„Er muss gerächt werden“** (nakom jinnakem, נָקֹם יִנָּקֵם): Raschi zur Stelle versteht die Todesstrafe. So steht es ausdrücklich im samaritanischen Text (siehe unten). Sarna erklärt: Das Verb meint keine Rachlust, sondern dass verletztes Recht wiederhergestellt wird.
+- **Übersetzungen:** „*Er*“, der Knecht, wird gerächt: Hirsch, Alter, die NJPS. „*Es*“, die Tat, wird gesühnt: Buber-Rosenzweig. Der hebräische Satz nennt das Subjekt nicht.
 
 **Für Profis**
 
@@ -315,22 +309,21 @@ Schlagworte: Recht · Verdoppeltes Verb · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er wird nicht gerächt“** (lo jukkam, לֹא יֻקַּם): Wohl ein altes Passiv des Kal (HALOT). So steht das Verb auch bei Kajin in Genesis 4,15.
+- **„Er wird nicht gerächt“** (lo jukkam, לֹא יֻקַּם): So steht das Verb auch bei Kajin in Genesis 4,15.
 - **„Denn er ist sein Geld“** (ki chaspo hu, כִּי כַסְפּוֹ הוּא): Der Satz begründet mit dem Kaufpreis. Raschi schließt daraus, dass ein nichtjüdischer Knecht gemeint ist, denn nur er ist dauernder Besitz. Raschbam hört eine Vermutung zugunsten des Herrn: Er wollte züchtigen, nicht töten.
 
 ## Exodus 21,22
 
 **Für Anfänger**
 
-- **„Wenn Männer raufen“** (jinnazu, יִנָּצוּ): Nifal mit der Bedeutung „einander“ (Merwe S. 79). In 2,13 heißen so die zwei streitenden Hebräer.
+- **„Wenn Männer raufen“** (jinnazu, יִנָּצוּ): In 2,13 heißen so die zwei streitenden Hebräer.
 
 **Für Fortgeschrittene**
 
-- **„Ihre Kinder gehen ab“** (we-jaz'u jeladeha, וְיָצְאוּ יְלָדֶיהָ): Wörtlich „ihre Kinder gehen hinaus“. Die Mehrzahl lässt die Zahl unbestimmt (Gesenius § 124o). Der samaritanische Text hat die Einzahl (siehe unten).
-- **Übersetzungen:** Eine *Fehlgeburt*: die NJPS, ähnlich Alter. „*Ihr Kind kommt heraus*“: Propp. Er denkt an eine zu frühe Geburt, die das Kind auch überleben kann. Das Verb steht oft für gewöhnliche Geburten.
+- **„Ihre Kinder gehen ab“** (we-jaz'u jeladeha, וְיָצְאוּ יְלָדֶיהָ): Wörtlich „ihre Kinder gehen hinaus“. Die Mehrzahl lässt die Zahl unbestimmt (Gesenius § 124o). Der samaritanische Text hat die Einzahl (siehe unten). Eine *Fehlgeburt* verstehen die NJPS und Alter. Propp denkt an eine zu frühe Geburt, die das Kind auch überleben kann. Das Verb steht oft für gewöhnliche Geburten.
 - **„Unglück“** (ason, אָסוֹן): Außer hier und in Vers 23 steht das Wort nur dort, wo Jaakow um Binjamin fürchtet (Genesis 42,4; 42,38; 44,29). HALOT: „tödlicher Unfall“. Der Satz sagt nicht, *wen* es trifft. Raschi und Raschbam: die Frau. Dann ist das Kind verloren und wird mit Geld ersetzt. Die Septuaginta bezieht den Satz auf das Kind: „wenn es noch nicht ausgebildet ist“ (μὴ ἐξεικονισμένον, siehe unten). **Davon hängt ab, ob erst der Tod der Frau oder schon der Tod des Kindes „Leben für Leben“ fordert.**
-- **Übersetzungen:** *Ason* ist der *Tod*: Targum Onkelos, Hirsch. „Das Ärgste“: Buber-Rosenzweig. Ein anderes „*Unglück*“ oder ein anderer „Schaden“: Alter, die NJPS. Jede „*Verletzung*“, bei der Mutter oder beim Kind: Propp.
-- **„Durch die Richter“** (bi-felilim, בִּפְלִלִים): *Pelilim* steht nur dreimal im Tanach. Meist versteht man „Richter“. Dann prüft das Gericht, was der Ehemann fordert. Sarna folgt der Septuaginta: „nach Schätzung“ (μετὰ ἀξιώματος). Auch HALOT führt diese Deutung an. Hirsch übersetzt „nach Richterausspruch“, Buber-Rosenzweig „nach Schiedspruch“, Alter „nach Berechnung“. Propp sagt unbestimmt „was recht ist“.
+- **Übersetzungen:** *Ason* ist der *Tod*: Targum Onkelos, Hirsch. Ein anderes „*Unglück*“: Alter, die NJPS. Jede „*Verletzung*“, bei der Mutter oder beim Kind: Propp.
+- **„Durch die Richter“** (bi-felilim, בִּפְלִלִים): *Pelilim* steht nur dreimal im Tanach. Meist versteht man „Richter“, so Hirsch. Dann prüft das Gericht, was der Ehemann fordert. Sarna folgt der Septuaginta: „nach Schätzung“ (μετὰ ἀξιώματος), ähnlich Alter.
 
 **Für Profis**
 
@@ -354,7 +347,7 @@ Schlagworte: Übersetzungsfrage · Seltene Wörter · Recht · Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Du* sollst geben“** (we-natatta, וְנָתַתָּה): Bisher stand die dritte Person. Jetzt ist jemand angesprochen: der Täter oder das Gericht.
-- **„Für“** (tachat, תַּחַת): Eigentlich „unter“, dann „an der Stelle von“. Das Wort nennt den Tausch (Merwe S. 378). Raschi zur Stelle berichtet einen Streit der Weisen: Heißt es wirklich „Leben“ oder dessen Geldwert? Denn der Täter wollte einen anderen treffen.
+- **„Für“** (tachat, תַּחַת): Raschi zur Stelle berichtet einen Streit der Weisen: Heißt es wirklich „Leben“ oder dessen Geldwert? Denn der Täter wollte einen anderen treffen.
 
 ## Exodus 21,24
 
@@ -374,7 +367,7 @@ Schlagworte: Übersetzungsfrage · Recht
 
 **Für Anfänger**
 
-- **„Brandwunde“** (kewijja, כְּוִיָּה): Von „brennen“ (כוה). Das Wort steht nur in diesem Vers.
+- **„Brandwunde“** (kewijja, כְּוִיָּה): In dem Wort steckt „brennen“ (כוה). Es steht nur in diesem Vers.
 - **„Wunde“** (peza, פֶּצַע) und **„Strieme“** (chabbura, חַבּוּרָה): Beide stehen auch in Lemechs Lied in Genesis 4,23.
 
 **Für Fortgeschrittene**
@@ -385,8 +378,8 @@ Schlagworte: Übersetzungsfrage · Recht
 
 **Für Anfänger**
 
-- **„Er zerstört es“** (we-schichatah, וְשִׁחֲתָהּ): Piel von „verderben“ (שחת). Die Endung „sie“ meint das Auge, denn „Auge“ ist weiblich.
-- **„Er lässt ihn frei“** (la-chofschi jeschallechennu, לַחָפְשִׁי יְשַׁלְּחֶנּוּ): Piel von „schicken“. So fordert Mosche von Pharao: „Lass mein Volk ziehen.“
+- **„Er zerstört es“** (we-schichatah, וְשִׁחֲתָהּ): In dem Wort steckt „verderben“ (שחת). Die Endung heißt „sie“, denn „Auge“ ist weiblich.
+- **„Er lässt ihn frei“** (la-chofschi jeschallechennu, לַחָפְשִׁי יְשַׁלְּחֶנּוּ): Mit demselben Verb fordert Mosche von Pharao: „Lass mein Volk ziehen.“
 
 **Für Fortgeschrittene**
 
@@ -396,25 +389,23 @@ Schlagworte: Übersetzungsfrage · Recht
 
 **Für Anfänger**
 
-- **„Er schlägt aus“** (jappil, יַפִּיל): Hifil von „fallen“ (נפל), wörtlich „fallen lassen“. „Zahn“ (schen) steht betont voran.
+- **„Er schlägt aus“** (jappil, יַפִּיל): Wörtlich „er lässt fallen“ (נפל). „Zahn“ (schen) steht betont voran.
 
 **Für Fortgeschrittene**
 
-- **Ein Unterfall mit *im*:** Der Hauptfall in Vers 26 begann mit *ki*. Der Zahn wiegt viel weniger als das Auge, die Folge ist aber wörtlich dieselbe.
+- **Zahn wie Auge:** Der Zahn wiegt viel weniger als das Auge, die Folge ist aber wörtlich dieselbe.
 
 ## Exodus 21,28
 
 **Für Anfänger**
 
 - **„Wenn ein Rind stößt“** (jiggach schor, יִגַּח שׁוֹר): *Nagach* heißt „mit den Hörnern stoßen“. *Schor* ist ein einzelnes Rind, nicht nur der Ochse.
-- **„Es muss gesteinigt werden“** (sakol jissakel, סָקוֹל יִסָּקֵל): Das doppelte Verb drückt hier das „Müssen“ aus (Joüon S. 393).
+- **„Es muss gesteinigt werden“** (sakol jissakel, סָקוֹל יִסָּקֵל): Das doppelte Verb drückt hier das „Müssen“ aus (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
-- **„Einen Mann“ mit *et*:** (et isch, אֶת־אִישׁ) Das Objektzeichen steht sonst vor einem bestimmten Nomen (siehe Karte „Das Objektzeichen et“). Hier macht es klar, wer gestoßen wird (Joüon S. 416). Ohne *et* könnte man „das Rind eines Mannes“ lesen (Gesenius § 117d).
-- **„Es wird nicht gegessen *sein Fleisch*“** (lo je'achel et besaro, לֹא יֵאָכֵל אֶת־בְּשָׂרוֹ): Trotz des Passivs steht „Fleisch“ als Objekt mit *et* (Waltke S. 382, Joüon S. 432). Man umschreibt es mit „man soll sein Fleisch nicht essen“.
+- **„Einen Mann“ mit *et*:** (et isch, אֶת־אִישׁ) Das Objektzeichen steht sonst vor einem bestimmten Nomen. Hier macht es klar, wer gestoßen wird. Ohne *et* könnte man „das Rind eines Mannes“ lesen (Gesenius § 117d).
 - **Nur das Rind?** Raschi zur Stelle: Es ist nur das häufigste Beispiel. Der samaritanische Text schreibt es ausdrücklich (siehe unten).
-- **Übersetzungen:** „*Ochse*“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „*Stier*“: Propp.
 
 **Für Profis**
 
@@ -430,15 +421,13 @@ Schlagworte: Objektzeichen · Recht · Textvarianten
 **Für Anfänger**
 
 - **„Stößig“** (naggach, נַגָּח): Der mittlere Konsonant ist verdoppelt. So bildet das Hebräische oft Wörter für jemanden, der etwas gewohnheitsmäßig tut. Ebenso *gannaw*, „Dieb“, in 22,1.
-- **„Seit gestern und vorgestern“** (mi-temol schilschom, מִתְּמֹל שִׁלְשֹׁם): Eine Redewendung: „schon seit einiger Zeit“ (HALOT). *Schilschom* gehört zu „drei“. Raschi zur Stelle hört die Zahl mit: dreimal hat es gestoßen.
+- **„Seit gestern und vorgestern“** (mi-temol schilschom, מִתְּמֹל שִׁלְשֹׁם): Eine Redewendung: „schon seit einiger Zeit“. In *schilschom* steckt „drei“. Raschi zur Stelle hört die Zahl mit: dreimal hat es gestoßen.
 
 **Für Fortgeschrittene**
 
-- **Unterfall mit *im*:** Vers 28 begann mit *ki*, dieser mit *im*. Derselbe Fall geht unter schwereren Umständen weiter (Waltke S. 637 Anm.).
-- **„Es wurde gewarnt“** (we-hu'ad, וְהוּעַד): Hofal von עוד, verwandt mit *ed*, „Zeuge“. Raschi: eine Warnung vor Zeugen.
+- **„Es wurde gewarnt“** (we-hu'ad, וְהוּעַד): Verwandt mit *ed*, „Zeuge“. Raschi: eine Warnung vor Zeugen.
 - **„Er hütet es nicht“** (we-lo jischmerennu, וְלֹא יִשְׁמְרֶנּוּ): Die Septuaginta las wohl ישמידנו: „und er *beseitigt* es nicht“ (μὴ ἀφανίσῃ αὐτόν). Siehe unten. **Davon hängt ab, ob der Besitzer das Rind einsperren oder schlachten musste.**
-- **„Auch sein Besitzer wird getötet“** (we-gam be'alaw jumat, וְגַם־בְּעָלָיו יוּמָת): Mehrzahlform, aber Verb in der Einzahl (Joüon S. 518). Raschi zur Stelle versteht: durch den Himmel, nicht durch ein Gericht. Vers 30 erlaubt ja ein Lösegeld.
-- **Übersetzungen:** „Getötet“ oder „muß sterben“: Buber-Rosenzweig, Alter, Propp, die NJPS. „*Todesschuldig*“: Hirsch. Propp bemerkt, dass das Verb hier nicht verdoppelt ist wie in Vers 12. Vielleicht lasse das andere Wege offen: „er *kann* getötet werden“.
+- **„Auch sein Besitzer wird getötet“** (we-gam be'alaw jumat, וְגַם־בְּעָלָיו יוּמָת): Raschi zur Stelle versteht: durch den Himmel, nicht durch ein Gericht. Vers 30 erlaubt ja ein Lösegeld. Hirsch sagt „*todesschuldig*“. Propp bemerkt, dass das Verb hier nicht verdoppelt ist wie in Vers 12. Vielleicht lasse das andere Wege offen: „er *kann* getötet werden“.
 
 **Für Profis**
 
@@ -454,7 +443,6 @@ Schlagworte: Hauptfall und Unterfall · Textvarianten
 **Für Anfänger**
 
 - **„Lösegeld“** (kofer, כֹּפֶר) und **„Auslösung“** (pidjon, פִּדְיֹן): *Kofer* ist die Zahlung, die eine Strafe abwendet. *Pidjon* kommt vom selben Verb wie „loskaufen lassen“ in Vers 8.
-- **„Es wird auferlegt“** (juschat, יוּשַׁת): Passiv von *schit*, „setzen, legen“. In Vers 22 stand das Verb im Aktiv.
 
 **Für Fortgeschrittene**
 
@@ -469,11 +457,6 @@ Schlagworte: Recht
 
 - **„Oder … oder“** (o … o, אוֹ־בֵן … אוֹ־בַת): Doppeltes „oder“ heißt „ob … oder“. *Ben* und *bat* sind „Sohn“ und „Tochter“. Raschi zur Stelle: Gemeint sind Kinder.
 
-**Für Fortgeschrittene**
-
-- **Das „wenn“ gilt weiter:** Am Anfang fehlt *im*. Das „wenn“ aus dem Fall davor reicht bis hierher (Joüon S. 594).
-- **Zwei Vokale:** In Vers 28 heißt es *jiggach* mit kurzem a, hier zweimal mit langem (יִגָּח). Beide Male folgt ein Einschnitt (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
-
 ## Exodus 21,32
 
 **Für Anfänger**
@@ -482,8 +465,8 @@ Schlagworte: Recht
 
 **Für Fortgeschrittene**
 
-- **„*Einen Knecht* stößt das Rind“** (im ewed jiggach ha-schor, אִם־עֶבֶד יִגַּח הַשּׁוֹר): Das Objekt steht betont ganz vorn. Es geht nun um *diesen* Menschen (Joüon S. 548).
-- **„Er gibt“** (jitten, יִתֵּן): Der Besitzer des Rindes gibt, nicht das Rind. Das Subjekt wechselt ohne Hinweis.
+- **„*Einen Knecht* stößt das Rind“** (im ewed jiggach ha-schor, אִם־עֶבֶד יִגַּח הַשּׁוֹר): Das Objekt steht betont ganz vorn. Es geht nun um *diesen* Menschen.
+- **„Er gibt“** (jitten, יִתֵּן): Der Besitzer des Rindes gibt. Das Subjekt wechselt ohne Hinweis.
 
 Schlagworte: Wortstellung
 
@@ -501,13 +484,12 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Er ersetzt“** (jeschallem, יְשַׁלֵּם): Piel von שלם, „vollständig sein“. „Zahlen“ heißt eigentlich „wieder ganz machen“. Es ist das Leitwort bis 22,14.
+- **„Er ersetzt“** (jeschallem, יְשַׁלֵּם): In dem Wort steckt „vollständig“ (שלם). „Zahlen“ heißt eigentlich „wieder ganz machen“. Es ist das Leitwort bis 22,14.
 - **„Der Herr der Grube“** (baal ha-bor, בַּעַל הַבּוֹר): Raschi und Raschbam verstehen: nicht der Eigentümer des Bodens, sondern der, der die Gefahr geschaffen hat.
 
 **Für Fortgeschrittene**
 
-- **„Das Tote gehört *ihm*“** (we-ha-met jihje lo, וְהַמֵּת יִהְיֶה־לּוֹ): Wem? Raschbam: nach dem einfachen Sinn dem Zahlenden, denn er hat das ganze Tier bezahlt. Raschi folgt den Weisen: dem Geschädigten. Der Zahlende gibt nur den Unterschied dazu. **Davon hängt ab, ob er den vollen Preis zahlt oder nur den Verlust.** Dieselbe Frage kehrt in Vers 36 wieder.
-- **Übersetzungen:** Es gehört dem *Zahlenden*: Propp, die NJPS. Es gehört dem *Geschädigten*: Hirsch. Offen: Buber-Rosenzweig, Alter.
+- **„Das Tote gehört *ihm*“** (we-ha-met jihje lo, וְהַמֵּת יִהְיֶה־לּוֹ): Wem? Raschbam: nach dem einfachen Sinn dem Zahlenden, denn er hat das ganze Tier bezahlt. So auch Propp und die NJPS. Raschi folgt den Weisen: dem Geschädigten, ebenso Hirsch. Der Zahlende gibt nur den Unterschied dazu. **Davon hängt ab, ob er den vollen Preis zahlt oder nur den Verlust.** Dieselbe Frage kehrt in Vers 36 wieder.
 
 Schlagworte: Leitwort · Recht
 
@@ -515,12 +497,11 @@ Schlagworte: Leitwort · Recht
 
 **Für Anfänger**
 
-- **„Sie teilen“** (we-chazu, וְחָצוּ; jechezun, יֶחֱצוּן): Von „halbieren“ (חצה), davon *chazi*, „Hälfte“. Die zweite Form hat die vollere Endung *-un*, wie „sie streiten“ in Vers 18.
+- **„Sie teilen“** (we-chazu, וְחָצוּ; jechezun, יֶחֱצוּן): In dem Wort steckt „Hälfte“ (chazi). Es steht zweimal, einmal für das lebende, einmal für das tote Rind.
 
 **Für Fortgeschrittene**
 
 - **Zwei Verben für „stoßen“** (jiggof, יִגֹּף): In den Versen 28 bis 32 stand *nagach*. Hier steht *nagaf*, das auch die Männer in Vers 22 tun. Nach Raschi zur Stelle umfasst es jeden Schlag, auch mit Körper, Fuß oder Zähnen.
-- **Übersetzungen:** „Stößt“: Hirsch. „Trifft“: Buber-Rosenzweig. „*Verletzt*“: Propp, die NJPS. „*Prallt zusammen* mit“: Alter.
 - **„Und auch das Tote“** (we-gam et ha-met, וְגַם אֶת־הַמֵּת): Raschi rechnet mit zwei gleich wertvollen Rindern. Dann trägt jeder den halben Schaden. Daraus lernen die Weisen die Regel für ungleiche Tiere.
 
 Schlagworte: Wortwahl
@@ -529,22 +510,22 @@ Schlagworte: Wortwahl
 
 **Für Anfänger**
 
-- **„Oder es war bekannt“** (o noda, אוֹ נוֹדַע): Nifal von „wissen“. „Oder“ führt den zweiten Fall ein, ohne ein neues „wenn“.
+- **„Oder es war bekannt“** (o noda, אוֹ נוֹדַע): In dem Wort steckt „wissen“ (ידע). Wer die Gefahr kennt, muss den ganzen Schaden ersetzen.
 - **„Rind für Rind“** (schor tachat ha-schor, שׁוֹר תַּחַת הַשּׁוֹר): Hier ist *tachat* eindeutig der Ersatz, ein Gegenstück zu Vers 24.
 
 **Für Fortgeschrittene**
 
-- **„Er hütet nicht“ oder „er *wollte* nicht hüten“?** (we-lo jischmerennu, וְלֹא יִשְׁמְרֶנּוּ) Das Imperfekt kann den Willen ausdrücken. So versteht es Waltke (S. 509). Ebenso übersetzen Buber-Rosenzweig. Hirsch, Alter, Propp und die NJPS sagen nur, dass er es nicht tat.
+- **„Er hütet nicht“ oder „er *wollte* nicht hüten“?** (we-lo jischmerennu, וְלֹא יִשְׁמְרֶנּוּ) Das Imperfekt kann den Willen ausdrücken. So Waltke (S. 509) und Buber-Rosenzweig. Hirsch, Alter und die NJPS sagen nur, dass er es nicht tat.
 
 ## Exodus 21,37
 
 **Für Anfänger**
 
-- **„Fünf Rinder … vier Schafe“** (chamischa wakar, חֲמִשָּׁה בָקָר; arba zon, אַרְבַּע־צֹאן): *Bakar* und *zon* nennen die Herde. Das einzelne Tier heißt *schor* und *se* (Gesenius § 123a). Kleinvieh umfasst Schafe und Ziegen.
+- **„Fünf Rinder … vier Schafe“** (chamischa wakar, חֲמִשָּׁה בָקָר; arba zon, אַרְבַּע־צֹאן): *Bakar* und *zon* nennen die Herde. Das einzelne Tier heißt *schor* und *se*. Kleinvieh umfasst Schafe und Ziegen.
 
 **Für Fortgeschrittene**
 
 - **Eine andere Verszählung:** In vielen Übersetzungen ist dieser Vers schon 22,1. Dann liegt jede Nummer im nächsten Kapitel um eins höher als im hebräischen Text.
-- **Hauptfall mit *ki*:** Der Diebstahl ist ein neuer Fall. Seine Unterfälle mit *im* folgen in 22,1 bis 22,3 (Waltke S. 637 Anm.).
 
 Schlagworte: Hauptfall und Unterfall
+

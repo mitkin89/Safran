@@ -4,10 +4,6 @@
 
 - **„Reichtum“** (kawod, כָּבֹד): Sonst meist „Ehre“. Die Wurzel heißt „schwer sein“. Hier ist gemeint, was einem Menschen Gewicht gibt: sein Besitz.
 - **„Hat erworben“** (assa, עָשָׂה): Eigentlich „machen“. Wie in 12,5 heißt es hier „sich verschaffen“.
-
-**Für Fortgeschrittene**
-
-- **„Von dem, was unserem Vater gehört“** (me-ascher, מֵאֲשֶׁר): „Welcher“ steht ohne Bezugswort, „das“ muss man mitdenken (Waltke S. 335).
 - **„Unserem Vater“ zweimal:** In beiden Vorwürfen stehen dieselben Worte. Die Söhne reden vom Besitz des Vaters, nicht von Jaakows Arbeit.
 
 ## Genesis 31,2
@@ -19,8 +15,9 @@
 
 **Für Fortgeschrittene**
 
-- **„Es war nicht“ oder „er war nicht“?** (enennu, אֵינֶנּוּ): Die Endung steht in der Einzahl, „Gesicht“ ist aber Mehrzahl. Sie kann also Lawan selbst meinen: „*Er* war nicht mehr mit ihm wie früher“. Der samaritanische Text hat die Mehrzahl und bezieht das Wort damit klar auf das Gesicht.
-- **Übersetzungen:** „*Er*“, also Lawan: Hirsch, Buber-Rosenzweig, Wenham. „*Es*“, also das Gesicht: Targum Onkelos, Alter. Hamilton löst das Bild auf: Lawans „Gefühle“ hatten sich geändert. Alter warnt davor. Jaakow schaut Lawan wirklich ins Gesicht und liest dort die Feindschaft.
+- **„Es war nicht“ oder „er war nicht“?** (enennu, אֵינֶנּוּ): Die Endung steht in der Einzahl, „Gesicht“ ist aber Mehrzahl.
+  - *Er, Lawan:* Hirsch, Buber-Rosenzweig, Wenham.
+  - *Es, das Gesicht:* Targum Onkelos, Alter. Jaakow schaut Lawan wirklich ins Gesicht und liest dort die Feindschaft. Auch der samaritanische Text bezieht das Wort mit seiner Mehrzahl klar auf das Gesicht.
 
 **Für Profis**
 
@@ -40,7 +37,7 @@ Schlagworte: Redewendung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Verwandtschaft“ oder „Heimat“?** (moledet, מוֹלֶדֶת): Von „gebären“. Das Wort meint die Menschen, aus denen man stammt. HALOT versteht es hier als „Verwandte“, ebenso Buber-Rosenzweig. In der Verbindung „Land der *moledet*“ in Vers 13 meint es nach HALOT das Land, aus dem man stammt. Hirsch, Alter und Hamilton sagen schon hier „Geburtsort“. Wenham sagt an beiden Stellen „Sippe“.
+- **„Verwandtschaft“ oder „Heimat“?** (moledet, מוֹלֶדֶת): Von „gebären“. „Verwandte“ verstehen hier HALOT und Buber-Rosenzweig. „Geburtsort“: Hirsch, Alter, Hamilton. In Vers 13 („Land der *moledet*“) meint das Wort auch nach HALOT das Land, aus dem man stammt. Wenham sagt an beiden Stellen „Sippe“.
 - **„Ich werde mit dir sein“** (we-ehje, וְאֶהְיֶה): Das greift die Zusage aus 28,15 auf.
 
 ## Genesis 31,4
@@ -51,44 +48,41 @@ Schlagworte: Redewendung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Auf das Feld“** (ha-sade, הַשָּׂדֶה): Das Ziel steht ohne Präposition. Nach einem Verb des Rufens versteht man „*hinaus* aufs Feld“. Dort kann niemand aus Lawans Haus zuhören.
+- **„Auf das Feld“** (ha-sade, הַשָּׂדֶה): Gemeint ist „*hinaus* aufs Feld“. Dort kann niemand aus Lawans Haus zuhören.
 
 ## Genesis 31,5
 
 **Für Anfänger**
 
-- **„Ich sehe“** (ro'e anochi, רֹאֶה אָנֹכִי): Partizip mit „ich“: Er sieht es die ganze Zeit.
+- **„Ich sehe“** (ro'e anochi, רֹאֶה אָנֹכִי): Die Form beschreibt, was andauert: Er sieht es die ganze Zeit.
 - **„Euer Vater“** (awichen, אֲבִיכֶן): Die Endung *-chen* spricht mehrere Frauen an.
 
 **Für Fortgeschrittene**
 
-- **Erst das Partizip, dann das Fürwort:** Das ist die gewöhnliche, unbetonte Reihenfolge (Joüon S. 534).
-- **„Der Gott *meines* Vaters“:** Das Subjekt steht vor dem Verb und bildet den Gegensatz zu „*euer* Vater“. Der eine ist nicht mehr mit ihm, der andere war mit ihm.
+- **„Der Gott *meines* Vaters“:** Er steht betont vorn, als Gegensatz zu „*euer* Vater“. Der eine ist nicht mehr mit ihm, der andere war mit ihm.
 
 ## Genesis 31,6
 
 **Für Anfänger**
 
 - **„Ihr“** (attena, אַתֵּנָה): Weibliche Mehrzahl, in einer langen Form. Sie kommt sonst nur im Buch Ezechiel vor.
-- **„Mit meiner ganzen Kraft“** (be-chol kochi, בְּכָל־כֹּחִי): *Koach* heißt „Kraft“.
 
 **Für Fortgeschrittene**
 
-- **„*Ihr* wisst“:** Das Fürwort wäre nicht nötig, das Verb enthält es schon (Waltke S. 296). Jaakow ruft die beiden Frauen als Zeuginnen auf.
+- **„*Ihr* wisst“:** Das „ihr“ wäre nicht nötig, das Verb enthält es schon. Jaakow ruft die beiden Frauen als Zeuginnen auf.
 
 ## Genesis 31,7
 
 **Für Anfänger**
 
-- **„Er hat mich betrogen“** (hetel bi, הֵתֶל בִּי): Ein seltenes Verb. Die betrogene Person steht mit *be-*.
-- **„Zehnmal“** (asseret monim, עֲשֶׂרֶת מֹנִים): *Monim* heißt „Male“ und steht nur hier und in Vers 41. Die Zehn kann eine runde Zahl sein. Raschi zur Stelle versteht *moneh* als „Summe“ von zehn und kommt auf hundert Änderungen. Sarna erwägt einen Anklang an ein Verb für „bedrücken“.
+- **„Er hat mich betrogen“** (hetel bi, הֵתֶל בִּי): Ein seltenes Verb. Womit Lawan betrog, sagt Jaakow gleich danach: Er änderte den Lohn.
+- **„Zehnmal“** (asseret monim, עֲשֶׂרֶת מֹנִים): *Monim* heißt „Male“ und steht nur hier und in Vers 41. Die Zehn kann eine runde Zahl sein.
 
 **Für Fortgeschrittene**
 
-- **„Betrogen, *indem* er änderte“:** Der zweite Satz erklärt den ersten. So versteht es Waltke (S. 540).
 - **„Er gab ihm nicht“** (lo netano, לֹא־נְתָנוֹ): „Geben“ mit einer Person und einem Infinitiv heißt „zulassen“: Gott ließ nicht zu, dass er mir schadet.
 - **„Gott“:** Der samaritanische Text hat hier und in den Versen 9 und 16 „der EWIGE“.
-- **Übersetzungen:** „Zehnmal“: Buber-Rosenzweig, Alter, Wenham, Hamilton. „Immer wieder“: die NJPS und die NAB, weil sie die Zehn für eine runde Zahl halten. „In zehn *Bestimmungen*“: Hirsch.
+- **Übersetzungen zu „monim“:** „Immer wieder“: die NJPS, weil sie die Zehn für eine runde Zahl hält. „In zehn *Bestimmungen*“: Hirsch. Raschi zur Stelle versteht *moneh* als „Summe“ von zehn und kommt auf hundert Änderungen. Sarna erwägt einen Anklang an ein Verb für „bedrücken“.
 
 Schlagworte: Seltene Wörter · Textvarianten
 
@@ -101,20 +95,19 @@ Schlagworte: Seltene Wörter · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Sooft er so sagte“** (im ko jomar, אִם־כֹּה יֹאמַר): „Wenn“ mit Imperfekt meint hier etwas, das sich in der Vergangenheit wiederholte (Gesenius § 159r). Der Lohn wechselte also mehrmals.
-- **„Gesprenkelte *wird* sein“** (jihje, יִהְיֶה): „Gesprenkelte“ ist Mehrzahl, das Verb Einzahl. Es richtet sich nach dem folgenden Wort „dein Lohn“ (Gesenius § 145u).
 
 ## Genesis 31,9
 
 **Für Anfänger**
 
-- **„Er entriss“** (wajazzel, וַיַּצֵּל): Hifil von נצל. Dasselbe Verb heißt oft „retten“: jemanden aus einer Gewalt herausreißen. Sarna hört hier die Sprache der Verträge: Das Vieh geht rechtsgültig an Jaakow über. Im Hebräischen hat das Verb diesen Sinn sonst nicht, wohl aber in aramäischen Urkunden.
-- **Übersetzungen:** „Gott *rettete*“ das Vieh: Hirsch, Buber-Rosenzweig, Wenham, ähnlich Hamilton. „Er *holte* es *zurück*“: Alter. „Er sonderte ab“: Targum Onkelos. „Er nahm weg“: die NJPS und HALOT. HALOT zeigt, dass das Paar „wegnehmen und geben“ auch im Aramäischen und Akkadischen vorkommt.
+- **„Er entriss“** (wajazzel, וַיַּצֵּל): Dasselbe Verb heißt oft „retten“: jemanden aus einer Gewalt herausreißen.
 
 **Für Fortgeschrittene**
 
-- **„Euer Vater“ mit männlicher Endung** (awichem, אֲבִיכֶם): Jaakow spricht zu zwei Frauen. In den Versen 5 bis 7 steht richtig *-chen*, hier *-chem*. Solche Wechsel von *n* zu *m* kommen öfter vor (Joüon S. 516). Der samaritanische Text hat auch hier die weibliche Form. Die Masora hält fest, dass die männliche Form nur hier für Frauen geschrieben ist (Vatikan, hebr. Hs. 14).
+- **„Euer Vater“ mit männlicher Endung** (awichem, אֲבִיכֶם): Jaakow spricht zu zwei Frauen. In den Versen 5 bis 7 steht richtig *-chen*, hier *-chem*. Solche Wechsel kommen öfter vor (Joüon S. 516). Die Masora hält fest, dass die männliche Form nur hier für Frauen geschrieben ist (Vatikan, hebr. Hs. 14).
+- **Übersetzungen:** „Gott *rettete*“ das Vieh: Hirsch, Buber-Rosenzweig, Wenham. „Er *nahm weg*“: die NJPS, HALOT. Sarna hört die Sprache der Verträge: Das Vieh geht rechtsgültig an Jaakow über. Diesen Sinn hat das Verb sonst nur in aramäischen Urkunden.
 
-Schlagworte: Kongruenz · Textvarianten
+Schlagworte: Kongruenz
 
 ## Genesis 31,10
 
@@ -126,7 +119,6 @@ Schlagworte: Kongruenz · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Die auf das Kleinvieh stiegen“** (ha-olim, הָעֹלִים): „Hinaufsteigen auf“ ist hier das Bespringen der Tiere.
-- **„Gestreift, gesprenkelt“ ohne Artikel:** „Die Böcke“ hat den Artikel, die Farben haben ihn nicht. Sie sind also keine bloßen Beiwörter, sondern die Aussage: Die Böcke *waren* gestreift.
 
 ## Genesis 31,11
 
@@ -143,25 +135,22 @@ Schlagworte: Kongruenz · Textvarianten
 
 **Für Anfänger**
 
-- **„Heb doch auf“** (sa na, שָׂא נָא): Befehlsform von „heben“ (nasa, נשׂא). Das Nun ist weggefallen.
-- **„Dir“** (lach, לָּךְ): Sieht weiblich aus, meint aber Jaakow.
+- **„Heb doch auf“** (sa na, שָׂא נָא): „Heb deine Augen auf und sieh.“ So beginnt oft ein wichtiger Blick.
 
 **Für Fortgeschrittene**
 
-- **„Was Lawan dir *antut*“** (osse, עֹשֶׂה): Partizip. Das Unrecht dauert noch an.
-- **Der Grund kommt nach dem Bild:** „Denn ich habe gesehen“ erklärt, warum gerade diese Tiere sich vermehren. „Sehen“ verbindet beides: Jaakow soll sehen, Gott hat gesehen.
+- **Der Grund kommt nach dem Bild** (ra'iti, רָאִיתִי): „Denn ich habe gesehen“ erklärt, warum gerade diese Tiere sich vermehren. Jaakow soll sehen, Gott hat gesehen.
 
 ## Genesis 31,13
 
 **Für Anfänger**
 
 - **„Den du gesalbt hast“** (maschachta, מָשַׁחְתָּ): Mit Öl begossen. In 28,18 steht dafür „gießen“.
-- **„Gelübde“** (neder, נֶדֶר): Verb und Nomen haben dieselbe Wurzel: „ein Gelübde geloben“.
+- **„Gelübde“** (neder, נֶדֶר): Hebräisch wie deutsch klingen Verb und Gegenstand zusammen: „ein Gelübde geloben“. Gemeint ist 28,20.
 
 **Für Fortgeschrittene**
 
-- **„*Der* Gott Bet-El“** (ha-el bet-el, הָאֵל בֵּית־אֵל): Vor einem Namen sollte „Gott“ in der verbundenen Form ohne Artikel stehen. Raschi zur Stelle hält den Artikel für überzählig und liest „der Gott *von* Bet-El“. So übersetzen auch Hirsch, Wenham und Hamilton. Alte Übersetzungen haben hier einen längeren Satz (siehe unten).
-- **„Jetzt“** (atta, עַתָּה): Vor einem Befehl ist es keine bloße Zeitangabe, sondern treibt an: „Nun auf!“
+- **„*Der* Gott Bet-El“** (ha-el bet-el, הָאֵל בֵּית־אֵל): Vor einem Namen sollte „Gott“ hier keinen Artikel haben. Raschi zur Stelle hält ihn für überzählig und liest „der Gott *von* Bet-El“, ebenso Hirsch, Wenham und Hamilton. Alte Übersetzungen haben hier einen längeren Satz (siehe unten).
 
 **Für Profis**
 
@@ -180,20 +169,19 @@ Schlagworte: Artikel · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Es antwortete Rachel und Lea, und sie sagten“:** Das erste Verb steht in der Einzahl (watta'an, וַתַּעַן), das zweite in der Mehrzahl (wattomarna, וַתֹּאמַרְנָה). Vor zwei Subjekten kann das Verb sich nach dem ersten richten (Gesenius § 146g, Merwe S. 289).
-- **„Haben wir *noch*?“** (ha-od, הַעוֹד): „Noch“ ist nach vorn gezogen. Die Frage erwartet ein Nein.
-- **Übersetzungen:** Zwei Dinge, „Anteil *und* Erbe“: Hirsch, Buber-Rosenzweig. *Eine* Sache, „ein Anteil *am* Erbe“: Alter und die NJPS. Hamilton zieht beides zu einem Wort zusammen: „Erbteil“.
+- **„Es antwortete Rachel und Lea, und sie sagten“** (watta'an, וַתַּעַן): Das erste Verb steht in der Einzahl und richtet sich nach Rachel, der zuerst genannten (Gesenius § 146g).
+- **Übersetzungen:** Zwei Dinge, „Anteil *und* Erbe“: Hirsch, Buber-Rosenzweig. *Eine* Sache, „ein Anteil *am* Erbe“: Alter, Hamilton, die NJPS.
 
 ## Genesis 31,15
 
 **Für Anfänger**
 
 - **„Fremde“** (nochrijot, נָכְרִיּוֹת): Frauen, die nicht zur Familie gehören.
-- **„Unser Geld“** (kaspenu, כַּסְפֵּנוּ): Gemeint ist das Geld, das für uns gezahlt wurde, nicht ihr eigenes Erspartes. HALOT vergleicht eine akkadische Wendung aus Nusi: „das Geld *essen*“ für „es verbrauchen“.
+- **„Unser Geld“** (kaspenu, כַּסְפֵּנוּ): Gemeint ist das Geld, das für uns gezahlt wurde, nicht ihr eigenes Erspartes.
 
 **Für Fortgeschrittene**
 
-- **„Und hat sogar aufgegessen“** (gam achol, גַּם־אָכוֹל): Das doppelte Verb mit *gam* steigert: erst verkauft, dann auch noch das Geld verbraucht (Joüon S. 395).
+- **„Und hat sogar aufgegessen“** (gam achol, גַּם־אָכוֹל): Das doppelte Verb mit *gam* steigert: erst verkauft, dann auch noch das Geld verbraucht (Joüon S. 395). HALOT vergleicht eine akkadische Wendung aus Nusi: „das Geld *essen*“ für „es verbrauchen“.
 - **„*Von* ihm“ oder „*für* ihn“?** (lo, לוֹ): Oft versteht man „von ihm als Fremde angesehen“ (Waltke S. 210). Joüon erwägt in einer Anmerkung auch: „Wir erschienen ihm als Fremde“ (S. 455).
 
 ## Genesis 31,16
@@ -201,13 +189,11 @@ Schlagworte: Artikel · Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Reichtum“** (oscher, עֹשֶׁר): Das eindeutige Wort für „Reichtum“, anders als *kawod* in Vers 1.
-- **„Uns gehört er“** (lanu hu, לָנוּ הוּא): Hebräisch kommt ohne ein Verb für „gehören“ aus.
+- **„Uns gehört er“** (lanu hu, לָנוּ הוּא): Wörtlich nur „uns er“. In Vers 43 sagt Lawan vom selben Besitz: „*Mir* gehört es“.
 
 **Für Fortgeschrittene**
 
-- **„Denn“ oder „vielmehr“?** (ki, כִּי): Nach der Klage in Vers 15 kann *ki* einen Gegensatz einleiten: „Nein, der ganze Reichtum gehört uns“.
-- **Übersetzungen:** „Denn“: Hirsch, Alter, Wenham. „Ja“: Buber-Rosenzweig. „Nein, im Gegenteil“: HALOT.
-- **„Der ganze Reichtum … uns *er*“:** Das Fürwort nimmt das lange Subjekt am Ende noch einmal auf (Waltke S. 298).
+- **„Denn“ oder „vielmehr“?** (ki, כִּי): „Denn“: Hirsch, Alter, Wenham. „Nein, im Gegenteil“: HALOT. Nach der Klage in Vers 15 kann *ki* einen Gegensatz einleiten.
 
 ## Genesis 31,17
 
@@ -218,14 +204,12 @@ Schlagworte: Artikel · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **Erst die Söhne, dann die Frauen:** Im samaritanischen Text und in der Septuaginta ist die Reihenfolge umgekehrt.
-- **„Er stand auf“:** Das folgt genau dem Befehl „steh auf“ (kum) aus Vers 13. Oft dient dieses Verb nur dazu, eine neue Handlung einzuleiten.
 
 ## Genesis 31,18
 
 **Für Anfänger**
 
 - **„Er trieb“** (wajinhag, וַיִּנְהַג): Das übliche Wort für das Treiben von Vieh. In Vers 26 benutzt Lawan dasselbe Verb für seine Töchter.
-- **„In das Land Kenaan“** (arza, אַרְצָה): Mit Richtungsendung (siehe Karte „Die Richtungsendung -a“).
 
 **Für Fortgeschrittene**
 
@@ -249,10 +233,8 @@ Schlagworte: Wiederholung · Leitwort · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Lawan aber *war gegangen*“:** Das Subjekt steht vor dem Verb. Der Satz gibt den Hintergrund: Lawan war schon fort (Joüon S. 405).
-- **Woher kommt das Wort „Terafim“?** HALOT lässt es offen. Es nennt die Wurzel „heilen“ (רפא) und ein hethitisch-hurritisches Wort für „Geist, Dämon“. Als Gestalt kommen eine Figur oder eine Maske in Frage. Für unser Kapitel zieht HALOT die Figur vor, weil Lawan in Vers 30 „meine Götter“ sagt.
-- **Übersetzungen:** „*Götzen*“: Hirsch, ähnlich die Septuaginta (τὰ εἴδωλα), die Peschitta und die NJPS („Hausgötzen“). „*Bilder*“: Targum Onkelos. „Wunschlarven“, also Masken: Buber-Rosenzweig. „*Hausgötter*“: Alter, Hamilton, die NRSV und die REB. Wenham lässt das hebräische Wort stehen.
-- **„Scheren“** (ligsos, לִגְזֹז): Die beiden gleichen Buchstaben bleiben getrennt. In 38,13 steht die kürzere Form *lagos* (Gesenius § 67cc).
+- **Woher kommt das Wort „Terafim“?** HALOT lässt es offen. Es nennt die Wurzel „heilen“ (רפא) und ein hethitisch-hurritisches Wort für „Geist, Dämon“. An eine Figur denkt es hier, weil Lawan in Vers 30 „meine Götter“ sagt.
+- **Übersetzungen:** „*Götzen*“: Septuaginta (τὰ εἴδωλα), Hirsch, die NJPS („Hausgötzen“). „*Bilder*“: Targum Onkelos. „Wunschlarven“, also Masken: Buber-Rosenzweig. „*Hausgötter*“: Alter, Hamilton.
 - **Onkelos schont Rachel:** Er schreibt nicht „sie stahl“, sondern „sie *nahm*“. Hamilton erklärt das mit der Achtung vor der Stammmutter.
 
 Schlagworte: Leitwort · Hintergrundsatz
@@ -262,13 +244,11 @@ Schlagworte: Leitwort · Hintergrundsatz
 **Für Anfänger**
 
 - **„Er stahl das Herz“** (wajignow et lew, וַיִּגְנֹב … אֶת־לֵב): Das Herz ist Sitz des Verstandes. Die Wendung heißt „täuschen“, nicht „Liebe gewinnen“.
-- **„Fliehend“** (boreach, בֹרֵחַ): Partizip: Er ist gerade dabei zu fliehen.
+- **Zwei Diebstähle nebeneinander:** Rachel stiehlt die Terafim, Jaakow das Herz. *Lew lawan* ist außerdem ein Gleichklang.
 
 **Für Fortgeschrittene**
 
-- **Zwei Diebstähle nebeneinander:** Rachel stiehlt die Terafim, Jaakow das Herz. *Lew lawan* ist außerdem ein Gleichklang.
-- **„Weil er ihm nicht sagte“** (al beli, עַל־בְּלִי): *Beli* für „nicht“ ist in der Prosa ganz ungewöhnlich (Joüon S. 572). Der Satz sagt, worin die Täuschung besteht (Waltke S. 645, Merwe S. 461).
-- **Übersetzungen:** Das Wort *ki* (כִּי) nennt, was er verschwieg, „*dass* er floh“: Buber-Rosenzweig, Alter, Wenham, HALOT. Es nennt den Grund für das Schweigen, „*denn* er floh“: Hirsch.
+- **„Weil er ihm nicht sagte“** (al beli, עַל־בְּלִי): Der Satz sagt, worin die Täuschung besteht (Waltke S. 645). Verschwiegen hat er, „*dass* er floh“: Buber-Rosenzweig, Alter, Wenham, HALOT. Hirsch hört den Grund des Schweigens: „*denn* er floh“.
 
 Schlagworte: Wortspiel · Verneinung
 
@@ -281,40 +261,31 @@ Schlagworte: Wortspiel · Verneinung
 
 **Für Fortgeschrittene**
 
-- **„Zum Gebirge Gilad“** (har ha-gil'ad, הַר הַגִּלְעָד): Das Ziel steht ohne Präposition. Der Name wird in Vers 47 gedeutet, hier steht er schon vorher.
+- **„Gilad“** (har ha-gil'ad, הַר הַגִּלְעָד): Der Name wird erst in Vers 47 gedeutet, hier steht er schon vorher.
 
 ## Genesis 31,22
 
 **Für Anfänger**
 
-- **„Es wurde gemeldet“** (wajuggad, וַיֻּגַּד): Passiv zu *higgid*, „melden, sagen“.
-
-**Für Fortgeschrittene**
-
-- **Dasselbe Verb wie in Vers 20:** Jaakow hatte nicht *gesagt*, dass er flieht. Jetzt *wird es gesagt*. Von wem, bleibt offen.
-- **„Dass er geflohen war“** (ki warach, כִּי בָרַח): In Vers 20 Partizip, „fliehend“, hier Perfekt. Die Flucht ist geschehen.
+- **„Es wurde gemeldet“** (wajuggad, וַיֻּגַּד): Dasselbe Verb wie in Vers 20. Jaakow hatte nicht *gesagt*, dass er flieht. Jetzt *wird es gesagt*. Von wem, bleibt offen.
 
 ## Genesis 31,23
 
 **Für Anfänger**
 
 - **„Seine Brüder“** (echaw, אֶחָיו): Hier die Männer der Verwandtschaft, wie in 13,8 oder 29,12.
-- **„Er holte ihn ein“** (wajadbek, וַיַּדְבֵּק): Hifil von „haften“: Er kam ganz dicht an ihn heran.
-
-**Für Fortgeschrittene**
-
-- **„Einen Weg von sieben Tagen“** (derech, דֶּרֶךְ): Eine Maßangabe ohne Präposition. Sie sagt, *wie weit* er ihm nachjagte (Joüon S. 430).
+- **„Er holte ihn ein“** (wajadbek, וַיַּדְבֵּק): In dem Wort steckt „haften, kleben“ (דבק). Er kam ganz dicht an ihn heran.
 
 ## Genesis 31,24
 
 **Für Anfänger**
 
-- **„Hüte dich“** (hischamer lecha, הִשָּׁמֶר לְךָ): Nifal von „hüten“, also „sich hüten“. Danach nennt *pen*, was nicht geschehen soll.
+- **„Hüte dich“** (hischamer lecha, הִשָּׁמֶר לְךָ): Von „hüten“. Danach nennt *pen*, „dass nicht“, was nicht geschehen soll.
 
 **Für Fortgeschrittene**
 
 - **„Vom Guten bis zum Bösen“** (mi-tow ad ra, מִטּוֹב עַד־רָע): Oft stehen zwei Gegensätze für das Ganze, hier also „gar nichts“. Ähnlich sprach Lawan selbst in 24,50: „weder Böses noch Gutes“. Man kann aber auch eine Richtung hören: *vom* Guten *zum* Bösen übergehen.
-- **Übersetzungen:** „Weder Gutes noch Böses“ reden: Alter, HALOT, ähnlich Hirsch. „Vom Guten weg *zum* Bösen hin“: Buber-Rosenzweig. Nichts gegen ihn *unternehmen*: die NJPS. Ihm nichts Böses *androhen*: Hamilton. Seine Begründung: Schweigen muss Lawan nicht, er darf nur nicht gegen Jaakow vorgehen. Die Septuaginta lässt das Gute weg und sagt nur „Böses“ (πονηρά). **Davon hängt ab, ob Lawan ganz schweigen soll oder nur nicht feindlich werden darf.**
+- **Übersetzungen:** „Weder Gutes noch Böses“ reden: HALOT, Alter. „Vom Guten weg *zum* Bösen hin“: Buber-Rosenzweig. Nichts gegen ihn *unternehmen*: Hamilton, die NJPS. Die Septuaginta sagt nur „Böses“ (πονηρά). **Davon hängt ab, ob Lawan ganz schweigen soll oder nur nicht feindlich werden darf.**
 - **Wie wörtlich ist das gemeint?** Lawan redet danach sehr viel. Er versteht das Verbot offenbar so, dass er Jaakow nichts antun darf (Vers 29).
 
 Schlagworte: Redewendung · Gegensatzpaar
@@ -327,8 +298,9 @@ Schlagworte: Redewendung · Gegensatzpaar
 
 **Für Fortgeschrittene**
 
-- **Zweimal *et*, zweimal anders:** Bei Jaakow ist es das Objektzeichen: „er schlug *sein Zelt* auf“ (et oholo, אֶת־אָהֳלוֹ). Bei Lawan heißt es „mit“: „*mit* seinen Brüdern“ (et echaw, אֶת־אֶחָיו). „Zelt“ muss man dort ergänzen.
-- **Übersetzungen:** „*Mit* seinen Brüdern“: Buber-Rosenzweig, Alter, Wenham, Hamilton. Hirsch und der Targum Onkelos sehen auch hier das Objektzeichen: Lawan stellte *seine Leute* dort auf. Manche Forscher möchten „sein Zelt“ lesen. Dafür gibt es keinen Textzeugen (Wenham).
+- **Zweimal *et*, zweimal anders?** Bei Jaakow ist es das Objektzeichen: „er schlug *sein Zelt* auf“ (et oholo, אֶת־אָהֳלוֹ).
+  - *Bei Lawan heißt es „mit“:* „*mit* seinen Brüdern“ (et echaw, אֶת־אֶחָיו), so Buber-Rosenzweig, Alter, Wenham. „Zelt“ muss man ergänzen.
+  - *Auch dort das Objektzeichen:* Lawan stellte *seine Leute* dort auf (Targum Onkelos, Hirsch).
 - **Zwei Lager:** Beide Male steht der Name vor dem Verb. So stellt der Satz die Männer einander gegenüber.
 
 Schlagworte: et · Gegenüberstellung
@@ -342,8 +314,7 @@ Schlagworte: et · Gegenüberstellung
 
 **Für Fortgeschrittene**
 
-- **„Was hast du getan? *Und* du stahlst …“:** Die Erzählform führt hier nicht weiter, sondern erklärt: „Was hast du getan, dass du mich getäuscht hast?“ (Joüon S. 364, Waltke S. 552).
-- **„Du triebst fort“** (wattenaheg, וַתְּנַהֵג): Piel des Verbs aus Vers 18. Dort trieb Jaakow das Vieh, hier in Lawans Rede die Töchter.
+- **„Du triebst fort“** (wattenaheg, וַתְּנַהֵג): Das Verb aus Vers 18. Dort trieb Jaakow das Vieh, hier in Lawans Rede die Töchter.
 
 ## Genesis 31,27
 
@@ -353,24 +324,21 @@ Schlagworte: et · Gegenüberstellung
 
 **Für Fortgeschrittene**
 
-- **„Du verstecktest dich zu fliehen“** (nachbeta liwroach, נַחְבֵּאתָ לִבְרֹחַ): Das erste Verb übersetzt man als Umstand: „*heimlich* fliehen“.
-- **„Du hast *mich* bestohlen“** (oti, אֹתִי): Das „Herz“ fehlt. Sprachlich kann es heißen „mich getäuscht“, so HALOT, oder „mich bestohlen“.
-- **Übersetzungen:** „Mich bestohlen“: Hirsch, Hamilton. „Mich getäuscht“: Alter, Wenham, die NJPS. *Heimlich* gegen mich gehandelt: Buber-Rosenzweig („verstohlen“). „*Dich* mir weggestohlen“: die Peschitta.
-- **„So dass ich dich begleitet hätte“** (wa'aschallechacha, וָאֲשַׁלֵּחֲךָ): Die Erzählform nennt hier die Folge, die ausblieb (Joüon S. 363).
+- **„Du verstecktest dich zu fliehen“** (nachbeta liwroach, נַחְבֵּאתָ לִבְרֹחַ): Auf Deutsch: „*heimlich* fliehen“.
+- **„Du hast *mich* bestohlen“** (oti, אֹתִי): Das „Herz“ aus Vers 20 fehlt. „Mich bestohlen“: Hirsch, Hamilton. „Mich getäuscht“: HALOT, Alter, Wenham. „*Dich* mir weggestohlen“: die Peschitta.
 
 ## Genesis 31,28
 
 **Für Anfänger**
 
-- **„Zu küssen“** (lenaschek, לְנַשֵּׁק): Piel. Es passt dazu, dass viele Menschen geküsst werden (Joüon S. 144 Anm.).
+- **„Zu küssen“** (lenaschek, לְנַשֵּׁק): Lawan beklagt den verweigerten Abschiedskuss. In 32,1 holt er ihn nach.
 - **„Meine Söhne“** (banai, בָנַי): Das Wort meint auch Enkel.
 
 **Für Fortgeschrittene**
 
-- **„Du hast töricht gehandelt“** (hiskalta asso, הִסְכַּלְתָּ עֲשׂוֹ): Wörtlich „du hast das Tun töricht gemacht“. Der Infinitiv steht ohne *le-* als Objekt (Joüon S. 406).
-- **Eine seltene Form:** *Asso* endet auf *-o* statt wie gewöhnlich auf *-ot* (Gesenius § 75n). Die Masora zählt sie viermal: dreimal mit He am Ende geschrieben (wie in 50,20) und nur hier mit Waw (London, Add. Ms. 15282).
+- **Eine seltene Form** (asso, עֲשׂוֹ): „Das Tun“ endet auf *-o* statt wie gewöhnlich auf *-ot* (Gesenius § 75n). Die Masora zählt sie viermal: dreimal mit He am Ende geschrieben (wie in 50,20) und nur hier mit Waw (London, Add. Ms. 15282).
 
-Schlagworte: Infinitiv · Seltene Formen
+Schlagworte: Seltene Formen
 
 ## Genesis 31,29
 
@@ -381,14 +349,13 @@ Schlagworte: Infinitiv · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„*Euch* Böses zu tun … der Gott *eures* Vaters“:** Lawan wechselt in die Mehrzahl und meint alle, die bei Jaakow sind. Der samaritanische Text hat beide Male die Einzahl: „mit dir“, „deines Vaters“.
-- **Subjekt vorn:** „Der Gott eures Vaters“ steht vor dem Verb. Das ist auffällig oft so, wenn von Gottes Erscheinen erzählt wird (Joüon S. 547).
+- **„*Euch* Böses zu tun … der Gott *eures* Vaters“:** Lawan wechselt in die Mehrzahl und meint alle, die bei Jaakow sind.
 
 ## Genesis 31,30
 
 **Für Anfänger**
 
-- **„Du hast dich gesehnt“** (nichsof nichsafta, נִכְסֹף נִכְסַפְתָּה): Doppeltes Verb: „so sehr gesehnt“. Auch „gegangen“ steht doppelt (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„Du hast dich gesehnt“** (nichsof nichsafta, נִכְסֹף נִכְסַפְתָּה): Das Verb steht doppelt: „so sehr gesehnt“. Auch „gegangen“ steht doppelt (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
@@ -404,7 +371,6 @@ Schlagworte: Infinitiv · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Dass du nur nicht raubst“** (pen, פֶּן): Der Satz gibt seinen Gedanken von damals wörtlich wieder (Merwe S. 469).
 - **Antwort auf die erste Frage:** Jaakow erklärt zuerst die heimliche Flucht aus Vers 27. Die Frage nach den Göttern folgt in Vers 32.
 
 ## Genesis 31,32
@@ -412,12 +378,10 @@ Schlagworte: Infinitiv · Seltene Formen
 **Für Anfänger**
 
 - **„Der soll nicht leben“** (lo jichje, לֹא יִחְיֶה): Jaakow spricht ein Todesurteil aus und weiß nicht, wen es trifft.
-- **„Sieh dir an“** (hakker lecha, הַכֶּר־לְךָ): Hifil von נכר, „genau ansehen, erkennen“.
 
 **Für Fortgeschrittene**
 
-- **„Bei wem du findest“** (im ascher, עִם אֲשֶׁר): Die Präposition steht vor „welcher“, gehört aber in den Nebensatz. Das ist sehr ungewöhnlich (Gesenius § 138f, Joüon S. 563). In 44,9 steht die gewöhnliche Form.
-- **„Dass Rachel sie *gestohlen hatte*“** (genawatam, גְּנָבָתַם): Das Perfekt meint etwas, das vor der Erzählzeit liegt (Joüon S. 333, Waltke S. 490, Merwe S. 157). Der Leser weiß mehr als Jaakow.
+- **„Dass Rachel sie *gestohlen hatte*“** (genawatam, גְּנָבָתַם): Der Erzähler blickt zurück. Der Leser weiß mehr als Jaakow.
 - **Ein entschärfter Satz:** Targum Onkelos übersetzt: „*Der Ort*, an dem du deine Götter findest, soll nicht bestehen.“ Hamilton versteht den Grund: So spricht Jaakow kein Todesurteil über Rachel aus.
 
 Schlagworte: Vorzeitigkeit · Relativsatz
@@ -426,7 +390,7 @@ Schlagworte: Vorzeitigkeit · Relativsatz
 
 **Für Anfänger**
 
-- **„Die beiden Mägde“** (schte ha-amahot, שְׁתֵּי הָאֲמָהֹת): Bilha und Silpa. *Ama* bedeutet ungefähr dasselbe wie *schifcha*. Dieses Wort hat hier der samaritanische Text.
+- **„Die beiden Mägde“** (schte ha-amahot, שְׁתֵּי הָאֲמָהֹת): Bilha und Silpa.
 
 **Für Fortgeschrittene**
 
@@ -437,13 +401,13 @@ Schlagworte: Vorzeitigkeit · Relativsatz
 
 **Für Anfänger**
 
-- **„Kamelsattel“** (kar ha-gamal, כַר הַגָּמָל): Mit dieser Bedeutung steht *kar* nur hier. HALOT übersetzt „Satteltasche“ und vergleicht ein arabisches Wort für den Kamelsattel. Ebenso Wenham. Hirsch und Alter denken an ein Kissen, Buber-Rosenzweig an einen Korb am Sattel.
+- **„Kamelsattel“** (kar ha-gamal, כַר הַגָּמָל): Mit dieser Bedeutung steht *kar* nur hier.
 - **„Er betastete“** (wajemaschesch, וַיְמַשֵּׁשׁ): Dasselbe Verb, mit dem Jaakow in 27,12 fürchtet, sein Vater könnte ihn betasten.
 
 **Für Fortgeschrittene**
 
-- **„Rachel aber *hatte genommen*“:** Das Subjekt steht vor dem Verb. Damit geht die Erzählung einen Schritt zurück (Joüon S. 362, Waltke S. 556).
-- **„Sie legte *sie* … setzte sich auf *sie*“:** Die Terafim werden als Mehrzahl behandelt, auch in den Endungen (Gesenius § 124s).
+- **Übersetzungen zu „kar“:** „Satteltasche“: HALOT, nach einem arabischen Wort für den Kamelsattel, ebenso Wenham. Ein Kissen: Hirsch, Alter. Ein Korb am Sattel: Buber-Rosenzweig.
+- **„Sie legte *sie* … setzte sich auf *sie*“:** Die Terafim werden als Mehrzahl behandelt (Gesenius § 124s).
 
 ## Genesis 31,35
 
@@ -454,7 +418,6 @@ Schlagworte: Vorzeitigkeit · Relativsatz
 
 **Für Fortgeschrittene**
 
-- **„Es werde nicht heiß in den Augen“** (al jichar, אַל־יִחַר): Unpersönlich: „Zürne nicht“. Die Verneinung *al* mit der Wunschform bittet.
 - **„Aufstehen *vor* dir“** (kum mi-panecha, קוּם מִפָּנֶיךָ): Vor Älteren aufzustehen ist ein Zeichen der Achtung, vgl. Levitikus 19,32. Rachel entschuldigt sich, dass sie es unterlässt.
 
 Schlagworte: Umschreibung · Höflichkeit
@@ -463,25 +426,23 @@ Schlagworte: Umschreibung · Höflichkeit
 
 **Für Anfänger**
 
-- **„Er stritt“** (wajarew, וַיָּרֶב): Von ריב, einem Wort für Streit und Rechtsstreit.
+- **„Er stritt“** (wajarew, וַיָּרֶב): Ein Wort für Streit und Rechtsstreit.
 - **„Vergehen … Sünde“** (pesche, chattat, פֶּשַׁע, חַטָּאת): Zwei Wörter für Schuld. Jaakow fragt wie ein Angeklagter.
 
 **Für Fortgeschrittene**
 
 - **„Du hast mir hitzig nachgejagt“** (dalakta, דָלַקְתָּ): Das Verb heißt auch „brennen“. HALOT führt „brennen“ und „hitzig verfolgen“ unter einem Wort, nennt aber auch die Meinung, es seien zwei verschiedene. In Vers 23 stand das gewöhnliche Wort für „verfolgen“.
-- **„*Dass* du mir nachgejagt bist“** (ki, כִּי): Nach einer Frage nennt *ki* die Folge: „Was habe ich getan, dass …?“
 
 ## Genesis 31,37
 
 **Für Anfänger**
 
 - **„Leg es hierher“** (sim ko, שִׂים כֹּה): *Ko* heißt sonst „so“, hier „hier“.
-- **„Sie sollen entscheiden“** (wejochichu, וְיוֹכִיחוּ): Hifil von יכח. Mit „zwischen“ heißt es „zwischen zweien entscheiden, schlichten“.
+- **„Sie sollen entscheiden“** (wejochichu, וְיוֹכִיחוּ): „Zwischen zweien entscheiden“, also schlichten. Das Verb kehrt in Vers 42 zurück. Dort ist Gott der Richter.
 
 **Für Fortgeschrittene**
 
 - **„*Meine* Geräte … Geräte *deines* Hauses“:** Dasselbe Wort (kelim) mit zwei Besitzern. Genau darum geht der Streit.
-- **„Meine Brüder und deine Brüder“:** Beide Seiten sollen urteilen. Das Verb kehrt in Vers 42 zurück. Dort ist Gott der Richter.
 
 Schlagworte: Rechtssprache · Leitwort
 
@@ -494,8 +455,8 @@ Schlagworte: Rechtssprache · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Sie hatten keine Fehlgeburt“** (schikkelu, שִׁכֵּלוּ): Piel. Die Wurzel meint sonst den Verlust von Kindern.
-- **Objekt vorn, ohne *et*:** „Die Widder deiner Herde aß ich nicht.“ Das Objekt ist bestimmt, das Objektzeichen fehlt trotzdem (Joüon S. 416 Anm.). Das Verb (achalti, אָכָלְתִּי) hat am Versende ein langes a. Die Masora stellt ihm Nehemia 5,14 gegenüber: Dort endet der Vers mit denselben Wörtern „aß ich nicht“, das kurze a aber bleibt (Berlin, Ms. or. quart. 9).
+- **„Sie hatten keine Fehlgeburt“** (schikkelu, שִׁכֵּלוּ): Die Wurzel meint sonst den Verlust von Kindern.
+- **„Ich aß nicht“** (achalti, אָכָלְתִּי): Das Verb hat am Versende ein langes a. Die Masora stellt ihm Nehemia 5,14 gegenüber: Dort endet der Vers mit denselben Wörtern, das kurze a aber bleibt (Berlin, Ms. or. quart. 9).
 
 ## Genesis 31,39
 
@@ -505,11 +466,8 @@ Schlagworte: Rechtssprache · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Ich ersetzte es“** (achattenna, אֲחַטֶּנָּה): Piel von חטא, „fehlen, sündigen“. Hier heißt es „für das Fehlende aufkommen“. Das Alef ist ausgefallen (Gesenius § 74k). HALOT umschreibt: „den Verlust tragen“.
-- **„Musste ich ersetzen“:** Das Imperfekt drückt aus, was er jedes Mal zu tun hatte (Waltke S. 509).
-- **„Bei Tag gestohlen“** (genuwti jom, גְּנֻבְתִי יוֹם): Die Endung *-i* heißt nicht „mein“. Sie ist eine alte, angehängte Silbe. In Prosa ist das wohl der einzige Fall (Joüon S. 261). Der samaritanische Text hat die gewöhnliche Form ohne *-i*.
-- **Übersetzungen:** Lawan *forderte* das Gestohlene: Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Mein* war das Gestohlene“, also mein Schaden: Hirsch. Er hört in der Endung doch das „mein“. Für „ersetzen“ sagen Buber-Rosenzweig „versühnt“: Sie lassen die Wurzel „sündigen“ mitklingen.
-- **Gar nicht von „sündigen“?** Hamilton hält auch eine andere Herkunft für möglich: ein Verb, das im Akkadischen „bezahlen, erstatten“ heißt. Dann ist auch kein Alef ausgefallen.
+- **„Ich ersetzte es“** (achattenna, אֲחַטֶּנָּה): Von חטא, „fehlen, sündigen“. Hier heißt es „für das Fehlende aufkommen“. Buber-Rosenzweig lassen die „Sünde“ mitklingen: „versühnt“. Hamilton hält auch eine andere Herkunft für möglich, ein Verb, das im Akkadischen „bezahlen, erstatten“ heißt.
+- **„Bei Tag gestohlen“** (genuwti jom, גְּנֻבְתִי יוֹם): Die Endung *-i* ist eine alte, angehängte Silbe ohne eigenen Sinn. In Prosa ist das wohl der einzige Fall (Joüon S. 261). Hirsch hört darin doch das „mein“: „*Mein* war das Gestohlene“, also mein Schaden.
 
 Schlagworte: Rechtssprache · Seltene Formen
 
@@ -522,8 +480,7 @@ Schlagworte: Rechtssprache · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Ich war: am Tag fraß mich die Hitze“:** Auf „ich war“ folgt keine Ergänzung, sondern ein ganzer neuer Satz (Gesenius § 143e). Etwa: „So ging es mir: …“.
-- **Ein Verb für zwei Subjekte:** „Fraß mich“ gilt für die Hitze und für die Kälte.
+- **„Ich war: am Tag fraß mich die Hitze“:** Auf „ich war“ folgt ein ganzer neuer Satz (Gesenius § 143e). Etwa: „So ging es mir: …“. „Fraß mich“ gilt auch für die Kälte.
 
 ## Genesis 31,41
 
@@ -533,7 +490,6 @@ Schlagworte: Rechtssprache · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Dies *mir* zwanzig Jahre“** (se li, זֶה־לִּי): Eine knappe Wendung: „Das macht für mich nun zwanzig Jahre“ (Gesenius § 136d, Joüon S. 498).
 - **Die Rechnung:** Vierzehn und sechs ergeben zwanzig. Das „zehnmal“ aus Vers 7 sagt er jetzt Lawan ins Gesicht. Die Septuaginta verstand das seltene Wort *monim* nicht als „Male“, sondern als „Lämmer“: „für zehn Lämmer“ (δέκα ἀμνάσιν).
 
 ## Genesis 31,42
@@ -545,10 +501,13 @@ Schlagworte: Rechtssprache · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Ja, dann“** (ki atta, כִּי עַתָּה): Leitet nach „wenn nicht“ den Hauptsatz ein (Joüon S. 594). Das Perfekt heißt hier „du *hättest* mich weggeschickt“ (Gesenius § 106p, Waltke S. 638).
-- **„Der Schrecken Jizchaks“** (pachad jizchak, פַחַד יִצְחָק): Ein Name für Gott. In Vers 53 kehrt er in der Form „der Schrecken seines Vaters Jizchak“ wieder. Die Bedeutung ist umstritten. HALOT nennt unter anderem zwei Wege: „der, den Jizchak fürchtet und verehrt“, oder „der Verwandte Jizchaks“, nach Wörtern für „Sippe“ in verwandten Sprachen. Daʿat Mikra nennt auch „Jizchaks *Lende*“, als Hinweis auf den Bund der Beschneidung. Raschi zur Stelle fragt, warum Jaakow nicht „der Gott Jizchaks“ sagt: Jizchak lebt noch, und Gott verbindet seinen Namen nicht mit Gerechten zu ihren Lebzeiten.
-- **Übersetzungen:** „Der, den Jizchak *fürchtet*“: Targum Onkelos. „*Furcht*“ Jizchaks: Wenham, die NJPS. „*Schrecken*“: Buber-Rosenzweig, Alter. „Opferungsschauer“: Hirsch. Er denkt wohl an die Bindung Jizchaks in Kapitel 22. „Der *Verwandte* Jizchaks“: die NJB. Hamilton sagt „der Gefürchtete Jizchaks“ und meint den, der *anderen* Angst macht. Denn steht *pachad* vor einem Namen, so nennt der Name sonst immer den, der den Schrecken auslöst.
-- **„Er hat entschieden“** (wajochach, וַיּוֹכַח): Das Verb aus Vers 37. Raschi zur Stelle hört hier „zurechtweisen“. Das Urteil, das die Verwandten sprechen sollten, ist in der Nacht schon gefallen.
+- **„Der Schrecken Jizchaks“** (pachad jizchak, פַחַד יִצְחָק): Ein Name für Gott, ähnlich in Vers 53.
+  - *Der, den Jizchak fürchtet und verehrt:* Targum Onkelos, als eine Möglichkeit auch HALOT.
+  - *Der Verwandte Jizchaks:* HALOT nennt auch das, nach Wörtern für „Sippe“ in verwandten Sprachen.
+  - *Der, der anderen Angst macht:* Hamilton. Steht *pachad* vor einem Namen, so nennt der Name sonst immer den, der den Schrecken auslöst.
+  - *Jizchaks Lende,* als Hinweis auf den Bund der Beschneidung: nennt Daʿat Mikra.
+- **Warum nicht „der Gott Jizchaks“?** Raschi zur Stelle: Jizchak lebt noch, und Gott verbindet seinen Namen nicht mit Gerechten zu ihren Lebzeiten. Hirsch übersetzt „Opferungsschauer“ und denkt wohl an die Bindung Jizchaks in Kapitel 22.
+- **„Er hat entschieden“** (wajochach, וַיּוֹכַח): Das Urteil, das die Verwandten in Vers 37 sprechen sollten, ist in der Nacht schon gefallen. Raschi zur Stelle hört hier „zurechtweisen“.
 
 Schlagworte: Gottesnamen · Bedingungssatz
 
@@ -560,20 +519,23 @@ Schlagworte: Gottesnamen · Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **„Alles, was du siehst, *mir* gehört *es*“** (li hu, לִי־הוּא): „Mir“ steht betont vor dem Fürwort (Joüon S. 539). In Vers 16 sagten die Töchter vom selben Besitz: „*Uns* gehört er“.
-- **„Was kann ich diesen tun?“** (ma e'esse, מָה־אֶעֱשֶׂה): Das Imperfekt heißt hier „ich kann“. Lawan fragt, was ihm noch zu tun bleibt. Ob er Hilfe oder Schaden meint, sagt das Verb nicht.
+- **„Was kann ich diesen tun?“** (ma e'esse, מָה־אֶעֱשֶׂה): Lawan fragt, was ihm noch zu tun bleibt. Ob er Hilfe oder Schaden meint, sagt das Verb nicht.
 
 ## Genesis 31,44
 
 **Für Anfänger**
 
-- **„Auf!“** (lecha, לְכָה): Eigentlich „geh!“. Es muntert auf: „Komm, lass uns …“ (Joüon S. 324, Merwe S. 169).
+- **„Auf!“** (lecha, לְכָה): Eigentlich „geh!“. Es muntert auf: „Komm, lass uns …“.
 - **„Einen Bund schließen“** (nichreta werit, נִכְרְתָה בְרִית): Wörtlich „einen Bund *schneiden*“.
 
 **Für Fortgeschrittene**
 
-- **Was soll Zeuge sein?** „Und *er* sei Zeuge“ (we-haja, וְהָיָה) ist männlich, „Bund“ aber weiblich. Das Verb passt also nicht zum Bund. Joüon übersetzt „es“ und fragt, ob „Er“, also Gott, gemeint ist (S. 370). Sarna erwägt, dass *ed* (עֵד) hier selbst „Abkommen“ heißt. So steht das Wort in aramäischen Verträgen aus Sfire. In der „Lade des Zeugnisses“ (aron ha-edut) lebe es fort. **Davon hängt ab, ob der Vertrag selbst oder Gott der Zeuge ist.** In Vers 48 ist es der Steinhaufen, in Vers 50 Gott. Auch Raschi zur Stelle sagt: Gott. Die Septuaginta sagt es hier ausdrücklich (siehe unten).
-- **Übersetzungen:** Der *Bund*: Alter, Wenham. „*Er*“ mit großem Anfang, also Gott: Hirsch. *Jemand* oder *etwas*, noch offen: Buber-Rosenzweig („etwas“), Hamilton und die NJPS („damit es einen Zeugen gebe“). Ein *Abkommen*: die NJB. Sie liest wie Sarna das aramäische Wort.
+- **Was soll Zeuge sein?** „Und *er* sei Zeuge“ (we-haja, וְהָיָה) ist männlich, „Bund“ aber weiblich.
+  - *Gott:* Raschi zur Stelle, Hirsch („Er“), als Frage auch Joüon (S. 370). Die Septuaginta sagt es ausdrücklich (siehe unten).
+  - *Der Bund:* Alter, Wenham.
+  - *Noch offen,* „etwas“ oder „einen Zeugen“: Buber-Rosenzweig, Hamilton.
+  - *Kein Zeuge, sondern ein „Abkommen“:* So steht *ed* (עֵד) in aramäischen Verträgen aus Sfire (Sarna).
+  - **Davon hängt ab, ob der Vertrag selbst oder Gott der Zeuge ist.** In Vers 48 ist es der Steinhaufen, in Vers 50 Gott.
 
 **Für Profis**
 
@@ -592,7 +554,6 @@ Schlagworte: Kongruenz · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er richtete ihn auf *als* Steinmal“** (wajerimeha, וַיְרִימֶהָ): Hifil von „hoch sein“. „Steinmal“ steht ohne „als“ daneben und sagt, wozu der Stein wird.
 - **Jaakow antwortet mit einer Handlung:** Lawan schlägt den Bund vor. Jaakow sagt dazu nichts und nimmt einen Stein.
 
 ## Genesis 31,46
@@ -616,7 +577,7 @@ Schlagworte: Kongruenz · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zwei Sprachen, eine Sache:** „Lawan der Aramäer“ hieß er in den Versen 20 und 24. Jetzt spricht er auch so. Das *-a* am Ende von *sahaduta* ist der aramäische Artikel.
+- **Zwei Sprachen, eine Sache:** „Lawan der Aramäer“ hieß er in den Versen 20 und 24. Jetzt spricht er auch so.
 - **Namensdeutung:** *Gal-ed* und der Landschaftsname *Gil'ad* haben dieselben Buchstaben und nur andere Vokale.
 
 Schlagworte: Aramäisch · Namen · Wortspiel
@@ -626,11 +587,6 @@ Schlagworte: Aramäisch · Namen · Wortspiel
 **Für Anfänger**
 
 - **„Zeuge“** (ed, עֵד): Ein Stein kann nicht reden. „Zeuge“ ist er, weil er an die Abmachung erinnert.
-- **„Zwischen mir und dir“** (beni uwenecha, בֵּינִי וּבֵינְךָ): „Zwischen“ steht im Hebräischen zweimal.
-
-**Für Fortgeschrittene**
-
-- **„Darum nannte *man* ihn“** (al ken kara, עַל־כֵּן קָרָא): Ein Subjekt wird nicht genannt. Die Form „er nannte“ kann auch „man nannte“ heißen. Mit dieser Formel deutet die Tora oft Namen.
 
 ## Genesis 31,49
 
@@ -640,7 +596,6 @@ Schlagworte: Aramäisch · Namen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Und die Mizpa, *weil* er sagte“** (ascher, אֲשֶׁר): Ein Satz ohne Verb schließt sich an: „… und *Mizpa* heißt er, weil …“. *Ascher* gibt hier den Grund an.
 - **Das Wortspiel:** *Mizpa* (מצפה) unterscheidet sich vom „Steinmal“, *mazzewa* (מצבה), nur durch einen Buchstaben (siehe unten).
 
 **Für Profis**
@@ -656,13 +611,13 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Wenn du schlecht behandelst“** (im te'anne, אִם־תְּעַנֶּה): Piel von ענה, „niederdrücken“. So behandelte Saraj in 16,6 Hagar. Die Masora zählt diese Form zweimal (Berlin, Ms. or. quart. 9). Die andere Stelle ist Exodus 22,22, beim Verbot, Witwe und Waise zu bedrücken.
+- **„Wenn du schlecht behandelst“** (im te'anne, אִם־תְּעַנֶּה): In dem Wort steckt „niederdrücken“ (ענה). So behandelte Saraj in 16,6 Hagar.
 - **„Zu meinen Töchtern *hinzu*“** (al, עַל): Hier „zusätzlich zu“.
 
 **Für Fortgeschrittene**
 
-- **Der Satz bricht ab:** Was bei einem Verstoß geschieht, sagt Lawan nicht. So klingen Schwur und Drohung (siehe Karte „Schwören mit „wenn““).
-- **Übersetzungen:** Der Satz bleibt offen: Buber-Rosenzweig. Er setzt sich fort, „*wenn* du …, so ist zwar kein Mensch bei uns“: Hirsch, ähnlich Alter. Er ist ein *Verbot*, „du darfst nicht“: Wenham. Er versteht das „wenn“ als Anfang eines Schwurs.
+- **Der Satz bricht ab:** Was bei einem Verstoß geschieht, sagt Lawan nicht. So klingen Schwur und Drohung (siehe Karte „Schwören mit „wenn““). Hirsch führt ihn weiter: „*wenn* du …, so ist zwar kein Mensch bei uns“. Wenham hört ein Verbot: „du darfst nicht“.
+- **„Bedrücken“:** Die Masora zählt die Form *te'anne* zweimal (Berlin, Ms. or. quart. 9). Die andere Stelle ist Exodus 22,22, beim Verbot, Witwe und Waise zu bedrücken.
 - **„Kein Mensch ist bei uns“** (en isch immanu, אֵין אִישׁ עִמָּנוּ): Entweder „es ist niemand als Zeuge da“ oder „wenn einmal niemand dabei ist“. Beides führt zum selben Schluss: „Sieh, *Gott* ist Zeuge“.
 
 ## Genesis 31,51
@@ -692,8 +647,8 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Wenn“ und „nicht“ zugleich** (im ani lo e'ewor, אִם־אָנִי לֹא־אֶעֱבֹר): Im Schwur heißt „wenn“ allein schon „nicht“. Mit *lo* müsste es das Gegenteil bedeuten. Gesenius (§ 149c) erklärt: Der Schwur beginnt mit „wenn“ und geht dann mit einem einfachen „nicht“ weiter.
-- **„Zum Bösen“** (le-ra'a, לְרָעָה): Das letzte Wort schränkt ein. Nur die feindliche Absicht ist verboten, nicht jeder Übergang (Merwe S. 357).
+- **„Wenn“ und „nicht“ zugleich** (im ani lo e'ewor, אִם־אָנִי לֹא־אֶעֱבֹר): Im Schwur heißt „wenn“ allein schon „nicht“. Hier steht trotzdem *lo*. Gesenius (§ 149c): Der Schwur beginnt mit „wenn“ und geht dann mit einem einfachen „nicht“ weiter.
+- **„Zum Bösen“** (le-ra'a, לְרָעָה): Das letzte Wort schränkt ein. Nur die feindliche Absicht ist verboten, nicht jeder Übergang.
 
 Schlagworte: Schwur · Verneinung
 
@@ -702,14 +657,13 @@ Schlagworte: Schwur · Verneinung
 **Für Anfänger**
 
 - **„Sie sollen richten“** (jischpetu, יִשְׁפְּטוּ): Hier steht das Verb zu „Gott“ in der Mehrzahl.
-- **„Er schwor“** (wajischawa, וַיִּשָּׁבַע): Nifal von שׁבע.
+- **Jaakow schwört anders** (wajischawa, וַיִּשָּׁבַע): Er übernimmt Lawans Formel nicht. Er schwört nur beim „Schrecken seines Vaters Jizchak“.
 
 **Für Fortgeschrittene**
 
 - **Ein Gott oder zwei?** Lawan nennt „den Gott Awrahams und den Gott Nachors“ und setzt die Mehrzahl. Alte Zeugen haben die Einzahl (siehe unten). Die Mehrzahl allein beweist noch nichts: In 20,13 und 35,7 steht sie auch, wo der eine Gott gemeint ist. Sarna schließt aus ihr dennoch auf zwei Gottheiten. Daʿat Mikra hört in ihr nur Ehrerbietung. **Davon hängt ab, ob Lawan zwei Götter anruft oder einen Gott, den beide Familien verehren.**
 - **„Der Gott *ihres* Vaters“** (awihem, אֲבִיהֶם): Damit ist wohl Terach gemeint, der Vater von Awraham und Nachor. Luzzatto und Sarna hören hier dagegen den Erzähler. Nach Luzzatto sagt er: Jeder schwor beim Gott *seines* Vaters.
-- **Übersetzungen:** „Der *Gott* ihres Vaters“: Targum Onkelos, Hirsch, Buber-Rosenzweig, Wenham. „Die *Götter* ihrer Väter“: Alter, Hamilton, ähnlich die NJPS („ihre *Ahnengötter*“). Raschi zur Stelle trennt: Der „Gott Awrahams“ ist heilig, der „Gott Nachors“ und der „Gott ihres Vaters“ nicht.
-- **Jaakow schwört anders:** Er übernimmt Lawans Formel nicht. Er schwört nur beim „Schrecken seines Vaters Jizchak“.
+- **Übersetzungen:** „Der *Gott* ihres Vaters“: Targum Onkelos, Hirsch, Wenham. „Die *Götter* ihrer Väter“: Alter, Hamilton. Raschi zur Stelle trennt: Der „Gott Awrahams“ ist heilig, der „Gott Nachors“ und der „Gott ihres Vaters“ nicht.
 
 **Für Profis**
 
@@ -728,12 +682,11 @@ Schlagworte: Schwur · Gottesnamen · Kongruenz · Textvarianten
 
 **Für Anfänger**
 
-- **„Er schlachtete ein Schlachtopfer“** (wajisbach sewach, וַיִּזְבַּח … זֶבַח): Verb und Nomen haben dieselbe Wurzel.
+- **„Er schlachtete ein Schlachtopfer“** (wajisbach sewach, וַיִּזְבַּח … זֶבַח): Wie im Deutschen steckt zweimal „schlachten“ darin.
 - **„Brot essen“** (le'echol lachem, לֶאֱכָל־לָחֶם): „Brot“ steht für die ganze Mahlzeit.
 
 **Für Fortgeschrittene**
 
-- **Zweimal „Brot“, zwei Vokale:** Erst *lachem*, dann *lechem* (לֶחֶם). Die erste Form steht am Einschnitt des Verses.
 - **Das Mahl gehört zum Bund:** Schon in Vers 46 aßen sie am Steinhaufen. Das gemeinsame Essen bekräftigt die Abmachung.
-- **Opfer oder Gastmahl?** (sewach, זֶבַח): HALOT versteht ein Opfer, das die Beteiligten gemeinsam essen. Raschi zur Stelle sagt: Er schlachtete Tiere für ein Festmahl.
-- **Übersetzungen:** Ein *Mahl*: Hirsch, Buber-Rosenzweig („Schlachtmahl“). Ein *Opfer*: Alter, Wenham, Hamilton, die NJPS.
+- **Opfer oder Gastmahl?** (sewach, זֶבַח): Ein Opfer, das die Beteiligten gemeinsam essen: HALOT, Alter, Wenham. Ein Festmahl: Raschi zur Stelle, Hirsch, Buber-Rosenzweig („Schlachtmahl“).
+

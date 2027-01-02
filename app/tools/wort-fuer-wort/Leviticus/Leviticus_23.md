@@ -2,20 +2,22 @@
 
 **Für Anfänger**
 
-- **„Und er redete“** (wajedabber, וַיְדַבֵּר): Erzählform im Piel von „reden“ (דבר). Mit diesem Satz beginnt in dem Kapitel jedes Mal eine neue Gottesrede: hier und in den Versen 9, 23, 26 und 33. Der letzte Vers beginnt mit demselben Verb. Dort redet aber Mosche.
+- **„Und er redete“** (wajedabber, וַיְדַבֵּר): Mit diesem Satz beginnt in dem Kapitel jedes Mal eine neue Gottesrede: hier und in den Versen 9, 23, 26 und 33. Der letzte Vers beginnt mit demselben Verb. Dort redet aber Mosche.
 
 ## Levitikus 23,2
 
 **Für Anfänger**
 
-- **„Feste, bestimmte Zeiten“** (mo'ade, מוֹעֲדֵי): Mehrzahl von *moed* (מוֹעֵד), aus derselben Wurzel wie das „Zelt der Begegnung“ (siehe 1,1). Man verabredet sich an einem Ort oder zu einer Zeit. Hier ist die festgesetzte Zeit gemeint.
+- **„Feste, bestimmte Zeiten“** (mo'ade, מוֹעֲדֵי): Mehrzahl von *moed* (מוֹעֵד), verwandt mit dem „Zelt der Begegnung“ (siehe 1,1). Man verabredet sich an einem Ort oder zu einer Zeit. Hier ist die festgesetzte Zeit gemeint.
 - **„Meine Feste“** (mo'adaj, מוֹעֲדָי): Die Endung -aj heißt „meine“. Der Vers beginnt mit „Festen des EWIGEN“ und endet mit „meinen Festen“.
 
 **Für Fortgeschrittene**
 
-- **Wer oder was wird „gerufen“?** (mikra'e kodesch, מִקְרָאֵי קֹדֶשׁ) *Mikra* kommt von „rufen“ (קרא), *kodesch* heißt „Heiligkeit“. Ramban versteht: Das *Volk* wird gerufen. Es soll sich versammeln und den Tag heiligen. Er vergleicht die „Berufenen der Gemeinde“ in Numeri 1,16. Auch Luzzatto und HALOT denken an eine Versammlung. Raschbam versteht: Der *Tag* wird ausgerufen. Steht „rufen“ neben *moed*, heißt es „eine Zeit festsetzen“, so in Klagelieder 1,15. Hoffmann stimmt zu. Wo die Tora das Volk wirklich versammelt, benutzt sie nach ihm andere Wörter. **Davon hängt ab, ob der Ausdruck eine Versammlung verlangt oder den Tag für heilig erklärt.**
-- **Übersetzungen:** Der *Tag* wird ausgerufen: Hoffmann („heilige Tage“), Buber-Rosenzweig, NJPS („heilige Anlässe“). „Berufungen zum Heiligtum“: Hirsch.
-- **„Die Feste …, diese sind meine Feste“** (elle hem, אֵלֶּה הֵם): „Die Feste des EWIGEN“ steht vorn, außerhalb des Satzes. „Diese“ nimmt sie wieder auf. Hoffmann: „*Was* die Feste … *betrifft*“. Ramban bezieht „diese“ auf die Liste ab Vers 5. Der Schabbat in Vers 3 ist nach ihm dazwischengestellt, darum setzt Vers 4 neu an.
+- **Wer oder was wird „gerufen“?** (mikra'e kodesch, מִקְרָאֵי קֹדֶשׁ) *Mikra* kommt von „rufen“ (קרא), *kodesch* heißt „Heiligkeit“.
+  - *Das Volk wird gerufen.* Es soll sich versammeln und den Tag heiligen: Ramban, mit Hinweis auf die „Berufenen der Gemeinde“ in Numeri 1,16. Auch Luzzatto und HALOT denken an eine Versammlung.
+  - *Der Tag wird ausgerufen:* Raschbam, Hoffmann („heilige Tage“), Buber-Rosenzweig, NJPS („heilige Anlässe“). Neben *moed* heißt „rufen“ nach Raschbam „eine Zeit festsetzen“, so in Klagelieder 1,15. Wo die Tora das Volk wirklich versammelt, benutzt sie nach Hoffmann andere Wörter.
+  - **Davon hängt ab, ob der Ausdruck eine Versammlung verlangt oder den Tag für heilig erklärt.**
+- **„Die Feste …, diese sind meine Feste“** (elle hem, אֵלֶּה הֵם): „Die Feste des EWIGEN“ steht vorn, „diese“ nimmt sie wieder auf: „*Was* die Feste … *betrifft*“ (Hoffmann). Ramban bezieht „diese“ auf die Liste ab Vers 5. Der Schabbat in Vers 3 ist nach ihm dazwischengestellt, darum setzt Vers 4 neu an.
 
 Schlagworte: Feste · Übersetzungsfrage
 
@@ -23,14 +25,14 @@ Schlagworte: Feste · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Schabbat“** (schabbat, שַׁבָּת): Verwandt mit „aufhören“ (שׁבת). Ob das Nomen vom Verb kommt oder das Verb vom Nomen, ist umstritten (HALOT). Das Wort ist hier weiblich, denn es folgt *hi*, „sie“ (הִוא).
-- **„Wird Arbeit getan“** (te'asse melacha, תֵּעָשֶׂה מְלָאכָה): Nifal, also Passiv. Am siebten Tag wechselt der Satz zum Aktiv: „*ihr* sollt nicht tun“ (lo ta'asu, לֹא תַעֲשׂוּ).
+- **„Schabbat“** (schabbat, שַׁבָּת): Verwandt mit „aufhören“ (שׁבת). Das Wort ist hier weiblich, denn es folgt *hi*, „sie“ (הִוא).
+- **„Wird Arbeit getan“** (te'asse melacha, תֵּעָשֶׂה מְלָאכָה): Der Satz sagt nicht, wer arbeitet. Erst am siebten Tag spricht er die Menschen an: „*ihr* sollt nicht tun“ (lo ta'asu, לֹא תַעֲשׂוּ).
 
 **Für Fortgeschrittene**
 
-- **„Schabbat völliger Ruhe“** (schabbat schabbaton, שַׁבַּת שַׁבָּתוֹן): Zwei Wörter von einer Wurzel. Zusammen steigern sie. Ibn Esra gibt zu 16,31 zwei Erklärungen weiter: eine Ruhe, über der es keine gibt, oder Ruhe für Seele und Leib. HALOT versteht unter *schabbaton* eine besonders streng oder feierlich gehaltene Ruhe. In diesem Kapitel heißen so nur der Schabbat und der Versöhnungstag (Vers 32).
-- **„Keinerlei Arbeit“** (kol melacha, כָּל־מְלָאכָה): Bei den Festen heißt es enger „Dienstarbeit“ (siehe Vers 7). Ohne diesen Zusatz steht das Verbot in diesem Kapitel nur beim Schabbat und beim Versöhnungstag.
-- **Herkunft von „Schabbat“** (schabbat, שַׁבָּת): HALOT vergleicht das akkadische *schapattu*, den Tag des Vollmonds. Milgrom lässt eine gemeinsame Wurzel offen. Die Sache ist nach ihm verschieden, denn der Schabbat richtet sich nicht nach dem Mond.
+- **„Schabbat völliger Ruhe“** (schabbat schabbaton, שַׁבַּת שַׁבָּתוֹן): Zwei Wörter von einer Wurzel steigern sich. Ibn Esra gibt zu 16,31 zwei Erklärungen weiter: eine Ruhe, über der es keine gibt, oder Ruhe für Seele und Leib. HALOT versteht unter *schabbaton* eine besonders streng oder feierlich gehaltene Ruhe. In diesem Kapitel heißen so nur der Schabbat und der Versöhnungstag (Vers 32).
+- **„Keinerlei Arbeit“** (kol melacha, כָּל־מְלָאכָה): Bei den Festen heißt es enger „Dienstarbeit“ (siehe Vers 7). Das volle Verbot steht in diesem Kapitel nur beim Schabbat und beim Versöhnungstag.
+- **Herkunft von „Schabbat“** (schabbat, שַׁבָּת): Ob das Nomen vom Verb kommt oder das Verb vom Nomen, ist umstritten. HALOT vergleicht das akkadische *schapattu*, den Tag des Vollmonds. Milgrom lässt eine gemeinsame Wurzel offen. Der Schabbat richtet sich aber nicht nach dem Mond.
 
 **Für Profis**
 
@@ -45,7 +47,7 @@ Schlagworte: Schabbat · Herkunft · Textvarianten
 
 **Für Anfänger**
 
-- **„Zu ihrer Zeit“** (be-mo'adam, בְּמוֹעֲדָם): Noch einmal *moed*, mit der Endung -am, „ihr“. Im ersten Teil des Verses heißt das Wort „Fest“, hier „bestimmte Zeit“.
+- **„Zu ihrer Zeit“** (be-mo'adam, בְּמוֹעֲדָם): Noch einmal *moed*. Im ersten Teil des Verses heißt das Wort „Fest“, hier „bestimmte Zeit“.
 
 **Für Fortgeschrittene**
 
@@ -55,13 +57,15 @@ Schlagworte: Schabbat · Herkunft · Textvarianten
 
 **Für Anfänger**
 
-- **„Am vierzehnten des Monats“** (be-arba'a asar la-chodesch, בְּאַרְבָּעָה עָשָׂר לַחֹדֶשׁ): Wörtlich „am vierzehn *zum* Monat“. *La-* ersetzt hier den Genitiv, wie oft beim Datum. Das Wort „Tag“ darf fehlen (Waltke S. 158).
+- **„Am vierzehnten des Monats“** (be-arba'a asar la-chodesch, בְּאַרְבָּעָה עָשָׂר לַחֹדֶשׁ): Wörtlich „am vierzehn *zum* Monat“. Das Wort „Tag“ darf beim Datum fehlen.
 - **„Pessach“** (pessach, פֶּסַח): Hier das Opfer. Das Fest folgt erst im nächsten Vers und heißt dort „Fest der Mazzot“.
 
 **Für Fortgeschrittene**
 
-- **„Zwischen den Abenden“** (ben ha-arbajim, בֵּין הָעַרְבָּיִם): Die Form sieht aus wie eine Zweizahl von „Abend“. Raschi rechnet von der sechsten Stunde an, also ab Mittag. Milgrom versteht mit Ibn Esra die Dämmerung. Hoffmann hält das für zu kurz: In gut einer Stunde ließen sich nicht alle Opfer darbringen. Milgrom sieht es umgekehrt: Erst der Andrang der Pilger habe später einen früheren Beginn erzwungen. **Davon hängt ab, ob der ganze Nachmittag gemeint ist oder nur die kurze Zeit nach Sonnenuntergang.** Mehr dazu bei Exodus 12,6.
-- **Übersetzungen:** „Zwischen den beiden Abenden“: Hirsch, Hoffmann. „Zwischen den Abendstunden“: Buber-Rosenzweig. „In der Dämmerung“: NJPS.
+- **„Zwischen den Abenden“** (ben ha-arbajim, בֵּין הָעַרְבָּיִם): Die Form sieht aus wie eine Zweizahl von „Abend“.
+  - *Der Nachmittag:* Raschi rechnet von der sechsten Stunde an, also ab Mittag.
+  - *Die Dämmerung:* Ibn Esra, Milgrom, NJPS. Hoffmann hält das für zu kurz: In gut einer Stunde ließen sich nicht alle Opfer darbringen. Milgrom sieht es umgekehrt: Erst der Andrang der Pilger habe später einen früheren Beginn erzwungen.
+  - **Davon hängt ab, ob der ganze Nachmittag gemeint ist oder nur die kurze Zeit nach Sonnenuntergang.** Mehr dazu bei Exodus 12,6.
 
 Schlagworte: Zeitangabe · Zweizahl · Pessach
 
@@ -70,7 +74,6 @@ Schlagworte: Zeitangabe · Zweizahl · Pessach
 **Für Anfänger**
 
 - **„Fest“** (chag, חַג): Ein Fest, zu dem man zum Heiligtum zieht. *Moed* in Vers 2 ist weiter: jede bestimmte Zeit. Buber-Rosenzweig hört im Wort den Reigen: „Festreihn“.
-- **„Ungesäuerte Brote“** (mazzot, מַצּוֹת): Im Vers zweimal, erst mit Artikel im Namen des Festes (ha-mazzot, הַמַּצּוֹת), dann ohne ihn als Speise.
 
 **Für Fortgeschrittene**
 
@@ -84,8 +87,11 @@ Schlagworte: Zeitangabe · Zweizahl · Pessach
 
 **Für Fortgeschrittene**
 
-- **„Dienstarbeit“** (melechet awoda, מְלֶאכֶת עֲבֹדָה): Zwei Nomen im Status constructus: „Arbeit *des* Dienstes“. Welche ist gemeint? Ramban sammelt Stellen, an denen *awoda* Feldarbeit und Erwerb meint. Sein Schluss: alle Arbeit außer der Zubereitung von Speisen. Dafür spricht Exodus 12,16. Dort steht das volle „keinerlei Arbeit“, und das Essen muss eigens ausgenommen werden. Raschi (zu Vers 8) versteht anders: selbst solche Arbeit, deren Unterlassen Schaden bringt. Milgrom sagt „mühevolle Arbeit“, leichte sei erlaubt.
-- **Übersetzungen:** „Dienstwerk“, „Dienstarbeit“: Hirsch, Hoffmann, Buber-Rosenzweig. An den Beruf denkt die NJPS.
+- **„Dienstarbeit“** (melechet awoda, מְלֶאכֶת עֲבֹדָה): Wörtlich „Arbeit *des* Dienstes“. Welche ist gemeint?
+  - *Alle Arbeit außer der Zubereitung von Speisen:* Ramban. *Awoda* meint oft Feldarbeit und Erwerb. Dafür spricht Exodus 12,16: Dort steht das volle „keinerlei Arbeit“, und das Essen muss eigens ausgenommen werden.
+  - *Sogar Arbeit, deren Unterlassen Schaden bringt:* Raschi zu Vers 8.
+  - *Mühevolle Arbeit:* Milgrom; leichte sei erlaubt.
+  - *Berufsarbeit:* NJPS.
 
 Schlagworte: Feste · Wortbedeutung
 
@@ -93,30 +99,33 @@ Schlagworte: Feste · Wortbedeutung
 
 **Für Anfänger**
 
-- **„Ihr bringt dar“** (we-hikrawtem, וְהִקְרַבְתֶּם): Hifil von „nahe sein“, dieselbe Wurzel wie *korban* (siehe 1,2).
+- **„Ihr bringt dar“** (we-hikrawtem, וְהִקְרַבְתֶּם): In dem Wort steckt „nahe sein“ (קרב), wie in *korban* (siehe 1,2).
 
 **Für Fortgeschrittene**
 
-- **„Sieben Tage“** (schiw'at jamim, שִׁבְעַת יָמִים): Das Zahlwort steht im Status constructus. Raschi hört darin ein Nomen: „eine Siebenheit von Tagen“. Buber-Rosenzweig ahmt das nach: „ein Tagsiebent“. Welche Opfer gemeint sind, sagt der Vers nicht. Raschi und Ibn Esra verweisen auf die Liste in Numeri 28.
+- **„Sieben Tage“** (schiw'at jamim, שִׁבְעַת יָמִים): Raschi hört im Zahlwort ein Nomen: „eine Siebenheit von Tagen“. Buber-Rosenzweig ahmt das nach: „ein Tagsiebent“. Welche Opfer gemeint sind, sagt der Vers nicht. Raschi und Ibn Esra verweisen auf die Liste in Numeri 28.
 
 ## Levitikus 23,9
 
 **Für Fortgeschrittene**
 
-- **Eine Rede für zwei Anlässe** (wajedabber, וַיְדַבֵּר): Die Rede, die hier beginnt, reicht bis Vers 22. Sie umfasst den Omer und das Wochenfest. Beim Wochenfest fehlt eine neue Einleitung. Ibn Esra (zu Vers 23) nennt den Grund: Das Wochenfest hängt am Tag des Omer.
+- **Eine Rede für zwei Anlässe** (wajedabber, וַיְדַבֵּר): Die Rede reicht bis Vers 22 und umfasst den Omer und das Wochenfest. Beim Wochenfest fehlt eine neue Einleitung. Ibn Esra (zu Vers 23) nennt den Grund: Das Wochenfest hängt am Tag des Omer.
 
 ## Levitikus 23,10
 
 **Für Anfänger**
 
-- **„Ihr erntet seine Ernte“** (u-kezartem et kezirah, וּקְצַרְתֶּם אֶת־קְצִירָהּ): Verb und Nomen haben dieselbe Wurzel קצר (siehe Karte „Gleiche Wurzel in Verb und Nomen“). Die Endung -ah meint das Land. Danach heißt es „*eure* Ernte“ (kezirchem, קְצִירְכֶם).
+- **„Ihr erntet seine Ernte“** (u-kezartem et kezirah, וּקְצַרְתֶּם אֶת־קְצִירָהּ): In beiden Wörtern steckt „ernten“ (קצר; siehe Karte „Gleiche Wurzel in Verb und Nomen“). Das „seine“ meint das Land. Danach heißt es „*eure* Ernte“ (kezirchem, קְצִירְכֶם).
 - **„Das Erste“** (reschit, רֵאשִׁית): Von „Kopf“ (rosch). Bekannt ist es als erstes Wort der Tora.
 
 **Für Fortgeschrittene**
 
-- **„Garbe“ oder „ein Omer voll“?** (omer, עֹמֶר) HALOT trennt zwei Wörter, die gleich klingen. Das eine heißt „Garbe, Häufchen geschnittener Ähren“, so in Deuteronomium 24,19. Das andere ist ein Maß, ein Zehntel Efa, so in Exodus 16,36. HALOT stellt unseren Vers zur Garbe, ebenso Milgrom, Alter und Luzzatto. Dafür spricht das Ernten im selben Satz. Raschi versteht mit den Weisen das Maß. Die Gabe hat davon ihren Namen. Als Maß kommt das Wort sonst nur in der Erzählung vom Manna vor. **Davon hängt ab, ob man Halme zum Priester bringt oder gemessene Gerste.** Hoffmann hält beides für unpassend und hört den Namen des Opfers, wohl „Abgabe“.
-- **Übersetzungen:** „Garbe“: Buber-Rosenzweig, NJPS. „Omer“ bleibt stehen: Hirsch, Hoffmann.
-- **„Das ich euch gebe“** (ani noten, אֲנִי נֹתֵן): Partizip. Es meint kein ständiges Schenken, sondern die eine Gabe, die bevorsteht (Joüon S. 384).
+- **„Garbe“ oder „ein Omer voll“?** (omer, עֹמֶר)
+  - *Garbe:* So Luzzatto, HALOT, Milgrom, Alter, Buber-Rosenzweig, NJPS. Das Wort heißt „Häufchen geschnittener Ähren“ wie in Deuteronomium 24,19. Dafür spricht das Ernten im selben Satz.
+  - *Maß:* Raschi versteht mit den Weisen ein Zehntel Efa wie in Exodus 16,36. So kommt das Wort sonst nur beim Manna vor.
+  - *Name des Opfers,* wohl „Abgabe“: Hoffmann.
+  - **Davon hängt ab, ob man Halme zum Priester bringt oder gemessene Gerste.**
+- **„Das ich euch gebe“** (ani noten, אֲנִי נֹתֵן): Gemeint ist kein ständiges Schenken, sondern die eine Gabe, die bevorsteht (Joüon S. 384).
 
 Schlagworte: Zahlen und Maße · Übersetzungsfrage
 
@@ -124,14 +133,16 @@ Schlagworte: Zahlen und Maße · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er schwinge“** (we-henif, וְהֵנִיף): Hifil von נוף, wie bei der *tenufa* in Exodus 29,24. Raschi beschreibt eine Bewegung hin und her, hinauf und hinab. Die NJPS sagt „erheben“.
+- **„Er schwinge“** (we-henif, וְהֵנִיף): Verwandt mit *tenufa* in Exodus 29,24. Raschi beschreibt eine Bewegung hin und her, hinauf und hinab. Die NJPS sagt „erheben“.
 - **„Am Tag nach“** (mi-mochorat, מִמָּחֳרַת): Von „morgen“ (machar). Das vorangestellte *mi-* übersetzt man hier nicht.
 
 **Für Fortgeschrittene**
 
-- **„Am Tag nach *dem Schabbat*“: nach welchem?** (mi-mochorat ha-schabbat, מִמָּחֳרַת הַשַּׁבָּת) Nach den Weisen ist es der Ruhetag am Anfang des Pessachfestes. Den Omer bringt man also am 16. Nisan. So Raschi und Raschbam. Am Wortlaut stützt das vor allem der Artikel: „*der* Schabbat“ weist auf einen Ruhetag, von dem eben die Rede war, und das war der erste Tag des Festes (Ramban, Hoffmann). Raschi ergänzt: Beim Schabbat der Woche wüsste man nicht, *welcher* im Jahr gemeint ist.
-- **Was macht den Ausdruck schwierig?** (ha-schabbat, הַשַּׁבָּת) Gewöhnlich heißt *schabbat* der siebte Wochentag. Milgrom bemerkt, dass die gewöhnlichen Festtage hier nur *schabbaton* heißen. Ibn Esra berichtet, dass die Gegner der Überlieferung den Wochenschabbat verstehen. Er selbst stützt sich auf die Überlieferung der Weisen. Ramban findet noch einen Weg: *Schabbat* könne im ganzen Abschnitt „Woche“ heißen. Mit dem Omer beginnt dann eine neue Zählung von Wochen. **Davon hängt ab, ob das Wochenfest an ein Datum gebunden ist oder an einen Wochentag.**
-- **Übersetzungen:** *Festtag*: Targum Onkelos. „Nach dem *ersten*“ Tag: Septuaginta (τῇ ἐπαύριον τῆς πρώτης). „Ruhe-Feier“: Hoffmann. „*Dieser* Schabbat“: Hirsch. Einfach „der Schabbat“: NJPS.
+- **„Am Tag nach *dem Schabbat*“: nach welchem?** (mi-mochorat ha-schabbat, מִמָּחֳרַת הַשַּׁבָּת)
+  - *Nach dem ersten Tag des Pessachfestes,* also am 16. Nisan: die Weisen, Raschi, Raschbam, Targum Onkelos, Septuaginta („nach dem *ersten*“, τῆς πρώτης). Dafür spricht der Artikel: „*Der* Schabbat“ weist auf einen Ruhetag, von dem eben die Rede war (Ramban, Hoffmann). Raschi ergänzt: Beim Schabbat der Woche wüsste man nicht, *welcher* im Jahr gemeint ist.
+  - *Nach dem Schabbat der Woche:* So nach Ibn Esra die Gegner der Überlieferung. Gewöhnlich heißt *schabbat* der siebte Wochentag, und die Festtage heißen hier nur *schabbaton* (Milgrom).
+  - **Davon hängt ab, ob das Wochenfest an ein Datum gebunden ist oder an einen Wochentag.**
+- **„Schabbat“ als „Woche“?** (ha-schabbat, הַשַּׁבָּת) Ramban findet noch einen Weg: *Schabbat* könne im ganzen Abschnitt „Woche“ heißen. Mit dem Omer beginnt dann eine neue Zählung von Wochen.
 
 **Für Profis**
 
@@ -146,7 +157,7 @@ Schlagworte: Schabbat · Übersetzungsfrage · Omer · Textvarianten
 
 **Für Anfänger**
 
-- **„Wenn ihr schwingt“** (be-jom hanifchem, בְּיוֹם הֲנִיפְכֶם): Wörtlich „am Tag eures Schwingens“. *Hanif* ist der Infinitiv, -chem heißt „euer“. In Vers 11 schwingt der Priester. Hier tut er es für alle, darum „euer“.
+- **„Wenn ihr schwingt“** (be-jom hanifchem, בְּיוֹם הֲנִיפְכֶם): Wörtlich „am Tag eures Schwingens“. In Vers 11 schwingt der Priester. Hier tut er es für alle, darum „euer“.
 - **„Einjährig“** (ben schenato, בֶּן־שְׁנָתוֹ): „Sohn seines Jahres“, siehe 12,6.
 
 **Für Fortgeschrittene**
@@ -162,7 +173,7 @@ Schlagworte: Schabbat · Übersetzungsfrage · Omer · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **He statt Waw** (nisko, נִסְכֹּה): „Sein“ schreibt man am Wortende sonst mit Waw. Hier steht dafür ein He. Die Masora merkt es an: einmalig (Vatikan, hebr. Hs. 14). In Numeri 28 und 29 stehen dieselben Buchstaben mehrmals, dort aber gelesen *niska*, „*ihr* Gussopfer“.
+- **He statt Waw** (nisko, נִסְכֹּה): „Sein“ schreibt man am Wortende sonst mit Waw, hier mit He. Nach der Masora ist das einmalig (Vatikan, hebr. Hs. 14). In Numeri 28 und 29 stehen dieselben Buchstaben mehrmals, dort aber gelesen *niska*, „*ihr* Gussopfer“.
 - **Warum zwei Zehntel?** (schene esronim, שְׁנֵי עֶשְׂרֹנִים) Zu einem Lamm gehört sonst ein Zehntel (Numeri 15,4 und 5). Raschi bemerkt: Hier ist das Mehl verdoppelt, der Wein nicht.
 
 Schlagworte: Schreibung · Masora
@@ -172,13 +183,12 @@ Schlagworte: Schreibung · Masora
 **Für Anfänger**
 
 - **„Bis zu eben diesem Tag“** (ad ezem ha-jom ha-se, עַד־עֶצֶם הַיּוֹם הַזֶּה): *Ezem* ist eigentlich der „Knochen“, dann „das Ding selbst“. Vor „Tag“ heißt es „genau, eben“.
-- **„Bis ihr bringt“** (ad hawi'achem, עַד הֲבִיאֲכֶם): Infinitiv Hifil von „kommen“ mit der Endung „euer“: „bis zu eurem Bringen“.
+- **„Bis ihr bringt“** (ad hawi'achem, עַד הֲבִיאֲכֶם): Wörtlich „bis zu eurem Bringen“. In dem Wort steckt „kommen“ (בוא): bringen heißt „kommen lassen“.
 
 **Für Fortgeschrittene**
 
-- **Brot, *kali* und *karmel*** (we-lechem we-kali we-charmel, וְלֶחֶם וְקָלִי וְכַרְמֶל): *Kali* kommt von „rösten“. Es sind geröstete Körner, die einfache Kost der Ernte, so in Rut 2,14. *Karmel* ist eben gereiftes, frisches Korn, siehe 2,14. Raschi verteilt die Wörter anders: *kali* ist Mehl aus gedörrtem weichem Korn, *karmel* sind die gerösteten Körner. Milgrom erkennt drei Stufen der Reife: milchige Körner röstet man, halbreife isst man frisch, trockene werden gemahlen.
+- **Brot, *kali* und *karmel*** (we-lechem we-kali we-charmel, וְלֶחֶם וְקָלִי וְכַרְמֶל): *Kali* kommt von „rösten“. Es sind geröstete Körner, die Kost der Ernte in Rut 2,14. So auch Hoffmann, Buber-Rosenzweig und die NJPS. *Karmel* ist eben gereiftes, frisches Korn, siehe 2,14. Raschi verteilt die Wörter anders, ihm folgt Hirsch: *kali* ist Mehl aus gedörrtem weichem Korn, *karmel* sind die gerösteten Körner. Milgrom erkennt drei Stufen der Reife: milchige Körner röstet man, halbreife isst man frisch, trockene werden gemahlen.
 - **Zweimal „bis“** (ad, עַד): Der Vers nennt erst den Tag, dann die Darbringung. Hoffmann schließt: Der Tag gibt das neue Getreide auch dann frei, wenn kein Omer gebracht werden kann.
-- **Übersetzungen:** *Kali* als *Mehl*: Hirsch, wie Raschi. Als geröstete Ähren oder Körner: Hoffmann, Buber-Rosenzweig, NJPS.
 
 Schlagworte: Seltene Wörter · Zeitangabe
 
@@ -187,13 +197,11 @@ Schlagworte: Seltene Wörter · Zeitangabe
 **Für Anfänger**
 
 - **„Ihr zählt euch“** (u-sefartem lachem, וּסְפַרְתֶּם לָכֶם): Von „zählen“ (ספר). Bis heute heißt die Zeit bis zum Wochenfest *Sefirat ha-Omer*, „Zählung des Omer“. Ramban versteht „euch“ so: Jeder Einzelne soll zählen, und zwar mit dem Mund.
-- **„Sie sollen sein“** (tihjena, תִּהְיֶינָה): Weibliche Mehrzahl, denn *schabbatot* ist hier weiblich.
 
 **Für Fortgeschrittene**
 
-- **„Schabbate“ oder „Wochen“?** (schabbatot, שַׁבָּתוֹת) Hier heißt das Wort „Wochen“, sagen Hoffmann, Milgrom und HALOT. Der Schabbat steht für die sieben Tage, zu denen er gehört. In Deuteronomium 16,9 zählt man ebenso sieben *schawuot*, das gewöhnliche Wort für „Wochen“. Dann hat *schabbat* in einem Vers zwei Bedeutungen: „der Ruhetag“ und „die Woche“. Ramban nennt das mit anderen ein Stilmittel. In Richter 10,4 heißt *ajarim* im selben Vers erst „Esel“ und dann „Städte“.
+- **„Schabbate“ oder „Wochen“?** (schabbatot, שַׁבָּתוֹת) *Wochen*: Targum Onkelos, Hoffmann, Milgrom, HALOT, NJPS. Der Schabbat steht für die sieben Tage, zu denen er gehört. Deuteronomium 16,9 sagt dafür *schawuot*, das gewöhnliche Wort für „Wochen“. Dann hat *schabbat* in einem Vers zwei Bedeutungen: „der Ruhetag“ und „die Woche“. Ramban nennt das ein Stilmittel. In Richter 10,4 heißt *ajarim* im selben Vers erst „Esel“ und dann „Städte“. Hirsch bleibt bei „Schabbate“.
 - **„Vollständig“** (temimot, תְּמִימֹת): Das Wort ist „ohne Fehler“ aus 1,3. Raschi: Man beginnt am Abend zu zählen, damit kein Tag angebrochen ist. Hoffmann: Es sind je sieben Tage, gleich mit welchem Wochentag man beginnt. Milgrom hört umgekehrt Wochen, die mit dem Schabbat enden. Ibn Esra gibt offen zu, dass man ohne die Überlieferung an eine Zählung wie bei den Joweljahren denken könnte. **Davon hängt ab, ob die Zählung an jedem Wochentag beginnen kann.**
-- **Übersetzungen:** „Wochen“: Targum Onkelos, Hoffmann, NJPS. „Schabbate“: Hirsch. „Feiern“: Buber-Rosenzweig.
 
 Schlagworte: Schabbat · Omer · Übersetzungsfrage
 
@@ -201,12 +209,11 @@ Schlagworte: Schabbat · Omer · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ein neues Speiseopfer“** (mincha chadascha, מִנְחָה חֲדָשָׁה): *Mincha* ist weiblich, darum *chadascha*. „Neu“ meint das neue Getreide. Schon der Omer kam vom neuen Korn. Nach Raschi war das aber Gerste, hier ist es Weizen.
+- **„Ein neues Speiseopfer“** (mincha chadascha, מִנְחָה חֲדָשָׁה): „Neu“ meint das neue Getreide. Schon der Omer kam vom neuen Korn. Nach Raschi war das aber Gerste, hier ist es Weizen.
 
 **Für Fortgeschrittene**
 
-- **Neunundvierzig oder fünfzig?** (ad mi-mochorat … tisperu chamischim jom, עַד מִמָּחֳרַת … תִּסְפְּרוּ חֲמִשִּׁים יוֹם) Sieben Wochen sind 49 Tage, der Satz sagt aber „zählt fünfzig“. Raschi nennt zwei Lesarten. Die Weisen ziehen „fünfzig“ zum Folgenden: Bis dahin zählt ihr, und *am* fünfzigsten Tag bringt ihr dar. Der einfache Sinn ist nach ihm ein umgestellter Satz: „Bis zum Tag nach der siebten Woche, *das ist* der fünfzigste, zählt ihr.“ Luzzatto liest ähnlich. Die Akzente ziehen „fünfzig Tage“ zum Zählen.
-- **Die siebte „Schabbat“** (ha-schabbat ha-schewi'it, הַשַּׁבָּת הַשְּׁבִיעִת): Auch hier verstehen Targum Onkelos, Raschi, Hoffmann und die NJPS „Woche“. Hirsch bleibt beim „siebten Schabbat“.
+- **Neunundvierzig oder fünfzig?** (ad mi-mochorat … tisperu chamischim jom, עַד מִמָּחֳרַת … תִּסְפְּרוּ חֲמִשִּׁים יוֹם) Sieben Wochen sind 49 Tage, der Satz sagt aber „zählt fünfzig“. Die Weisen ziehen „fünfzig“ zum Folgenden: Bis dahin zählt ihr, und *am* fünfzigsten Tag bringt ihr dar. Der einfache Sinn ist nach Raschi ein umgestellter Satz: „Bis zum Tag nach der siebten Woche, *das ist* der fünfzigste, zählt ihr.“ Luzzatto liest ähnlich. Die Akzente ziehen „fünfzig Tage“ zum Zählen.
 
 Schlagworte: Satzbau · Omer
 
@@ -214,13 +221,13 @@ Schlagworte: Satzbau · Omer
 
 **Für Anfänger**
 
-- **„Gesäuert sollen sie gebacken werden“** (chamez te'afena, חָמֵץ תֵּאָפֶינָה): Nifal von „backen“ (אפה), weibliche Mehrzahl. *Chamez* ist das Wort, das man vom Verbot an Pessach kennt. Hier ist es geboten.
+- **„Gesäuert sollen sie gebacken werden“** (chamez te'afena, חָמֵץ תֵּאָפֶינָה): *Chamez* ist das Wort, das man vom Verbot an Pessach kennt. Hier ist es geboten.
 - **„Erstlinge“** (bikkurim, בִּכּוּרִים): Verwandt mit *bechor*, dem „Erstgeborenen“.
 
 **Für Fortgeschrittene**
 
-- **Ein Punkt im Alef** (tawi'u, תָּבִיאּוּ): Im Alef steht sonst kein Punkt. Ibn Esra nennt die Form fremd und kennt keinen Grund. Es gibt vier solche Stellen. Der Punkt verdoppelt hier nicht. Er zeigt an, dass man das Alef als Konsonanten spricht (Joüon S. 77).
-- **„Brot der Schwingung, zwei“** (lechem tenufa schetajim, לֶחֶם תְּנוּפָה שְׁתַּיִם): „Zwei“ ist weiblich, *lechem* meist männlich. Gedacht ist an „zwei *Kuchen*“ (challot). Manche alten Zeugen schreiben das Wort hinzu, siehe unten. Gleich danach folgt eine zweite „Zwei“, die zu „Zehntel“ gehört.
+- **Ein Punkt im Alef** (tawi'u, תָּבִיאּוּ): Im Alef steht sonst kein Punkt. Es gibt vier solche Stellen. Ibn Esra kennt keinen Grund. Der Punkt zeigt an, dass man das Alef als Konsonanten spricht (Joüon S. 77).
+- **„Brot der Schwingung, zwei“** (lechem tenufa schetajim, לֶחֶם תְּנוּפָה שְׁתַּיִם): „Zwei“ ist weiblich, *lechem* meist männlich. Gedacht ist an „zwei *Kuchen*“ (challot). Manche alten Zeugen schreiben das Wort hinzu, siehe unten.
 - **„Aus euren Wohnsitzen“** (mi-moschewotechem, מִמּוֹשְׁבֹתֵיכֶם): Raschi: aus dem Land, nicht von außerhalb. Luzzatto: von dem Ort, an dem es zuerst reift.
 
 **Für Profis**
@@ -238,14 +245,9 @@ Schlagworte: Seltene Formen · Textvarianten
 
 ## Levitikus 23,18
 
-**Für Anfänger**
-
-- **„Lämmer … Stier … Widder“** (kewasim … par … elim, כְּבָשִׂים … פַר … אֵילִם): Die Zahl steht bei den Lämmern voran, bei Stier und Widdern dahinter. Beides ist möglich.
-
 **Für Fortgeschrittene**
 
-- **„Auf“, „mit“ oder „wegen“ des Brotes?** (al ha-lechem, עַל־הַלֶּחֶם) *Al* heißt zuerst „auf“. Das passt hier nicht. Raschi versteht „wegen“: Das Brot macht diese Opfer zur Pflicht.
-- **Übersetzungen:** „Mit“: Hirsch, Hoffmann, NJPS. „Neben“: Buber-Rosenzweig.
+- **„Mit“ oder „wegen“ des Brotes?** (al ha-lechem, עַל־הַלֶּחֶם) *Al* heißt zuerst „auf“. Das passt hier nicht. „Mit“ oder „neben“ sagen die Übersetzungen. Raschi versteht „wegen“: Das Brot macht diese Opfer zur Pflicht.
 
 ## Levitikus 23,19
 
@@ -261,11 +263,11 @@ Schlagworte: Seltene Formen · Textvarianten
 
 **Für Anfänger**
 
-- **„Er schwinge sie als Schwingung“** (we-henif … tenufa, וְהֵנִיף … תְּנוּפָה): Verb und Nomen derselben Wurzel, siehe Vers 11.
+- **„Er schwinge sie als Schwingung“** (we-henif … tenufa, וְהֵנִיף … תְּנוּפָה): In beiden Wörtern steckt „schwingen“ (נוף), siehe Vers 11.
 
 **Für Fortgeschrittene**
 
-- **Zweimal „al“, und wer ist „sie“?** (otam al lechem … al schene kewasim, אֹתָם עַל לֶחֶם … עַל־שְׁנֵי כְּבָשִׂים) Der Satz sagt erst „sie samt dem Brot“ und nennt danach noch einmal „samt zwei Lämmern“. Hoffmann und die NJPS lösen das auf: „Sie“ *sind* die zwei Lämmer, der zweite Ausdruck erklärt den ersten. Raschi hört eine Grenze: Man könnte an *alle* Tiere denken, geschwungen werden aber nur die zwei.
+- **Zweimal „al“, und wer ist „sie“?** (otam al lechem … al schene kewasim, אֹתָם עַל לֶחֶם … עַל־שְׁנֵי כְּבָשִׂים) Der Satz sagt „sie samt dem Brot“ und danach noch einmal „samt zwei Lämmern“. Hoffmann und die NJPS lösen das auf: „Sie“ *sind* die zwei Lämmer. Raschi hört eine Grenze: Man könnte an *alle* Tiere denken, geschwungen werden aber nur die zwei.
 - **„Heilig dem EWIGEN, für den Priester“** (la-kohen, לַכֹּהֵן): Zwei Empfänger mit *le-*. Hirsch verdeutlicht: Gott gehört es, und „von Ihm“ erhält es der Priester.
 
 **Für Profis**
@@ -281,7 +283,7 @@ Schlagworte: Satzbau · Subjekt · Textvarianten
 
 **Für Anfänger**
 
-- **„Ihr ruft aus“** (u-keratem, וּקְרָאתֶם): Das Verb, von dem *mikra*, „Ausrufung“, kommt. Beide stehen im selben Vers.
+- **„Ihr ruft aus“** (u-keratem, וּקְרָאתֶם): Von diesem Verb kommt *mikra*, „Ausrufung“, im selben Vers.
 
 **Für Fortgeschrittene**
 
@@ -301,9 +303,9 @@ Schlagworte: Feste · Zeitangabe · Textvarianten
 
 **Für Anfänger**
 
-- **„Vollende nicht“** (lo techalle, לֹא תְכַלֶּה): Piel von „zu Ende sein“ (כלה): „ganz abernten“.
+- **„Vollende nicht“** (lo techalle, לֹא תְכַלֶּה): In dem Wort steckt „zu Ende sein“ (כלה). Gemeint ist: nicht ganz abernten.
 - **„Rand“** (pe'a, פְּאַת): Seite, Ecke. Davon heißt das Gebot *Pea*.
-- **„Nachlese“** (leket, לֶקֶט): Was beim Ernten liegen bleibt. Das Nomen steht nur hier und in 19,9, beide Male mit seinem Verb „auflesen“ (telakket, תְלַקֵּט).
+- **„Nachlese“** (leket, לֶקֶט): Was beim Ernten liegen bleibt. Das Wort steht nur hier und in 19,9, beide Male mit seinem Verb „auflesen“ (telakket, תְלַקֵּט).
 
 **Für Fortgeschrittene**
 
@@ -316,7 +318,7 @@ Schlagworte: Wechsel der Anrede
 
 **Für Fortgeschrittene**
 
-- **Eine neue Rede** (wajedabber, וַיְדַבֵּר): Ibn Esra erklärt, warum die Einleitung hier wieder steht: Dieser Festtag steht für sich. Beim Wochenfest fehlte sie, denn es hängt am Omer. Auch der Versöhnungstag und das Hüttenfest bekommen in den Versen 26 und 33 je eine eigene.
+- **Eine neue Rede** (wajedabber, וַיְדַבֵּר): Ibn Esra erklärt, warum die Einleitung hier wieder steht: Dieser Festtag steht für sich. Beim Wochenfest fehlte sie, denn es hängt am Omer.
 
 ## Levitikus 23,24
 
@@ -327,8 +329,11 @@ Schlagworte: Wechsel der Anrede
 
 **Für Fortgeschrittene**
 
-- **„Erinnerung der Terua“: Wer erinnert sich?** (sichron terua, זִכְרוֹן תְּרוּעָה) Die zwei Nomen sind nur aneinandergereiht. Raschbam versteht: *Durch* das Blasen kommt ihr vor Gott in Erinnerung. Er verweist auf Numeri 10,9. Dort bläst man die Trompeten, „und es wird an euch gedacht“. Raschi denkt an die Verse vom Gedenken und vom Schofar, die man in der Synagoge spricht, und an die Bindung Jizchaks. Luzzatto hört „bekannt machen“ wie in Jesaja 12,4: Alle sollen wissen, dass heute das Jahr beginnt. Das Wortpaar steht nur hier. In Numeri 29,1 heißt der Tag „Tag der *terua*“. **Davon hängt ab, ob der Ton Gott an Jisrael erinnert oder die Menschen an den Tag.**
-- **Übersetzungen:** Erinnerung *durch* den Schall: Hoffmann, NJPS. „Teruarückblick“: Hirsch. „Gedächtnisschmettern“: Buber-Rosenzweig.
+- **„Erinnerung der Terua“: Wer erinnert sich?** (sichron terua, זִכְרוֹן תְּרוּעָה) Wörtlich nur „Erinnerung des Tons“. Das Wortpaar steht nur hier.
+  - *Gott erinnert sich:* Durch das Blasen kommt ihr vor Gott in Erinnerung, so Raschbam, ähnlich Hoffmann und die NJPS. In Numeri 10,9 bläst man die Trompeten, „und es wird an euch gedacht“.
+  - *Die Menschen erinnern sich:* Alle sollen wissen, dass heute das Jahr beginnt, so Luzzatto nach Jesaja 12,4.
+  - *Man erinnert mit Worten:* Raschi denkt an die Verse vom Gedenken und vom Schofar im Gebet und an die Bindung Jizchaks.
+  - **Davon hängt ab, ob der Ton Gott an Jisrael erinnert oder die Menschen an den Tag.**
 - **„Schabbaton“ ohne „Schabbat“** (schabbaton, שַׁבָּתוֹן): Für sich allein steht das Wort in diesem Kapitel nur bei den Herbstfesten, hier und in Vers 39. Der Name *Rosch ha-Schana* kommt im Vers nicht vor.
 
 Schlagworte: Feste · Übersetzungsfrage
@@ -337,7 +342,7 @@ Schlagworte: Feste · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Keinerlei Dienstarbeit“** (kol melechet awoda lo ta'asu, כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ): Wörtlich „alle Dienstarbeit sollt ihr nicht tun“. Deutsch: „gar keine“. Zum Ausdruck siehe Vers 7, zu „Feueropfer“ 1,9.
+- **„Keinerlei Dienstarbeit“** (kol melechet awoda lo ta'asu, כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ): Wörtlich „alle Dienstarbeit sollt ihr nicht tun“. Zum Ausdruck siehe Vers 7, zu „Feueropfer“ 1,9.
 
 ## Levitikus 23,26
 
@@ -355,8 +360,7 @@ Schlagworte: Feste · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Jedoch“** (ach, אַךְ): Das Wort schränkt ein oder setzt entgegen. Wogegen? Raschbam: gegen die Feste mit Verbot der „Dienstarbeit“. Dort darf man Speisen bereiten, hier ist jede Arbeit untersagt. Ibn Esra: gegen „heilige Ausrufung“, denn das ist sonst ein Tag der Freude. Raschi hört eine Grenze der Sühne: Sie gilt denen, die umkehren. Die NJPS versteht nur einen Ruf zur Aufmerksamkeit.
-- **„Eure Seelen beugen“** (we-innitem et nafschotechem, וְעִנִּיתֶם אֶת־נַפְשֹׁתֵיכֶם): Piel von „niedrig sein“ (ענה), also „erniedrigen, darben lassen“. *Nefesch* ist die Person mit ihrem Verlangen. Gemeint ist das Fasten. Ibn Esra (zu 16,29) stellt die Regel auf: Wo dieses Verb mit *nefesch* verbunden ist, heißt es „fasten“. Luzzatto verweist dort auf Jesaja 58,10, wo die „gebeugte Seele“ gesättigt wird.
-- **Übersetzungen:** „Darben lassen“: Hirsch. „Kasteien“: Hoffmann. „Beugen“: Buber-Rosenzweig. „Selbstverleugnung“: NJPS.
+- **„Eure Seelen beugen“** (we-innitem et nafschotechem, וְעִנִּיתֶם אֶת־נַפְשֹׁתֵיכֶם): Das Verb gehört zu „niedrig sein“ (ענה): „erniedrigen, darben lassen“. *Nefesch* ist die Person mit ihrem Verlangen. Gemeint ist das Fasten. Nach Ibn Esra (zu 16,29) ist das immer so, wo beide Wörter verbunden sind. Luzzatto verweist dort auf Jesaja 58,10, wo die „gebeugte Seele“ gesättigt wird.
 
 Schlagworte: Versöhnungstag · Fasten
 
@@ -368,7 +372,7 @@ Schlagworte: Versöhnungstag · Fasten
 
 **Für Fortgeschrittene**
 
-- **„Ein Tag der Sühnungen, um zu sühnen“** (jom kippurim hu le-chapper, יוֹם כִּפֻּרִים הוּא לְכַפֵּר): Der Name wird mit seinem eigenen Verb erklärt. Der Artikel fehlt, denn hier ist es kein Name, sondern eine Aussage *über* den Tag. Wer sühnt, sagt der Infinitiv nicht. In 16,30 bis 33 ist es der Priester. Buber-Rosenzweig bleibt beim Bild vom „Bedecken“ (siehe 1,4).
+- **„Ein Tag der Sühnungen, um zu sühnen“** (jom kippurim hu le-chapper, יוֹם כִּפֻּרִים הוּא לְכַפֵּר): Der Name wird mit seinem eigenen Verb erklärt. Der Artikel fehlt, denn hier ist es kein Name, sondern eine Aussage *über* den Tag. Wer sühnt, sagt der Infinitiv nicht. In 16,30 bis 33 ist es der Priester.
 
 ## Levitikus 23,29
 
@@ -378,9 +382,8 @@ Schlagworte: Versöhnungstag · Fasten
 
 **Für Fortgeschrittene**
 
-- **„Die nicht gebeugt wird“** (lo te'unne, לֹא תְעֻנֶּה): Pual, das Passiv zum Piel aus Vers 27. Waltke versteht es hier rückbezüglich: „wer *sich* nicht beugt“ (S. 423). Ibn Esra nimmt das Passiv beim Wort: Wer das Gebot nicht hält, wird von anderen zum Fasten angehalten.
-- **Übersetzungen:** „Die man … nicht darben *läßt*“: Hirsch. „Die *sich* nicht“ kasteit oder beugt: Hoffmann, Buber-Rosenzweig, NJPS.
-- **„Sie wird abgeschnitten“** (we-nichreta, וְנִכְרְתָה): Nifal von כרת. Davon heißt die Strafe *karet*.
+- **„Die nicht gebeugt wird“** (lo te'unne, לֹא תְעֻנֶּה): Waltke versteht die Form hier rückbezüglich: „wer *sich* nicht beugt“ (S. 423). So auch Hoffmann, Buber-Rosenzweig und die NJPS. Ibn Esra nimmt das Passiv beim Wort: Wer das Gebot nicht hält, wird von anderen zum Fasten angehalten. So wohl auch Hirsch: „die man … nicht darben *läßt*“.
+- **„Sie wird abgeschnitten“** (we-nichreta, וְנִכְרְתָה): Von diesem Verb (כרת) heißt die Strafe *karet*.
 
 Schlagworte: Verbalstämme · Übersetzungsfrage
 
@@ -388,12 +391,11 @@ Schlagworte: Verbalstämme · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ich lasse untergehen“** (we-ha'awadti, וְהַאֲבַדְתִּי): Hifil von „zugrunde gehen“ (אבד), also „zugrunde gehen lassen“ (Waltke S. 435).
+- **„Ich lasse untergehen“** (we-ha'awadti, וְהַאֲבַדְתִּי): In dem Wort steckt „zugrunde gehen“ (אבד), also „zugrunde gehen lassen“. Vers 29 sagte „sie wird abgeschnitten“. Hier spricht Gott selbst: „ich“.
 
 **Für Fortgeschrittene**
 
-- **Zwei Wörter für eine Strafe?** (we-ha'awadti, וְהַאֲבַדְתִּי) Vers 29 sagt im Passiv „sie wird abgeschnitten“. Hier spricht Gott selbst: „ich“. Raschi erklärt das eine durch das andere: *Karet* bedeutet Untergang. Ibn Esra meint, es gebe einen Unterschied, er könne ihn aber nicht erklären.
-- **Vorangestellt und wieder aufgenommen** (et ha-nefesch ha-hi, אֶת־הַנֶּפֶשׁ הַהִוא): „Jede Person, die …“ steht vorn. „*Diese* Person“ greift sie als Objekt wieder auf.
+- **Zwei Wörter für eine Strafe?** (we-ha'awadti, וְהַאֲבַדְתִּי) Raschi erklärt das eine durch das andere: *Karet* bedeutet Untergang. Ibn Esra meint, es gebe einen Unterschied, er könne ihn aber nicht erklären.
 
 ## Levitikus 23,31
 
@@ -405,14 +407,13 @@ Schlagworte: Verbalstämme · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Haltet euren Schabbat“** (tischbetu schabbatchem, תִּשְׁבְּתוּ שַׁבַּתְּכֶם): „Ruht eure Ruhe“, Verb und Nomen derselben Wurzel. *Schabbat schabbaton* ist bei Vers 3 erklärt.
+- **„Haltet euren Schabbat“** (tischbetu schabbatchem, תִּשְׁבְּתוּ שַׁבַּתְּכֶם): „Ruht eure Ruhe“, zweimal dasselbe Wort als Verb und als Sache. *Schabbat schabbaton* ist bei Vers 3 erklärt.
 - **„Vom Abend bis zum Abend“** (me-erew ad erew, מֵעֶרֶב עַד־עֶרֶב): Der Tag beginnt mit dem Abend.
 
 **Für Fortgeschrittene**
 
-- **Der neunte oder der zehnte?** (be-tisch'a la-chodesch ba-erew, בְּתִשְׁעָה לַחֹדֶשׁ בָּעֶרֶב) Vers 27 nennt den zehnten. Hier steht der neunte, aber mit „am Abend“. Gemeint ist der Abend, mit dem der zehnte beginnt. Gewöhnlich liest man: „Am neunten am Abend, vom Abend bis zum Abend, haltet euren Schabbat.“ Luzzatto bemerkt, dass die Akzente anders teilen: Der Ruhetag beginnt „am neunten am Abend“, und „vom Abend bis zum Abend“ erläutert das. Der Zusatz steht nach ihm hier, weil man volle vierundzwanzig Stunden fasten muss.
+- **Der neunte oder der zehnte?** (be-tisch'a la-chodesch ba-erew, בְּתִשְׁעָה לַחֹדֶשׁ בָּעֶרֶב) Vers 27 nennt den zehnten. Gemeint ist der Abend des neunten, mit dem der zehnte beginnt. Luzzatto bemerkt, dass die Akzente anders teilen: Der Ruhetag beginnt „am neunten am Abend“, und „vom Abend bis zum Abend“ erläutert das. Der Zusatz steht nach ihm hier, weil man volle vierundzwanzig Stunden fasten muss.
 - **„*Euer* Schabbat“** (schabbatchem, שַׁבַּתְּכֶם): Die Form ist nach der Masora einmalig (Vatikan, hebr. Hs. 14). Ibn Esra erklärt sie: Der siebte Tag heißt „Schabbat *des EWIGEN*“, nur dieser Tag heißt „eurer“.
-- **„Schabbat … er“** (hu, הוּא): Hier steht das männliche „er“, in Vers 3 „sie“. In 16,31 heißt es auch vom Versöhnungstag „sie“ (הִיא). *Schabbat* kann beide Geschlechter haben.
 
 Schlagworte: Zeitangabe · Masora · Schabbat
 
@@ -429,15 +430,11 @@ Schlagworte: Zeitangabe · Masora · Schabbat
 - **„Fest der Hütten“** (chag ha-sukkot, חַג הַסֻּכּוֹת): *Sukka* gehört zu „schirmen, abdecken“ (סכך). Warum das Fest so heißt, sagt erst Vers 43.
 - **„*Dieses* siebten Monats“** (ha-se, הַזֶּה): Wie in Vers 27. Das Wort verbindet das Fest mit den beiden Tagen davor (Hoffmann).
 
-**Für Fortgeschrittene**
-
-- **Ein Satz ohne Verb** (chag ha-sukkot schiw'at jamim, חַג הַסֻּכּוֹת שִׁבְעַת יָמִים): Es stehen nur Datum, Name und Dauer da. „Sieben Tage“ sagt ohne Präposition, *wie lange*. „Dem EWIGEN“ steht hier am Schluss, beim Mazzotfest in Vers 6 vor der Dauer.
-
 ## Levitikus 23,35
 
 **Für Fortgeschrittene**
 
-- **Kürzer als in Vers 7** (mikra kodesch, מִקְרָא־קֹדֶשׁ): Dort steht „soll euch sein“, hier genügt „heilige Ausrufung“ als ganzer Satz. „Der erste Tag“ ist der erste des Festes. Raschi wendet sich dem *kodesch* zu: Man *macht* den Tag heilig, mit reiner Kleidung und Gebet, an Festtagen auch mit Essen und Trinken.
+- **Kürzer als in Vers 7** (mikra kodesch, מִקְרָא־קֹדֶשׁ): Dort steht „soll euch sein“, hier genügt „heilige Ausrufung“. Raschi zu *kodesch*: Man *macht* den Tag heilig, mit reiner Kleidung und Gebet, an Festtagen auch mit Essen und Trinken.
 
 ## Levitikus 23,36
 
@@ -447,8 +444,12 @@ Schlagworte: Zeitangabe · Masora · Schabbat
 
 **Für Fortgeschrittene**
 
-- **Was heißt „azeret“?** (azeret, עֲצֶרֶת) Das Wort steht hier zum ersten Mal. Es gehört zu „zurückhalten, anhalten“ (עצר). Offen ist, *was* zurückgehalten wird. Die *Arbeit*, sagen Raschbam, Hoffmann und HALOT: ein Tag des Innehaltens. Die *Menschen*, sagt Raschi: Gott behält seine Kinder noch einen Tag bei sich, wie ein König nach einem Festmahl. Andere hören „Versammlung“, so Milgrom und Alter. Dafür spricht Jeremia 9,1, wo *azeret* eine „Bande“ von Treulosen ist. Ibn Esra lehnt das ab: Auch der siebte Tag des Pessachfestes heißt so (Deuteronomium 16,8), und dort dürfen die Pilger schon vorher heimgehen. **Davon hängt ab, ob das Wort die Ruhe nennt, das Bleiben oder das Zusammenkommen.**
-- **Übersetzungen:** *Versammlung*: Targum Onkelos, NJPS. *Abschluss*: Septuaginta (ἐξόδιον). „Feiertag“: Hoffmann. „Einbehaltung“: Buber-Rosenzweig. „Bewahrendes Zusammenfassen“: Hirsch.
+- **Was heißt „azeret“?** (azeret, עֲצֶרֶת) Das Wort steht hier zum ersten Mal. Es gehört zu „zurückhalten, anhalten“ (עצר). Offen ist, *was* zurückgehalten wird.
+  - *Die Arbeit:* Raschbam, Hoffmann, HALOT. Es ist ein Tag des Innehaltens.
+  - *Die Menschen:* Raschi. Gott behält seine Kinder noch einen Tag bei sich, wie ein König nach einem Festmahl.
+  - *Versammlung:* Targum Onkelos, Milgrom, Alter, NJPS. Dafür spricht Jeremia 9,1, wo *azeret* eine „Bande“ von Treulosen ist. Ibn Esra lehnt das ab: Auch der siebte Tag des Pessachfestes heißt so (Deuteronomium 16,8), und dort dürfen die Pilger schon vorher heimgehen.
+  - *Abschluss:* Septuaginta (ἐξόδιον).
+  - **Davon hängt ab, ob das Wort die Ruhe nennt, das Bleiben oder das Zusammenkommen.**
 
 Schlagworte: Feste · Übersetzungsfrage
 
@@ -476,7 +477,6 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Abgesehen von“** (mi-lewad, מִלְּבַד): Aus *min*, „von“, und *lewad*, „für sich allein“. Es steht viermal.
-- **„Gelübde“ und „freiwillige Gaben“** (nidrechem, נִדְרֵיכֶם; nidwotechem, נִדְבוֹתֵיכֶם): Die Wörter klingen ähnlich. *Neder* ist versprochen, *nedawa* gibt man aus freiem Antrieb.
 
 **Für Fortgeschrittene**
 
@@ -486,12 +486,12 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Wenn ihr einsammelt“** (be-ospechem, בְּאָסְפְּכֶם): *Be-* mit Infinitiv von „sammeln“ (אסף) (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“). Das erste *a*-Zeichen spricht man *o*. In Exodus 23,16 heißt das Fest nach diesem Verb.
-- **„Ihr feiert das Fest“** (tachoggu et chag, תָּחֹגּוּ אֶת־חַג): Verb und Nomen von חגג.
+- **„Wenn ihr einsammelt“** (be-ospechem, בְּאָסְפְּכֶם): Wörtlich „bei eurem Sammeln“. In dem Wort steckt „sammeln“ (אסף). In Exodus 23,16 heißt das Fest nach diesem Verb.
+- **„Ihr feiert das Fest“** (tachoggu et chag, תָּחֹגּוּ אֶת־חַג): Wörtlich „ihr festet das Fest“. In beiden Wörtern steckt חגג.
 
 **Für Fortgeschrittene**
 
-- **„Jedoch“** (ach, אַךְ): Dasselbe Wort wie in Vers 27. Ibn Esra: Dort ging es ums Fasten, hier ist es verboten. Raschbam ähnlich: Die Tage vorher dienen dem Gedenken und der Sühne, dieses Fest der Freude und dem Dank. Luzzatto nennt, was kein anderes Fest hat: Feststrauß und Hütte. Die NJPS sagt wie in Vers 27 nur „Achtung“.
+- **„Jedoch“** (ach, אַךְ): Dasselbe Wort wie in Vers 27. Ibn Esra: Dort ging es ums Fasten, hier ist es verboten. Raschbam ähnlich: Die Tage vorher dienen dem Gedenken und der Sühne, dieses Fest der Freude und dem Dank. Luzzatto nennt, was kein anderes Fest hat: Feststrauß und Hütte.
 - **„Am ersten Tag Ruhe“** (schabbaton, שַׁבָּתוֹן): Nach Ibn Esra ist das Wort ein Nomen, kein Eigenschaftswort: „ist Ruhe“, nicht „ruhig“. Als Eigenschaftswort bräuchte es hier den Artikel.
 
 Schlagworte: Feste
@@ -501,14 +501,16 @@ Schlagworte: Feste
 **Für Anfänger**
 
 - **„Nehmt euch“** (u-lekachtem lachem, וּלְקַחְתֶּם לָכֶם): Vier Dinge folgen. Daraus wurde der Feststrauß: Etrog, Lulaw, Myrte und Weide.
-- **„Bachweiden“** (arwe nachal, עַרְבֵי־נָחַל): *Nachal* ist ein Bachtal. HALOT erwägt neben der Weide die Eufratpappel.
+- **„Bachweiden“** (arwe nachal, עַרְבֵי־נָחַל): *Nachal* ist ein Bachtal.
 
 **Für Fortgeschrittene**
 
-- **„Frucht des prächtigen Baumes“** (peri ez hadar, פְּרִי עֵץ הָדָר): *Hadar* ist „Pracht, Schmuck“. Ist es hier eine Eigenschaft oder ein Name? Ibn Esra: Die Weisen überliefern den Etrog, und keine Baumfrucht ist prächtiger. Raschi hört im Wort das Verb „wohnen“ (*dar*): Die Frucht bleibt von Jahr zu Jahr am Baum. Ramban versteht einen Namen: „Etrog“ kommt im Aramäischen von „begehren“, *hadar* ist das hebräische Gegenstück. Auch Hoffmann nimmt einen Namen an. Milgrom zieht „Frucht“ weiter: „Ertrag“ prächtiger Bäume, den der Vers danach einzeln aufzählt.
-- **Übersetzungen:** „Etrogim“: Targum Onkelos, Peschitta. „Baum Hadar“: Hoffmann. „Prachtbaum“, „prangender Baum“: Hirsch, Buber-Rosenzweig.
+- **„Frucht des prächtigen Baumes“** (peri ez hadar, פְּרִי עֵץ הָדָר): *Hadar* ist „Pracht, Schmuck“. Ist es hier eine Eigenschaft oder ein Name?
+  - *Eigenschaft:* So Hirsch und Buber-Rosenzweig. Nach Ibn Esra überliefern die Weisen den Etrog, und keine Baumfrucht ist prächtiger. Milgrom hört „Ertrag“ prächtiger Bäume, den der Vers danach einzeln aufzählt.
+  - *Name:* So Ramban und Hoffmann. „Etrog“ kommt nach Ramban im Aramäischen von „begehren“, *hadar* ist das hebräische Gegenstück.
+  - *Wortspiel:* Raschi hört das Verb „wohnen“ (*dar*): Die Frucht bleibt von Jahr zu Jahr am Baum.
 - **„Palmwedel“** (kappot temarim, כַּפֹּת תְּמָרִים): Das klingt wie „Hände der Palmen“, von *kaf*. HALOT leitet es von „sich biegen“ ab. Raschi betont die Schreibung ohne Waw: Nur *ein* Wedel ist nötig.
-- **„Zweig eines dichten Baumes“** (anaf ez awot, עֲנַף עֵץ־עָבֹת): Raschi hört *awot*, „Stricke“: Das Laub ist wie geflochten, also Myrte. Raschbam erkennt an den Vokalen ein Eigenschaftswort wie *kadosch*: ein sehr dichter Baum. Die Masora stellt zwei Formen gegenüber (Vatikan, hebr. Hs. 14): *anaf* mit kurzem *a* nur hier, vor einem zweiten Nomen. In Maleachi 3,19 steht „Zweig“ für sich mit langem *a* (עָנָף).
+- **„Zweig eines dichten Baumes“** (anaf ez awot, עֲנַף עֵץ־עָבֹת): Raschi hört *awot*, „Stricke“: Das Laub ist wie geflochten, also Myrte. Raschbam erkennt an den Vokalen ein Eigenschaftswort wie *kadosch*: ein sehr dichter Baum.
 
 **Für Profis**
 
@@ -520,10 +522,6 @@ Schlagworte: Feste
 Schlagworte: Pflanzen · Feststrauß · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 23,41
-
-**Für Anfänger**
-
-- **„Ihr feiert es“** (we-chaggotem, וְחַגֹּתֶם; tachoggu, תָּחֹגּוּ): Zwei Formen von חגג. Die Wurzel hat zwei gleiche Buchstaben am Ende. Darum steht vor der Endung ein zusätzliches *o*: *chaggo-tem*.
 
 **Für Fortgeschrittene**
 
@@ -548,22 +546,20 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **Warum gerade der Einheimische?** (kol ha-esrach, כָּל־הָאֶזְרָח) Raschbam: Auch wer ein Haus hat, wohnt in der Hütte. Raschi liest „in Jisrael“ als Erweiterung: Auch der *ger*, der zu Jisrael gekommen ist, gehört dazu.
-- **Von „ihr“ zu „sie“** (teschewu … jeschewu, תֵּשְׁבוּ … יֵשְׁבוּ): Zugleich dreht sich die Wortfolge um. Die Hütten stehen am Anfang des Verses und am Ende. Die Masora beachtet die Schreibung (Vatikan, hebr. Hs. 14): Hier steht *ba-sukkot* zweimal ohne Waw (בַּסֻּכֹּת), im nächsten Vers mit Waw.
+- **Von „ihr“ zu „sie“** (teschewu … jeschewu, תֵּשְׁבוּ … יֵשְׁבוּ): Zugleich dreht sich die Wortfolge um. Die Hütten stehen am Anfang des Verses und am Ende.
 
-Schlagworte: Wortstellung · Masora
+Schlagworte: Wortstellung
 
 ## Levitikus 23,43
 
 **Für Anfänger**
 
-- **„Ich ließ wohnen“** (hoschawti, הוֹשַׁבְתִּי): Hifil des Verbs aus Vers 42. Ihr wohnt in Hütten, weil *ich* euch darin wohnen *ließ*.
+- **„Ich ließ wohnen“** (hoschawti, הוֹשַׁבְתִּי): In dem Wort steckt dasselbe Verb wie in Vers 42. Ihr wohnt in Hütten, weil *ich* euch darin wohnen *ließ*.
 - **„Damit“** (lema'an, לְמַעַן): Der Grund für das Gebot steht ausdrücklich dabei.
 
 **Für Fortgeschrittene**
 
-- **Welche Hütten?** (ba-sukkot, בַסֻּכּוֹת) Raschi versteht „Wolken der Herrlichkeit“, die Jisrael schützten. Raschbam erklärt nach dem einfachen Sinn wirkliche Hütten: Wer jetzt volle Häuser hat, soll daran denken, dass er einmal keines hatte. Auch Ibn Esra denkt an wirkliche Hütten, gebaut gegen die Kälte. Dass Jisrael sonst in Zelten wohnt, macht das Wort auffällig. Olam ha-Tanach hört darin das Schützen mit, denn mit derselben Wurzel „schirmen“ die Flügel der Kruwim die Lade (Exodus 25,20). **Davon hängt ab, ob die Sukka an ein ärmliches Dach erinnert oder an Gottes Schutz.**
-- **Übersetzungen:** Hütten aus *Wolken*: Targum Onkelos. „Hütten“: Hirsch, Hoffmann, Buber-Rosenzweig, NJPS.
-- **„Als ich herausführte“** (be-hozi'i, בְּהוֹצִיאִי): *Be-* mit Infinitiv meint hier einen Zeitraum, nicht den einen Augenblick (Joüon S. 588).
+- **Welche Hütten?** (ba-sukkot, בַסֻּכּוֹת) Raschi versteht mit Targum Onkelos „Wolken der Herrlichkeit“, die Jisrael schützten. Raschbam versteht wirkliche Hütten: Wer jetzt volle Häuser hat, soll daran denken, dass er einmal keines hatte. Auch Ibn Esra denkt an wirkliche Hütten, gebaut gegen die Kälte. Dass Jisrael sonst in Zelten wohnt, macht das Wort auffällig. Olam ha-Tanach hört darin das Schützen mit, denn mit derselben Wurzel „schirmen“ die Flügel der Kruwim die Lade (Exodus 25,20). **Davon hängt ab, ob die Sukka an ein ärmliches Dach erinnert oder an Gottes Schutz.**
 
 Schlagworte: Sukkot · Übersetzungsfrage
 
@@ -571,8 +567,9 @@ Schlagworte: Sukkot · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Mosche redete die Feste“** (wajedabber … et mo'ade, וַיְדַבֵּר … אֶת־מֹעֲדֵי): Das Verb „reden“ hat hier ein Objekt. Hirsch sagt „sprach … aus“, Hoffmann „sagte“.
+- **„Mosche redete die Feste“** (wajedabber … et mo'ade, וַיְדַבֵּר … אֶת־מֹעֲדֵי): Wörtlich redet er nicht *über* die Feste, er „redet die Feste“. Hirsch sagt „sprach … aus“, Hoffmann „sagte“.
 
 **Für Fortgeschrittene**
 
 - **Rahmen des Kapitels** (mo'ade, מֹעֲדֵי): Der Satz führt aus, was Vers 2 befahl: „Rede zu den Kindern Jisrael“. Targum Onkelos erklärt: Mosche sagte die *Ordnung* der Feste und *lehrte* sie.
+

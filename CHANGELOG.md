@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **“Tummim” on the whole Torah (German):** Numbers (36 chapters) and Deuteronomy (34 chapters) are new. Genesis, Exodus and Leviticus are revised: the beginner level explains without technical terms or grammar references, each observation stands only once, and the comparisons of translations are shorter. “Für Profis” is unchanged.
 - **Map, routes of an event:** choosing an event (e.g. the years in the desert) draws its first route by itself; clicking that route no longer makes it disappear, only a second click hides it.
 - **Word card, bearers of a name:** clicking a person opens the row together with all passages of that person; only one row is open at a time. The button “Only passages of this person” and the link “DAHPN entry” are gone; for the person at the top, click the number of verses.
 - **Word card, passages:** the passages of one book are ordered by chapter, with a bar per chapter; opening a chapter shows its verses in Hebrew and in translation with the word marked; words with up to 12 passages show the verses at once; the box above the bars gives occurrences per 1000 words, the same measure as the switch.

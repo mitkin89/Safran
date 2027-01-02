@@ -3,15 +3,14 @@
 **Für Anfänger**
 
 - **„Fürchte dich nicht“** (al tira, אַל־תִּירָא): Zum ersten Mal in der Tora. *Al* verneint einen Wunsch oder Befehl (siehe Karte „Jussiv: „es werde““).
-- **„Schild“** (magen, מָגֵן): Klingt an „er hat ausgeliefert“ (miggen) in 14,20 an. Septuaginta und Peschitta übersetzen hier ein Verb: „ich beschirme dich“ (ὑπερασπίζω σου), „ich helfe dir“.
+- **„Schild“** (magen, מָגֵן): Klingt an „er hat ausgeliefert“ (miggen) in 14,20 an.
 - **„Im Gesicht“** (ba-machase, בַּמַּחֲזֶה): „Vision“, von „schauen“ (chasa). Das Wort steht nur viermal im Tanach, zweimal davon bei Bilam (Numeri 24,4 und 24,16).
 
 **Für Fortgeschrittene**
 
 - **„Das Wort des EWIGEN *erging*“** (haja, הָיָה): Nach der Zeitangabe steht nicht die Erzählform, sondern das Perfekt. So setzt ein neuer Abschnitt ein (Waltke S. 129).
-- **Wer oder was ist der Lohn?** (secharcha, שְׂכָרְךָ): **Davon hängt ab, wie man teilt: „Ich bin dein Schild, *dein sehr großer Lohn*“ oder „Ich bin dein Schild. *Dein Lohn ist sehr groß*“.** Der samaritanische Text ist eindeutig (siehe unten).
-- **Übersetzungen:** *Gott selbst* ist der Lohn: die NIV („dein sehr großer Lohn“). Der Lohn *ist* groß oder *wird* es sein: Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton, die NJPS, ebenso HALOT.
-- **„Schild“ oder „Wohltäter“?** Hamilton liest *magan* statt *magen*: „Ich bin dein *Wohltäter*.“ Sein Grund: Ein Schild gibt keinen Lohn, ein Wohltäter schon. Wenham bleibt beim „Schild“, denn so heißt Gott in den Psalmen oft.
+- **Wer oder was ist der Lohn?** (secharcha, שְׂכָרְךָ): *Gott selbst:* „Ich bin dein Schild, *dein sehr großer Lohn*“, so die NIV. *Eine Gabe:* „Ich bin dein Schild. *Dein Lohn ist sehr groß*“, so Targum Onkelos, Hirsch, Alter. **Davon hängt ab, wie man den Satz teilt.** Der samaritanische Text ist eindeutig (siehe unten).
+- **„Schild“ oder „Wohltäter“?** Hamilton liest *magan* statt *magen*: „Ich bin dein *Wohltäter*.“ Sein Grund: Ein Schild gibt keinen Lohn, ein Wohltäter schon. Wenham bleibt beim „Schild“, denn so heißt Gott in den Psalmen oft. Septuaginta und Peschitta übersetzen ein Verb: „ich beschirme dich“ (ὑπερασπίζω σου), „ich helfe dir“.
 
 **Für Profis**
 
@@ -31,11 +30,12 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Ich gehe dahin“** (holech, הוֹלֵךְ): „Ich lebe so dahin“ oder „ich gehe aus der Welt“. HALOT rechnet mit beidem, auch mit „sterben“. Vom Sterben verstehen es Alter, Hamilton und die NJPS. „Und ich“ meint hier „wo ich doch“.
-- **„Sohn des *meschek*“** (uwen meschek, וּבֶן־מֶשֶׁק): *Meschek* steht nur hier. HALOT nennt es ungeklärt. Manche denken an „Besitz“. Dann ist der *Erbe* des Hauses gemeint. Raschi zur Stelle vergleicht „versorgen“ in 41,40. Dann ist es der *Verwalter*. Hörbar ist der Gleichklang *meschek* und *Dammesek* (Damaskus).
-- **Übersetzungen:** Der *Verwalter*: Targum Onkelos, Alter, die NJPS, ähnlich Buber-Rosenzweig („Wirtschaftssohn“). Der künftige *Erbe*: Hirsch („sehnsüchtige Erbe“), Wenham, ebenso die Peschitta. Ein *Ortsname*: Hamilton, „der Sohn von Meschek“. Er folgt W. F. Albright, der in *Meschek* einen älteren Namen für Damaskus sieht.
-- **„Damaskus Elieser“** (דַּמֶּשֶׂק אֱלִיעֶזֶר): Zwei Namen ohne Verbindung. Gemeint ist wohl „Elieser aus Damaskus“. Luzzatto widerspricht wegen der Wortstellung: Er hält es für einen Doppelnamen.
-- **Übersetzungen:** Elieser *aus Damaskus*: Wenham, die NIV, ähnlich Buber-Rosenzweig, so schon die Peschitta. Ein Doppelname: Alter und die NJPS („Dammesek Elieser“). „Eliesers *Damaskus*“: Hirsch. Dann wäre die Stadt der Erbe.
+- **„Ich gehe dahin“** (holech, הוֹלֵךְ): „Ich lebe so dahin“ oder „ich gehe aus der Welt“. HALOT rechnet mit beidem. Vom Sterben verstehen es Alter, Hamilton und die NJPS. „Und ich“ meint hier „wo ich doch“.
+- **„Sohn des *meschek*“** (uwen meschek, וּבֶן־מֶשֶׁק): *Meschek* steht nur hier, HALOT nennt es ungeklärt. Hörbar ist der Gleichklang mit *Dammesek* (Damaskus).
+  - *Der Erbe,* wenn man an „Besitz“ denkt: Hirsch, Wenham, Peschitta.
+  - *Der Verwalter:* Targum Onkelos, Alter. Raschi zur Stelle vergleicht „versorgen“ in 41,40.
+  - *Ein Ortsname:* „der Sohn von Meschek“, so Hamilton. Er folgt W. F. Albright, der darin einen älteren Namen für Damaskus sieht.
+- **„Damaskus Elieser“** (דַּמֶּשֶׂק אֱלִיעֶזֶר): Zwei Namen ohne Verbindung. Meist versteht man „Elieser *aus Damaskus*“, so Wenham und schon die Peschitta. Luzzatto widerspricht wegen der Wortstellung: Es sei ein Doppelname. So auch Alter („Dammesek Elieser“). Hirsch übersetzt „Eliesers *Damaskus*“. Dann wäre die Stadt der Erbe.
 
 **Für Profis**
 
@@ -51,12 +51,11 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel · Textvarianten
 **Für Anfänger**
 
 - **„Same“** (sara, זָרַע): Nachkommen. Das Wort zieht sich durch das Kapitel: Verse 3, 5, 13 und 18.
-- **„Er beerbt mich“** (joresch oti, יוֹרֵשׁ אֹתִי): *Jarasch* heißt „in Besitz nehmen“. Mit einer Person als Objekt heißt es „beerben“.
+- **„Er beerbt mich“** (joresch oti, יוֹרֵשׁ אֹתִי): *Jarasch* heißt „in Besitz nehmen“. Nimmt man einen *Menschen* „in Besitz“, heißt es „beerben“.
 
 **Für Fortgeschrittene**
 
 - **„Und Awram sprach“ noch einmal:** Er redete schon in Vers 2. Das zweite „er sprach“ lässt eine Pause hören, in der keine Antwort kam. Hirsch versteht einen stillen Gedanken: „Abram *dachte*“.
-- **„*Mir* hast du keinen Samen gegeben“** (li, לִי): „Mir“ steht vor dem Verb und vor der Verneinung (Joüon S. 551).
 - **„Der Sohn meines Hauses“** (ben beti, בֶן־בֵּיתִי): Kein leiblicher Sohn, sondern ein im Haus geborener Knecht.
 
 ## Genesis 15,4
@@ -75,28 +74,31 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel · Textvarianten
 
 **Für Anfänger**
 
-- **„Schau doch“** (habbet na, הַבֶּט־נָא): Hifil von נבט, „hinblicken“ (siehe Karte „„Na“: Bitte oder nicht?“).
-- **„Zum Himmel“** (ha-schamajma, הַשָּׁמַיְמָה): Die Endung *-a* gibt die Richtung an (Waltke S. 185). Ebenso „nach draußen“ (ha-chuza, הַחוּצָה).
+- **„Schau doch“** (habbet na, הַבֶּט־נָא): Kein beiläufiges Sehen, sondern „richte den Blick hin!“. Das kleine *na* macht den Befehl freundlicher (siehe Karte „„Na“: Bitte oder nicht?“).
+- **„Zum Himmel“** (ha-schamajma, הַשָּׁמַיְמָה): Die Endung *-a* gibt die Richtung an. Ebenso „nach draußen“ (ha-chuza, הַחוּצָה).
 
 **Für Fortgeschrittene**
 
-- **„Ob du sie zählen kannst“** (im tuchal, אִם־תּוּכַל): *Im* heißt „ob“ oder „wenn“. Die Aufforderung „zähle!“ rechnet damit, dass es nicht gelingt. „*Wenn* du kannst“ haben Hirsch, Alter, Wenham und Hamilton. Buber-Rosenzweig machen eine Frage daraus.
+- **„Ob du sie zählen kannst“** (im tuchal, אִם־תּוּכַל): *Im* heißt „ob“ oder „wenn“. Die Aufforderung „zähle!“ rechnet damit, dass es nicht gelingt.
 - **„So“** (ko, כֹּה): Weist auf etwas Sichtbares hin. Der Vergleich braucht kein weiteres Wort. In 13,16 war es der Staub der Erde.
 
 ## Genesis 15,6
 
 **Für Anfänger**
 
-- **„Er vertraute“** (heemin, הֶאֱמִן): Hifil von אמן, „fest sein“. Davon kommt auch *Amen*. Mit *be-* heißt es „sich auf jemanden verlassen“.
+- **„Er vertraute“** (heemin, הֶאֱמִן): In dem Wort steckt „fest sein“ (אמן). Davon kommt auch *Amen*. Mit *be-* heißt es „sich auf jemanden verlassen“.
 - **„Gerechtigkeit“** (zedaka, צְדָקָה): Zum ersten Mal in der Tora. Hier das Verhalten, das als richtig gilt.
 
 **Für Fortgeschrittene**
 
 - **Nicht die gewohnte Erzählform:** Zu erwarten wäre *wajaamen*. Es steht aber *we-* mit Perfekt (Joüon S. 376). Manche hören darin eine bleibende Haltung: „Er vertraute die ganze Zeit.“
 - **„Er rechnete *es* ihm an“** (wajachscheweha, וַיַּחְשְׁבֶהָ): Das weibliche „sie“ meint keine Person, sondern die Sache, das Vertrauen (Waltke S. 305).
-- **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt. Raschi zur Stelle: Gott rechnete Awram das Vertrauen als Verdienst an. Ramban zur Stelle: Awram rechnete damit, dass Gott aus *seiner* Gerechtigkeit handelt, nicht wegen Awrams Verdienst. Sarna vergleicht für das Erste Psalm 106,31 über Pinchas. Daʿat Mikra verweist für das Zweite auf Nechemja 9,8, wo *Gott* „gerecht“ heißt. **Davon hängt ab, wessen Gerechtigkeit gemeint ist.**
-- **Übersetzungen:** *Gott* rechnet an: Hirsch, Alter, die NJPS. Offen, nur „er“: Buber-Rosenzweig, Hamilton. Passiv, „es *wurde* ihm angerechnet“ (ἐλογίσθη αὐτῷ): Septuaginta, Peschitta, Wenham. Das Passiv umgeht wohl die Frage, wer anrechnet.
-- **Übersetzungen zu „Gerechtigkeit“** (zedaka, צְדָקָה): „Gerechtigkeit“: Wenham, Hamilton, die NIV. „Pflichtgerechtigkeit“: Hirsch. „Bewährung“: Buber-Rosenzweig. „Verdienst“: Targum Onkelos, Alter, die NJPS.
+- **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt.
+  - *Gott rechnet Awram* das Vertrauen als Verdienst an: Raschi zur Stelle, Hirsch, Alter. Sarna vergleicht Psalm 106,31 über Pinchas.
+  - *Awram rechnet damit,* dass Gott aus *seiner* Gerechtigkeit handelt, nicht wegen Awrams Verdienst: Ramban zur Stelle. Daʿat Mikra verweist auf Nechemja 9,8, wo *Gott* „gerecht“ heißt.
+  - *Offen* bleibt es im Passiv, „es *wurde* ihm angerechnet“ (ἐλογίσθη αὐτῷ): Septuaginta, Peschitta, Wenham.
+  - **Davon hängt ab, wessen Gerechtigkeit gemeint ist.**
+- **Übersetzungen zu „Gerechtigkeit“** (zedaka, צְדָקָה): „Gerechtigkeit“: Wenham, Hamilton. „Verdienst“: Targum Onkelos, Alter, die NJPS. „Bewährung“: Buber-Rosenzweig.
 
 Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 
@@ -104,12 +106,12 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 
 **Für Anfänger**
 
-- **„Ich habe dich herausgeführt“** (hozeticha, הוֹצֵאתִיךָ): Hifil von „hinausgehen“, also „hinausgehen lassen“.
-- **„Um es in Besitz zu nehmen“** (le-rischtah, לְרִשְׁתָּהּ): Dasselbe Verb wie „beerben“ in Vers 3 und 4. Buber-Rosenzweig, Alter und Wenham lassen das hören: „ererben“, „erben“.
+- **„Ich habe dich herausgeführt“** (hozeticha, הוֹצֵאתִיךָ): Wörtlich „ich ließ dich hinausgehen“. Das „dich“ steckt in der Endung *-cha*.
+- **„Um es in Besitz zu nehmen“** (le-rischtah, לְרִשְׁתָּהּ): Dasselbe Verb wie „beerben“ in Vers 3 und 4. Der Erbe bekommt auch ein Erbe.
 
 **Für Fortgeschrittene**
 
-- **„Ich bin der EWIGE, der *ich* dich herausgeführt habe“:** Das Hebräische behält im Nebensatz die erste Person bei (Gesenius § 138d, Joüon S. 563).
+- **„Ich bin der EWIGE, der *ich* dich herausgeführt habe“:** Das Hebräische behält im Nebensatz die erste Person bei (Gesenius § 138d).
 - **Wie am Sinai:** Fast so beginnen die Zehn Gebote (Exodus 20,2). Dort steht „Land Mizrajim“ statt „Ur Kasdim“.
 - **Ur, eine Stadt?** Die Septuaginta sagt „aus dem *Land* der Chaldäer“ (ἐκ χώρας Χαλδαίων), ohne den Namen Ur, wie schon in 11,28.
 
@@ -117,25 +119,26 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 
 **Für Anfänger**
 
-- **„Woran soll ich erkennen?“** (bamma eda, בַּמָּה אֵדַע): *Be-* und *ma*, „an was?“ (Joüon S. 107, Merwe S. 480).
-- **Übersetzungen:** Ein Zeichen, „*woran*“: Buber-Rosenzweig. Ein Mittel, „*wodurch*“: Hirsch, ebenso HALOT.
+- **„Woran soll ich erkennen?“** (bamma eda, בַּמָּה אֵדַע): *Be-* und *ma*, „an was?“.
 
 **Für Fortgeschrittene**
 
 - **Zweifel oder Bitte?** Awram fragt nicht „ob“, sondern „woran“. Er bittet um ein Zeichen. Raschi zu Vers 6 nennt noch eine andere Deutung: Awram fragt, durch welches *Verdienst* seine Nachkommen das Land behalten. Die Antwort in Vers 13 nimmt sein Verb auf: „Erkennen sollst du.“
-- **„Dass ich es besitzen werde“** (iraschenna, אִירָשֶׁנָּה): Das doppelte Nun vor der Endung „sie“ ist nur eine vollere Form. „Sie“ meint das Land, das im Hebräischen weiblich ist.
 
 ## Genesis 15,9
 
 **Für Anfänger**
 
-- **„Nimm mir“** (kecha li, קְחָה לִי): Befehlsform mit der längeren Endung *-a*.
+- **„Nimm mir“** (kecha li, קְחָה לִי): Ein Befehl. Statt des kurzen *kach* steht die Form mit der längeren Endung *-a*.
 - **„Junge Taube“** (gosal, גוֹזָל): Ein Vogeljunges. Das Wort steht nur noch in Deuteronomium 32,11.
 
 **Für Fortgeschrittene**
 
-- **„Dreijährig“** (meschulleschet, מְשֻׁלֶּשֶׁת): Pual-Partizip von „drei“, wörtlich „verdreifacht“. Gewöhnlich versteht man „drei Jahre alt“ (Waltke S. 422). HALOT stützt das mit einem akkadischen Wort für dreijährige Tiere. An anderen Stellen heißt es „dreifach“, zum Beispiel vom Faden in Kohelet 4,12. Raschi zur Stelle versteht deshalb: *drei* Kälber. **Davon hängt ab, ob Awram drei große Tiere holt oder neun.**
-- **Übersetzungen:** „Dreijährig“ (τριετίζουσαν): Alter, Wenham, Hamilton, die NJPS, ebenso Septuaginta und Peschitta. „Drei Kälber“, „dreimal ein Kalb“: Targum Onkelos, Hirsch. Aus der dritten Geburt: Buber-Rosenzweig („drittbürtig“). So auch Luzzatto: Das drittgeborene Junge galt als das beste.
+- **„Dreijährig“, „drei“ oder „drittgeboren“?** (meschulleschet, מְשֻׁלֶּשֶׁת): Wörtlich „verdreifacht“.
+  - *Drei Jahre alt:* Alter, Wenham, Septuaginta (τριετίζουσαν). HALOT stützt das mit einem akkadischen Wort für dreijährige Tiere.
+  - *Drei Kälber:* Raschi zur Stelle, Targum Onkelos, Hirsch. Auch der Faden in Kohelet 4,12 ist „dreifach“.
+  - *Aus der dritten Geburt:* Buber-Rosenzweig („drittbürtig“), Luzzatto. Dieses Junge galt als das beste.
+  - **Davon hängt ab, ob Awram drei große Tiere holt oder neun.**
 - **Awram bekommt keine Erklärung:** Gott nennt nur die Tiere. Awram weiß in Vers 10 schon, was zu tun ist.
 
 ## Genesis 15,10
@@ -147,9 +150,8 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 **Für Fortgeschrittene**
 
 - **Zwei Stämme desselben Verbs:** Bei den großen Tieren steht der Piel, bei den Vögeln der Kal (watar, בָתָר). Der Piel betont das Ergebnis, die Stücke (Waltke S. 406).
-- **Wer zerteilt?** Der Vers sagt nur „er“. Man versteht Awram. Hirsch schreibt „zerstückte *Er*“ mit großem E. Bei ihm nimmt Awram die Tiere, und *Gott* zerteilt sie.
-- **„Jeder sein Stück gegenüber seinem Gefährten“** (isch … reehu, אִישׁ … רֵעֵהוּ): „Mann“ und „Gefährte“ heißt „eins und das andere“, auch bei Dingen (Merwe S. 355).
-- **Übersetzungen:** Er legt *die Hälften* einander gegenüber: Buber-Rosenzweig, Wenham, Hamilton, die NJPS. *Jeder der beiden Partner* legt seinen Teil dem anderen gegenüber: Alter. Sein Grund: *Isch*, „Mann“, sagt man von lebenden Wesen, nicht von Dingen.
+- **Wer zerteilt?** Der Vers sagt nur „er“. Man versteht Awram. Hirsch schreibt „zerstückte *Er*“ mit großem E: Bei ihm zerteilt *Gott* die Tiere.
+- **„Jeder sein Stück gegenüber seinem Gefährten“** (isch … reehu, אִישׁ … רֵעֵהוּ): „Mann“ und „Gefährte“ heißt „eins und das andere“, auch bei Dingen (Merwe S. 355). So legt Awram *die Hälften* einander gegenüber: Buber-Rosenzweig, Wenham. Alter widerspricht: *Isch* sage man nur von lebenden Wesen. Bei ihm legt *jeder der beiden Partner* seinen Teil dem anderen gegenüber.
 - **„Den Vogel“** (ha-zippor, הַצִפֹּר): Einzahl für beide Vögel. Der samaritanische Text hat die Mehrzahl.
 
 **Für Profis**
@@ -159,7 +161,7 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
   - *Wie kam es dazu?* Die Wörter unterscheiden sich nur im letzten Buchstaben: Schluss-Kaf (ך) und Resch (ר) sehen einander ähnlich. Außerdem stand das Verb „zerteilen“ (בתר) gleich daneben.
   - *Urteil:* Offen. Wenham vermerkt die Lesart, übersetzt aber den hebräischen Text.
 
-Schlagworte: Piel und Kal · Seltene Wörter · Textvarianten
+Schlagworte: Seltene Wörter · Textvarianten
 
 ## Genesis 15,11
 
@@ -169,9 +171,8 @@ Schlagworte: Piel und Kal · Seltene Wörter · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er verscheuchte sie“** (wajaschew, וַיַּשֵּׁב): Von נשׁב, „wehen, blasen“: Er blies sie gleichsam fort. Es sieht aus wie „er brachte zurück“ (וַיָּשֶׁב) in 14,16. Der Punkt im Schin zeigt, dass davor ein Nun ausgefallen ist. Auf ihn achtet auch die Masora: „einmalig, mit Dagesch“ (Vatikan, hebr. Hs. 14).
-- **Drei Wurzeln in denselben Buchstaben** (וישב): „Wegblasen“ (נשׁב) wie in Psalm 147,18: so Raschi zur Stelle und HALOT. „Zurückkehren lassen“ (שׁוב): so Targum Onkelos. „Sitzen“ (ישׁב): so die Septuaginta, „er *setzte sich* zu ihnen“ (συνεκάθισεν αὐτοῖς). **Davon hängt ab, ob Awram die Vögel vertreibt oder bei den Stücken sitzt.**
-- **Übersetzungen:** „Verscheuchen, vertreiben“: Hirsch, Alter, Wenham, Hamilton, die NJPS. Buber-Rosenzweig hören das „Umkehren“ mit: „von dannen kehren“.
+- **Drei Wurzeln in denselben Buchstaben** (wajaschew, וַיַּשֵּׁב): „Wegblasen“ (נשׁב) wie in Psalm 147,18: so Raschi zur Stelle und HALOT. „Zurückkehren lassen“ (שׁוב): so Targum Onkelos. „Sitzen“ (ישׁב): so die Septuaginta, „er *setzte sich* zu ihnen“ (συνεκάθισεν αὐτοῖς). **Davon hängt ab, ob Awram die Vögel vertreibt oder bei den Stücken sitzt.**
+- **Ein Punkt entscheidet:** Der Punkt im Schin zeigt, dass davor ein Nun ausgefallen ist. Darum liest man „er blies fort“ und nicht „er brachte zurück“ (וַיָּשֶׁב) wie in 14,16. Auch die Masora achtet darauf: „einmalig, mit Dagesch“ (Vatikan, hebr. Hs. 14).
 - **„Leichen“** (pegarim, פְּגָרִים): Sonst steht das Wort fast immer für tote Menschen. Für Tiere allein nennt HALOT nur diese Stelle.
 
 **Für Profis**
@@ -187,16 +188,15 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Tiefschlaf“** (tardema, תַרְדֵּמָה): Wie bei Adam in 2,21.
-- **Übersetzungen:** Ein tiefer *Schlaf*: Alter, Wenham, Hamilton, die NJPS. Eine *Betäubung*: Hirsch, Buber-Rosenzweig. Eine *Entrückung* (ἔκστασις): Septuaginta.
+- **„Tiefschlaf“** (tardema, תַרְדֵּמָה): Kein gewöhnlicher Schlaf. Auch er fällt auf den Menschen, wie bei Adam in 2,21.
 - **„Als die Sonne untergehen wollte“** (lawo, לָבוֹא): „Kommen“ heißt bei der Sonne „untergehen“.
 
 **Für Fortgeschrittene**
 
-- **„Die Sonne war *zu* kommen“:** „Sein“ mit *le-* und Infinitiv: Etwas steht kurz bevor (Gesenius § 114i, Joüon S. 406, Waltke S. 610). In Vers 17 ist die Sonne dann untergegangen.
-- **„Schrecken, Finsternis, groß“** (ema chaschecha gedola, אֵימָה חֲשֵׁכָה גְדֹלָה): Zwei Nomen ohne „und“. Sie treffen fast als eines ein.
-- **Was fällt auf Awram?** Ein „großer dunkler *Schrecken*“, so Alter, Wenham und die NJPS. Oder eine tiefe, schreckliche *Finsternis*, so Hamilton. Hirsch und Buber-Rosenzweig lassen beides nebeneinander stehen: erst die Angst, dann die Finsternis.
+- **„Die Sonne war *zu* kommen“:** „Sein“ mit *le-* und Infinitiv: Etwas steht kurz bevor (Gesenius § 114i, Joüon S. 406).
+- **Was fällt auf Awram?** (ema chaschecha gedola, אֵימָה חֲשֵׁכָה גְדֹלָה): „Schrecken, Finsternis, groß“, ohne „und“. Ein „großer dunkler *Schrecken*“: Alter, Wenham. Eine tiefe, schreckliche *Finsternis*: Hamilton. Erst die Angst, dann die Finsternis: Hirsch, Buber-Rosenzweig.
 - **„Fiel“ und „fallend“** (nafela … nofelet, נָפְלָה … נֹפֶלֶת): Der Schlaf fällt als abgeschlossene Handlung. Beim Schrecken steht das Partizip: Der Leser sieht ihn gerade fallen.
+- **Schlaf oder Entrückung?** Meist versteht man einen tiefen Schlaf. Hirsch und Buber-Rosenzweig schreiben „Betäubung“, die Septuaginta „Entrückung“ (ἔκστασις).
 
 Schlagworte: Infinitiv · Partizip
 
@@ -204,14 +204,14 @@ Schlagworte: Infinitiv · Partizip
 
 **Für Anfänger**
 
-- **„Erkennen sollst du“** (jadoa teda, יָדֹעַ תֵּדַע): Das doppelte Verb verstärkt (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Hier etwa: „Du musst es genau wissen“ (Joüon S. 393).
+- **„Erkennen sollst du“** (jadoa teda, יָדֹעַ תֵּדַע): Das doppelte Verb verstärkt (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Hier etwa: „Du musst es genau wissen.“
 - **„Fremder“** (ger, גֵר): Wer in einem Land wohnt, das nicht seines ist. Zum ersten Mal in der Tora.
 
 **Für Fortgeschrittene**
 
 - **„In einem Land, nicht ihnen“** (lo lahem, לֹא לָהֶם): Ein Nebensatz ohne „das“ und ohne Verb (Gesenius § 155e). „Same“ ist Einzahl, „ihnen“ Mehrzahl, denn viele sind gemeint (Joüon S. 515, Waltke S. 303).
-- **Wechsel der Handelnden:** „Sie werden ihnen dienen, und *die* werden sie bedrücken.“ Das Hebräische zeigt den Wechsel nicht an. „Bedrücken“ (וְעִנּוּ) sagt später Exodus 1,11 von Mizrajim und schon 16,6 von Saraj.
-- **Übersetzungen:** „Sie werden ihnen *dienen*“: Hirsch, Wenham. „Man wird sie *knechten*“: Buber-Rosenzweig, Alter, Hamilton, die NJPS. So schon Targum Onkelos, Septuaginta (δουλώσουσιν αὐτούς) und Peschitta. Dann handelt in beiden Sätzen das fremde Volk, und der Wechsel fällt weg.
+- **Wechsel der Handelnden:** „Sie werden ihnen dienen, und *die* werden sie bedrücken.“ Das Hebräische zeigt den Wechsel nicht an. Anders Targum Onkelos, Septuaginta (δουλώσουσιν αὐτούς), Buber-Rosenzweig, Alter: „Man wird sie *knechten*.“ Dann handelt beide Male das fremde Volk.
+- **„Bedrücken“** (וְעִנּוּ): So sagt es später Exodus 1,11 von Mizrajim und schon 16,6 von Saraj.
 - **Wozu gehören die 400 Jahre?** Der stärkste Trenner im Vers steht nach „bedrücken“. Die Zahl gilt so der ganzen Zeit der Fremde, nicht nur der Bedrückung. Raschi zur Stelle zählt deshalb ab der Geburt Jizchaks. Exodus 12,40 nennt 430 Jahre.
 
 Schlagworte: Zahlen · Kollektiver Singular
@@ -220,13 +220,12 @@ Schlagworte: Zahlen · Kollektiver Singular
 
 **Für Anfänger**
 
-- **„Ich richte“** (dan anochi, דָּן אָנֹכִי): Partizip: Gott ist schon dabei oder steht kurz davor.
+- **„Ich richte“** (dan anochi, דָּן אָנֹכִי): Nicht „ich werde richten“. Die Form zeigt: Gott ist schon dabei oder steht kurz davor.
 - **„Besitz“** (rechusch, רְכֻשׁ): Das Leitwort aus Kapitel 14. Dort lehnte Awram fremden Besitz ab, hier wird er den Nachkommen zugesagt.
 
 **Für Fortgeschrittene**
 
 - **„Auch das Volk, dem sie dienen“** (wegam et ha-goj, וְגַם אֶת־הַגּוֹי): Das Objekt steht betont voran. Der Name des Volkes fällt nicht.
-- **„Richtend *ich*“:** Meist steht das Fürwort vor dem Partizip. Joüon nennt den Vers als Ausnahme (S. 535).
 
 ## Genesis 15,15
 
@@ -245,14 +244,14 @@ Schlagworte: Zahlen · Kollektiver Singular
 **Für Anfänger**
 
 - **„Hierher“** (henna, הֵנָּה): Steht zweimal im Vers. Erst heißt es „hierher“, dann mit *ad* „bis jetzt“ oder „bis dahin“.
-- **Übersetzungen:** „Bis *jetzt*“, vom Augenblick der Rede aus: Hirsch, Buber-Rosenzweig („bisher“), Wenham, ebenso HALOT. Auf die Zeit der *Rückkehr* bezogen: Hamilton. Erst dann ist das Maß voll.
 - **„Voll“** (schalem, שָׁלֵם): Dieselbe Wurzel wie *Schalom* im Vers davor.
 
 **Für Fortgeschrittene**
 
-- **„Viertes Geschlecht, sie werden zurückkehren“** (dor rewii, דוֹר רְבִיעִי): Einzahl mit Verb in der Mehrzahl. Man versteht „ein viertes Geschlecht“ oder „*im* vierten Geschlecht“. Der samaritanische Text glättet: „*das* vierte Geschlecht, *es* wird zurückkehren“. „*Im* vierten Geschlecht“ übersetzen Buber-Rosenzweig, Alter, Wenham und Hamilton, „*das* vierte Geschlecht“ Hirsch.
+- **„Viertes Geschlecht, sie werden zurückkehren“** (dor rewii, דוֹר רְבִיעִי): Einzahl mit Verb in der Mehrzahl. Man versteht „*ein* viertes Geschlecht“ oder „*im* vierten Geschlecht“. Der samaritanische Text glättet: „*das* vierte Geschlecht, *es* wird zurückkehren“.
 - **400 Jahre und vier Geschlechter:** *Dor* meint die Menschen einer Zeit und auch die Zeitspanne. Sarna versteht hier eine Lebensspanne ohne feste Zahl von Jahren. Raschbam und Ramban zählen vier Geschlechter der *Emoriter*, ebenso Daʿat Mikra: Von ihrer Schuld ist im Vers die Rede.
 - **„Der Emoriter“:** Hier ein Name für alle Bewohner Kenaans, nicht nur für eines der Völker aus Vers 21.
+- **Bis wann ist die Schuld nicht voll?** „Bis *jetzt*“, vom Augenblick der Rede aus: Hirsch, Wenham, HALOT. Bis zur Zeit der *Rückkehr*: Hamilton. Erst dann ist das Maß voll.
 
 Schlagworte: Kongruenz · Textvarianten
 
@@ -265,7 +264,7 @@ Schlagworte: Kongruenz · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Dichte Finsternis“** (alata, עֲלָטָה): Sehr selten, sonst nur in Ezechiel 12. Die Septuaginta hat „Flamme“ (φλόξ). Sie las wohl להט statt עלטה. Das Nomen ist weiblich, „war“ (haja, הָיָה) männlich. So etwas kommt bei „sein“ öfter vor (Joüon S. 520).
+- **„Dichte Finsternis“** (alata, עֲלָטָה): Sehr selten, sonst nur in Ezechiel 12. Die Septuaginta hat „Flamme“ (φλόξ). Sie las wohl להט statt עלטה.
 - **„Der hindurchging“** (awar, עָבַר): Einzahl, obwohl Ofen und Fackel genannt sind. Beide erscheinen als eine Gestalt.
 - **Zwischen den Stücken:** In Jeremia 34,18 gehen die Menschen hindurch, die den Bund schließen. Hier geht Awram nicht. Nur das Feuer zieht hindurch. „Stücke“ heißt hier *geserim* (גְּזָרִים). Das Wort steht nur noch in Psalm 136,13, dort für die Teile des Schilfmeers.
 
@@ -279,9 +278,11 @@ Schlagworte: Bund · Kongruenz
 
 **Für Fortgeschrittene**
 
-- **„Ich gebe“** (natatti, נָתַתִּי): Der Form nach „ich habe gegeben“. Durch das Aussprechen ist es geschehen, auch wenn die Nachkommen erst viel später einziehen (Joüon S. 335). In 12,7 hieß es noch „ich *werde* geben“.
-- **Übersetzungen:** „Ich *habe* gegeben“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Ich *gebe*“: Hamilton, die NIV, die NJPS. „Ich *werde* geben“ (δώσω): Septuaginta, Peschitta. Raschi zur Stelle: Was Gott sagt, ist so gut wie getan. Ähnlich Wenham: Die Gabe liegt in der Zukunft, ist aber verbürgt.
-- **„Strom Mizrajims“** (nehar mizrajim, נְהַר מִצְרַיִם): Diese Verbindung steht nur hier. Auch die Masora merkt das an (Vatikan, hebr. Hs. 14). Gemeint ist der Nil oder das Grenzbachtal, das sonst *nachal* heißt. HALOT denkt eher an den Nil. Targum Onkelos übersetzt „Bach“. Manche wollen auch im Hebräischen *nachal* lesen. Dafür gibt es nach Wenham keine Handschrift. **Davon hängt ab, wie weit das Land nach Südwesten reicht.**
+- **„Ich gebe“** (natatti, נָתַתִּי): Der Form nach „ich habe gegeben“. In 12,7 hieß es noch „ich *werde* geben“.
+  - *Durch das Aussprechen* ist es geschehen (Joüon S. 335): „Ich *gebe*“, so Hamilton und die NJPS.
+  - *Es ist so gut wie getan:* „Ich *habe* gegeben“, so Hirsch, Alter. Raschi zur Stelle begründet es: Gott hat es gesagt.
+  - *Es kommt erst:* „Ich *werde* geben“ (δώσω), so Septuaginta, Peschitta.
+- **„Strom Mizrajims“** (nehar mizrajim, נְהַר מִצְרַיִם): Diese Verbindung steht nur hier. Auch die Masora merkt das an (Vatikan, hebr. Hs. 14). Gemeint ist der Nil, so eher HALOT, oder das Grenzbachtal, das sonst *nachal* heißt, so Targum Onkelos („Bach“). Manche wollen auch im Hebräischen *nachal* lesen. Dafür gibt es nach Wenham keine Handschrift. **Davon hängt ab, wie weit das Land nach Südwesten reicht.**
 
 Schlagworte: Bund · Perfekt · Übersetzungsfrage
 
@@ -289,7 +290,7 @@ Schlagworte: Bund · Perfekt · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Den Keniter, den Kenisiter, den Kadmoniter“:** Zehn Völker folgen bis Vers 21, jedes mit „et“. Völkernamen stehen meist in der Einzahl (Waltke S. 115).
+- **„Den Keniter, den Kenisiter, den Kadmoniter“:** Zehn Völker folgen bis Vers 21, jedes mit „et“. Fast alle stehen in der Einzahl: „*der* Keniter“ meint das ganze Volk.
 
 **Für Fortgeschrittene**
 

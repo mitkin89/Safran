@@ -2,10 +2,6 @@
 
 **Für Anfänger**
 
-- **„Er machte“** (wajaas, וַיַּעַשׂ): In 27,1 stand der Befehl „du sollst machen“, jetzt folgt die Erzählform. Auch die Maße tragen nun Endungen: „*seine* Länge“ (orko, אָרְכּוֹ) statt bloß „Länge“.
-
-**Für Fortgeschrittene**
-
 - **„Altar des Brandopfers“** (misbach ha-ola, מִזְבַּח הָעֹלָה): In 27,1 hieß er nur „der Altar“. Inzwischen gibt es auch den Räucheraltar, darum braucht er einen Zusatz.
 
 **Für Profis**
@@ -21,24 +17,23 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Aus ihm *waren* seine Hörner“** (mimmennu haju, מִמֶּנּוּ הָיוּ): Perfekt, wo 27,2 „sollen sein“ hatte. *Mimmennu* heißt wie dort „aus demselben Stück“.
-- **„Er überzog“** (wajezaf, וַיְצַף): Piel von צפה, wie in 25,11. In der Erzählform fällt das He am Ende weg. So wird die Form sehr kurz.
+- **„Aus ihm *waren* seine Hörner“** (mimmennu haju, מִמֶּנּוּ הָיוּ): In 27,2 stand „sollen sein“. *Mimmennu* heißt wie dort „aus demselben Stück“.
 
 ## Exodus 38,3
 
 **Für Anfänger**
 
-- **„Die Töpfe“** (ha-sirot, הַסִּירֹת): In 27,3 sagten kleine Endungen, wozu die Geräte gehören: „*seine* Töpfe“. Hier steht nur der Artikel. Darum heißt es vorweg „alle Geräte des Altars“. Darauf achtet Daʿat Mikra.
+- **„Die Töpfe“** (ha-sirot, הַסִּירֹת): In 27,3 sagten kleine Endungen, wozu die Geräte gehören: „*seine* Töpfe“. Hier steht nur der Artikel. Darum heißt es vorweg „alle Geräte des Altars“.
 
 **Für Fortgeschrittene**
 
-- **„Er machte sie *Kupfer*“** (asa nechoschet, עָשָׂה נְחֹשֶׁת): Zwei Objekte, das Ding und der Stoff. Ein „aus“ steht nicht da (Gesenius § 117hh, Waltke S. 174). Das auffällige *le-* vor „alle“ in 27,3 fehlt hier.
+- **„Er machte sie *Kupfer*“** (asa nechoschet, עָשָׂה נְחֹשֶׁת): Zwei Objekte, das Ding und der Stoff. Ein „aus“ steht nicht da (Gesenius § 117hh, Waltke S. 174).
 
 ## Exodus 38,4
 
 **Für Anfänger**
 
-- **„Unter seinem Rand“** (tachat karkubbo, תַּחַת כַּרְכֻּבּוֹ): Das Wort *karkow* aus 27,5, nun mit der Endung „sein“. Dabei wird aus o ein kurzes u, und das Bet verdoppelt sich. Es steht nur an diesen beiden Stellen.
+- **„Unter seinem Rand“** (tachat karkubbo, תַּחַת כַּרְכֻּבּוֹ): Das Wort *karkow* aus 27,5, nun mit der Endung „sein“. Es steht nur an diesen beiden Stellen.
 
 **Für Fortgeschrittene**
 
@@ -49,36 +44,40 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Er goss“** (wajizok, וַיִּצֹק): Von יצק, wie bei der Lade in 25,12. In 27,4 stand für dieselben Ringe nur „machen“.
+- **„Als Häuser für die Stangen“** (battim la-baddim, בָּתִּים לַבַּדִּים): Das Bild aus 25,27, die Hülse als „Haus“.
 
 **Für Fortgeschrittene**
 
 - **„Enden“** (ha-kezawot, הַקְּצָוֺת): In 27,4 heißt die Mehrzahl *kezot*. Hier ist das Waw ein Mitlaut, *keza-wot*. HALOT nennt die Bildung aramäisch gefärbt. Ebenso lautet sie in Psalm 65,9 bei den „Enden“ der Erde.
-- **„Als Häuser für die Stangen“** (battim la-baddim, בָּתִּים לַבַּדִּים): Das Bild aus 25,27, die Hülse als „Haus“.
 
 ## Exodus 38,6
 
 **Für Anfänger**
 
-- **„*Die* Stangen“** (ha-baddim, הַבַּדִּים): In 27,6 stand das Wort noch ohne Artikel. Jetzt sind die Stangen bekannt. „Holz“ (aze, עֲצֵי) steht unmittelbar daneben und nennt den Stoff. 27,6 wiederholte dafür das Wort: „Stangen von Akazienholz“.
+- **„*Die* Stangen“** (ha-baddim, הַבַּדִּים): In 27,6 stand das Wort noch ohne Artikel. Jetzt sind die Stangen bekannt.
 
 ## Exodus 38,7
 
 **Für Anfänger**
 
-- **„Er brachte hinein“** (wajawe, וַיָּבֵא): Hifil von „kommen“ (בוא). In 27,7 stand ein unpersönliches Passiv, „man bringe hinein“. Jetzt gibt es jemanden, der es tut.
-- **„Hohl, aus Brettern“** (newuw luchot, נְבוּב לֻחֹת): Wörtlich wie in 27,8. Raschi zur Stelle erklärt *newuw* mit dem gewöhnlichen Wort für „hohl“ (chalul): Bretter an allen Seiten, innen leer. Er vergleicht Jeremia 52,21.
+- **„Er brachte hinein“** (wajawe, וַיָּבֵא): In 27,7 hieß es noch „man bringe hinein“. Jetzt gibt es jemanden, der es tut.
+- **„Hohl, aus Brettern“** (newuw luchot, נְבוּב לֻחֹת): Wörtlich wie in 27,8. Raschi zur Stelle: Bretter an allen Seiten, innen leer.
 
 ## Exodus 38,8
 
 **Für Anfänger**
 
 - **„Aus den Spiegeln“** (be-mar'ot, בְּמַרְאֹת): Von „sehen“ (ראה). *Mar'a* heißt sonst immer „Vision, Erscheinung“, so in Genesis 46,2 und Numeri 12,6. Nur hier ist es ein Spiegel. Das *be-* nennt den Stoff: Aus Metallspiegeln wird ein Becken.
-- **„Die sich scharten“** (ha-zow'ot, הַצֹּבְאֹת; zaw'u, צָבְאוּ): Partizip und Perfekt von צבא. Dazu gehört *zawa*, „Heer“. Meist heißt das Verb „in den Kampf ziehen“, so in Numeri 31,7. Bei den Leviten meint es den Dienst am Zelt (Numeri 4,23).
+- **„Die sich scharten“** (ha-zow'ot, הַצֹּבְאֹת; zaw'u, צָבְאוּ): Dazu gehört *zawa*, „Heer“. Meist heißt das Verb „in den Kampf ziehen“, so in Numeri 31,7. Bei den Leviten meint es den Dienst am Zelt (Numeri 4,23).
 
 **Für Fortgeschrittene**
 
-- **Was tun die Frauen am Eingang?** Erstens: Sie *versammeln* sich in Scharen. Zweitens: Sie *tun Dienst*, wie die Leviten. HALOT denkt daran, dass sie den Eingang sauber hielten. Luzzatto vergleicht Ijob 7,1, wo *zawa* eine feste Dienstzeit ist: Frauen verpflichteten sich, eine Zeit lang am Zelt zu arbeiten. Drittens: Sie kommen zum *Gebet*, so Targum Onkelos und Peschitta. Die Septuaginta sagt „die *fasteten*“ (αἳ ἐνήστευσαν; siehe unten). Raschi hört *zewa'ot*, „Scharen“ von Kindern, die diese Frauen in Mizrajim zur Welt brachten. Dieselbe Wendung steht in 1 Samuel 2,22 bei den Frauen in Schilo. **Davon hängt ab, ob der Vers eine Versammlung meint oder ein Amt der Frauen.**
-- **Übersetzungen:** „Sich versammeln, sich scharen“: Hirsch, Buber-Rosenzweig, Alter. „Dienst tun“: HALOT, die NJPS. Alter begründet die Schar so: Für das viele Kupfer brauchte man eine Menge Spenderinnen, nicht eine kleine Gruppe im Amt. Propp lässt das Wort unübersetzt.
+- **Was tun die Frauen am Eingang?** Dieselbe Wendung steht in 1 Samuel 2,22 bei den Frauen in Schilo.
+  - *Sie versammeln sich in Scharen:* Hirsch, Buber-Rosenzweig, Alter. Alters Grund: Für das viele Kupfer brauchte man eine Menge Spenderinnen, nicht eine kleine Gruppe im Amt.
+  - *Sie tun Dienst,* wie die Leviten: HALOT, die NJPS. Luzzatto vergleicht Ijob 7,1, wo *zawa* eine feste Dienstzeit ist: Frauen verpflichteten sich, eine Zeit lang am Zelt zu arbeiten.
+  - *Sie beten:* Targum Onkelos, Peschitta. Die Septuaginta sagt „die *fasteten*“ (αἳ ἐνήστευσαν; siehe unten).
+  - *Scharen von Kindern:* Raschi hört *zewa'ot*. Diese Frauen brachten sie in Mizrajim zur Welt.
+  - **Davon hängt ab, ob der Vers eine Versammlung meint oder ein Amt der Frauen.**
 - **Welches Zelt?** Die Wohnung steht noch nicht. Luzzatto und Cassuto denken an das Zelt, das Mosche in 33,7 außerhalb des Lagers aufschlug. Es hieß auch „Zelt der Begegnung“.
 
 **Für Profis**
@@ -94,7 +93,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Den Hof“** (et he-chazer, אֶת הֶחָצֵר): In 27,9 hieß es „den Hof *der Wohnung*“. Danach verbindet der Status constructus: „die Umhänge *des* Hofes“ (kal'e he-chazer, קַלְעֵי הֶחָצֵר). Dort stand „Umhänge *für* den Hof“ (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
+- **„Den Hof“** (et he-chazer, אֶת הֶחָצֵר): In 27,9 hieß es ausführlicher „den Hof *der Wohnung*“. Auch „die Umhänge *des* Hofes“ (kal'e he-chazer, קַלְעֵי הֶחָצֵר) ist knapper als dort: „Umhänge *für* den Hof“.
 
 **Für Profis**
 
@@ -109,17 +108,13 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Ihre Säulen: zwanzig“** (ammudehem esrim, עַמּוּדֵיהֶם עֶשְׂרִים): Ein Satz ohne Verb, die Zahl ist die Aussage (Waltke S. 134). „*Ihre*“ meint die Umhänge. In 27,10 hieß es „*seine* Säulen“, wohl die des Hofes. Zu den „Reifen“ (chaschukehem, חֲשֻׁקֵיהֶם) siehe 27,10.
+- **„Ihre Säulen: zwanzig“** (ammudehem esrim, עַמּוּדֵיהֶם עֶשְׂרִים): Ein Satz ohne Verb, die Zahl ist die Aussage. „*Ihre*“ meint die Umhänge. In 27,10 hieß es „*seine* Säulen“, wohl die des Hofes. Zu den „Reifen“ (chaschukehem, חֲשֻׁקֵיהֶם) siehe 27,10.
 
 ## Exodus 38,11
 
 **Für Anfänger**
 
-- **„Hundert nach der Elle“** (mea wa-amma, מֵאָה בָאַמָּה): In 27,11 fehlte das Wort „Elle“, hier ist es da.
-
-**Für Fortgeschrittene**
-
-- **Gleichlaut:** Von „ihre Säulen“ an ist der Vers Wort für Wort gleich mit Vers 10. Nur eine Schreibung wechselt: „der Säulen“ steht dort ohne Waw (הָעַמֻּדִים), hier mit (הָעַמּוּדִים). Am Sinn ändert das nichts.
+- **„Hundert nach der Elle“** (mea wa-amma, מֵאָה בָאַמָּה): In 27,11 fehlte das Wort „Elle“, hier ist es da. Von „ihre Säulen“ an ist der Vers gleich mit Vers 10.
 
 ## Exodus 38,12
 
@@ -135,36 +130,31 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Fünfzig Ellen“** (chamischschim amma, חֲמִשִּׁים אַמָּה): „Elle“ steht in der Einzahl. Nach den Zehnerzahlen ist das bei solchen Wörtern üblich. Nach den kleinen Zahlen steht die Mehrzahl, so in Vers 1: „fünf *Ellen*“ (chamesch ammot). Zu den zwei Wörtern für Osten siehe 27,13.
+- **„Fünfzig Ellen“** (chamischschim amma, חֲמִשִּׁים אַמָּה): Wörtlich „fünfzig *Elle*“. Nach kleinen Zahlen steht die Mehrzahl, so in Vers 1: „fünf *Ellen*“. Zu den zwei Wörtern für Osten siehe 27,13.
 
 ## Exodus 38,14
 
 **Für Anfänger**
 
-- **„An der Schulter“** (el ha-katef, אֶל הַכָּתֵף): Das Wandstück neben dem Tor, wie in 27,14. Dort stand *la-*, hier *el*.
-
-**Für Fortgeschrittene**
-
-- **„Die *eine*“ steht nicht da:** Der hebräische Vers sagt nur „die Schulter“. Dass es die erste ist, zeigt erst Vers 15 mit „die zweite“. Diese knappe Art zu zählen ist alt (Joüon S. 301). Die NJPS ergänzt „die eine“. Hirsch und Buber-Rosenzweig lassen es wie im Hebräischen.
+- **„An der Schulter“** (el ha-katef, אֶל הַכָּתֵף): Das Wandstück neben dem Tor, wie in 27,14. Der Vers sagt nur „die Schulter“. Dass es die erste ist, zeigt erst Vers 15 mit „die zweite“.
 
 ## Exodus 38,15
 
 **Für Anfänger**
 
-- **„Hier und dort“** (mi-se u-mi-se, מִזֶּה וּמִזֶּה): Wörtlich „von diesem und von diesem“, also auf beiden Seiten des Tores. Das fehlt in 27,15 und macht die Anlage klar: Schulter, Tor, Schulter. Auch das Wort „Elle“ ist jetzt ausgeschrieben, das dort weggelassen war.
+- **„Hier und dort“** (mi-se u-mi-se, מִזֶּה וּמִזֶּה): Wörtlich „von diesem und von diesem“, also auf beiden Seiten des Tores. Das fehlt in 27,15 und macht die Anlage klar: Schulter, Tor, Schulter.
 
 ## Exodus 38,16
 
 **Für Anfänger**
 
-- **„Ringsum“** (saviv, סָבִיב): Hier ein Umstandswort zu „alle Umhänge des Hofes“ (Merwe S. 369). Der Vers fasst die vier Seiten zusammen. Ein Verb fehlt: „alle Umhänge … gezwirntes Leinen“. Der Stoff ist die ganze Aussage.
+- **„Ringsum“** (saviv, סָבִיב): Der Vers fasst die vier Seiten zusammen. Ein Verb fehlt: „alle Umhänge … gezwirntes Leinen“. Der Stoff ist die ganze Aussage.
 
 ## Exodus 38,17
 
 **Für Anfänger**
 
 - **„Überzug“** (zippui, צִפּוּי): Das Nomen zu „überziehen“ in Vers 2. Hier steht es zum ersten Mal. Dass auch die *Köpfe* der Säulen Silber bekommen, stand in Kapitel 27 noch nicht.
-- **Dreimal „Silber“:** Zweimal *kesef* (כֶּסֶף), am Einschnitt des Verses *kasef* (כָּסֶף; siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 **Für Fortgeschrittene**
 
@@ -174,24 +164,23 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Entsprechend den Umhängen“** (le'ummat, לְעֻמַּת): In 25,27 bezeichnete das Wort den Ort, „dicht neben“. Hier geht es um das *Maß*: so hoch wie die Umhänge. So erklärt es Raschi zur Stelle.
+- **„Entsprechend den Umhängen“** (le'ummat, לְעֻמַּת): In 25,27 bezeichnete das Wort den Ort, „dicht neben“. Hier geht es um das *Maß*: so hoch wie die Umhänge. So Raschi zur Stelle.
 
 **Für Fortgeschrittene**
 
-- **„Höhe in der Breite“** (koma we-rochaw, קוֹמָה בְרֹחַב): Ein seltsamer Ausdruck, der im Auftrag fehlt. Cassuto und Daʿat Mikra erklären ihn vom Stoff her: Hängt man die Bahn auf, so wird ihre *Breite* zur *Höhe*. Alter erwägt einen Schreibfehler, findet dafür aber in keiner alten Übersetzung eine Stütze. Propp rechnet mit einzelnen Bahnen von fünf mal fünf Ellen.
-- **Übersetzungen:** „Die Höhe, also Breite“: Buber-Rosenzweig. „Höhe – oder Breite“: die NJPS. „Die Höhe *durch* die Breite“: Hirsch.
+- **„Höhe in der Breite“** (koma we-rochaw, קוֹמָה בְרֹחַב): Ein seltsamer Ausdruck, der im Auftrag fehlt. Cassuto und Daʿat Mikra erklären ihn vom Stoff her: Hängt man die Bahn auf, so wird ihre *Breite* zur *Höhe*. So wohl auch Hirsch („Höhe *durch* die Breite“). Alter erwägt einen Schreibfehler, findet dafür aber in keiner alten Übersetzung eine Stütze. Propp rechnet mit einzelnen Bahnen von fünf mal fünf Ellen.
 
 ## Exodus 38,19
 
 **Für Anfänger**
 
-- **„Vier“** (arba'a, אַרְבָּעָה): Die Zahl sieht mit ihrer Endung *-a* weiblich aus, steht aber gerade bei männlichen Wörtern wie „Säule“ (ammud) und „Sockel“ (eden). In Vers 2 steht vor den weiblichen „Ecken“ die kurze Form *arba*. So kreuzen sich die Zahlen von drei bis zehn mit dem Geschlecht.
+- **„Vier“** (arba'a, אַרְבָּעָה): Die Zahl sieht mit ihrer Endung *-a* weiblich aus, steht aber gerade bei männlichen Wörtern wie „Säule“ und „Sockel“. Vor den weiblichen „Ecken“ in Vers 2 steht die kurze Form *arba*.
 
 ## Exodus 38,20
 
 **Für Anfänger**
 
-- **„Pflöcke“** (jetedot, יְתֵדֹת): Einzahl *jated*, wie in 27,19. Statt „*seine* Pflöcke und die Pflöcke *des* Hofes“ heißt es hier „*für* die Wohnung und *für* den Hof“ (la-mischkan we-le-chazer, לַמִּשְׁכָּן וְלֶחָצֵר). Beide Bauten bekommen ausdrücklich eigene Pflöcke.
+- **„Pflöcke“** (jetedot, יְתֵדֹת): Einzahl *jated*, wie in 27,19. Hier heißt es „*für* die Wohnung und *für* den Hof“ (la-mischkan we-le-chazer, לַמִּשְׁכָּן וְלֶחָצֵר). Beide Bauten bekommen ausdrücklich eigene Pflöcke.
 
 ## Exodus 38,21
 
@@ -202,9 +191,8 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Was genau wird aufgenommen?** HALOT nennt den Sinn umstritten und zählt auf: meist die Berechnung der Kosten, daneben die genaue Prüfung des Gelieferten oder ein Verzeichnis. Ab Vers 24 folgen jedenfalls Gewichte.
-- **Übersetzungen:** Eine *Rechnung*, „Berechnungen“ oder „Zählungen“: Targum Onkelos, Hirsch, Alter, Propp. Eine *Bestandsliste*: Sarna, ähnlich die NJPS („Aufzeichnungen“). „Das Verordnete“, also ein *Auftrag*: Buber-Rosenzweig.
-- **„Die aufgenommen wurde“** (pukkad, פֻּקַּד): Dieselbe Wurzel, jetzt als Pual, also Passiv. Es steht in der Einzahl. Entweder bezieht es sich auf die Wohnung, oder es ist unpersönlich: „was man aufnahm“.
+- **Was genau wird aufgenommen?** Der Sinn ist umstritten (HALOT). Ab Vers 24 folgen jedenfalls Gewichte. Eine *Rechnung*: Targum Onkelos, Hirsch, Alter, Propp. Eine *Bestandsliste*: Sarna, ähnlich die NJPS („Aufzeichnungen“). Ein *Auftrag*, „das Verordnete“: Buber-Rosenzweig.
+- **„Die aufgenommen wurde“** (pukkad, פֻּקַּד): Dieselbe Wurzel, jetzt im Passiv und in der Einzahl. Entweder bezieht es sich auf die Wohnung, oder es ist unpersönlich: „was man aufnahm“.
 - **„Dienst der Leviten“** (awodat ha-lewijim, עֲבֹדַת הַלְוִיִּם): Das steht ohne Anschluss da. Raschi versteht das Tragen, Ab- und Aufbauen, das den Leviten in Numeri 4 übertragen wird. Hirsch bezieht es auf die Rechnung selbst: Sie war das Geschäft der Leviten. So auch Propp: Ihr erster Dienst war das Sammeln und Buchführen. **Davon hängt ab, ob die Leviten hier rechnen oder ob für ihren späteren Dienst gerechnet wird.**
 
 **Für Profis**
@@ -220,7 +208,7 @@ Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Bezalel … machte“** (asa, עָשָׂה): Das Subjekt steht vor dem Verb, und statt der Erzählform steht das Perfekt. Der Satz blickt zurück: „Bezalel *hatte* gemacht“. So übersetzen Hirsch und Buber-Rosenzweig (siehe Karte „Das Subjekt vor dem Verb“).
+- **„Bezalel … machte“** (asa, עָשָׂה): Der Satz blickt zurück: „Bezalel *hatte* gemacht“ (siehe Karte „Das Subjekt vor dem Verb“).
 
 **Für Fortgeschrittene**
 
@@ -230,7 +218,7 @@ Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Und mit ihm Oholiaw“** (we-itto, וְאִתּוֹ): Ein Satz ohne Verb (Waltke S. 135). Danach folgen drei Berufe: *charasch* (חָרָשׁ), der Handwerker in hartem Stoff, *choschew* (חֹשֵׁב), der Kunstweber, und *rokem* (רֹקֵם), der Buntweber oder Sticker (siehe 28,11, 26,1 und 26,36).
+- **„Und mit ihm Oholiaw“** (we-itto, וְאִתּוֹ): Danach folgen drei Berufe: *charasch* (חָרָשׁ), der Handwerker in hartem Stoff, *choschew* (חֹשֵׁב), der Kunstweber, und *rokem* (רֹקֵם), der Buntweber oder Sticker (siehe 28,11, 26,1 und 26,36).
 
 **Für Fortgeschrittene**
 
@@ -240,21 +228,19 @@ Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Das verarbeitete Gold“** (ha-sahaw he-asuj, הַזָּהָב הֶעָשׂוּי): Passives Partizip von „machen“ (עשׂה), „das gemachte“.
-- **Das Thema steht vorn:** „Alles Gold, das …“ bleibt zuerst ohne Verb. Dann setzt der Satz mit „es war“ (wajehi, וַיְהִי) neu ein.
+- **„Das verarbeitete Gold“** (ha-sahaw he-asuj, הַזָּהָב הֶעָשׂוּי): Wörtlich „das *gemachte* Gold“. Die Rechnung beginnt mit dem Wertvollsten.
 
 **Für Fortgeschrittene**
 
-- **„Gold der *tenufa*“** (sehaw ha-tenufa, זְהַב הַתְּנוּפָה): *Tenufa* kommt von „schwingen“ oder „hochheben“ (29,24). Hier ist es einfach die geweihte Gabe, wie in 35,22. Die Masora stellt den Ausdruck neben das „Gold der *teruma*“ in Numeri 31,52 (Berlin, Ms. or. quart. 9).
-- **Die Rechnung:** Ein Talent hat 3000 Schekel. Das ergibt sich aus Vers 25 und 26. Beim Gold sind es zusammen 87 730 Schekel.
-- **Übersetzungen:** „29 Talente *und* 730 Schekel“: Hirsch, Buber-Rosenzweig, Propp, die NJPS. „29 Talente *oder* 730 Schekel“: Alter. Für ihn nennt die zweite Zahl dasselbe Gewicht in der bekannteren Einheit. Dann wäre ein Talent aber nur etwa 25 Schekel schwer und nicht 3000, wie die Rechnung in Vers 26 ergibt.
+- **„Gold der *tenufa*“** (sehaw ha-tenufa, זְהַב הַתְּנוּפָה): *Tenufa* kommt von „schwingen“ oder „hochheben“ (29,24). Hier ist es einfach die geweihte Gabe, wie in 35,22.
+- **Die Rechnung:** Ein Talent hat 3000 Schekel. Das ergibt sich aus Vers 25 und 26. Beim Gold sind es zusammen 87 730 Schekel. Alter versteht anders: „29 Talente *oder* 730 Schekel“, dasselbe Gewicht in der bekannteren Einheit. Dann wäre ein Talent aber nur etwa 25 Schekel schwer.
 
 ## Exodus 38,25
 
 **Für Anfänger**
 
-- **„Silber der Gemusterten der Gemeinde“** (chesef pekude ha-eda, כֶסֶף פְּקוּדֵי הָעֵדָה): Drei Nomen im Status constructus. *Pekude* meint jetzt Menschen, in Vers 21 war es die Abrechnung.
-- **„Hundert Talente“** (me'at kikkar, מְאַת כִּכָּר): *Mea*, „hundert“, in der Verbindungsform. Man verwechsle es nicht mit *me'et*, „von“.
+- **„Silber der Gemusterten der Gemeinde“** (chesef pekude ha-eda, כֶסֶף פְּקוּדֵי הָעֵדָה): *Pekude* meint jetzt Menschen, in Vers 21 war es die Abrechnung.
+- **„Hundert Talente“** (me'at kikkar, מְאַת כִּכָּר): Von *mea*, „hundert“. Man verwechsle es nicht mit *me'et*, „von“.
 
 **Für Fortgeschrittene**
 
@@ -264,13 +250,13 @@ Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Ein *beka*“** (beka, בֶּקַע): Von „spalten“ (בקע), also „das Abgespaltene, die Hälfte“. Buber-Rosenzweig bilden es nach: „Spaltstück“. Der Vers erklärt das Wort gleich selbst: „die Hälfte des Schekels“. Es steht nur noch in Genesis 24,22, dort wiegt Riwkas Ring ein *beka*. Man hat Gewichtssteine mit diesem Namen gefunden, sie wiegen um 6 Gramm (HALOT).
+- **„Ein *beka*“** (beka, בֶּקַע): Von „spalten“ (בקע), also „das Abgespaltene, die Hälfte“. Der Vers erklärt das Wort gleich selbst: „die Hälfte des Schekels“. Es steht nur noch in Genesis 24,22, dort wiegt Riwkas Ring ein *beka*. Man hat Gewichtssteine mit diesem Namen gefunden, sie wiegen um 6 Gramm.
 - **„Auf den Kopf“** (la-gulgolet, לַגֻּלְגֹּלֶת): *Gulgolet* ist der Schädel, so in Richter 9,53. Beim Zählen heißt es „pro Kopf“, wie beim Manna in 16,16.
 
 **Für Fortgeschrittene**
 
 - **Die Rechnung geht auf:** 603 550 Männer geben je einen halben Schekel. Das sind 301 775 Schekel. Zieht man die 1775 aus Vers 25 ab, bleiben 300 000 für hundert Talente. So weiß man, dass ein Talent 3000 Schekel hat. So rechnen auch Raschi und Raschbam. Dieselbe Zahl von Männern nennt Numeri 1,46.
-- **Neu gegenüber 30,13:** Dort hieß es nur „die Hälfte des Schekels“. Den Namen *beka* und die Wendung „pro Kopf“ gibt es erst hier. Zu „wer hinübergeht zu den Gemusterten“ siehe dort.
+- **Neu gegenüber 30,13:** Dort hieß es nur „die Hälfte des Schekels“. Zu „wer hinübergeht zu den Gemusterten“ siehe dort.
 
 Schlagworte: Maße · Zahlen
 
@@ -278,7 +264,7 @@ Schlagworte: Maße · Zahlen
 
 **Für Anfänger**
 
-- **„Zu gießen“** (lazeket, לָצֶקֶת): Infinitiv von יצק. Das Jod am Anfang ist weggefallen, dafür kommt am Ende ein Taw hinzu. Ebenso bildet man *laschewet*, „sitzen“, von ישב. Die Masora merkt an: „einmalig“ (Berlin, Ms. or. quart. 9).
+- **„Zu gießen“** (lazeket, לָצֶקֶת): Von יצק. Das Jod am Anfang ist weggefallen, dafür kommt am Ende ein Taw hinzu. Ebenso wird aus ישב *laschewet*, „zu sitzen“.
 
 **Für Fortgeschrittene**
 
@@ -292,17 +278,13 @@ Schlagworte: Maße · Zahlen
 
 **Für Fortgeschrittene**
 
-- **„Er umreifte sie“** (we-chischschak, וְחִשַּׁק): Der Piel steht nur hier im Tanach. In Vers 17 stand das Passiv dazu, „umreift“. Nach „er machte“ folgen zwei Verben im Perfekt mit „und“. Man erwartet die Erzählform. Sie zählen auf, was aus dem Silber wurde, und erzählen keine Folge von Schritten.
+- **„Er umreifte sie“** (we-chischschak, וְחִשַּׁק): In Vers 17 stand das Passiv dazu, „umreift“. Statt der Erzählform steht zweimal Perfekt mit „und“. Die Verben zählen auf, was aus dem Silber wurde, und erzählen keine Folge von Schritten.
 
 ## Exodus 38,29
 
 **Für Anfänger**
 
-- **„Zweitausend“** (alpajim, אַלְפַּיִם): Eine Zweizahl von „tausend“ (elef). Ein eigenes Wort für „zwei“ steht nicht da, ebenso wenig wie bei „zwei Ellen“ (ammatajim) in 25,10.
-
-**Für Fortgeschrittene**
-
-- **Kupfer der *tenufa*** (nechoschet ha-tenufa, נְחֹשֶׁת הַתְּנוּפָה): Gebaut wie „Gold der *tenufa*“ in Vers 24. Die Wendung steht nur hier. „Nach dem Schekel des Heiligtums“ fehlt diesmal.
+- **„Zweitausend“** (alpajim, אַלְפַּיִם): Die Endung *-ajim* heißt „zwei“. Ein eigenes Wort für „zwei“ steht nicht da, ebenso wenig wie bei „zwei Ellen“ (ammatajim) in 25,10.
 
 **Für Profis**
 
@@ -317,7 +299,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Er machte *daraus*“** (wajaas bah, וַיַּעַשׂ בָּהּ): Wörtlich „mit ihr“. Die weibliche Endung meint „Kupfer“ (nechoschet). Das *be-* gibt den Stoff an, wie bei den Spiegeln in Vers 8.
+- **„Er machte *daraus*“** (wajaas bah, וַיַּעַשׂ בָּהּ): Wörtlich „mit ihr“. „Ihr“ meint „Kupfer“ (nechoschet), das im Hebräischen weiblich ist.
 
 **Für Fortgeschrittene**
 
@@ -327,8 +309,5 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Pflöcke der Wohnung“** (jitdot ha-mischkan, יִתְדֹת הַמִּשְׁכָּן): In Vers 20 lautete die Mehrzahl *jetedot*. Vor einem zweiten Nomen verkürzt sie sich zu *jitdot*.
+- **„Pflöcke der Wohnung“** (jitdot ha-mischkan, יִתְדֹת הַמִּשְׁכָּן): In Vers 20 lautete die Mehrzahl *jetedot*. Vor einem zweiten Nomen verkürzt sie sich zu *jitdot*. Mit dem Hof „ringsum“ (saviv, סָבִיב) beginnt und endet der Vers.
 
-**Für Fortgeschrittene**
-
-- **Alles hängt noch am Verb von Vers 30:** Viermal *et* und kein neues „er machte“. Der Vers beginnt und endet mit dem Hof „ringsum“ (saviv, סָבִיב).

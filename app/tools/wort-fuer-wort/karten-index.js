@@ -37,7 +37,7 @@ function kindOf(b, text) {
   if (/^Übersetzungen/.test(head)) return 4;
   if (/Davon hängt|umstritten|ungeklärt|unsicher|nicht sicher|offen(?!bar)|Zwei Deutungen|Drei Deutungen|[Zz]weitens/.test(text) || /“ oder „|\?$/.test(head)) return 1;
   if (/(?:steht|kommt|gibt es|Form|Wort) (?:im Tanach |in der Tora )?nur (?:hier|noch|in |einmal|zwei|drei|vier|fünf)|[Ss]eltene?s? Wort|sonst nur|nirgends sonst/.test(text)) return 2;
-  if (/HALOT|Raschi|Raschbam|Ramban|Ibn Esra|Cassuto|Sarna|Alter\b|Hirsch|Luzzatto|Propp|Wenham|Hamilton|eigentlich|Eigentlich|wörtlich|Grundbedeutung|bedeutet|Wortspiel|Gleichklang|klingt|Umschreibung|Leitwort/.test(text)) return 6;
+  if (/HALOT|Raschi|Raschbam|Ramban|Ibn Esra|Cassuto|Sarna|Alter\b|Hirsch|Luzzatto|Propp|Wenham|Hamilton|eigentlich|Eigentlich|wörtlich|Grundbedeutung|bedeutet|Wortspiel|Gleichklang|klingt|Umschreibung|Leitwort|steckt (?:dasselbe )?[„*]|heißt (?:auch|gewöhnlich|sonst) /.test(text)) return 6;
   return 0;
 }
 const quoted = s => new Set((TK.plain(s).match(/„[^“]*“/g) || []).join(' ').concat(' ', (s.match(/<i>[^<]*<\/i>/g) || []).join(' ').replace(/<[^>]+>/g, ' ')).toLowerCase().match(/[a-zäöüß]{4,}/g) || []);

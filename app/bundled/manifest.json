@@ -15103,7 +15103,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "b588a8b4c012bf5311276098a128725b78592bb5"
+   "hash": "8181690fc00ce5be28993094a6635de5f54371cc"
   },
   {
    "rel": "own/Tummim – Themenkarten (KI-Entwurf)/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
@@ -15181,7 +15181,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "d38f70030d050dfa61b553ca0bd8ad1238af5fd3"
+   "hash": "3fdb4b57c9b8a5ab3d505de2530e081400b99c9a"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on I Kings/de/KI-Zusammenfassung aus Daʿat Mikra, Alex Israel, Alter, Olam ha-Tanach, Cogan, Helfgot und Leibtag (Entwurf, noch nicht redigiert).json",
@@ -15233,7 +15233,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "cb87b6769e806848070e5c28e22777366c640f7b"
+   "hash": "88e3516a7c4c1c900d55c6df5fea415340b52827"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Jeremiah/de/KI-Zusammenfassung aus Daʿat Mikra, Lundbom, Maier, Alter, Olam ha-Tanach und Lau (Entwurf, noch nicht redigiert).json",
@@ -15247,6 +15247,32 @@
    ],
    "kind": "de",
    "hash": "33057155afe51e574de12b4856de75eae1bac31c"
+  },
+  {
+   "rel": "own/Tummim (KI-Entwurf) on Numbers/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
+   "title": "Tummim (KI-Entwurf) on Numbers",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "f24b14e1c38c0dcdc2cc22ac900f345ebb770ea5"
+  },
+  {
+   "rel": "own/Tummim (KI-Entwurf) on Deuteronomy/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
+   "title": "Tummim (KI-Entwurf) on Deuteronomy",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "a04216d534635867c69daf1548b3d0d53a2736ef"
   }
  ]
 }

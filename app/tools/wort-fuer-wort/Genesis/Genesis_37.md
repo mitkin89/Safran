@@ -2,12 +2,11 @@
 
 **Für Anfänger**
 
-- **„Er wohnte“** (wajeschew, וַיֵּשֶׁב): Von „sitzen, wohnen“ (jaschaw, ישׁב).
-- **„Land der Fremdlingschaft seines Vaters“** (erez megure awiw, אֶרֶץ מְגוּרֵי אָבִיו): Von „als Fremder wohnen“ (gur, גור). *Megurim* ist eine Mehrzahlform.
+- **„Land der Fremdlingschaft seines Vaters“** (erez megure awiw, אֶרֶץ מְגוּרֵי אָבִיו): In dem Wort steckt „als Fremder wohnen“ (גור).
 
 **Für Fortgeschrittene**
 
-- **Zwei Verben für „wohnen“:** „Sitzen“ klingt nach Bleiben, „als Fremder wohnen“ nach Aufenthalt auf Zeit. Der Satz verbindet beides. Esaw dagegen hat in 36,43 schon ein „Land des Besitzes“.
+- **Zwei Verben für „wohnen“** (wajeschew, וַיֵּשֶׁב): „Sitzen“ klingt nach Bleiben, „als Fremder wohnen“ nach Aufenthalt auf Zeit. Der Satz verbindet beides. Esaw dagegen hat in 36,43 schon ein „Land des Besitzes“.
 
 Schlagworte: Wortwahl
 
@@ -20,27 +19,27 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **„Er war dabei zu weiden“** (haja ro'e, הָיָה רֹעֶה): „Sein“ mit Partizip beschreibt, was in dieser Zeit andauerte (Joüon S. 382, Waltke S. 629).
-- **„Mit seinen Brüdern“** (et echaw, אֶת־אֶחָיו): *Et* heißt hier „mit“. Der Form nach könnte es auch das Objektzeichen sein. „Bei den Schafen“ zeigt aber, was geweidet wird.
-- **„Und er war ein *naar*“** (na'ar, נַעַר): Das Wort heißt „Junge“ und auch „Knecht, Gehilfe“. Auch hier heißt das folgende *et* „mit“. **Davon hängt ab, ob der Satz Josefs Alter nennt oder seine Stellung bei den Söhnen Bilhas und Silpas.**
-- **Übersetzungen:** Sein *Alter*: Hirsch („als Jüngling“), NIV. Seine *Stellung*, also „Gehilfe“: Buber-Rosenzweig („Jungknecht“), Alter, Wenham, Hamilton und die NRSV. Hamilton verweist auf Exodus 33,11 und 1 Samuel 20,35, wo *naar* einen Diener meint. Er „*wuchs* mit ihnen auf“: Targum Onkelos, ebenso die Peschitta.
+- **„Und er war ein *naar*“** (na'ar, נַעַר): Das Wort heißt „Junge“ und auch „Knecht, Gehilfe“.
+  - *Sein Alter:* Hirsch („als Jüngling“), NIV.
+  - *Seine Stellung:* Buber-Rosenzweig („Jungknecht“), Alter, Hamilton. Hamilton verweist auf Exodus 33,11 und 1 Samuel 20,35, wo *naar* einen Diener meint.
+  - *Er wuchs mit ihnen auf:* Targum Onkelos, Peschitta.
+  - **Davon hängt ab, ob der Satz Josefs Alter nennt oder seine Stellung bei den Söhnen Bilhas und Silpas.**
 - **„Ihr Gerede als böses“** (dibbatam ra'a, דִּבָּתָם רָעָה): „Böse“ hat keinen Artikel und ist darum kein gewöhnliches Beiwort. Es sagt, *wie* Josef das Gerede überbringt: Er redet schlecht über sie (Joüon S. 426). *Dibba* ist auch das Wort für das Gerede der Kundschafter in Numeri 13,32.
-- **Übersetzungen:** Was man *über* die Brüder sagt: Buber-Rosenzweig („ihren Ruf, einen bösen“), Alter, Wenham. Hamilton noch schärfer: Josef „*verleumdete*“ sie. Was sie *selbst* reden, von Josef böse weitergegeben: Hirsch („ihr Gerede böse“).
+- **Übersetzungen:** Was man *über* die Brüder sagt: Buber-Rosenzweig („ihren Ruf, einen bösen“), Alter, Wenham. Hamilton schärfer: Josef „*verleumdete*“ sie. Was sie *selbst* reden, von Josef böse weitergegeben: Hirsch („ihr Gerede böse“).
 
-Schlagworte: Partizip · et · Wortstellung
+Schlagworte: et · Wortstellung
 
 ## Genesis 37,3
 
 **Für Anfänger**
 
-- **„Mehr als alle seine Söhne“** (mi-kol banaw, מִכָּל־בָּנָיו): Der Vergleich mit *min*, „weg von“ (Gesenius § 133b, Waltke S. 265). Gemeint sind alle *anderen* Söhne.
-- **„Sohn des Alters“** (ben sekunim, בֶן־זְקֻנִים): Ein Sohn, der dem Vater im hohen Alter geboren wurde. *Sekunim* ist eine Mehrzahlform für einen Zustand (Waltke S. 121). Targum Onkelos übersetzt anders: „ein kluger Sohn“. Raschi zur Stelle erklärt das so: Jaakow gab ihm weiter, was er selbst gelernt hatte.
+- **„Mehr als alle seine Söhne“** (mi-kol banaw, מִכָּל־בָּנָיו): Wörtlich „von allen seinen Söhnen weg“. So vergleicht das Hebräische. Gemeint sind alle *anderen* Söhne.
+- **„Sohn des Alters“** (ben sekunim, בֶן־זְקֻנִים): Ein Sohn, der dem Vater im hohen Alter geboren wurde. Targum Onkelos übersetzt anders: „ein kluger Sohn“. Raschi zur Stelle erklärt das so: Jaakow gab ihm weiter, was er selbst gelernt hatte.
 
 **Für Fortgeschrittene**
 
-- **„Und Jisrael liebte“** (we-jisrael ahaw, וְיִשְׂרָאֵל אָהַב): Das Subjekt steht vorn. Der Satz gibt den Hintergrund, noch keine neue Handlung (Joüon S. 363, S. 547 und S. 566).
 - **„Rock von *passim*“** (ketonet passim, כְּתֹנֶת פַּסִּים): Was *passim* heißt, ist unsicher. HALOT nennt drei Möglichkeiten: ein buntes Kleid (χιτῶνα ποικίλον), wie die Septuaginta sagt, ein langes Kleid bis zu Handgelenken und Knöcheln oder ein Wickelgewand. In 2 Samuel 13,18 tragen es Königstöchter. **Davon hängt ab, ob das Kleid durch Farbe oder durch Schnitt auffällt.**
-- **Übersetzungen:** *Bunt* (ποικίλον): NASB, wie die Septuaginta. *Lang*: Buber-Rosenzweig („knöchellang“) und die NRSV, die auch Ärmel nennt. Lang *und* bunt: Hamilton. *Verziert*: Hirsch („verbrämt“, also mit geschmücktem Rand), Alter, NIV und NJPS. Alter verweist auf einen Keilschrifttext, der wohl ein Gewand mit aufgesetztem Schmuck nennt. Wenham legt sich nicht fest und sagt nur „ein *besonderes* Gewand“. Targum Onkelos lässt das hebräische Wort stehen.
+- **Übersetzungen:** *Lang*: Buber-Rosenzweig („knöchellang“), NRSV. Lang *und* bunt: Hamilton. *Verziert*: Hirsch („verbrämt“, also mit geschmücktem Rand), Alter, NJPS. Alter verweist auf einen Keilschrifttext, der wohl ein Gewand mit aufgesetztem Schmuck nennt. Targum Onkelos lässt das hebräische Wort stehen.
 - **„Er machte ihm“** (we-asa, וְעָשָׂה): Nicht die Erzählform. Gesenius versteht: sooft er ein neues Kleid brauchte (§ 112h). Ähnlich Hirsch: „er pflegte“ es zu tun. Zur anderen Lesart siehe unten.
 
 **Für Profis**
@@ -62,8 +61,7 @@ Schlagworte: Übersetzungsfrage · Vergleich · Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Ihn* liebte ihr Vater“** (oto ahaw, אֹתוֹ אָהַב): Das Objekt steht vor dem Verb und ist betont. So sehen es die Brüder: gerade ihn.
-- **„Zu ihm reden“** (dabbero, דַּבְּרוֹ): Die Endung *-o* heißt hier „zu ihm“ (Merwe S. 297). Sonst steht nach „reden“ fast immer ein eigenes Wort für „zu“. Buber-Rosenzweig ahmen die Kürze nach: „ihn zum Frieden anzureden“.
-- **Übersetzungen:** Sie *konnten* nicht: Hirsch, Buber-Rosenzweig, Wenham, Alter. Sie *wollten* nicht: Targum Onkelos. Hamilton erklärt den Unterschied: Nach dem Targum hätten die Brüder es gekonnt, sich aber dagegen entschieden.
+- **Übersetzungen:** Sie *konnten* nicht: Hirsch, Wenham, Alter. Sie *wollten* nicht: Targum Onkelos. Nach ihm, so Hamilton, hätten die Brüder freundlich reden können, sich aber dagegen entschieden.
 
 **Für Profis**
 
@@ -78,7 +76,7 @@ Schlagworte: Wortstellung · Textvarianten
 
 **Für Anfänger**
 
-- **„Er träumte einen Traum“** (wajachalom chalom, וַיַּחֲלֹם … חֲלוֹם): Dieselbe Wurzel in Verb und Nomen (siehe Karte „Gleiche Wurzel in Verb und Nomen“). Für den Sinn genügt „er hatte einen Traum“ (Merwe S. 281).
+- **„Er träumte einen Traum“** (wajachalom chalom, וַיַּחֲלֹם … חֲלוֹם): Im Verb und im Nomen steckt dasselbe Wort (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
 
 **Für Fortgeschrittene**
 
@@ -99,20 +97,15 @@ Schlagworte: Wortspiel · Textvarianten
 
 - **„Hört doch!“** (schim'u na, שִׁמְעוּ־נָא): Befehl in der Mehrzahl mit *na* (siehe Karte „„Na“: Bitte oder nicht?“).
 
-**Für Fortgeschrittene**
-
-- **„Den ich geträumt habe“** (ascher chalamti, אֲשֶׁר חָלָמְתִּי): Im Hebräischen könnte noch ein „ihn“ stehen. Bei einem Nomen aus derselben Wurzel wie das Verb fällt es regelmäßig weg (Joüon S. 561).
-
 ## Genesis 37,7
 
 **Für Anfänger**
 
-- **„Garben binden“** (me'allemim alummim, מְאַלְּמִים אֲלֻמִּים): Wieder dieselbe Wurzel in Verb und Nomen (אלם). Das Wort „Garbe“ steht viermal in diesem Vers und sonst nur in Psalm 126,6.
+- **„Garben binden“** (me'allemim alummim, מְאַלְּמִים אֲלֻמִּים): Wieder steckt im Verb und im Nomen dasselbe Wort (אלם). „Garbe“ steht viermal in diesem Vers und sonst nur in Psalm 126,6.
 - **„Und siehe“** (we-hinne, וְהִנֵּה): Dreimal. Jedes Mal kommt ein neues Bild in den Blick.
 
 **Für Fortgeschrittene**
 
-- **Zwei Mehrzahlen von „Garbe“** (alummim, אֲלֻמִּים; alummotechem, אֲלֻמֹּתֵיכֶם): Die Form auf *-im* meint Garben überhaupt, die auf *-ot* die einzelnen Garben (Joüon S. 249).
 - **„Sie stellten sich ringsum auf“** (tesubbena, תְסֻבֶּינָה): Ein Imperfekt mitten im Bericht. Es malt den Vorgang aus: „sie waren dabei, sich im Kreis aufzustellen“ (Joüon S. 365). Das Verneigen folgt in der Erzählform.
 
 Schlagworte: Mehrzahl · Zeitformen
@@ -121,11 +114,11 @@ Schlagworte: Mehrzahl · Zeitformen
 
 **Für Anfänger**
 
-- **„König sein willst du über uns?“** (hamaloch timloch, הֲמָלֹךְ תִּמְלֹךְ): Das doppelte Verb verstärkt die empörte Frage (Gesenius § 113q; siehe Karte „Infinitivus absolutus: das doppelte Verb“).
+- **„König sein willst du über uns?“** (hamaloch timloch, הֲמָלֹךְ תִּמְלֹךְ): Das doppelte Verb verstärkt die empörte Frage (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
-- **Eine Frage in zwei Hälften** (ha … im, הֲ … אִם): So fragt man sonst „dies oder das?“. Hier sind „König sein“ und „herrschen“ keine Gegensätze. Die zweite Frage wiederholt die erste mit anderen Worten (Joüon S. 575). Hirsch findet doch einen Unterschied: später König *werden* oder „jetzt schon“ herrschen.
+- **Eine Frage in zwei Hälften** (ha … im, הֲ … אִם): So fragt man sonst „dies oder das?“. Hier wiederholt die zweite Frage die erste mit anderen Worten (Joüon S. 575). Hirsch findet doch einen Unterschied: später König *werden* oder „jetzt schon“ herrschen.
 - **„Wegen seiner Träume“** (chalomotaw, חֲלֹמֹתָיו): Mehrzahl, obwohl er erst *einen* Traum erzählt hat. Joüon versteht sie als verallgemeinernd (S. 472): „wegen seiner Träumerei“.
 
 Schlagworte: Frage · Infinitivus absolutus
@@ -135,26 +128,20 @@ Schlagworte: Frage · Infinitivus absolutus
 **Für Anfänger**
 
 - **„Elf Sterne“** (achad asar kochawim, אַחַד עָשָׂר כּוֹכָבִים): So viele, wie Josef Brüder hat.
-- **„Sie verneigten sich vor mir“** (mischtachawim li, מִשְׁתַּחֲוִים לִי): Partizip: Er sieht sie, während sie es tun.
+- **„Sie verneigten sich vor *mir*“** (mischtachawim li, מִשְׁתַּחֲוִים לִי): In Vers 7 verneigten sich Garben vor einer Garbe. Der zweite Traum lässt das Bild für Josef weg. Die Sterne verneigen sich vor ihm selbst.
 
-**Für Fortgeschrittene**
-
-- **„Vor *mir*“:** In Vers 7 verneigten sich Garben vor einer Garbe. Der zweite Traum lässt das Bild für Josef weg. Die Sterne verneigen sich vor ihm selbst.
-
-Schlagworte: Partizip
 
 ## Genesis 37,10
 
 **Für Anfänger**
 
-- **„Er schalt ihn“** (wajig'ar bo, וַיִּגְעַר־בּוֹ): Das Verb verlangt *be-* vor der Person.
-- **„Zur Erde“** (arza, אָרְצָה): *Erez* mit der Endung *-a* (siehe Karte „Die Richtungsendung -a“).
+- **„Was ist das für ein Traum?“** (ma ha-chalom ha-se, מָה הַחֲלוֹם הַזֶּה): Keine Frage nach dem Inhalt, sondern ein Vorwurf. Davor steht schon: „Er schalt ihn.“
+- **„Zur Erde“** (arza, אָרְצָה): „Erde“ (erez) mit der Endung *-a* (siehe Karte „Die Richtungsendung -a“).
 
 **Für Fortgeschrittene**
 
 - **„Sollen wir wirklich kommen?“** (hawo nawo, הֲבוֹא נָבוֹא): Das doppelte Verb drückt Zweifel aus, wie bei den Brüdern in Vers 8 (Joüon S. 393).
-- **„Was ist das für ein Traum?“** (ma ha-chalom ha-se, מָה הַחֲלוֹם הַזֶּה): Keine Frage nach dem Inhalt, sondern ein Vorwurf.
-- **„Deine Mutter“** (immecha, אִמְּךָ): Rachel ist seit 35,19 tot. Raschi zur Stelle denkt an Bilha, die Josef wie eine Mutter aufzog. Auch HALOT versteht „Frau des Vaters, Stiefmutter“.
+- **„Deine Mutter“** (immecha, אִמְּךָ): Rachel ist seit 35,19 tot. Raschi zur Stelle denkt an Bilha, die Josef wie eine Mutter aufzog. Auch HALOT versteht „Stiefmutter“.
 - **„Er erzählte es seinem Vater und seinen Brüdern“** (wajesapper, וַיְסַפֵּר): Die Brüder kennen den Traum schon aus Vers 9. Warum also noch einmal? Siehe unten.
 
 **Für Profis**
@@ -170,13 +157,12 @@ Schlagworte: Frage · Wortbedeutung · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie waren eifersüchtig auf ihn“** (wajekan'u wo, וַיְקַנְאוּ־בוֹ): Piel, mit *be-* vor der Person. Dasselbe Verb steht in 30,1 bei Rachel und Lea.
+- **„Sie waren eifersüchtig auf ihn“** (wajekan'u wo, וַיְקַנְאוּ־בוֹ): Dasselbe Verb steht in 30,1: Rachel ist eifersüchtig auf Lea.
 
 **Für Fortgeschrittene**
 
-- **„Sein Vater aber bewahrte“** (we-awiw schamar, וְאָבִיו שָׁמַר): Das Subjekt steht vorn und bildet einen Gegensatz zu den Brüdern. „Bewahren“ meint hier „im Gedächtnis behalten“. Luzzatto versteht: Er wartete ab.
-- **„Die Sache“ oder „das Wort“** (ha-dawar, הַדָּבָר): Beides ist möglich. Merkt sich Jaakow den Traum oder das, was gesagt wurde?
-- **Übersetzungen:** „Die *Sache*“: Hirsch, Alter, Hamilton. „Das *Wort*“, also was gesagt worden war: Buber-Rosenzweig („die Rede“), Wenham.
+- **„Sein Vater aber bewahrte“** (we-awiw schamar, וְאָבִיו שָׁמַר): Das Subjekt steht vorn und bildet einen Gegensatz zu den Brüdern. „Bewahren“ heißt hier „im Gedächtnis behalten“. Luzzatto versteht: Er wartete ab.
+- **„Die Sache“ oder „das Wort“** (ha-dawar, הַדָּבָר): Merkt sich Jaakow den Traum oder das, was gesagt wurde? „Die *Sache*“: Hirsch, Alter, Hamilton. „Das *Wort*“: Buber-Rosenzweig („die Rede“), Wenham.
 
 Schlagworte: Wortstellung
 
@@ -184,7 +170,7 @@ Schlagworte: Wortstellung
 
 **Für Anfänger**
 
-- **„Um zu weiden“** (lir'ot, לִרְעוֹת): Infinitiv von „weiden“ (ra'a, רעה), nicht von „sehen“ (ראה).
+- **„Um zu weiden“** (lir'ot, לִרְעוֹת): Von „weiden“ (רעה), nicht von „sehen“ (ראה). Beide Wörter klingen fast gleich.
 
 **Für Fortgeschrittene**
 
@@ -204,11 +190,11 @@ Schlagworte: et · Überlieferung · Textvarianten
 **Für Anfänger**
 
 - **„Weiden nicht deine Brüder …?“** (halo, הֲלוֹא): Eine Frage, die „ja“ erwartet.
-- **„Hier bin ich“** (hinneni, הִנֵּנִי): „Siehe“ mit der Endung „ich“. Die Antwort zeigt Bereitschaft.
+- **„Hier bin ich“** (hinneni, הִנֵּנִי): Wörtlich „siehe, ich“. Die Antwort zeigt Bereitschaft.
 
 **Für Fortgeschrittene**
 
-- **„Komm, ich will dich schicken“** (lecha we-eschlachacha, לְכָה וְאֶשְׁלָחֲךָ): *Lecha* ist ein verlängerter Befehl von „gehen“. Er dient hier fast nur als Aufmunterung: „Auf!“ (Joüon S. 324). Das wirkliche „Geh!“ folgt in Vers 14.
+- **„Komm, ich will dich schicken“** (lecha we-eschlachacha, לְכָה וְאֶשְׁלָחֲךָ): *Lecha* heißt eigentlich „geh!“. Hier dient es fast nur als Aufmunterung: „Auf!“ (Joüon S. 324). Das wirkliche „Geh!“ folgt in Vers 14.
 
 Schlagworte: Befehl
 
@@ -217,7 +203,7 @@ Schlagworte: Befehl
 **Für Anfänger**
 
 - **„Sieh nach dem Frieden deiner Brüder“** (schelom achecha, שְׁלוֹם אַחֶיךָ): Das heißt: Sieh, wie es ihnen geht. In Vers 4 fehlte gerade der *schalom* zwischen ihnen.
-- **„Bring mir Bescheid“** (haschiweni dawar, הֲשִׁבֵנִי דָּבָר): Wörtlich „lass mir ein Wort zurückkehren“. Die Endung *-ni* heißt hier „mir“ (Merwe S. 296).
+- **„Bring mir Bescheid“** (haschiweni dawar, הֲשִׁבֵנִי דָּבָר): Wörtlich „lass mir ein Wort zurückkehren“. Das „mir“ steckt in der Endung *-ni*.
 
 **Für Fortgeschrittene**
 
@@ -230,38 +216,32 @@ Schlagworte: Wortbedeutung
 **Für Anfänger**
 
 - **„Ein Mann fand ihn“** (wajimza'ehu isch, וַיִּמְצָאֵהוּ אִישׁ): Wer es ist, sagt der Text nicht.
-- **„Was suchst du?“** (ma tewakkesch, מַה־תְּבַקֵּשׁ): Imperfekt für eine Handlung, die gerade andauert (Gesenius § 107f, Joüon S. 338).
 
 **Für Fortgeschrittene**
 
 - **„Und siehe, umherirrend“** (we-hinne to'e, וְהִנֵּה תֹעֶה): Es fehlt das Wort „er“ (Waltke S. 624). Nach „siehe“ sehen wir Josef mit den Augen des Mannes.
 - **Wer noch umherirrt:** Die Masora zählt die Form *to'e* dreimal (London, Add. Ms. 21160). In Exodus 23,4 ist es das verirrte Tier des Feindes, das man zurückbringen soll. In Sprüche 21,16 ist es ein Mensch, der vom Weg der Einsicht abkommt.
 
-Schlagworte: Frage · Partizip
+Schlagworte: Frage
 
 ## Genesis 37,16
 
 **Für Anfänger**
 
 - **„Wo?“** (efo, אֵיפֹה): Aus „wo“ (e) und „hier“ (po). In der Tora steht das Wort nur hier.
+- **„*Meine Brüder* suche ich“** (et achai anochi mewakkesch, אֶת־אַחַי אָנֹכִי מְבַקֵּשׁ): In der Antwort steht zuerst das, wonach gefragt wurde.
 
-**Für Fortgeschrittene**
-
-- **„*Meine Brüder* suche ich“** (et achai anochi mewakkesch, אֶת־אַחַי אָנֹכִי מְבַקֵּשׁ): In der Antwort steht zuerst das, wonach gefragt wurde (Joüon S. 549).
-- **Zwei Formen, ein Sinn:** Der Mann fragt im Imperfekt, Josef antwortet mit dem Partizip. Wo „ich“ eigens dasteht, zieht das Hebräische das Partizip vor (Joüon S. 383).
-
-Schlagworte: Wortstellung · Partizip
+Schlagworte: Wortstellung
 
 ## Genesis 37,17
 
 **Für Anfänger**
 
-- **„Lasst uns gehen“** (nelecha, נֵלְכָה): Verlängerte Form für „wir wollen“ (Joüon S. 347).
-- **„Nach Dotan“** (dotajna, דֹּתָיְנָה): Mit Richtungsendung. Der Ort erscheint im selben Vers in zwei Formen, *Dotajin* und *Dotan*. Die Endung sieht nach einer Zweizahl aus, ist aber wohl nur eine Ortsendung (Joüon S. 253, Gesenius § 88c).
+- **„Nach Dotan“** (dotajna, דֹּתָיְנָה): Die Endung *-a* heißt „nach“. Der Ort erscheint im selben Vers in zwei Formen, *Dotajin* und *Dotan*.
 
 **Für Fortgeschrittene**
 
-- **„Ich hörte sagen“** (schamati omerim, שָׁמַעְתִּי אֹמְרִים): Wörtlich „ich hörte Sagende“. Das Objekt „sie“ fehlt. Ohne „sie“ könnte der Mann es auch von anderen gehört haben. Hirsch, Buber-Rosenzweig, Alter, Wenham und Hamilton ergänzen „sie“, Targum Onkelos nicht.
+- **„Ich hörte sagen“** (schamati omerim, שָׁמַעְתִּי אֹמְרִים): Wörtlich „ich hörte Sagende“. Ein „sie“ fehlt. Der Mann könnte es also auch von anderen gehört haben. Die meisten Übersetzer ergänzen „sie“, Targum Onkelos nicht.
 
 **Für Profis**
 
@@ -276,27 +256,24 @@ Schlagworte: Textvarianten · Ortsnamen
 
 **Für Anfänger**
 
-- **„Von ferne“** (me-rachok, מֵרָחֹק): *Min* heißt hier „aus“ der Ferne.
-- **„Sie planten Arges“** (wajitnakkelu, וַיִּתְנַכְּלוּ): Hitpael eines seltenen Verbs (נכל), „arglistig sein“.
+- **„Sie planten Arges“** (wajitnakkelu, וַיִּתְנַכְּלוּ): Ein seltenes Verb. In ihm steckt „arglistig sein“ (נכל).
 
 **Für Fortgeschrittene**
 
-- **„Bevor er nahte“** (u-we-terem jikraw, וּבְטֶרֶם יִקְרַב): Nach *terem* steht das Imperfekt, auch für Vergangenes (Waltke S. 514).
-- **„Gegen ihn“** (oto, אֹתוֹ): Nach diesem Verb überrascht das Objektzeichen. Bei einigen Verben im Hitpael kommt es vor (Joüon S. 413). In Psalm 105,25 steht dasselbe Verb mit *be-*.
-- **Übersetzungen:** „*Gegen* ihn“: Buber-Rosenzweig („wider ihn“), Alter. Hirsch nimmt *oto* als echtes Objekt: Sie „stellten sie ihn sich“ als todeswürdig vor. Dann reden sich die Brüder zuerst selbst ein, dass Josef den Tod verdient. Targum Onkelos sagt nur: „Sie *dachten* über ihn nach, ihn zu töten.“ Hamilton hört darin eine Milderung.
+- **„Gegen ihn“** (oto, אֹתוֹ): Nach diesem Verb überrascht das Objektzeichen. In Psalm 105,25 steht dasselbe Verb mit *be-*.
+- **Übersetzungen:** „*Gegen* ihn“: Buber-Rosenzweig, Alter. Hirsch nimmt *oto* als echtes Objekt: Sie „stellten sie ihn sich“ als todeswürdig vor. Dann reden sich die Brüder zuerst selbst ein, dass Josef den Tod verdient. Targum Onkelos sagt milder: „Sie *dachten* über ihn nach, ihn zu töten.“
 
 ## Genesis 37,19
 
 **Für Anfänger**
 
 - **„Einer zum andern“** (isch el achiw, אִישׁ אֶל־אָחִיו): Wörtlich „ein Mann zu seinem Bruder“. Hier passt es auch wörtlich.
-- **„Herr der Träume“** (baal ha-chalomot, בַּעַל הַחֲלֹמוֹת): *Baal* mit einem Nomen nennt den, der etwas hat oder tut: „der Träumer“ (Gesenius § 128u, Joüon S. 440, Waltke S. 149).
+- **„Herr der Träume“** (baal ha-chalomot, בַּעַל הַחֲלֹמוֹת): *Baal* nennt den, der etwas hat oder tut, hier also „der Träumer“. Alter und Hamilton finden das zu schwach, weil der Spott verloren geht.
 
 **Für Fortgeschrittene**
 
 - **„Der da“** (hallase, הַלָּזֶה): Ein verstärktes „dieser“. Es steht nur noch in 24,65, wo Riwka Jizchak von Weitem kommen sieht. Auch hier ist der Mann noch entfernt.
 - **Der Name fehlt:** Die Brüder sagen nicht „Josef“ und nicht „unser Bruder“.
-- **Übersetzungen:** „*Meister* der Träume“: Hirsch, Buber-Rosenzweig, ähnlich Alter, Wenham und Hamilton. Nur „*Träumer*“: NIV. Alter und Hamilton finden das zu schwach, weil der Spott verloren geht.
 
 Schlagworte: Seltene Wörter
 
@@ -304,13 +281,9 @@ Schlagworte: Seltene Wörter
 
 **Für Anfänger**
 
-- **„Auf, wir wollen ihn töten“** (lechu we-nahargehu, לְכוּ וְנַהַרְגֵהוּ): *Lechu*, „geht!“, ist hier nur eine Aufforderung (Joüon S. 324).
+- **„Auf, wir wollen ihn töten“** (lechu we-nahargehu, לְכוּ וְנַהַרְגֵהוּ): *Lechu* heißt eigentlich „geht!“. Hier ist es nur eine Aufforderung.
 - **„Grube“** (bor, בּוֹר): Eine in den Fels gehauene Zisterne für Regenwasser.
-
-**Für Fortgeschrittene**
-
-- **„In eine der Gruben“** (be-achad ha-borot, בְּאַחַד הַבֹּרוֹת): „Eins von …“ heißt hier „irgendeine“ (vgl. Waltke S. 275).
-- **„Was seine Träume sein werden“** (ma jihju chalomotaw, מַה־יִּהְיוּ חֲלֹמֹתָיו): Das heißt: „was aus ihnen wird“ (Waltke S. 325). Die Brüder meinen es spöttisch. Der Leser kann den Satz auch wörtlich nehmen.
+- **„Was seine Träume sein werden“** (ma jihju chalomotaw, מַה־יִּהְיוּ חֲלֹמֹתָיו): Das heißt: „was aus ihnen wird“. Die Brüder meinen es spöttisch. Der Leser kann den Satz auch wörtlich nehmen.
 
 Schlagworte: Ironie
 
@@ -318,13 +291,13 @@ Schlagworte: Ironie
 
 **Für Anfänger**
 
-- **„Er rettete ihn“** (wajazzilehu, וַיַּצִּלֵהוּ): Hifil von נצל, „entreißen“.
-- **Übersetzungen:** „Er *rettete* ihn“: Hirsch, Wenham. Für Wenham fasst der Satz im Voraus zusammen, was Reuwen erreicht. „Er *wollte*“ oder „*versuchte*“ zu retten: Buber-Rosenzweig, Hamilton, NIV. Hamilton findet, dass Vers 22 dann besser anschließt.
+- **„Er rettete ihn“** (wajazzilehu, וַיַּצִּלֵהוּ): Wörtlich „er entriss ihn“ (נצל), nämlich „ihrer Hand“.
 
 **Für Fortgeschrittene**
 
-- **„Wir wollen ihn nicht am Leben schlagen“** (lo nakkennu nafesch, לֹא נַכֶּנּוּ נָפֶשׁ): „Leben“ steht ohne Präposition und sagt, worauf der Schlag zielt. Gemeint ist „nicht totschlagen“ (Gesenius § 117ll, Joüon S. 428).
-- **„Nicht“** (lo, לֹא): Bei einem Wunsch wäre *al* zu erwarten. Merwe nennt den Vers als Gegenbeispiel (S. 171). *Lo* klingt entschiedener: „Das tun wir nicht!“ So Hirsch: „Wir *werden* ihn nicht erschlagen“. Buber-Rosenzweig sagen „wollen“, Alter, Wenham und Hamilton „dürfen“.
+- **„Wir wollen ihn nicht am Leben schlagen“** (lo nakkennu nafesch, לֹא נַכֶּנּוּ נָפֶשׁ): „Leben“ sagt, worauf der Schlag zielt. Gemeint ist „nicht totschlagen“ (Gesenius § 117ll).
+- **„Nicht“** (lo, לֹא): Bei einem Wunsch wäre *al* zu erwarten. *Lo* klingt entschiedener: „Das tun wir nicht!“ So Hirsch: „Wir *werden* ihn nicht erschlagen“. Alter, Wenham und Hamilton sagen „dürfen“.
+- **Übersetzungen:** „Er *rettete* ihn“: Hirsch, Wenham. Für Wenham fasst der Satz im Voraus zusammen, was Reuwen erreicht. „Er *wollte*“ oder „*versuchte*“ zu retten: Buber-Rosenzweig, Hamilton, NIV. Hamilton findet, dass Vers 22 dann besser anschließt.
 
 Schlagworte: Verneinung
 
@@ -332,12 +305,11 @@ Schlagworte: Verneinung
 
 **Für Anfänger**
 
-- **„Vergießt kein Blut“** (al tischpechu dam, אַל־תִּשְׁפְּכוּ־דָם): *Al* mit Imperfekt ist ein Verbot.
 - **„Legt nicht Hand an ihn“** (jad al tischlechu wo, יָד אַל־תִּשְׁלְחוּ־בוֹ): Wörtlich „Hand schickt nicht an ihn“.
 
 **Für Fortgeschrittene**
 
-- **„Um ihn zu retten“** (lemaan hazzil, לְמַעַן הַצִּיל): *Lemaan* mit Infinitiv nennt die Absicht (Joüon S. 596, Merwe S. 445). Diese Worte spricht nicht Reuwen, sondern der Erzähler. Man erkennt es an „aus *ihrer* Hand“. Die Brüder erfahren die Absicht nicht.
+- **„Um ihn zu retten“** (lemaan hazzil, לְמַעַן הַצִּיל): Diese Worte spricht nicht Reuwen, sondern der Erzähler. Man erkennt es an „aus *ihrer* Hand“. Die Brüder erfahren die Absicht nicht.
 
 Schlagworte: Erzähler
 
@@ -345,11 +317,7 @@ Schlagworte: Erzähler
 
 **Für Anfänger**
 
-- **„Sie zogen ihm aus“** (wajafschitu, וַיַּפְשִׁיטוּ): Hifil mit zwei Objekten: „Josef“ und „seinen Rock“ (Joüon S. 423, Waltke S. 441).
-
-**Für Fortgeschrittene**
-
-- **„Seinen Rock, den Rock der *passim*“** (kuttonto … ketonet ha-passim, כֻּתָּנְתּוֹ … כְּתֹנֶת הַפַּסִּים): Der zweite Ausdruck erklärt den ersten (Waltke S. 304). So kommt das Geschenk aus Vers 3 wieder in den Blick, gerade als es ihm genommen wird.
+- **„Seinen Rock, den Rock der *passim*“** (kuttonto … ketonet ha-passim, כֻּתָּנְתּוֹ … כְּתֹנֶת הַפַּסִּים): Zweimal „Rock“. So kommt das Geschenk aus Vers 3 wieder in den Blick, gerade als es ihm genommen wird.
 
 Schlagworte: Wiederholung
 
@@ -357,11 +325,11 @@ Schlagworte: Wiederholung
 
 **Für Anfänger**
 
-- **„In die Grube“** (ha-bora, הַבֹּרָה): Mit der Endung *-a* statt „in“. In Vers 22 stand für dasselbe *el ha-bor* (Merwe S. 328).
+- **„In die Grube“** (ha-bora, הַבֹּרָה): Die Endung *-a* heißt „hinein“.
 
 **Für Fortgeschrittene**
 
-- **„Die Grube war leer, kein Wasser darin“** (rek en bo majim, רֵק אֵין בּוֹ מָיִם): Ist das nicht zweimal dasselbe? Raschi zur Stelle folgert: Wasser war nicht darin, aber Schlangen und Skorpione. Man kann den zweiten Satz auch einfach als Erklärung von „leer“ lesen. Josef ertrinkt also nicht.
+- **„Die Grube war leer, kein Wasser darin“** (rek en bo majim, רֵק אֵין בּוֹ מָיִם): Ist das nicht zweimal dasselbe? Raschi zur Stelle folgert: Wasser war nicht darin, aber Schlangen und Skorpione. Man kann den zweiten Satz auch einfach als Erklärung von „leer“ lesen.
 
 Schlagworte: Wiederholung
 
@@ -370,12 +338,12 @@ Schlagworte: Wiederholung
 **Für Anfänger**
 
 - **„Brot essen“** (le'echol lechem, לֶאֱכָל־לֶחֶם): Das heißt „eine Mahlzeit halten“.
-- **„Karawane“** (orcha, אֹרְחַת): Verwandt mit „Weg, Pfad“ (orach, ארח).
+- **„Karawane“** (orcha, אֹרְחַת): Verwandt mit „Weg, Pfad“ (orach).
 
 **Für Fortgeschrittene**
 
 - **„Nechot, Zeri und Lot“** (נְכֹאת וּצְרִי וָלֹט): Drei duftende Harze. Welche es genau sind, ist unsicher. HALOT denkt bei *nechot* an Ladanum, das Harz der Zistrose, bei *zeri* an Mastix oder Balsam. Bei *lot* schwankt es zwischen Mastix und Zistrose. *Nechot* und *lot* stehen nur noch in 43,11. Dort schickt Jaakow sie nach Ägypten, zu Josef.
-- **Übersetzungen:** *Nechot* ist „Gewürz“: Hirsch, Hamilton, NIV. „Tragant“, das Harz eines Dornstrauchs: Buber-Rosenzweig, Wenham. *Lot* ist „Lotus“: Hirsch. „Ladanum“: Buber-Rosenzweig, Alter, Wenham. „Myrrhe“: Hamilton, NIV. Wenham stützt sich auf den Pflanzenkundler M. Zohary: Der Tragant heißt arabisch fast genauso.
+- **Übersetzungen:** *Nechot* ist „Gewürz“: Hirsch, Hamilton. „Tragant“, das Harz eines Dornstrauchs: Buber-Rosenzweig, Wenham, denn der Tragant heißt arabisch fast genauso. *Lot* ist „Ladanum“: Alter, Wenham. „Myrrhe“: Hamilton, NIV. „Lotus“: Hirsch.
 - **„Um hinabzubringen nach Ägypten“** (lehorid, לְהוֹרִיד): Nach Ägypten geht man im Hebräischen gewöhnlich „hinab“. In 39,1 wird Josef mit demselben Verb „hinabgebracht“.
 
 Schlagworte: Seltene Wörter
@@ -385,11 +353,10 @@ Schlagworte: Seltene Wörter
 **Für Anfänger**
 
 - **„Was für ein Gewinn?“** (ma beza, מַה־בֶּצַע): *Beza* meint oft unrechten Gewinn.
+- **„Sein Blut zudecken“** (we-chissinu et damo, וְכִסִּינוּ אֶת־דָּמוֹ): Das heißt „den Mord verheimlichen“.
 
 **Für Fortgeschrittene**
 
-- **„Dass wir töten“** (ki naharog, כִּי נַהֲרֹג): Der Satz mit *ki* ist das, worüber geurteilt wird: „Was bringt es, *dass* …?“ (Joüon S. 554).
-- **„Sein Blut zudecken“** (we-chissinu et damo, וְכִסִּינוּ אֶת־דָּמוֹ): Das heißt „den Mord verheimlichen“.
 - **Gewinn, Blut und Grube:** „Was für ein Gewinn“ steht genau so nur zweimal, merkt die Masora an (London, Add. Ms. 15282). Die andere Stelle ist Psalm 30,10. Dort fragt der Beter, was sein *Blut* nützt, wenn er in die *Grube* hinabsteigt. Das Wort für „Grube“ ist dort ein anderes (schachat, שָׁחַת).
 
 Schlagworte: Frage
@@ -398,13 +365,13 @@ Schlagworte: Frage
 
 **Für Anfänger**
 
-- **„Unsere Hand sei nicht an ihm“** (al tehi, אַל־תְּהִי): *Al* mit der kurzen Form von „sein“ (siehe Karte „Jussiv: „es werde““).
-- **„Sie hörten“** (wajischme'u, וַיִּשְׁמְעוּ): Hier wohl „sie stimmten zu“. Raschi zur Stelle und Targum Onkelos sagen: „Sie nahmen es von ihm an.“
-- **Übersetzungen:** „Sie *gehorchten*“: Hirsch. „Sie *stimmten zu*“: Alter, Wenham, Hamilton, NJPS. Sie „ließen sich *überzeugen*“ (ἐπείσθησαν): der griechische Übersetzer Symmachus. Nur „hörten zu“: Buber-Rosenzweig. Dann bleibt offen, ob die Brüder einverstanden waren. Hamilton bemerkt: In Vers 21 „hörte“ Reuwen auch, war aber gerade *nicht* einverstanden.
+- **„Unsere Hand sei nicht an ihm“** (al tehi, אַל־תְּהִי): Jehuda nimmt Reuwens Bild von der Hand aus Vers 22 auf (siehe Karte „Jussiv: „es werde““).
+- **„Sie hörten“** (wajischme'u, וַיִּשְׁמְעוּ): Hier wohl „sie stimmten zu“.
 
 **Für Fortgeschrittene**
 
-- **„Unser Bruder, unser Fleisch ist er“** (achinu wesarenu hu, אָחִינוּ בְשָׂרֵנוּ הוּא): Zwischen den beiden Nomen fehlt das „und“ (Joüon S. 614). Der samaritanische Text ergänzt es. Ohne „und“ wirkt der Satz gedrängter.
+- **„Unser Bruder, unser Fleisch ist er“** (achinu wesarenu hu, אָחִינוּ בְשָׂרֵנוּ הוּא): Zwischen den beiden Nomen fehlt das „und“. So wirkt der Satz gedrängter. Der samaritanische Text ergänzt es.
+- **Übersetzungen:** „Sie *gehorchten*“ oder „*stimmten zu*“: Hirsch, Alter, Wenham, ähnlich Raschi zur Stelle und Targum Onkelos. Nur „hörten zu“: Buber-Rosenzweig. Dann bleibt offen, ob die Brüder einverstanden waren. Hamilton bemerkt: In Vers 21 „hörte“ Reuwen auch, war aber gerade *nicht* einverstanden.
 
 Schlagworte: Jussiv · Textvarianten
 
@@ -412,13 +379,17 @@ Schlagworte: Jussiv · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie zogen und holten herauf“** (wajimschechu wajaalu, וַיִּמְשְׁכוּ וַיַּעֲלוּ): „Ziehen“ und „heraufbringen“. Das zweite Verb ist Hifil von „hinaufgehen“ (ala, עלה). Die Masora zählt „sie zogen“ zweimal und nennt dazu Jeremia (Vatikan, hebr. Hs. 14). In Jeremia 38,13 zieht man mit denselben zwei Verben den Propheten aus der Grube.
+- **„Sie zogen und holten herauf“** (wajimschechu wajaalu, וַיִּמְשְׁכוּ וַיַּעֲלוּ): Mit denselben zwei Verben zieht man in Jeremia 38,13 den Propheten aus der Grube.
 - **„Für zwanzig Silber“** (be-esrim kasef, בְּעֶשְׂרִים כָּסֶף): Das Wort „Schekel“ ist weggelassen, wie in 20,16.
 
 **Für Fortgeschrittene**
 
-- **Wer verkaufte Josef?** Zuletzt genannt sind „midjanitische Männer, Händler“ (אֲנָשִׁים מִדְיָנִים סֹחֲרִים). Danach steht nur „sie zogen“ und „sie verkauften“. Nach der Wortfolge waren es die Midjaniter. So versteht es Raschbam zur Stelle. Nach dem Plan in Vers 27 waren es die Brüder, und so sagt es Josef in 45,4. Der Satz selbst nennt das Subjekt nicht neu. Schon Ibn Esra hielt Midjaniter und Jischmaeliten für dieselben Leute, denn Richter 8,24 nennt Midjaniter „Jischmaeliten“. Sarna folgert: Das eine ist der Name des Volkes, das andere eher der Beruf des wandernden Händlers. **Davon hängt ab, ob die Brüder den Verkauf ausführten oder ihnen andere zuvorkamen.**
-- **Übersetzungen:** Die *Midjaniter* ziehen ihn heraus: Hirsch, Alter, NAB, REB, wohl auch Buber-Rosenzweig („Derweil schritten Männer vorbei“). Die *Brüder*: Raschi zur Stelle, Wenham, Hamilton, Mathews. Die NIV setzt „seine Brüder“ sogar in den Text. R. Longacre, dem alle drei folgen, begründet es mit der Erzählweise: Neue Personen nennt das Hebräische meist zweimal mit Namen, bevor es nur „sie“ sagt. Die Midjaniter sind hier erst einmal genannt.
+- **Wer verkaufte Josef?** Zuletzt genannt sind „midjanitische Männer, Händler“ (אֲנָשִׁים מִדְיָנִים סֹחֲרִים). Danach steht nur „sie zogen“ und „sie verkauften“.
+  - *Die Midjaniter:* So nach der Wortfolge, Raschbam zur Stelle.
+  - *Die Brüder:* So nach dem Plan in Vers 27, und so sagt es Josef in 45,4.
+  - *Midjaniter und Jischmaeliten* hielt schon Ibn Esra für dieselben Leute, denn Richter 8,24 nennt Midjaniter „Jischmaeliten“. Sarna folgert: Das eine ist der Name des Volkes, das andere eher der Beruf des wandernden Händlers.
+  - **Davon hängt ab, ob die Brüder den Verkauf ausführten oder ihnen andere zuvorkamen.**
+- **Übersetzungen:** Die *Midjaniter* ziehen ihn heraus: Hirsch, Alter. Die *Brüder*: Raschi zur Stelle, Wenham, Hamilton. Die beiden Neueren folgen R. Longacre: Neue Personen nennt das Hebräische meist zweimal mit Namen, bevor es nur „sie“ sagt. Die Midjaniter sind hier erst einmal genannt.
 
 **Für Profis**
 
@@ -433,11 +404,10 @@ Schlagworte: Übersetzungsfrage · Subjekt · Textvarianten
 
 **Für Anfänger**
 
-- **„Er kehrte zurück“** (wajaschow, וַיָּשָׁב): Von שׁוב. Nicht verwechseln mit „er wohnte“ in Vers 1.
+- **„Er kehrte zurück“** (wajaschow, וַיָּשָׁב): Nicht verwechseln mit „er wohnte“ (wajeschew) in Vers 1.
 
 **Für Fortgeschrittene**
 
-- **„Und siehe, Josef war nicht in der Grube“** (en josef, אֵין־יוֹסֵף): *En* verneint, dass er dort ist (Gesenius § 152l, Joüon S. 569). „Siehe“ zeigt Reuwens Überraschung (Merwe S. 412).
 - **Er weiß es nicht:** Demnach war Reuwen beim Verkauf nicht dabei. Der Text sagt nicht, wo er war.
 
 Schlagworte: Verneinung
@@ -446,11 +416,8 @@ Schlagworte: Verneinung
 
 **Für Anfänger**
 
-- **„Der Junge ist nicht da“** (ha-jeled enennu, הַיֶּלֶד אֵינֶנּוּ): *En* mit der Endung „er“. Das kann auch „er lebt nicht mehr“ heißen.
-
-**Für Fortgeschrittene**
-
-- **„Und ich, wohin komme ich?“** (wa-ani ana ani wa, וַאֲנִי אָנָה אֲנִי־בָא): Das „ich“ wird vorangestellt und noch einmal gesagt (Waltke S. 627). *Ani, ana, ani* klingen fast gleich. Die Frage wirkt wie ein Stammeln.
+- **„Der Junge ist nicht da“** (ha-jeled enennu, הַיֶּלֶד אֵינֶנּוּ): Das kann auch „er lebt nicht mehr“ heißen.
+- **„Und ich, wohin komme ich?“** (wa-ani ana ani wa, וַאֲנִי אָנָה אֲנִי־בָא): Das „ich“ steht vorn und noch einmal später. *Ani, ana, ani* klingen fast gleich. Die Frage wirkt wie ein Stammeln.
 
 Schlagworte: Klang · Wortstellung
 
@@ -459,11 +426,6 @@ Schlagworte: Klang · Wortstellung
 **Für Anfänger**
 
 - **„Ziegenbock“** (se'ir issim, שְׂעִיר עִזִּים): Wörtlich „Haariger der Ziegen“.
-- **„Sie tauchten ein“** (wajitbelu, וַיִּטְבְּלוּ): Von טבל.
-
-**Für Fortgeschrittene**
-
-- **„Rock“ in zwei Formen** (ketonet, כְּתֹנֶת; kuttonet, כֻּתֹּנֶת): Mit einem Nomen dahinter heißt es *ketonet*, „der Rock Josefs“, allein *kuttonet*.
 - **Kleid und Ziege:** Mit Kleid und Ziegenfell hatte Jaakow in Kapitel 27 seinen Vater getäuscht. Nun wird er selbst mit Kleid und Ziegenblut getäuscht.
 
 Schlagworte: Wiederholung
@@ -472,13 +434,12 @@ Schlagworte: Wiederholung
 
 **Für Anfänger**
 
-- **„Erkenne doch“** (hakker na, הַכֶּר־נָא): Hifil von נכר, „genau ansehen, erkennen“. Dieselben zwei Wörter sagt Tamar in 38,25 zu Jehuda.
+- **„Erkenne doch“** (hakker na, הַכֶּר־נָא): Dieselben zwei Wörter sagt Tamar in 38,25 zu Jehuda.
 
 **Für Fortgeschrittene**
 
 - **„Ist es der Rock deines Sohnes?“** (haketonet, הַכְּתֹנֶת): Das *ha-* ist hier nicht der Artikel, sondern das Fragewort. Der Punkt im Kaf lässt es wie den Artikel aussehen (Joüon S. 308).
-- **„Sie schickten … und brachten“** (wajeschallechu … wajawi'u, וַיְשַׁלְּחוּ … וַיָּבִיאוּ): Zwei Verben, die nicht recht zusammenpassen. Schickten die Brüder das Kleid voraus oder kamen sie selbst damit?
-- **Übersetzungen:** Sie *ließen* es überbringen: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Hamilton versteht beide Verben als *eine* Handlung: „schicken und bringen lassen“. Sie brachten es *selbst*: NIV. Wenham lässt beides offen: Entweder scheuten sie den Anblick des Vaters, oder sie waren dreist genug, ihn zu ertragen.
+- **„Sie schickten … und brachten“** (wajeschallechu … wajawi'u, וַיְשַׁלְּחוּ … וַיָּבִיאוּ): Sie *ließen* es überbringen: Hirsch, Alter, Hamilton. Sie brachten es *selbst*: NIV. Wenham lässt beides offen: Entweder scheuten sie den Anblick des Vaters, oder sie waren dreist genug, ihn zu ertragen.
 - **„Deines Sohnes“, nicht „Josefs“:** Die Brüder vermeiden wieder den Namen.
 
 Schlagworte: Frage
@@ -487,13 +448,12 @@ Schlagworte: Frage
 
 **Für Anfänger**
 
-- **„Zerrissen, ja zerrissen ist Josef“** (tarof toraf, טָרֹף טֹרַף): Das doppelte Verb drückt Gewissheit aus (Waltke S. 584).
+- **„Zerrissen, ja zerrissen ist Josef“** (tarof toraf, טָרֹף טֹרַף): Das doppelte Verb drückt Gewissheit aus.
 - **„Ein böses Tier“** (chajja ra'a, חַיָּה רָעָה): Genau die Worte, die sich die Brüder in Vers 20 ausgedacht hatten. Jaakow spricht sie von selbst aus.
 
 **Für Fortgeschrittene**
 
-- **„Der Rock meines Sohnes!“** (ketonet beni, כְּתֹנֶת בְּנִי): Das „ist es“ fehlt. In Antworten lässt das Hebräische das Fürwort oft weg (Joüon S. 510). Der samaritanische Text ergänzt es.
-- **Aktiv und Passiv gemischt:** *Tarof* ist Infinitiv im Kal, *toraf* ein Passiv. Der Infinitiv verstärkt nur die Wurzel und muss den Stamm nicht teilen.
+- **„Der Rock meines Sohnes!“** (ketonet beni, כְּתֹנֶת בְּנִי): Das „ist es“ fehlt, und es klingt wie ein Ausruf. Der samaritanische Text ergänzt es.
 
 Schlagworte: Infinitivus absolutus · Textvarianten
 
@@ -502,25 +462,21 @@ Schlagworte: Infinitivus absolutus · Textvarianten
 **Für Anfänger**
 
 - **„Sack“** (sak, שַׂק): Grober Stoff als Trauerkleid. Unser Wort „Sack“ geht über Griechisch (σάκκος) und Latein auf dieses semitische Wort zurück.
-- **„Er trauerte“** (wajit'abbel, וַיִּתְאַבֵּל): Hitpael von אבל.
 
 **Für Fortgeschrittene**
 
-- **„Viele Tage“** (jamim rabbim, יָמִים רַבִּים): Eine Zeitangabe ohne Präposition (Merwe S. 374).
 - **Zwei Wörter für „Kleider“:** Reuwen zerriss in Vers 29 seine *begadim*, Jaakow zerreißt seine *semalot* (שִׂמְלֹתָיו). Ein klarer Unterschied im Sinn ist nicht zu erkennen.
 
 ## Genesis 37,35
 
 **Für Anfänger**
 
-- **„Er weigerte sich, sich trösten zu lassen“** (wajema'en lehitnachem, וַיְמָאֵן לְהִתְנַחֵם): Zuerst stand „ihn zu trösten“ (lenachamo, לְנַחֲמוֹ), Piel. Nun folgt der Hitpael, „sich trösten lassen“.
+- **„Er weigerte sich, sich trösten zu lassen“** (wajema'en lehitnachem, וַיְמָאֵן לְהִתְנַחֵם): Zweimal „trösten“ (נחם): Die Kinder wollen ihn trösten (lenachamo, לְנַחֲמוֹ). Er lässt es nicht zu.
 - **„Scheol“** (שְׁאֹלָה): Das Totenreich, mit der Richtungsendung *-a*. Man steigt dorthin „hinab“.
-- **Übersetzungen:** Das *Grab*: Hirsch, NIV. Das *Totenreich*: Buber-Rosenzweig („Gruftreich“), Hamilton („Unterwelt“). Alter und Wenham lassen „Scheol“ unübersetzt. Raschi zur Stelle hält „Grab“ für den einfachen Wortsinn.
 
 **Für Fortgeschrittene**
 
-- **„Als Trauernder“** (awel, אָבֵל): Das Wort beschreibt, in welchem Zustand er hinabsteigt (Gesenius § 118n, Joüon S. 426).
-- **„Zu meinem Sohn“** (el beni, אֶל־בְּנִי): Raschi zur Stelle versteht *el* als *al*: „*wegen* meines Sohnes“. *Al* steht auch im samaritanischen Text. Bei „zu“ bleiben Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter und Hamilton. **Davon hängt ab, ob Jaakow hofft, bei Josef zu sein, oder nur um ihn trauert.**
+- **„Zu meinem Sohn“** (el beni, אֶל־בְּנִי): Raschi zur Stelle versteht *el* als *al*: „*wegen* meines Sohnes“. *Al* steht auch im samaritanischen Text. Bei „zu“ bleiben Targum Onkelos, Hirsch, Alter. **Davon hängt ab, ob Jaakow hofft, bei Josef zu sein, oder nur um ihn trauert.**
 - **„Sein Vater beweinte ihn“:** Raschi zur Stelle denkt an Jizchak, den Vater Jaakows. Die Fürwörter lassen das zu. Näher liegt Jaakow, der um Josef weint.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
@@ -530,14 +486,13 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Hofbeamter des Pharao“** (seris par'o, סְרִיס פַּרְעֹה): *Saris* heißt „Eunuch“ und allgemeiner „Hofbeamter“. Potifar hat in 39,7 eine Frau.
-- **„Oberster der Leibwache“** (sar ha-tabbachim, שַׂר הַטַּבָּחִים): *Tabbach* ist eigentlich „Schlächter“ und auch „Koch“. Die Septuaginta macht Potifar deshalb zum „Oberkoch“ (ἀρχιμαγείρῳ).
-- **Übersetzungen:** Oberster der *Leibwache*: Buber-Rosenzweig („Palastwache“), Wenham, NIV. Der *Köche*: Hirsch. Der *Henker*: Targum Onkelos. Ein hoher *Verwalter*: Alter, Hamilton. Alter sagt offen, dass man die Aufgaben dieses Amtes nicht genau kennt.
+- **„Oberster der Leibwache“** (sar ha-tabbachim, שַׂר הַטַּבָּחִים): *Tabbach* ist eigentlich „Schlächter“ und auch „Koch“. Die Septuaginta macht Potifar deshalb zum „Oberkoch“.
 
 **Für Fortgeschrittene**
 
 - **„Die Medaniter“** (ha-medanim, הַמְּדָנִים): Nur hier steht diese Form. In Vers 28 hießen sie „Midjaniter“ (siehe unten). In 25,2 sind Medan und Midjan Brüder, beide Söhne Keturas. In 39,1 kauft Potifar Josef dagegen von den Jischmaeliten.
-- **Übersetzungen:** „Medaniter“: Hirsch. „Midjaniter“: Buber-Rosenzweig, Alter, Wenham, Hamilton, NIV, ebenso Targum Onkelos.
 - **„Die Medaniter aber hatten verkauft“** (machru, מָכְרוּ): Das Subjekt steht vorn. Der Blick wechselt von Jaakows Trauer zu dem, was zur selben Zeit mit Josef geschieht. In 39,1 knüpft die Erzählung hier an.
+- **Übersetzungen:** Oberster der *Leibwache*: Buber-Rosenzweig („Palastwache“), Wenham. Der *Köche*: Hirsch. Der *Henker*: Targum Onkelos. Ein hoher *Verwalter*: Alter, Hamilton. Alter sagt offen, dass man die Aufgaben dieses Amtes nicht genau kennt.
 
 **Für Profis**
 

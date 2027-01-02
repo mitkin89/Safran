@@ -12,13 +12,12 @@
 
 **Für Anfänger**
 
-- **„Das Land soll ruhen“** (we-schaweta ha-arez, וְשָׁבְתָה הָאָרֶץ): Von „aufhören, ruhen“ (שׁבת). *Arez* ist weiblich und das Subjekt. Nicht der Mensch lässt das Land ruhen. Das Land selbst hält Ruhe.
+- **„Das Land soll ruhen“** (we-schaweta ha-arez, וְשָׁבְתָה הָאָרֶץ): Von „aufhören, ruhen“ (שׁבת). Nicht der Mensch lässt das Land ruhen. Das Land selbst hält Ruhe.
 
 **Für Fortgeschrittene**
 
-- **„Einen Schabbat“** (schabbat, שַׁבָּת): Verb und Nomen haben dieselbe Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“). So wird ein ganzes Jahr „Schabbat“ genannt. Das Wort *Schmitta* steht in diesem Kapitel nicht. Targum Onkelos setzt es ein. Raschbam hört im Verb einfach „aufhören“: Die Arbeit am Land unterbleibt.
-- **„Dem EWIGEN“** (la-, לַיהוָה): Raschi umschreibt „*für* den Namen Gottes“ und vergleicht den Schabbat der Woche. Ibn Esra sagt ebenso: wie der Schabbattag. Es ist also ein Vergleich im Namen selbst: Der siebte Tag und das siebte Jahr heißen gleich.
-- **Übersetzungen:** „Schabbat“: Hirsch, NJPS. „Ruhezeit“: Hoffmann. „Feier“: Buber-Rosenzweig.
+- **„Einen Schabbat“** (schabbat, שַׁבָּת): Ein ganzes Jahr wird „Schabbat“ genannt. Das Wort *Schmitta* steht in diesem Kapitel nicht. Targum Onkelos setzt es ein. Raschbam hört im Verb einfach „aufhören“: Die Arbeit am Land unterbleibt.
+- **„Dem EWIGEN“** (la-, לַיהוָה): Raschi umschreibt „*für* den Namen Gottes“. Wie Ibn Esra vergleicht er den Schabbat der Woche: Der siebte Tag und das siebte Jahr heißen gleich.
 
 Schlagworte: Schabbat · Subjekt
 
@@ -41,7 +40,6 @@ Schlagworte: Schabbat · Subjekt
 **Für Fortgeschrittene**
 
 - **„Schabbat völliger Ruhe“** (schabbat schabbaton, שַׁבַּת שַׁבָּתוֹן): So heißt in 23,3 der siebte Tag. Dort ruht der Mensch von jeder Arbeit, hier gilt die Ruhe „für das Land“ (la-arez, לָאָרֶץ). Der Vers nennt darum Säen und Beschneiden.
-- **Männlich oder weiblich?** (jihje, יִהְיֶה) Das Verb ist männlich. *Schabbat* wird sonst oft weiblich gebraucht, so gleich in Vers 6 (הָיְתָה).
 
 ## Levitikus 25,5
 
@@ -52,9 +50,11 @@ Schlagworte: Schabbat · Subjekt
 **Für Fortgeschrittene**
 
 - **„Nachwuchs“** (safiach, סְפִיחַ): Was aus Körnern wächst, die bei der letzten Ernte ausgefallen sind (Raschi, HALOT). Ibn Esra und Ramban leiten es von „anfügen“ ab (ספח), so in 1 Samuel 2,36 und Jesaja 14,1: Der Nachwuchs schließt sich an die alte Ernte an.
-- **Warum heißt die Rebe „nasir“?** (nesirecha, נְזִירֶךָ) *Nasir* ist einer, der abgesondert oder geweiht ist. Den Nasiräer erkennt man am ungeschnittenen Haar. Auch die Rebe bleibt ungeschnitten. So Alter und Daʿat Mikra. Raschi versteht: Trauben, von denen man die Leute *fernhält*. Ramban: ein Weinstock, von dem sich der *Eigentümer* zurückzieht und den er nicht pflegt. **Davon hängt ab, ob das Wort sagt, wie die Rebe aussieht, oder was der Eigentümer tut.**
-- **Übersetzungen:** *Ungepflegt, unbeschnitten*: Hoffmann, NJPS. „*Sich selbst überlassen*“: Hirsch, ähnlich Targum Onkelos. „Trauben deiner *Weihe*“: Septuaginta (τοῦ ἁγιάσματός σου).
-- **Ein Punkt für den Klang** (innewe, עִנְּבֵי): Der Punkt im Nun hat keinen grammatischen Grund. Er trennt die Silben und macht den flüchtigen Vokal dahinter besser hörbar (Gesenius § 20h, Joüon S. 74).
+- **Warum heißt die Rebe „nasir“?** (nesirecha, נְזִירֶךָ) *Nasir* ist einer, der abgesondert oder geweiht ist.
+  - *Ungeschnitten* wie das Haar des Nasiräers: Alter, Daʿat Mikra, ähnlich Hoffmann und die NJPS.
+  - *Ferngehalten:* Raschi versteht: Trauben, von denen man die Leute *fernhält*.
+  - *Sich selbst überlassen:* Hirsch. Ramban versteht einen Weinstock, von dem sich der *Eigentümer* zurückzieht und den er nicht pflegt.
+  - **Davon hängt ab, ob das Wort sagt, wie die Rebe aussieht, oder was der Eigentümer tut.**
 
 Schlagworte: Seltene Wörter · Schmitta
 
@@ -78,21 +78,15 @@ Schlagworte: Schmitta · Wechsel der Anrede
 
 - **„Dein Vieh“ und „das Wild“** (behemtecha, בְהֶמְתְּךָ; chaja, חַיָּה): *Behema* ist das Haustier, *chaja* hier das wilde Tier. Ibn Esra: Das eine steht unter deiner Gewalt, das andere nicht. Darum heißt es „*dein* Vieh“, aber nur „das Wild *in deinem Land*“.
 
-**Für Fortgeschrittene**
-
-- **Ein Satz über zwei Verse** (tihje, תִּהְיֶה): Die Reihe „dir, deinem Knecht …“ aus Vers 6 läuft hier weiter. Am Ende bekommt sie ein neues Verb: „soll sein … zu essen“. Mensch und Tier stehen in derselben Liste.
-
 ## Levitikus 25,8
 
 **Für Anfänger**
 
 - **„Zähle dir“** (we-safarta lecha, וְסָפַרְתָּ לְךָ): Wie beim Omer in 23,15. Dort heißt es „ihr“, hier „du“. Nach den Weisen zählt hier das oberste Gericht (Hoffmann).
-- **„Neunundvierzig“** (tescha we-arba'im, תֵּשַׁע וְאַרְבָּעִים): Die Einer stehen vorn, wie im Deutschen.
 
 **Für Fortgeschrittene**
 
-- **„Schabbate von Jahren“** (schabbetot schanim, שַׁבְּתֹת שָׁנִים): Eine Woche aus Jahren, also sieben Jahre. So hieß *schabbat* auch in 23,15 „Woche“. Der Vers erklärt den Ausdruck gleich selbst: „sieben Jahre siebenmal“. Raschi hört darin auch eine Abwehr. Man könnte sonst sieben Ruhejahre hintereinander halten.
-- **„Die Tage“ für die Zeit** (jeme, יְמֵי): „Die *Tage* der sieben Jahrwochen“ ist einfach ihre Dauer.
+- **„Schabbate von Jahren“** (schabbetot schanim, שַׁבְּתֹת שָׁנִים): Eine Woche aus Jahren, also sieben Jahre. So hieß *schabbat* auch in 23,15 „Woche“. Der Vers erklärt es selbst: „sieben Jahre siebenmal“. Raschi: Man könnte sonst sieben Ruhejahre hintereinander halten.
 
 Schlagworte: Schabbat · Zahlen und Alter
 
@@ -100,12 +94,12 @@ Schlagworte: Schabbat · Zahlen und Alter
 
 **Für Anfänger**
 
-- **„Du lässt ergehen“** (we-ha'awarta, וְהַעֲבַרְתָּ): Hifil von „hinübergehen“ (עבר). Der Ton soll durchs ganze Land gehen. Raschi vergleicht Exodus 36,6, wo Mosche einen Ruf durchs Lager gehen lässt.
+- **„Du lässt ergehen“** (we-ha'awarta, וְהַעֲבַרְתָּ): In dem Wort steckt „hinübergehen“ (עבר). Der Ton soll durchs ganze Land gehen. Raschi vergleicht Exodus 36,6, wo Mosche einen Ruf durchs Lager gehen lässt.
 - **„Am zehnten“** (be-asor, בֶּעָשׂוֹר): Siehe 23,27, ebenso zum Namen „Tag der Sühnungen“.
 
 **Für Fortgeschrittene**
 
-- **„Schofar der Terua“** (schofar terua, שׁוֹפַר תְּרוּעָה): Im Vers steht *schofar* zweimal, mit verschiedenen Vokalen. Vor dem zweiten Nomen ist das *a* kurz (שׁוֹפַר), für sich allein lang (שׁוֹפָר). Die Masora notiert: mit kurzem *a* einmalig (Vatikan, hebr. Hs. 14). Zu *terua* siehe 23,24.
+- **„Schofar der Terua“** (schofar terua, שׁוֹפַר תְּרוּעָה): Im Vers steht *schofar* zweimal, mit verschiedenen Vokalen. Vor *terua* ist das *a* kurz (שׁוֹפַר), sonst lang (שׁוֹפָר). Nach der Masora ist das einmalig (Vatikan, hebr. Hs. 14). Zu *terua* siehe 23,24.
 - **Warum an diesem Tag?** (be-jom ha-kippurim, בְּיוֹם הַכִּפֻּרִים) Erst steht das Datum, dann der Name. Raschi: Eines hätte genügt. Der Doppelausdruck lehrt, dass man hier auch am Schabbat bläst, und zwar überall im Land.
 
 Schlagworte: Masora · Schofar
@@ -120,8 +114,11 @@ Schlagworte: Masora · Schofar
 **Für Fortgeschrittene**
 
 - **„Freiheit“** (deror, דְּרוֹר): Rabbi Jehuda, den Raschi anführt, hört „wohnen“ (*dur*): Wer frei ist, wohnt, wo er will. Ibn Esra vergleicht den Vogel *deror*, der nur in Freiheit singt. HALOT nennt es ein Lehnwort: Akkadisch *(an)duraru* ist ein Erlass. Bei Jirmejahu (34,8) werden damit Knechte freigelassen, in Jesaja 61,1 Gefangene.
-- **Was heißt „jowel“?** (jowel, יוֹבֵל) Das fünfzigste Jahr. Der Name ist umstritten. Raschi: vom Blasen des Schofars. Dahinter steht der Widder, dessen Horn man bläst, so in Exodus 19,13 und Josua 6,5. Im Punischen heißt das Wort „Widder“ (HALOT). Ramban widerspricht: Der Name fällt erst, wenn die Freiheit ausgerufen ist. Er hört *jawal*, „bringen“: Das Jahr bringt jeden heim. Ibn Esra: „Entlassung“. **Davon hängt ab, ob das Jahr nach seinem Zeichen heißt oder nach seiner Wirkung.**
-- **Übersetzungen:** *Heimbringen*: Hirsch („Heimbringer“), Buber-Rosenzweig („Heimholer“). *Erlass, Freilassung*: Septuaginta (ἀφέσεως σημασία, „Zeichen des Erlasses“), Peschitta. Der Name bleibt stehen: Targum Onkelos, Hoffmann.
+- **Was heißt „jowel“?** (jowel, יוֹבֵל) Das fünfzigste Jahr. Der Name ist umstritten.
+  - *Vom Widderhorn:* Raschi, vom Blasen des Schofars. Dahinter steht der Widder, so in Exodus 19,13 und Josua 6,5. Im Punischen heißt das Wort „Widder“ (HALOT).
+  - *Vom „Bringen“* (jawal): Ramban, Hirsch („Heimbringer“), Buber-Rosenzweig („Heimholer“). Das Jahr bringt jeden heim. Ramban wendet gegen Raschi ein: Der Name fällt erst, wenn die Freiheit ausgerufen ist.
+  - *„Entlassung“:* Ibn Esra, Septuaginta (ἀφέσεως σημασία, „Zeichen des Erlasses“), Peschitta.
+  - **Davon hängt ab, ob das Jahr nach seinem Zeichen heißt oder nach seiner Wirkung.**
 
 Schlagworte: Herkunft · Joweljahr · Übersetzungsfrage
 
@@ -133,18 +130,18 @@ Schlagworte: Herkunft · Joweljahr · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Das Jahr der Fünfzig“** (schenat ha-chamischim schana, שְׁנַת הַחֲמִשִּׁים שָׁנָה): „Jahr“ steht zweimal, vor der Zahl und dahinter. Eine eigene Form für „fünfzigster“ hat das Hebräische nicht. Es nimmt die Grundzahl (vgl. Joüon S. 496 zu Vers 10).
-- **„Ein Jowel ist es“** (jowel hi, יוֹבֵל הִוא): *Jowel* ist männlich, „es“ weiblich. Es richtet sich nach *schana*, „Jahr“. Das Wort *jowel* steht betont voran. Raschi und Milgrom rechnen zwei Ruhejahre nacheinander: das neunundvierzigste und das fünfzigste.
+- **„Das Jahr der Fünfzig“** (schenat ha-chamischim schana, שְׁנַת הַחֲמִשִּׁים שָׁנָה): „Jahr“ steht zweimal, vor der Zahl und dahinter. Eine eigene Form für „fünfzigster“ hat das Hebräische nicht. Es nimmt die Grundzahl.
+- **Zwei Ruhejahre nacheinander** (jowel hi, יוֹבֵל הִוא): So rechnen Raschi und Milgrom: das neunundvierzigste und das fünfzigste. „Jowel“ steht betont voran.
 
 ## Levitikus 25,12
 
 **Für Anfänger**
 
-- **„Heilig“** (kodesch, קֹדֶשׁ): Eigentlich ein Nomen, „Heiligkeit“. „Schabbat“ heißt dieses Jahr nirgends.
+- **„Heilig“** (kodesch, קֹדֶשׁ): Eigentlich „Heiligkeit“. „Schabbat“ heißt dieses Jahr nirgends.
 
 **Für Fortgeschrittene**
 
-- **„Vom Feld weg“** (min ha-sade, מִן־הַשָּׂדֶה): *Min* gibt hier den Ausgangspunkt an. Raschbam: vom Feld, nicht aus dem Vorrat im Haus. Raschi verknüpft beides: Man darf im Haus nur essen, solange auf dem Feld noch etwas steht. Hirsch, Hoffmann und Buber-Rosenzweig sagen darum „vom Felde *weg*“, die NJPS „direkt vom Feld“.
+- **„Vom Feld weg“** (min ha-sade, מִן־הַשָּׂדֶה): Raschbam: vom Feld, nicht aus dem Vorrat im Haus. Raschi verknüpft beides: Man darf im Haus nur essen, solange auf dem Feld noch etwas steht.
 
 ## Levitikus 25,13
 
@@ -155,7 +152,7 @@ Schlagworte: Herkunft · Joweljahr · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Besitz“** (achussa, אֲחֻזָּה): Von „ergreifen, festhalten“ (אחז), also „was man in der Hand hält“. Milgrom versteht einen Besitz auf Widerruf, kein unbeschränktes Eigentum. Vers 23 nennt den Grund.
-- **Schon gesagt?** (taschuwu, תָּשֻׁבוּ) Der Satz steht fast gleich in Vers 10. Ibn Esra findet Neues in „*diesem* Jahr“: gleich zu seinem Beginn. Der Vers leitet nun zu den Regeln für den Verkauf über.
+- **Schon gesagt?** (taschuwu, תָּשֻׁבוּ) Der Satz steht fast gleich in Vers 10. Ibn Esra findet Neues in „*diesem* Jahr“: gleich zu seinem Beginn.
 
 ## Levitikus 25,14
 
@@ -166,11 +163,9 @@ Schlagworte: Herkunft · Joweljahr · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Oder kaufen“** (o kano, אוֹ קָנֹה): Ein Infinitivus absolutus. Er setzt das Verb davor fort und übernimmt dessen Person: „wenn ihr verkauft oder *kauft*“ (Joüon S. 401, Waltke S. 596).
-- **„Ihr sollt einander nicht übervorteilen“** (al tonu, אַל־תּוֹנוּ): Hifil von ינה. HALOT versteht „bedrücken“. In Exodus 22,20 schützt das Verb den Fremden. Hier geht es um Kauf und Verkauf. Raschi erklärt daher: Unrecht mit *Geld*. In Vers 17 steht das Verb noch einmal.
-- **Übersetzungen:** „Übervorteilen“: Hoffmann. „Zu nahe tun“: Hirsch. „Placken“: Buber-Rosenzweig. „Unrecht tun“: NJPS.
+- **„Ihr sollt einander nicht übervorteilen“** (al tonu, אַל־תּוֹנוּ): HALOT versteht „bedrücken“. In Exodus 22,20 schützt das Verb den Fremden. Hier geht es um Kauf und Verkauf. Raschi erklärt daher: Unrecht mit *Geld*. In Vers 17 steht das Verb noch einmal.
 
-Schlagworte: Recht · Infinitiv · Übersetzungsfrage
+Schlagworte: Recht · Übersetzungsfrage
 
 ## Levitikus 25,15
 
@@ -187,8 +182,8 @@ Schlagworte: Recht · Infinitiv · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Entsprechend“** (le-fi, לְפִי): Wörtlich „nach dem Mund“. So auch in den Versen 51 und 52.
-- **„Du machst viel … du machst wenig“** (tarbe … tam'it, תַּרְבֶּה … תַּמְעִיט): Zwei Hifilformen. Sie nehmen die Wörter „Menge“ (row, רֹב) und „Wenigsein“ (me'ot, מְעֹט) auf.
+- **„Entsprechend“** (le-fi, לְפִי): Wörtlich „nach dem Mund“.
+- **„Du machst viel … du machst wenig“** (tarbe … tam'it, תַּרְבֶּה … תַּמְעִיט): In den Verben stecken die Wörter „Menge“ (row, רֹב) und „Wenigsein“ (me'ot, מְעֹט) aus demselben Vers.
 
 **Für Fortgeschrittene**
 
@@ -201,12 +196,11 @@ Schlagworte: Subjekt · Recht
 
 **Für Anfänger**
 
-- **„Du sollst dich fürchten vor“** (we-jareta me-, וְיָרֵאתָ מֵאֱלֹהֶיךָ): „Sich fürchten“ mit *min*, „von … her“. In diesem Kapitel steht der Satz dreimal, hier und in den Versen 36 und 43.
+- **„Du sollst dich fürchten vor“** (we-jareta me-, וְיָרֵאתָ מֵאֱלֹהֶיךָ): Wörtlich „dich fürchten *von* deinem Gott her“. In diesem Kapitel steht der Satz dreimal, hier und in den Versen 36 und 43.
 
 **Für Fortgeschrittene**
 
 - **Warum das Verbot zweimal?** (we-lo tonu, וְלֹא תוֹנוּ) Raschi trennt nach den Weisen: Vers 14 meint Geld, dieser Vers verletzende *Worte*. Dafür spreche der Zusatz von der Gottesfurcht. Er stehe dort, wo nur Gott die Absicht kennt. Ibn Esra teilt nach Personen: Vers 14 mahnt den Käufer, dieser den Verkäufer. **Davon hängt ab, ob der Vers noch vom Handel spricht oder vom Umgang überhaupt.**
-- **Übersetzungen:** Hirsch wechselt das Wort, dort „zu nahe tun“, hier „kränken“. Hoffmann, Buber-Rosenzweig und die NJPS bleiben bei demselben Ausdruck.
 
 Schlagworte: Recht · Wiederholung
 
@@ -218,13 +212,9 @@ Schlagworte: Recht · Wiederholung
 
 **Für Fortgeschrittene**
 
-- **Gebot oder Folge?** (wi-schawtem, וִישַׁבְתֶּם) Die Verben haben fast dieselbe Form. „Ihr tut“ ist ein Gebot, „ihr wohnt“ die Folge davon: „*dann* werdet ihr wohnen“. Die NJPS macht daraus ein Ziel: „*damit* ihr wohnt“. Der Klang erinnert an *we-schawtem*, „ihr kehrt zurück“, in Vers 10. Hier ist es aber die Wurzel „wohnen“ (ישׁב).
+- **Gebot oder Folge?** (wi-schawtem, וִישַׁבְתֶּם) „Ihr tut“ ist ein Gebot, „ihr wohnt“ die Folge davon: „*dann* werdet ihr wohnen“. Der Klang erinnert an *we-schawtem*, „ihr kehrt zurück“, in Vers 10. Hier ist es aber die Wurzel „wohnen“ (ישׁב).
 
 ## Levitikus 25,19
-
-**Für Anfänger**
-
-- **„Zur Sättigung“** (la-sowa, לָשֹׂבַע): „Bis ihr satt seid“. Dieselben Buchstaben hat *schewa*, „sieben“, aber mit einem anderen S-Laut.
 
 **Für Fortgeschrittene**
 
@@ -238,8 +228,7 @@ Schlagworte: Recht · Wiederholung
 
 **Für Fortgeschrittene**
 
-- **„Siehe“, „ja“ oder „wenn“?** (hen, הֵן) Das Wörtchen lenkt den Blick auf eine Tatsache. Hier gibt es den Grund der Frage an. Joüon rechnet die Stelle zu den wenigen, an denen *hen* die Bedeutung „wenn“ hat (S. 593).
-- **Übersetzungen:** „Wir dürfen *ja* nicht“: Hirsch, Buber-Rosenzweig. „Siehe“: Hoffmann. „*Wenn* wir nicht dürfen“: NJPS.
+- **„Siehe“, „ja“ oder „wenn“?** (hen, הֵן) Das Wörtchen lenkt den Blick auf eine Tatsache, hier auf den Grund der Frage: „*Siehe*“ (Hoffmann), „wir dürfen *ja* nicht“ (Hirsch, Buber-Rosenzweig). Joüon versteht eines der wenigen *hen* mit der Bedeutung „*wenn*“ (S. 593), ebenso die NJPS.
 
 Schlagworte: Bedingung · Übersetzungsfrage
 
@@ -251,7 +240,7 @@ Schlagworte: Bedingung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Eine alte Form** (we-asat, וְעָשָׂת): „Er wird bringen“, bezogen auf den Segen. Gewöhnlich hieße es *we-aseta* (וְעָשְׂתָה). Hoffmann und Milgrom sehen eine altertümliche Bildung mit der Endung -at. Ibn Esra erklärt sie aus dem Klang: Zwei T-Laute stießen zusammen, und einer fiel weg, um die Zunge zu entlasten. Er vergleicht *mescharat* in 1 Könige 1,15. Die Masora nennt die Form einmalig (Vatikan, hebr. Hs. 14).
+- **Eine alte Form** (we-asat, וְעָשָׂת): Gewöhnlich hieße es *we-aseta* (וְעָשְׂתָה). Hoffmann und Milgrom sehen eine altertümliche Bildung mit der Endung -at. Ibn Esra erklärt sie aus dem Klang: Zwei T-Laute stießen zusammen, und einer fiel weg. Nach der Masora ist die Form einmalig (Vatikan, hebr. Hs. 14).
 - **Welche drei Jahre?** (li-schelosch ha-schanim, לִשְׁלֹשׁ הַשָּׁנִים) Das Ruhejahr ist nur *eines*. Raschbam rechnet: Die Ernte reicht für das sechste, das siebte und das achte Jahr, bis das neu Gesäte reif ist. Raschi und Luzzatto zählen Teile von Jahren mit: ein Stück des sechsten, das ganze siebte, ein Stück des achten.
 
 Schlagworte: Seltene Formen · Masora · Zahlen und Alter
@@ -261,24 +250,21 @@ Schlagworte: Seltene Formen · Masora · Zahlen und Alter
 **Für Anfänger**
 
 - **„Altes“** (jaschan, יָשָׁן): „Alt“ von der Ernte des Vorjahrs, nicht von Menschen. Das Wort steht hier zum ersten Mal, und zwar zweimal.
-- **„Bis ihre Ernte kommt“** (ad bo tewu'atah, עַד־בּוֹא תְּבוּאָתָהּ): Das Nomen *tewu'a* neben seinem Verb „kommen“.
+- **„Bis ihre Ernte kommt“** (ad bo tewu'atah, עַד־בּוֹא תְּבוּאָתָהּ): In *tewu'a*, „Ernte“, steckt das Verb „kommen“ (בוא). Wörtlich „bis ihr Eingekommenes kommt“.
 
 **Für Fortgeschrittene**
 
-- **Passt „alt“ zu „Ertrag“?** (min ha-tewu'a jaschan, מִן־הַתְּבוּאָה יָשָׁן) *Tewu'a* ist weiblich, *jaschan* männlich. Es ist also kein Beiwort. Ibn Esra: Es steht wie ein Nomen, „vom Ertrag *Altes*“. So übersetzen Hirsch, Hoffmann und Buber-Rosenzweig.
-- **„Im achten Jahr“** (et ha-schana ha-scheminit, אֵת הַשָּׁנָה הַשְּׁמִינִת): *Et* steht sonst vor dem Objekt. Hier begleitet es, was selten ist, eine Zeitangabe (Joüon S. 429). Man sät nicht das Jahr, man sät *in* ihm.
+- **Passt „alt“ zu „Ertrag“?** (min ha-tewu'a jaschan, מִן־הַתְּבוּאָה יָשָׁן) *Tewu'a* ist weiblich, *jaschan* männlich. Darum versteht Ibn Esra „vom Ertrag *Altes*“, ebenso Hirsch, Hoffmann und Buber-Rosenzweig.
 
 ## Levitikus 25,23
 
 **Für Anfänger**
 
 - **„Mein ist das Land“** (li ha-arez, לִי הָאָרֶץ): Ein Satz ohne Verb. „Mir“ steht betont voran.
-- **„Bei mir“** (immadi, עִמָּדִי): Eine Nebenform von *immi*. Sie kommt nur mit „mir“ vor.
 
 **Für Fortgeschrittene**
 
-- **„Auf immer“** (li-zmitut, לִצְמִתֻת): Ein Rechtswort, nur hier und in Vers 30. Es kommt von צמת. Ibn Esra denkt an „vernichten“ wie in Psalm 94,23. Raschi umschreibt: ein Verkauf, der alles *abschneidet*. HALOT hält „Schweigen“ für wahrscheinlicher: Nach dem Verkauf darf keiner mehr Einspruch erheben. Milgrom vergleicht ein Wort aus Akkad und Ugarit für die unwiderrufliche Übergabe von Land. In der Sache führt alles zum selben Ergebnis: Der Boden käme nie zurück.
-- **Übersetzungen:** *Dauer*: Hoffmann („auf ewig“), Buber-Rosenzweig („in die Dauer“). *Endgültigkeit*: Hirsch („zur starren Aneignung“), NJPS („ohne Rückforderung“).
+- **„Auf immer“** (li-zmitut, לִצְמִתֻת): Ein Rechtswort, nur hier und in Vers 30. Ibn Esra hört „vernichten“ (צמת) wie in Psalm 94,23, Raschi einen Verkauf, der alles *abschneidet*. HALOT hält „Schweigen“ für wahrscheinlicher: Nach dem Verkauf darf keiner mehr Einspruch erheben. Milgrom vergleicht ein Wort aus Akkad und Ugarit für die unwiderrufliche Übergabe von Land. In der Sache ist es dasselbe: Der Boden käme nie zurück.
 - **„Fremde und Beisassen“** (gerim we-toschawim, גֵרִים וְתוֹשָׁבִים): Zwei Wörter für *eine* Lage: Ihr wohnt im Land, aber es gehört euch nicht. So nennt sich Awraham in Genesis 23,4. Mit zwei „denn“ (ki) begründet der Vers doppelt: durch Gott und durch euch.
 
 Schlagworte: Rechtssprache · Herkunft
@@ -287,11 +273,11 @@ Schlagworte: Rechtssprache · Herkunft
 
 **Für Anfänger**
 
-- **„Auslösung, Rückkauf“** (ge'ulla, גְּאֻלָּה): Von „auslösen“ (גאל). Hier steht das Nomen zum ersten Mal. In diesem Kapitel geht es um Boden und Menschen. Später heißt auch die Erlösung Jisraels so.
+- **„Auslösung, Rückkauf“** (ge'ulla, גְּאֻלָּה): Von „auslösen“ (גאל). Hier steht das Wort zum ersten Mal. Später heißt auch die Erlösung Jisraels so.
 
 **Für Fortgeschrittene**
 
-- **Auslösung ist nicht Jowel** (ge'ulla, גְּאֻלָּה): Luzzatto betont mit Raschi und Raschbam den Unterschied. Ausgelöst wird *mit Geld*. Im Jowel kehrt das Land ohne Geld zurück. „Ihr sollt … *geben*“ (tittenu, תִּתְּנוּ) heißt hier „gewähren“: Der Käufer darf den Rückkauf nicht verweigern.
+- **Auslösung ist nicht Jowel** (ge'ulla, גְּאֻלָּה): Ausgelöst wird *mit Geld*. Im Jowel kehrt das Land ohne Geld zurück (Raschi, Raschbam, Luzzatto). „Ihr sollt … *geben*“ (tittenu, תִּתְּנוּ) heißt hier „gewähren“: Der Käufer darf den Rückkauf nicht verweigern.
 
 Schlagworte: Rechtssprache
 
@@ -300,12 +286,11 @@ Schlagworte: Rechtssprache
 **Für Anfänger**
 
 - **„Er wird arm“** (jamuch, יָמוּךְ): Ein seltenes Verb, eigentlich „herabsinken“. Es steht viermal in diesem Kapitel und noch in 27,8.
-- **„Von seinem Besitz“** (me-achussato, מֵאֲחֻזָּתוֹ): *Min* heißt „ein Teil von“. Raschi: nicht alles.
+- **„Von seinem Besitz“** (me-achussato, מֵאֲחֻזָּתוֹ): *Me-* heißt „ein Teil von“. Raschi: nicht alles.
 
 **Für Fortgeschrittene**
 
-- **„Sein Löser“** (go'alo, גֹאֲלוֹ): Partizip von „auslösen“, als Berufsname gebraucht: der nächste Verwandte, der zurückholt, was der Familie verloren ging. HALOT sieht den Kern des Verbs im „Beanspruchen, Zurückfordern“. Es ist ein Wort des Familienrechts. In Exodus 6,6 sagt Gott von sich selbst: „Ich löse euch aus“.
-- **Übersetzungen:** „Löser“: Buber-Rosenzweig, NJPS. „Verwandter“: Hoffmann. „Annehmer“, der sich des anderen annimmt: Hirsch.
+- **„Sein Löser“** (go'alo, גֹאֲלוֹ): Der nächste Verwandte, der zurückholt, was der Familie verloren ging. HALOT sieht den Kern des Verbs im „Beanspruchen, Zurückfordern“. Hirsch sagt „Annehmer“: Er nimmt sich des anderen an. In Exodus 6,6 sagt Gott von sich selbst: „Ich löse euch aus“.
 - **Wem gehört das Feld dann?** (we-ga'al, וְגָאַל) Der Vers sagt nur: Er löst es aus. Hoffmann und Milgrom: Der Verwandte nutzt es bis zum Jowel. „Er kehrt zu seinem Besitz zurück“ steht nämlich erst in Vers 27, wo der Eigentümer selbst zahlt. Daʿat Mikra gibt das Feld gleich dem Verarmten.
 
 Schlagworte: Seltene Wörter · Rechtssprache
@@ -314,7 +299,7 @@ Schlagworte: Seltene Wörter · Rechtssprache
 
 **Für Anfänger**
 
-- **„Seine Hand erreicht es“** (we-hissiga jado, וְהִשִּׂיגָה יָדוֹ): Bildlich für „er kann es sich leisten“. „Hand“ ist weiblich, darum das weibliche Verb.
+- **„Seine Hand erreicht es“** (we-hissiga jado, וְהִשִּׂיגָה יָדוֹ): Bildlich für „er kann es sich leisten“.
 - **„Genug für“** (ke-de, כְּדֵי): Aus *ke-*, „wie“, und *dai*, „genug“. *Dai* kennt man aus *Dajenu*.
 
 **Für Fortgeschrittene**
@@ -325,8 +310,8 @@ Schlagworte: Seltene Wörter · Rechtssprache
 
 **Für Anfänger**
 
-- **„Er berechnet“** (we-chischaw, וְחִשַּׁב): Piel von „denken, rechnen“ (חשׁב). *Cheschbon* ist bis heute die Rechnung.
-- **„Das Übrige“** (ha-odef, הָעֹדֵף): Partizip, „was überschüssig ist“. In Exodus 16,23 ist es das Manna, das übrig bleibt.
+- **„Er berechnet“** (we-chischaw, וְחִשַּׁב): In dem Wort steckt „denken, rechnen“ (חשׁב). *Cheschbon* ist bis heute die Rechnung.
+- **„Das Übrige“** (ha-odef, הָעֹדֵף): Was überschüssig ist. In Exodus 16,23 ist es das Manna, das übrig bleibt.
 
 **Für Fortgeschrittene**
 
@@ -341,19 +326,18 @@ Schlagworte: Seltene Wörter · Rechtssprache
 
 **Für Fortgeschrittene**
 
-- **Ein stiller Wechsel des Subjekts** (we-jaza … we-schaw, וְיָצָא … וְשָׁב): „Es geht heraus“ meint das Verkaufte (Ibn Esra), „er kehrt zurück“ den Menschen. Beide Verben stehen gleich da. Hoffmann macht den Wechsel sichtbar: „es“ und „er“.
-- **„Genug, um zu erstatten“** (de haschiw lo, דֵּי הָשִׁיב לוֹ): *De* ist mit einem Infinitiv verbunden. Raschi folgert: Man löst das Ganze aus, nicht die Hälfte.
+- **Ein stiller Wechsel des Subjekts** (we-jaza … we-schaw, וְיָצָא … וְשָׁב): „Es geht heraus“ meint das Verkaufte (Ibn Esra), „er kehrt zurück“ den Menschen.
+- **„Genug, um zu erstatten“** (de haschiw lo, דֵּי הָשִׁיב לוֹ): Raschi folgert: Man löst das Ganze aus, nicht die Hälfte.
 
 ## Levitikus 25,29
 
 **Für Anfänger**
 
-- **„Ein Wohnhaus in einer ummauerten Stadt“** (bet moschaw ir choma, בֵּית־מוֹשַׁב עִיר חוֹמָה): Vier Nomen in einer Kette: „Haus-des-Wohnens-der-Stadt-der-Mauer“ (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
+- **„Ein Wohnhaus in einer ummauerten Stadt“** (bet moschaw ir choma, בֵּית־מוֹשַׁב עִיר חוֹמָה): Vier Hauptwörter in einer Kette: „Haus-des-Wohnens-der-Stadt-der-Mauer“ (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
 
 **Für Fortgeschrittene**
 
-- **„Tage“ für ein Jahr** (jamim, יָמִים): Der Vers sagt erst „bis das Jahr zu Ende ist“ und dann „*Tage* soll die Auslösung dauern“. Raschi und Ibn Esra verstehen ein volles Jahr: bis dieselben Tage wiederkehren. Raschi vergleicht Genesis 24,55, wo Riwkas Familie um „Tage“ Aufschub bittet.
-- **Übersetzungen:** „Ein Jahr“: Hirsch, Hoffmann, NJPS. „Auf den Tag“ genau: Buber-Rosenzweig.
+- **„Tage“ für ein Jahr** (jamim, יָמִים): Der Vers sagt erst „bis das Jahr zu Ende ist“ und dann „*Tage* soll die Auslösung dauern“. Raschi und Ibn Esra verstehen ein volles Jahr: bis dieselben Tage wiederkehren. So übersetzen auch Hirsch, Hoffmann und die NJPS. Raschi vergleicht Genesis 24,55.
 - **Warum nicht wie beim Feld?** (ge'ullato, גְּאֻלָּתוֹ) Luzzatto: Vom Feld lebt man, vom Stadthaus nicht. Darum ist die Frist hier begrenzt.
 
 Schlagworte: Zeitangabe
@@ -367,9 +351,8 @@ Schlagworte: Zeitangabe
 
 **Für Fortgeschrittene**
 
-- **Mit Mauer oder ohne?** (lo, לֹא; lo, לוֹ) Geschrieben steht לא, „nicht“: die Stadt, „die *keine* Mauer hat“. Gelesen wird לוֹ, „ihm“: „die eine Mauer *hat*“. Beides klingt gleich (siehe unten und Karte „Geschrieben und gelesen (Ketiv und Qere)“). Der Zusammenhang verlangt „hat“, denn Vers 29 spricht von der ummauerten Stadt und Vers 31 vom Gegenteil. Raschi verbindet beide mit den Weisen: Heute hat die Stadt *keine* Mauer, aber früher *hatte* sie eine. Auch das genügt. **Davon hängt ab, ob der Vers nur Städte meint, deren Mauer noch steht.**
+- **Mit Mauer oder ohne?** (lo, לֹא; lo, לוֹ) Geschrieben steht לא, „nicht“: die Stadt, „die *keine* Mauer hat“. Gelesen wird לוֹ, „ihm“: „die eine Mauer *hat*“. Dem Gelesenen folgen die Übersetzungen (siehe unten und Karte „Geschrieben und gelesen (Ketiv und Qere)“). Der Zusammenhang verlangt „hat“, denn Vers 29 spricht von der ummauerten Stadt und Vers 31 vom Gegenteil. Raschi verbindet beide mit den Weisen: Heute hat die Stadt *keine* Mauer, aber früher *hatte* sie eine. Ähnlich Hirsch: „mauer*berechtigt*“. **Davon hängt ab, ob der Vers nur Städte meint, deren Mauer noch steht.**
 - **„Ihm“ für eine Stadt?** (lo, לוֹ) *Ir* ist weiblich. Man erwartet *lah*, „ihr“. Raschi und Luzzatto erklären es aus der Schreibung: Zu לא passte im Klang nur *lo*.
-- **Übersetzungen:** Dem *Gelesenen* folgen: Targum Onkelos, Peschitta, Hirsch, Hoffmann, Buber-Rosenzweig, NJPS. Hirsch hört beides mit: „mauer*berechtigt*“.
 - **„Auf immer“** (la-zemitut, לַצְּמִיתֻת): Das Wort aus Vers 23. Beim Land war es verboten, beim Stadthaus gilt es.
 
 **Für Profis**
@@ -389,7 +372,6 @@ Schlagworte: Geschrieben und gelesen · Rechtssprache · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Mehrzahl und Einzahl** (lahem … jechaschew … lo, לָהֶם … יֵחָשֵׁב … לּוֹ): „Die Häuser“ sind viele, „es wird gerechnet“ und „ihm“ stehen in der Einzahl. Ibn Esra: jedes einzelne Haus. Hoffmann übersetzt so: „jedes“.
 - **„Zum Feld gerechnet“** (al sede ha-arez, עַל־שְׂדֵה הָאָרֶץ): *Al* heißt hier nicht „auf“. Ibn Esra versteht „zusammen mit“. Das Haus im Dorf wird rechtlich wie der Acker behandelt.
 
 ## Levitikus 25,32
@@ -400,18 +382,17 @@ Schlagworte: Geschrieben und gelesen · Rechtssprache · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Ein langer Anlauf** (we-are ha-lewijim batte are achussatam, וְעָרֵי הַלְוִיִּם בָּתֵּי עָרֵי אֲחֻזָּתָם): „Die Städte der Lewiten“ steht vorn, „die Häuser“ grenzt es ein. Erst dann beginnt der Satz. Hirsch und Hoffmann setzen: „*Was* die Städte … *betrifft*“. Luzzatto nennt den Grund der Ausnahme: Die Lewiten haben keine Äcker. Ihre Häuser sind für sie so lebenswichtig wie für andere das Feld.
+- **Ein langer Anlauf** (we-are ha-lewijim batte are achussatam, וְעָרֵי הַלְוִיִּם בָּתֵּי עָרֵי אֲחֻזָּתָם): „*Was* die Städte … *betrifft*“, sagen Hirsch und Hoffmann. Luzzatto nennt den Grund der Ausnahme: Die Lewiten haben keine Äcker. Ihre Häuser sind für sie so lebenswichtig wie für andere das Feld.
 
 ## Levitikus 25,33
 
-**Für Anfänger**
-
-- **„Das ist ihr Besitz“** (hi achussatam, הִוא אֲחֻזָּתָם): „Häuser“ ist männliche Mehrzahl, „das“ weibliche Einzahl. Es gleicht sich an das folgende Wort „Besitz“ an (Joüon S. 516).
-
 **Für Fortgeschrittene**
 
-- **Wer löst was von wem?** (wa-ascher jig'al min ha-lewijim, וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם) Der Satz ist dunkel. Erstens: *Ein Lewit* löst das Haus eines anderen Lewiten aus. Im Jowel gibt er es dem ersten Besitzer zurück. So Luzzatto, Hoffmann und Milgrom. *Min* heißt dann „einer von“. Zweitens: „Lösen“ meint hier „kaufen“. *Wer bei Lewiten kauft*, muss im Jowel zurückgeben. So Raschi und Ibn Esra. *Min* heißt dann „von … her“. Raschbam versteht: Der Lewit *möchte* auslösen und kann nicht. Zur lateinischen Übersetzung siehe unten. **Davon hängt ab, ob der Vers einen Fall unter Lewiten regelt oder jeden Kauf in ihren Städten.**
-- **Übersetzungen:** *Ein Lewit* löst: Hoffmann, Buber-Rosenzweig. *Von* Lewiten wird gelöst: Hirsch, NJPS.
+- **Wer löst was von wem?** (wa-ascher jig'al min ha-lewijim, וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם) Der Satz ist dunkel.
+  - *Ein Lewit löst* das Haus eines anderen Lewiten aus. Im Jowel gibt er es dem ersten Besitzer zurück. So Luzzatto, Hoffmann, Milgrom, Buber-Rosenzweig. *Min* heißt dann „einer von“.
+  - *Wer bei Lewiten kauft,* muss im Jowel zurückgeben. So Raschi und Ibn Esra. *Min* heißt dann „von … her“.
+  - Der Lewit *möchte* auslösen und kann nicht: Raschbam.
+  - **Davon hängt ab, ob der Vers einen Fall unter Lewiten regelt oder jeden Kauf in ihren Städten.** Zur lateinischen Übersetzung siehe unten.
 - **„Haus *und* Stadt“?** (mimkar bajit we-ir achussato, מִמְכַּר־בַּיִת וְעִיר אֲחֻזָּתוֹ) Eine ganze Stadt verkauft niemand. Luzzatto und Hoffmann hören im „und“ eine Erläuterung: das Haus, „*und zwar* das der Stadt seines Besitzes“.
 
 **Für Profis**
@@ -431,8 +412,7 @@ Schlagworte: Satzbau · Subjekt · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Soll nicht verkauft werden“** (lo jimmacher, לֹא יִמָּכֵר): Luzzatto versteht das nach dem einfachen Sinn ohne Einschränkung: Die Lewiten dürfen dieses Land gar nicht verkaufen, denn sie haben wenig davon. Beim übrigen Land hieß es in Vers 23 nur „nicht *auf immer*“.
-- **Ein Vokal mehr** (u-sade, וּשְׂדֵה): Nach „und“ hört man unter dem S-Laut einen kurzen Vokal, wo sonst keiner steht. Er sorgt dafür, dass man die Silbe deutlich spricht (Gesenius § 10g).
+- **„Soll nicht verkauft werden“** (lo jimmacher, לֹא יִמָּכֵר): Luzzatto versteht das ohne Einschränkung: Die Lewiten dürfen dieses Land gar nicht verkaufen, denn sie haben wenig davon. Beim übrigen Land hieß es in Vers 23 nur „nicht *auf immer*“.
 
 ## Levitikus 25,35
 
@@ -443,9 +423,11 @@ Schlagworte: Satzbau · Subjekt · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Stütze ihn“ oder „hältst du ihn fest“?** (we-hechesakta bo, וְהֶחֱזַקְתָּ בּוֹ) Hifil von „stark sein“ mit *be-*, „anfassen, festhalten“. Ibn Esra hört das Gegenteil von „wanken“: Halte ihn, damit er nicht fällt. Raschi malt es aus: Eine rutschende Last auf dem Esel hält *einer*. Liegt sie am Boden, heben sie fünf nicht auf. Milgrom liest anders. Mit einem Menschen als Objekt heiße das Verb sonst „ergreifen“. Der Verarmte ist dann schon in der Gewalt des Gläubigers. **Davon hängt ab, ob der Satz Hilfe gebietet oder den Fall erst beschreibt.**
-- **„Fremder und Beisasse“: auch er oder wie er?** (ger we-toschaw, גֵּר וְתוֹשָׁב) Die Wörter stehen ohne Bindeglied. Raschi: Hilf ihm, *auch wenn* er ein Fremder ist. Hoffmann: Er soll bei dir leben *wie* ein Fremder ohne Land. Targum Onkelos macht Verben daraus: „er *wohne* und *weile* und lebe bei dir“.
-- **Übersetzungen:** *Stützen*: Hirsch, Hoffmann, Buber-Rosenzweig. *Festhalten* als Teil des Falls: NJPS. „Ergreife ihn *nicht*“: wohl die Peschitta. „*Auch*“ den Fremden: Hirsch. „*Als*“ Fremdling: Hoffmann, NJPS.
+- **„Stütze ihn“ oder „hältst du ihn fest“?** (we-hechesakta bo, וְהֶחֱזַקְתָּ בּוֹ)
+  - *Gebot:* Ibn Esra hört das Gegenteil von „wanken“: Halte ihn, damit er nicht fällt. Raschi malt es aus: Eine rutschende Last auf dem Esel hält *einer*. Liegt sie am Boden, heben sie fünf nicht auf. So auch Hirsch, Hoffmann und Buber-Rosenzweig.
+  - *Teil des Falls:* Milgrom und die NJPS. Mit einem Menschen als Objekt heiße das Verb sonst „ergreifen“. Der Verarmte ist dann schon in der Gewalt des Gläubigers.
+  - **Davon hängt ab, ob der Satz Hilfe gebietet oder den Fall erst beschreibt.**
+- **„Fremder und Beisasse“: auch er oder wie er?** (ger we-toschaw, גֵּר וְתוֹשָׁב) Die Wörter stehen ohne Bindeglied. Raschi: Hilf ihm, *auch wenn* er ein Fremder ist. Hoffmann: Er soll bei dir leben *wie* ein Fremder ohne Land.
 
 Schlagworte: Übersetzungsfrage · Bildsprache · Fremder
 
@@ -454,25 +436,21 @@ Schlagworte: Übersetzungsfrage · Bildsprache · Fremder
 **Für Anfänger**
 
 - **„Zins“** (neschech, נֶשֶׁךְ): Klingt wie „beißen“ (naschach). Siehe Exodus 22,24.
-- **„Mehrung“** (tarbit, תַרְבִּית): Von „viel sein“ (רבה). Das T am Anfang gehört zur Wortbildung (Ibn Esra).
+- **„Mehrung“** (tarbit, תַרְבִּית): Von „viel sein“ (רבה). Das T am Anfang gehört zur Wortbildung.
 
 **Für Fortgeschrittene**
 
 - **Zwei Wörter, eine Sache?** (neschech we-tarbit, נֶשֶׁךְ וְתַרְבִּית) Raschi führt die Weisen an: Es ist dasselbe, man übertritt aber zwei Verbote. Das eine Wort sieht auf den Schuldner, den es „beißt“, das andere auf den Gläubiger, dem es mehr bringt (Hoffmann). Ramban unterscheidet nach dem einfachen Sinn. *Neschech* wächst Jahr für Jahr weiter wie ein Schlangenbiss. *Tarbit* ist ein einmaliger Aufschlag. Milgrom: Zins, der vorweg abgezogen wird, und Zins, der am Ende dazukommt.
-- **„Er lebe“ oder „das Leben“?** (we-che, וְחֵי) In Vers 35 steht *wa-chaj* (וָחַי), „und er lebe“. Hier klingt der Vokal anders, wie sonst in „das Leben *des* …“. HALOT zählt die Form zum Verb. So auch Hoffmann, Buber-Rosenzweig und die NJPS. Hirsch hört das Nomen: „deines Bruders *Leben*“ sei mit dir verbunden.
+- **„Er lebe“ oder „das Leben“?** (we-che, וְחֵי) In Vers 35 steht *wa-chaj* (וָחַי), „und er lebe“. HALOT zählt auch diese Form zum Verb, ebenso Hoffmann, Buber-Rosenzweig und die NJPS. Hirsch hört das Nomen: „deines Bruders *Leben*“ sei mit dir verbunden.
 
 Schlagworte: Rechtssprache · Seltene Formen
 
 ## Levitikus 25,37
 
-**Für Anfänger**
-
-- **„Dein Geld … deine Speise“** (kaspecha … ochlecha, כַּסְפְּךָ … אָכְלֶךָ): *Kesef* ist eigentlich „Silber“.
-
 **Für Fortgeschrittene**
 
 - **Über Kreuz gebaut** (be-neschech u-we-marbit, בְּנֶשֶׁךְ וּבְמַרְבִּית): Geld, Zins, Mehrung, Speise. Die beiden Güter stehen außen, die beiden Wörter für Zins in der Mitte. Ramban sieht darin mehr als Schönheit: Geld verlieh man auf laufenden Zins, Getreide bis zur Ernte mit einem Aufschlag.
-- **„Marbit“ statt „tarbit“** (marbit, מַרְבִּית): Dieselbe Wurzel, ein anderer Anfang. In der Tora steht die Form nur hier. Der samaritanische Text hat auch hier *tarbit*.
+- **„Marbit“ statt „tarbit“** (marbit, מַרְבִּית): In der Tora steht die Form nur hier. Der samaritanische Text hat auch hier *tarbit*.
 
 Schlagworte: Satzbau
 
@@ -480,7 +458,7 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Um euch zu geben … um euch Gott zu sein“** (latet … lihjot, לָתֵת … לִהְיוֹת): Zwei Infinitive mit *le-* nennen das Ziel des Auszugs.
+- **„Um euch zu geben … um euch Gott zu sein“** (latet … lihjot, לָתֵת … לִהְיוֹת): Zweimal *le-*, „um zu“, nennt das Ziel des Auszugs.
 
 **Für Fortgeschrittene**
 
@@ -490,13 +468,15 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Dir“** (lach, לָךְ): Auch das ist die gedehnte Form für einen Mann, wie „bei dir“ in Vers 35.
-- **„Knechtsarbeit“** (awodat awed, עֲבֹדַת עָבֶד): Verb, Arbeit und Knecht haben dieselbe Wurzel עבד. Sie steht dreimal nacheinander.
+- **„Knechtsarbeit“** (awodat awed, עֲבֹדַת עָבֶד): In „arbeiten lassen“, „Arbeit“ und „Knecht“ steckt dasselbe Wort (עבד), dreimal nacheinander.
 
 **Für Fortgeschrittene**
 
-- **„Er verkauft sich“ oder „er wird verkauft“?** (we-nimkar, וְנִמְכַּר) Nifal. Es kann rückbezüglich sein oder passiv. Ibn Esra nennt beides: Er tut es selbst, oder das Gericht verkauft ihn als Dieb. Milgrom versteht das Passiv: Der Gläubiger zieht ihn ein. **Davon hängt ab, ob der Mann selbst handelt oder ob über ihn verfügt wird.**
-- **Übersetzungen:** „*Sich* verkauft“: Hirsch, Hoffmann, Buber-Rosenzweig. „Sich dir überlassen *muss*“: NJPS.
+- **„Er verkauft sich“ oder „er wird verkauft“?** (we-nimkar, וְנִמְכַּר) Die Form (Nifal) lässt beides zu.
+  - *Er selbst:* Hirsch, Hoffmann, Buber-Rosenzweig.
+  - *Über ihn wird verfügt:* Milgrom; der Gläubiger zieht ihn ein. Die NJPS sagt „sich dir überlassen *muss*“.
+  - Ibn Esra nennt beides: Er tut es selbst, oder das Gericht verkauft ihn als Dieb.
+  - **Davon hängt ab, ob der Mann selbst handelt oder ob über ihn verfügt wird.**
 - **„Arbeiten *mit* ihm“** (lo ta'awod bo, לֹא־תַעֲבֹד בּוֹ): „Dienen“ mit *be-* heißt „jemanden für sich arbeiten lassen“.
 
 Schlagworte: Verbalstämme · Recht
@@ -509,17 +489,17 @@ Schlagworte: Verbalstämme · Recht
 
 **Für Fortgeschrittene**
 
-- **Zweimal „bei dir“** (immach, עִמָּךְ): Es heißt „er *ist* bei dir“ und „er arbeitet *bei dir*“, nicht „er dient dir“. In Vers 39 war es noch „arbeiten *mit* ihm“. Die Wortwahl setzt um, was der Vers verlangt. Milgrom hört in „bei dir“ allerdings „in deiner Gewalt“.
+- **Zweimal „bei dir“** (immach, עִמָּךְ): Es heißt „er *ist* bei dir“ und „er arbeitet *bei dir*“, nicht „er dient dir“. In Vers 39 war es noch „arbeiten *mit* ihm“. Milgrom hört in „bei dir“ allerdings „in deiner Gewalt“.
 
 ## Levitikus 25,41
 
 **Für Anfänger**
 
-- **„Er geht hinaus“** (we-jaza, וְיָצָא): Wie beim Feld in Vers 28. *Me-immach* (מֵעִמָּךְ), „von bei dir weg“, setzt aus zwei Präpositionen eine zusammen.
+- **„Er geht hinaus“** (we-jaza, וְיָצָא): Wie beim Feld in Vers 28. *Me-immach* (מֵעִמָּךְ) heißt wörtlich „von bei dir weg“.
 
 **Für Fortgeschrittene**
 
-- **Umgestellt** (we-schaw … jaschuw, וְשָׁב … יָשׁוּב): „Er kehrt zurück zur Familie, und zum Besitz der Väter kehrt er zurück.“ Das Verb steht am Anfang und am Ende (Joüon S. 550). So rücken Familie und Besitz in der Mitte zusammen, die beiden Ziele aus Vers 10.
+- **Umgestellt** (we-schaw … jaschuw, וְשָׁב … יָשׁוּב): „Er kehrt zurück zur Familie, und zum Besitz der Väter kehrt er zurück.“ So rücken Familie und Besitz in der Mitte zusammen, die beiden Ziele aus Vers 10.
 - **„Und seine Kinder mit ihm“** (u-wanaw, וּבָנָיו): Raschi fragt: Wer hat denn die Kinder verkauft? Er schließt: Der Herr musste auch für sie sorgen.
 
 Schlagworte: Wortstellung
@@ -532,7 +512,7 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Ein Knechtsverkauf“** (mimkeret awed, מִמְכֶּרֶת עָבֶד): Das Nomen steht nur hier. Es gehört zum Verb davor: „sie sollen nicht verkauft werden den Verkauf eines Knechtes“. So gibt ein Nomen derselben Wurzel die *Art* an: „*wie* man einen Knecht verkauft“ (Joüon S. 421). Verboten ist also nicht jeder Dienst, sondern diese Weise. Raschi denkt an das Ausrufen auf dem Markt.
+- **„Ein Knechtsverkauf“** (mimkeret awed, מִמְכֶּרֶת עָבֶד): Das Wort steht nur hier. Es gibt zum Verb davor die *Art* an: „*wie* man einen Knecht verkauft“ (Joüon S. 421). Verboten ist also nicht jeder Dienst, sondern diese Weise. Raschi denkt an das Ausrufen auf dem Markt.
 
 Schlagworte: Seltene Wörter
 
@@ -544,17 +524,11 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Mit Härte“** (be-farech, בְּפָרֶךְ): Das Wort steht sechsmal im Tanach, dreimal davon in diesem Kapitel. In Exodus 1,13 und 14 beschreibt es, wie Mizrajim Jisrael zur Arbeit zwang. Was heißt es genau? HALOT: „Gewalt, Sklaverei“. In verwandten Sprachen heißt die Wurzel „zerreiben“. Raschi erklärt an Beispielen: *unnötige* Arbeit, nur um den anderen zu plagen: „Wärme mir den Becher“, und man braucht ihn nicht. Olam ha-Tanach vergleicht akkadische Wörter für Gewalttat und Unrecht. **Davon hängt ab, ob schwere Arbeit verboten ist oder sinnlose und erniedrigende.**
-- **Übersetzungen:** „Mit Strenge“: Hirsch, Hoffmann, ähnlich Targum Onkelos. „Mit Verfronung“: Buber-Rosenzweig. „Erbarmungslos“: NJPS.
-- **„Sondern fürchte dich“** (we-jareta, וְיָרֵאתָ): Nach einem verneinten Satz wird das „und“ zum „aber“ (Joüon S. 602).
+- **„Mit Härte“** (be-farech, בְּפָרֶךְ): Das Wort steht sechsmal im Tanach, dreimal davon in diesem Kapitel. In Exodus 1,13 und 14 beschreibt es, wie Mizrajim Jisrael zur Arbeit zwang. HALOT: „Gewalt, Sklaverei“. In verwandten Sprachen heißt die Wurzel „zerreiben“. Raschi erklärt an Beispielen: *unnötige* Arbeit, nur um den anderen zu plagen: „Wärme mir den Becher“, und man braucht ihn nicht. **Davon hängt ab, ob schwere Arbeit verboten ist oder sinnlose und erniedrigende.**
 
 Schlagworte: Herkunft · Übersetzungsfrage
 
 ## Levitikus 25,44
-
-**Für Anfänger**
-
-- **„Von ihnen“** (mehem, מֵהֶם): Es nimmt „von den Völkern ringsum“ wieder auf. Vorn steht, wovon die Rede ist, dann folgt der Satz.
 
 **Für Fortgeschrittene**
 
@@ -575,14 +549,13 @@ Schlagworte: Herkunft · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Über eure Brüder“** (u-we-achechem, וּבְאַחֵיכֶם): Steht betont voran, als Gegensatz zum ersten Teil. „Und“ heißt hier „aber“.
+- **„Über eure Brüder“** (u-we-achechem, וּבְאַחֵיכֶם): Steht betont voran. Das „und“ heißt hier „aber“.
 
 **Für Fortgeschrittene**
 
-- **„Vererben“ oder „sich zum Erbe nehmen“?** (we-hitnachaltem, וְהִתְנַחֲלְתֶּם) Hitpael von „erben“ (נחל). Raschi achtet auf die Form: „Vererben“ hieße im Hifil *we-hinchaltem*. Hier steht: Ergreift *für euch* Besitz, zugunsten der Kinder. Er vergleicht *hitchasek*. HALOT übersetzt trotzdem „vererben“.
-- **Übersetzungen:** „Vererben“: Hirsch. *Sich aneignen, behalten*: Hoffmann, Buber-Rosenzweig, NJPS.
+- **„Vererben“ oder „sich zum Erbe nehmen“?** (we-hitnachaltem, וְהִתְנַחֲלְתֶּם) Raschi achtet auf die Form: „Vererben“ hieße *we-hinchaltem*. Hier steht: Ergreift *für euch* Besitz, zugunsten der Kinder. Ähnlich Hoffmann, Buber-Rosenzweig und die NJPS. HALOT und Hirsch übersetzen trotzdem „vererben“.
 - **Wohin gehört „für immer“?** (le-olam bahem ta'awodu, לְעֹלָם בָּהֶם תַּעֲבֹדוּ) Zum Dienst: „für immer behaltet sie als Knechte“, so Hirsch und Hoffmann. Die NJPS zieht es zum Besitz davor. Ibn Esra versteht eine Erlaubnis. Er fügt hinzu, dass die Weisen ein Gebot überliefern.
-- **Ein gestauter Satz** (isch be-achiw … bo, אִישׁ בְּאָחִיו … בוֹ): „Über eure Brüder, einer über seinen Bruder, über *ihn* …“. Dreimal steht *be-*, jedes Mal enger. Am Schluss kehrt „mit Härte“ aus Vers 43 wieder.
+- **Ein gestauter Satz** (isch be-achiw … bo, אִישׁ בְּאָחִיו … בוֹ): „Über eure Brüder, einer über seinen Bruder, über *ihn* …“. Dreimal steht *be-*, jedes Mal enger.
 
 Schlagworte: Verbalstämme · Satzbau
 
@@ -594,9 +567,12 @@ Schlagworte: Verbalstämme · Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Fremder und Beisasse“, „Fremder-Beisasse“** (ger we-toschaw … ger toschaw, גֵּר וְתוֹשָׁב … גֵר תּוֹשָׁב): Erst mit „und“, dann ohne. Beide Male ist *eine* Person gemeint (Waltke S. 652). Raschi begründet es genauso: Das Ende des Verses erklärt den Anfang.
-- **Was heißt „eker“?** (eker mischpachat ger, עֵקֶר מִשְׁפַּחַת גֵּר) Das Wort steht nur hier. Im Aramäischen ist es die „Wurzel“ (HALOT), hier also der Spross einer fremden Familie. Luzzatto denkt an einen, der schon im Land geboren ist. Ibn Esra hört auch „Wurzel“, versteht aber einen Mann aus fremder Familie, der zu Jisrael übergetreten ist. Raschbam geht vom Verb „ausreißen“ aus: einer, der von weither entwurzelt ist. Raschi folgt den Weisen: der Götzendienst selbst, für den der Verkaufte Holz und Wasser trägt. **Davon hängt ab, ob der Käufer ein Mensch ist oder ein fremdes Heiligtum.**
-- **Übersetzungen:** „Sprössling“, „Wurzelschoß“: Hoffmann, Buber-Rosenzweig, ähnlich NJPS. „Halt“ der Familie: Hirsch.
+- **„Fremder und Beisasse“, „Fremder-Beisasse“** (ger we-toschaw … ger toschaw, גֵּר וְתוֹשָׁב … גֵר תּוֹשָׁב): Erst mit „und“, dann ohne. Beide Male ist *eine* Person gemeint (Waltke S. 652). Raschi: Das Ende des Verses erklärt den Anfang.
+- **Was heißt „eker“?** (eker mischpachat ger, עֵקֶר מִשְׁפַּחַת גֵּר) Das Wort steht nur hier.
+  - *Spross einer fremden Familie:* Im Aramäischen heißt es „Wurzel“ (HALOT). So Hoffmann, Buber-Rosenzweig, ähnlich die NJPS. Luzzatto denkt an einen, der schon im Land geboren ist, Ibn Esra an einen, der zu Jisrael übergetreten ist.
+  - *Der Entwurzelte:* Raschbam geht vom Verb „ausreißen“ aus: einer, der von weither kommt.
+  - *Der Götzendienst selbst,* für den der Verkaufte Holz und Wasser trägt: Raschi mit den Weisen.
+  - **Davon hängt ab, ob der Käufer ein Mensch ist oder ein fremdes Heiligtum.**
 
 **Für Profis**
 
@@ -616,7 +592,7 @@ Schlagworte: Seltene Wörter · Herkunft · Fremder · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Nachdem er verkauft wurde“** (achare nimkar, אַחֲרֵי נִמְכַּר): Nach der Präposition „nach“ erwartet man ein Nomen oder einen Infinitiv. Hier folgt gleich ein ganzer Satz mit gebeugtem Verb (Gesenius § 130d, Joüon S. 442, Waltke S. 156). Raschi hört in der Eile einen Rat: sofort, damit er sich nicht unter den Völkern verliert.
+- **„Nachdem er verkauft wurde“** (achare nimkar, אַחֲרֵי נִמְכַּר): Nach „nach“ folgt hier gleich ein ganzer Satz (Gesenius § 130d). Raschi hört in der Eile einen Rat: sofort, damit er sich nicht unter den Völkern verliert.
 
 Schlagworte: Satzbau
 
@@ -629,7 +605,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Leib seines Fleisches“** (sche'er besaro, שְׁאֵר בְּשָׂרוֹ): Zwei Wörter für „Fleisch“ in einem Zug. Gemeint ist der Blutsverwandte, wie in 18,6.
-- **„Er löst sich aus“** (we-nig'al, וְנִגְאָל): In den Versen 48 und 49 löst ihn dreimal *ein anderer* (jig'alennu, יִגְאָלֶנּוּ). Am Ende steht das Nifal, und jetzt ist er selbst der Handelnde. Ibn Esra: Er hat etwas gefunden oder geerbt. Die Verwandten stehen zuerst, weil das der häufigere Fall ist.
+- **„Er löst sich aus“** (we-nig'al, וְנִגְאָל): In den Versen 48 und 49 löst ihn dreimal *ein anderer* (jig'alennu, יִגְאָלֶנּוּ). Am Ende steht das Nifal: Jetzt handelt er selbst. Ibn Esra: Er hat etwas gefunden oder geerbt. Die Verwandten stehen zuerst, weil das der häufigere Fall ist.
 
 Schlagworte: Verbalstämme
 
@@ -637,28 +613,27 @@ Schlagworte: Verbalstämme
 
 **Für Anfänger**
 
-- **„Mit seinem Käufer“** (im konehu, עִם־קֹנֵהוּ): Partizip „der Kaufende“ mit der Endung „ihn“: „der ihn gekauft hat“.
+- **„Mit seinem Käufer“** (im konehu, עִם־קֹנֵהוּ): Wörtlich „sein Kaufender“, also „der ihn gekauft hat“.
 
 **Für Fortgeschrittene**
 
-- **„Seit dem Jahr, da er sich verkaufte“** (himmachero, הִמָּכְרוֹ): Infinitiv Nifal mit „sein“, wörtlich „seines Sich-Verkaufens“.
 - **„Wie die Tage eines Lohnarbeiters“** (ki-jeme sachir, כִּימֵי שָׂכִיר): Luzzatto ergänzt ein *be-*: „wie *in* den Tagen“. Der Gedanke ist der aus Vers 16. Dort verkauft man Ernten, nicht das Feld. Hier verkauft man Arbeitsjahre, nicht den Menschen. Raschi rechnet vor: Zwanzig Jahre für zwanzig Minen, fünf Jahre gedient, also fehlen noch fünfzehn.
 
 ## Levitikus 25,51
 
 **Für Anfänger**
 
-- **„Noch viele an Jahren“** (od rabbot ba-schanim, עוֹד רַבּוֹת בַּשָּׁנִים): *Rabbot* ist weibliche Mehrzahl, passend zu *schanim*, „Jahre“, das trotz seiner Endung weiblich ist.
+- **„Noch viele an Jahren“** (od rabbot ba-schanim, עוֹד רַבּוֹת בַּשָּׁנִים): *Schanim*, „Jahre“, sieht männlich aus, ist aber weiblich. Darum heißt es *rabbot*.
 
 **Für Fortgeschrittene**
 
-- **„Ihnen entsprechend“** (le-fihen, לְפִיהֶן): *Le-fi* aus Vers 16 mit weiblicher Endung, bezogen auf die Jahre. „Er gibt seine Auslösung zurück“ heißt: Er zahlt den Teil des Preises, für den er noch nicht gearbeitet hat.
+- **„Ihnen entsprechend“** (le-fihen, לְפִיהֶן): Nach der Zahl der Jahre (siehe Vers 16). „Er gibt seine Auslösung zurück“ heißt: Er zahlt den Teil des Preises, für den er noch nicht gearbeitet hat.
 
 ## Levitikus 25,52
 
 **Für Anfänger**
 
-- **„Wenig an Jahren“** (me'at … ba-schanim, מְעַט … בַּשָּׁנִים): Das Gegenstück zu Vers 51. *Me'at* ist ein Nomen und bleibt unverändert.
+- **„Wenig an Jahren“** (me'at … ba-schanim, מְעַט … בַּשָּׁנִים): Das Gegenstück zu Vers 51.
 
 **Für Fortgeschrittene**
 
@@ -669,18 +644,16 @@ Schlagworte: Verbalstämme
 **Für Anfänger**
 
 - **„Jahr um Jahr“** (schana be-schana, שָׁנָה בְּשָׁנָה): Wörtlich „Jahr in Jahr“. Gemeint ist ein Arbeiter mit Jahresvertrag.
-- **„Vor deinen Augen“** (le-enecha, לְעֵינֶיךָ): „Augen“ steht im Dual, der Form für Paare.
 
 **Für Fortgeschrittene**
 
-- **Wer ist jetzt gemeint?** (lo jirdennu, לֹא־יִרְדֶּנּוּ) In Vers 43 hieß es „*du* sollst nicht herrschen“. Hier heißt es „*er*“, der Fremde. Angeredet bleibt aber „du“. Raschi: „und du siehst zu“. Ibn Esra: Wir dürfen es ihm nicht erlauben. Der Satz macht den Zuschauer verantwortlich.
-- **„Farech“ und „ferech“** (be-ferech, בְּפֶרֶךְ): In den Versen 43 und 46 steht das Wort am Einschnitt und wird gedehnt (פָרֶךְ). Hier läuft der Satz weiter, und man hört die gewöhnliche Form.
+- **Wer ist jetzt gemeint?** (lo jirdennu, לֹא־יִרְדֶּנּוּ) In Vers 43 hieß es „*du* sollst nicht herrschen“. Hier heißt es „*er*“, der Fremde. Angeredet bleibt aber „du“. Raschi: „und du siehst zu“. Der Satz macht den Zuschauer verantwortlich.
 
 ## Levitikus 25,54
 
 **Für Anfänger**
 
-- **„Er wird nicht ausgelöst“** (lo jigga'el, לֹא יִגָּאֵל): Nifal, hier passiv. In Vers 49 bedeutete das Nifal „*sich* auslösen“.
+- **„Er wird nicht ausgelöst“** (lo jigga'el, לֹא יִגָּאֵל): Von „auslösen“ (גאל), wie in Vers 49. Hier tut es niemand: Er „wird nicht ausgelöst“.
 
 **Für Fortgeschrittene**
 
@@ -694,7 +667,8 @@ Schlagworte: Verbalstämme
 
 **Für Fortgeschrittene**
 
-- **Zweimal „Knechte“** (awadim awadaj hem, עֲבָדִים עֲבָדַי הֵם): Der Satz sagt es erst allgemein, „mir sind sie Knechte“, dann bestimmt: „*meine* Knechte sind sie“. Vers 42 hatte damit den Dienst bei einem Jisraeli begrenzt. Ibn Esra bezieht den Satz hier auf den Fremden: Auch er soll wissen, wem der Verkaufte gehört.
+- **Zweimal „Knechte“** (awadim awadaj hem, עֲבָדִים עֲבָדַי הֵם): Vers 42 hatte mit „*meine* Knechte“ den Dienst bei einem Jisraeli begrenzt. Ibn Esra bezieht den Satz hier auf den Fremden: Auch er soll wissen, wem der Verkaufte gehört.
 - **Schlusssatz** (ani, אֲנִי): „Ich bin der EWIGE, euer Gott“ schließt die Rede vom Sinai aus Vers 1. Nach dem langen „er“ und „du“ steht zuletzt „euer“.
 
 Schlagworte: Wortstellung
+

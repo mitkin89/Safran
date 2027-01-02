@@ -3,13 +3,11 @@
 **Für Anfänger**
 
 - **„Zu jener Zeit“** (ba-et ha-hi, בָּעֵת הַהִוא): Eine lockere Zeitangabe. Sie verbindet die neue Geschichte mit dem Verkauf Josefs.
-- **„Er ging hinab“** (wajered, וַיֵּרֶד): Von „hinabsteigen“ (ירד).
 
 **Für Fortgeschrittene**
 
-- **„Er bog ab bis zu“** (wajet ad, וַיֵּט עַד): *Nata* heißt „ausstrecken“ und „neigen“, auf dem Weg auch „abbiegen“. In Vers 16 biegt Jehuda noch einmal ab, dann zu Tamar.
-- **Übersetzungen:** Er *wandte sich* dorthin: Hirsch („entfernte sich“), Buber-Rosenzweig („bog ab“), Targum Onkelos. Er *schlug sein Zelt auf*: Alter, Hamilton. *Nata* ist nämlich auch das Verb für das Aufspannen eines Zeltes, wie in 12,8. Wenham kennt diese Deutung, zieht aber „abbiegen“ vor, weil es in Vers 16 auch so gemeint ist.
-- **Hinab, zweimal:** Dasselbe Verb eröffnet in 39,1 die Geschichte Josefs: Er „wurde hinabgebracht“. Raschi zur Stelle versteht „hinab“ hier auch vom Rang: Die Brüder haben Jehuda herabgesetzt.
+- **„Er bog ab bis zu“** (wajet ad, וַיֵּט עַד): *Nata* heißt „ausstrecken, neigen“, auf dem Weg auch „abbiegen“. Es ist aber auch das Verb für das Aufspannen eines Zeltes, wie in 12,8. „Er *schlug sein Zelt auf*“: Alter, Hamilton. Für „abbiegen“ sind Buber-Rosenzweig, Targum Onkelos und Wenham, weil es in Vers 16 auch so gemeint ist.
+- **Hinab, zweimal** (wajered, וַיֵּרֶד): Dasselbe Verb eröffnet in 39,1 die Geschichte Josefs: Er „wurde hinabgebracht“. Raschi zur Stelle versteht „hinab“ hier auch vom Rang: Die Brüder haben Jehuda herabgesetzt.
 
 Schlagworte: Leitwort
 
@@ -17,13 +15,12 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Ein kenaanitischer Mann“** (isch kenaani, אִישׁ כְּנַעֲנִי): „Mann“ steht oft vor dem Namen eines Volkes. Im Deutschen genügt „ein Kenaaniter“. *Kenaani* kann aber auch „Händler“ heißen, so in Sprüche 31,24. Das nimmt Raschi zur Stelle hier an. Luzzatto widerspricht: Für „Kaufmann“ stehe in Hosea 12,8 und Jesaja 23,8 *kenaan*, nicht *kenaani*. **Davon hängt ab, ob Jehuda eine Kenaaniterin heiratet.**
-- **Übersetzungen:** „*Kaufmann*“: Hirsch und Targum Onkelos in den meisten Ausgaben. „*Kenaanitisch*“: Buber-Rosenzweig, Alter, Wenham, Hamilton. So auch HALOT. Hamilton vermutet den Grund für „Kaufmann“: Die Tora verbietet die Ehe mit Kenaanitern.
+- **„Ein kenaanitischer Mann“** (isch kenaani, אִישׁ כְּנַעֲנִי): „Mann“ steht oft vor dem Namen eines Volkes. Im Deutschen genügt „ein Kenaaniter“.
 
 **Für Fortgeschrittene**
 
 - **Wer heißt Schua?** „*Sein* Name“ (uschmo, וּשְׁמוֹ) hat die männliche Endung. Schua ist also der Vater. Die Frau selbst bleibt ohne Namen. In Vers 12 heißt sie nur „Tochter Schuas“. Zur anderen Lesart siehe unten.
-- **„Er sah … er nahm“:** Mehrere kurze Verben folgen aufeinander. Ein Grund wird nicht genannt.
+- **„Kenaaniter“ oder „Händler“?** *Kenaani* kann auch „Händler“ heißen, so in Sprüche 31,24. Das nehmen hier Raschi zur Stelle, Hirsch und Targum Onkelos in den meisten Ausgaben an. Hamilton vermutet den Grund: Die Tora verbietet die Ehe mit Kenaanitern. Luzzatto widerspricht: Für „Kaufmann“ stehe in Hosea 12,8 und Jesaja 23,8 *kenaan*, nicht *kenaani*. Bei „Kenaaniter“ bleiben Buber-Rosenzweig, Alter, Wenham. **Davon hängt ab, ob Jehuda eine Kenaaniterin heiratet.**
 
 **Für Profis**
 
@@ -38,7 +35,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Sie wurde schwanger“** (wattahar, וַתַּהַר): Von הרה. In der Erzählform fällt das He am Ende weg.
+- **„Sie wurde schwanger … sie gebar“** (wattahar, וַתַּהַר): Mit denselben Verben beginnt auch Vers 4. Die drei Geburten werden knapp hintereinander erzählt.
 
 **Für Fortgeschrittene**
 
@@ -58,21 +55,19 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Noch einmal“** (od, עוֹד): Nur dieses Wort unterscheidet den Anfang des Verses von Vers 3.
-- **„Sie nannte“** (wattikra, וַתִּקְרָא): Das T am Anfang zeigt die weibliche Form.
+- **„Sie nannte“** (wattikra, וַתִּקְרָא): Das T am Anfang zeigt die weibliche Form. In Vers 3 steht dagegen „*er* nannte“.
 
 ## Genesis 38,5
 
 **Für Anfänger**
 
-- **„Sie gebar noch einmal“** (wattosef od watteled, וַתֹּסֶף עוֹד וַתֵּלֶד): Wörtlich „sie fügte noch hinzu und gebar“. In 4,2 folgt auf dasselbe Verb ein Infinitiv, hier ein zweites gebeugtes Verb.
+- **„Sie gebar noch einmal“** (wattosef od watteled, וַתֹּסֶף עוֹד וַתֵּלֶד): Wörtlich „sie fügte noch hinzu und gebar“.
 - **„In Kesiw“** (bi-chesiw, בִכְזִיב): Ein Ort in Jehuda. Diese Namensform steht nur hier.
 
 **Für Fortgeschrittene**
 
-- **„Und *er* war in Kesiw“** (wehaja, וְהָיָה): Das Verb ist männlich, also ist wohl Jehuda gemeint. Auch die Form fällt auf: Für ein einmaliges Ereignis erwartet man *wajehi*. Zu den anderen Lesarten siehe unten.
-- **Übersetzungen:** „*Er* war in Kesiw“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „*Sie* war“: Hamilton, NRSV, REB, ebenso Merwe (S. 297). „*Es* war in Kesiw, dass …“: NIV, NJPS. Ohne Ort: Die NEB übersetzt „sie *hörte auf*, Kinder zu gebären“, ähnlich wie die Peschitta.
+- **„Und *er* war in Kesiw“** (wehaja, וְהָיָה): Das Verb ist männlich, also ist wohl Jehuda gemeint. So Hirsch, Alter, Wenham. Für ein einmaliges Ereignis erwartet man aber *wajehi*. „*Sie* war“ übersetzen Hamilton und die NRSV. Zu den anderen Lesarten siehe unten.
 - **Warum wird der Ort genannt?** Raschi zur Stelle hört in *Kesiw* die Wurzel כזב, „ausbleiben, versiegen“: Hier hörte sie auf zu gebären. Die Peschitta übersetzt sogar so: „und sie hörte auf“. Den Namen Schela (שֵׁלָה) erklärt Luzzatto aus einem Wort für „täuschen“. Daʿat Mikra leitet ihn von „Ruhe“ ab.
-- **„Als sie ihn gebar“** (be-lidtah oto, בְּלִדְתָּהּ אֹתוֹ): Die Endung am Infinitiv nennt, wer handelt. Das eigene Wort *oto* nennt das Kind.
 
 **Für Profis**
 
@@ -87,19 +82,14 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Anfänger**
 
-- **„Sein Erstgeborener“** (bechoro, בְּכוֹרוֹ): Das Wort ist im nächsten Vers wieder da.
 - **„Tamar“** (תָּמָר): Das Wort heißt „Dattelpalme“.
-
-**Für Fortgeschrittene**
-
-- **„Er nahm eine Frau *für* Er“** (le-er, לְעֵר): „Er“ ist hier der Name des Sohnes. „Eine Frau nehmen“ heißt heiraten. Mit *le-* verheiratet der Vater seinen Sohn.
 
 ## Genesis 38,7
 
 **Für Anfänger**
 
 - **„Böse in den Augen des EWIGEN“** (ra be-ene, רַע בְּעֵינֵי): „In den Augen von“ heißt: nach seinem Urteil. Was Er getan hat, steht nicht da.
-- **„Er ließ ihn sterben“** (wajemitehu, וַיְמִתֵהוּ): Hifil von „sterben“ (מות): sterben lassen, töten.
+- **„Er ließ ihn sterben“** (wajemitehu, וַיְמִתֵהוּ): In dem Wort steckt „sterben“ (מות). Gott ist es, der handelt.
 
 **Für Fortgeschrittene**
 
@@ -111,13 +101,12 @@ Schlagworte: Wortspiel
 
 **Für Anfänger**
 
-- **„Vollzieh die Schwagerehe“** (wejabbem, וְיַבֵּם): Piel. Das Verb kommt von *jawam*, „Bruder des Ehemanns“. Es steht nur noch in Deuteronomium 25,5 und 25,7. Dort wird die Regel erklärt: Stirbt ein Mann ohne Sohn, heiratet sein Bruder die Witwe.
+- **„Vollzieh die Schwagerehe“** (wejabbem, וְיַבֵּם): In dem Verb steckt *jawam*, „Bruder des Ehemanns“, etwa: „handle an ihr als Schwager“. Es steht nur noch in Deuteronomium 25,5 und 25,7. Dort wird die Regel erklärt: Stirbt ein Mann ohne Sohn, heiratet sein Bruder die Witwe.
 - **„Nachkommen“** (sera, זֶרַע): Wörtlich „Same“.
 
 **Für Fortgeschrittene**
 
-- **Ein Verb aus einem Nomen:** Das Piel macht aus „Schwager“ ein Tun: „handle an ihr als Schwager“ (Waltke S. 413).
-- **„Lass erstehen“** (wehakem, וְהָקֵם): Hifil von „aufstehen“ (קום). Die drei Befehle „geh“, „vollzieh“, „lass erstehen“ führen auf das Ziel zu: „für *deinen Bruder*“.
+- **„Lass erstehen“** (wehakem, וְהָקֵם): Die drei Befehle „geh“, „vollzieh“, „lass erstehen“ führen auf das Ziel zu: „für *deinen Bruder*“.
 
 Schlagworte: Seltene Wörter
 
@@ -126,11 +115,11 @@ Schlagworte: Seltene Wörter
 **Für Anfänger**
 
 - **„Dass *nicht ihm* … gehören würde“** (lo lo jihje, לֹּא לוֹ יִהְיֶה): Zwei gleich klingende Wörter. Das erste heißt „nicht“ (mit Alef), das zweite „ihm“ (mit Waw).
-- **„Er ließ es verderben, zur Erde hin“** (schichet arza, שִׁחֵת אַרְצָה): *Schichet* heißt sonst „verderben, zerstören“. Mit „zur Erde“ meint es „verschütten“. Das Objekt „Samen“ ergibt sich aus dem Satz davor.
+- **„Er ließ es verderben, zur Erde hin“** (schichet arza, שִׁחֵת אַרְצָה): Das Verb heißt sonst „verderben, zerstören“. Mit „zur Erde“ meint es „verschütten“.
 
 **Für Fortgeschrittene**
 
-- **„*Jedes Mal*, wenn er kam“** (wehaja im ba, וְהָיָה אִם־בָּא): *Wehaja* zeigt Wiederholung an. *Im*, sonst „wenn, falls“, heißt hier „sooft“ (Joüon S. 589 und 592, Waltke S. 539). **Davon hängt ab, ob Onan einmal oder immer wieder so handelte.**
+- **„*Jedes Mal*, wenn er kam“** (wehaja im ba, וְהָיָה אִם־בָּא): *Wehaja* zeigt Wiederholung an. *Im*, sonst „wenn, falls“, heißt hier „sooft“ (Joüon S. 589). **Davon hängt ab, ob Onan einmal oder immer wieder so handelte.**
 - **„Zu geben“** (netan, נְתָן): Der Infinitiv heißt sonst *tet*. Die Form mit beiden Nun gibt es nur hier und in Numeri 20,21 (Gesenius § 66i, Joüon S. 174).
 
 Schlagworte: Wiederholung · Infinitiv
@@ -140,22 +129,17 @@ Schlagworte: Wiederholung · Infinitiv
 **Für Anfänger**
 
 - **„Es war böse in den Augen“** (wajera be-ene, וַיֵּרַע בְּעֵינֵי): Das Verb gehört zu „böse“ (ra) in Vers 7.
-
-**Für Fortgeschrittene**
-
-- **„*Was* er getan hatte“** (ascher asa, אֲשֶׁר עָשָׂה): Der ganze Nebensatz ist das Subjekt: Die Tat missfiel (Joüon S. 453, Waltke S. 331). Der samaritanische Text setzt *et* davor.
-- **„*Auch* ihn“** (gam oto, גַּם־אֹתוֹ): Verbindet den Tod Onans mit dem seines Bruders (Merwe S. 402).
+- **„*Auch* ihn“** (gam oto, גַּם־אֹתוֹ): Verbindet den Tod Onans mit dem seines Bruders.
 
 ## Genesis 38,11
 
 **Für Anfänger**
 
 - **„Schwiegertochter“** (kalla, כַּלָּה): Dasselbe Wort heißt auch „Braut“.
-- **„Bis Schela groß wird“** (ad jigdal, עַד־יִגְדַּל): Von „groß“ (גדל). Das Imperfekt blickt in die Zukunft.
+- **„Bis Schela groß wird“** (ad jigdal, עַד־יִגְדַּל): In dem Wort steckt „groß“ (גדל). In Vers 14 ist es so weit.
 
 **Für Fortgeschrittene**
 
-- **„*Im* Haus deines Vaters“** (bet awich, בֵית־אָבִיךְ): Vor „Haus“ steht keine Präposition. Der bloße Ausdruck sagt schon, *wo* (Gesenius § 118g).
 - **„Denn er sagte: dass nur nicht auch er stirbt“** (pen jamut, פֶּן־יָמוּת): „Sagen“ meint hier „denken“. *Pen* drückt eine Sorge aus. **Der Leser erfährt also mehr als Tamar: Jehuda hat einen anderen Grund als den, den er ihr nennt.**
 
 Schlagworte: Ortsangabe · Innere Rede
@@ -165,14 +149,12 @@ Schlagworte: Ortsangabe · Innere Rede
 **Für Anfänger**
 
 - **„Die Tage wurden viele“** (wajirbu ha-jamim, וַיִּרְבּוּ הַיָּמִים): Das heißt: Es verging viel Zeit.
-- **„Die Scherer seines Kleinviehs“** (gosase zono, גֹּזֲזֵי צֹאנוֹ): Partizip von „scheren“ (גזז).
 - **„Nach Timna“** (timnata, תִּמְנָתָה): Die Endung *-a* zeigt die Richtung (siehe Karte „Die Richtungsendung -a“).
 
 **Für Fortgeschrittene**
 
-- **„Er tröstete sich“** (wajinnachem, וַיִּנָּחֶם): Nifal von נחם. Gemeint ist das Ende der Trauer. Von Jizchak heißt es in 24,67 ebenso. Jaakow dagegen will sich in 37,35 nicht trösten lassen.
-- **Übersetzungen:** Er *war getröstet*: Wenham. Er „*suchte*“ erst Trost: Hirsch. Die *Trauerzeit* war um: Alter, Hamilton, ähnlich Buber-Rosenzweig („sich trösten durfte“). HALOT denkt an das Einhalten der Trauerzeit. Alter lässt offen, ob das Wort Gefühle meint oder nur das Ende der Frist.
-- **„Er und Chira“** (hu we-chira, הוּא וְחִירָה): Das Verb steht in der Einzahl. Die Begleiter werden mit „er und …“ nachgetragen.
+- **„Er tröstete sich“** (wajinnachem, וַיִּנָּחֶם): Gemeint ist das Ende der Trauer. Von Jizchak heißt es in 24,67 ebenso. Jaakow dagegen will sich in 37,35 nicht trösten lassen.
+- **Übersetzungen:** Er *war getröstet*: Wenham. Er „*suchte*“ erst Trost: Hirsch. Die *Trauerzeit* war um: Hamilton, HALOT. Alter lässt offen, ob das Wort Gefühle meint oder nur das Ende der Frist.
 
 **Für Profis**
 
@@ -187,29 +169,27 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Es wurde Tamar gesagt“** (wajuggad, וַיֻּגַּד): Hofal, das Passiv zum Hifil „mitteilen“. Wer es sagt, bleibt offen. Dieselbe Form steht in Vers 24.
-- **„Dein Schwiegervater“** (chamich, חָמִיךְ): Von *cham*, dem Vater des Ehemanns.
+- **„Es wurde Tamar gesagt“** (wajuggad, וַיֻּגַּד): Wer es sagt, bleibt offen. Dasselbe Wort steht in Vers 24, dort erfährt Jehuda etwas über Tamar.
+- **„Dein Schwiegervater“** (chamich, חָמִיךְ): So heißt der Vater des Ehemanns. Die Nachricht nennt ihn nicht mit Namen.
 
 **Für Fortgeschrittene**
 
-- **„Siehe, er geht hinauf“** (hinne … ole, הִנֵּה … עֹלֶה): Partizip nach „siehe“: Er ist gerade auf dem Weg (Waltke S. 675).
 - **„Zu scheren“** (lagos, לָגֹז): Das verdoppelte Sajin der Wurzel גזז ist zusammengezogen. In 31,19 steht die volle Form *ligsos* (Gesenius § 67cc).
 
 ## Genesis 38,14
 
 **Für Anfänger**
 
-- **„Kleider ihrer Witwenschaft“** (bigde almenutah, בִּגְדֵי אַלְמְנוּתָהּ): Zu „Witwe“ (almana) in Vers 11.
+- **„Kleider ihrer Witwenschaft“** (bigde almenutah, בִּגְדֵי אַלְמְנוּתָהּ): In dem Wort steckt „Witwe“ (almana) aus Vers 11. Sie trägt also immer noch Trauer.
 - **„Schleier“** (za'if, צָעִיף): Das Wort steht nur dreimal im Tanach: hier, in Vers 19 und bei Riwka in 24,65.
 - **„Dass Schela groß geworden war“** (gadal, גָדַל): Jehudas „bis er groß wird“ aus Vers 11 ist eingetreten.
 
 **Für Fortgeschrittene**
 
-- **„Sie bedeckte *sich*“** (wattechas, וַתְּכַס): Piel ohne Objekt. Es ist hier rückbezüglich (Joüon S. 159). Der samaritanische Text hat dafür das Hitpael.
-- **„Sie verhüllte sich“** (wattit'allaf, וַתִּתְעַלָּף): Hitpael eines seltenen Verbs. Septuaginta und Peschitta verstehen: „Sie machte sich schön.“ (ἐκαλλωπίσατο) An ein Einhüllen denken wie HALOT auch Hirsch, Buber-Rosenzweig, Alter und Wenham. Hamilton und die NEB übersetzen: „Sie *parfümierte* sich.“ Hamilton stützt sich auf ähnliche Wörter im Ugaritischen und Arabischen. Raschi zur Stelle nennt den Zweck: Jehuda sollte sie nicht erkennen.
-- **„Am Eingang von Enajim“** (petach enajim, פֶתַח עֵינַיִם): *Enajim* ist ein Ort. Das Wort heißt aber auch „Augen“, also „Öffnung der Augen“. Raschi zur Stelle denkt an eine Wegscheide, an der man die Augen aufmacht, um den Weg zu finden.
-- **Übersetzungen:** Ein *Ort*: Buber-Rosenzweig („Zweibrunn“, denn *ajin* heißt auch „Quelle“), Alter, Wenham, NIV, NRSV, NJPS. Eine Stelle mit *freiem Blick*: Hirsch („offene Aussicht“). Eine *Wegscheide*: Targum Onkelos, Peschitta, NEB und REB. Hamilton hört zweierlei zugleich: den Ort und eine Einladung, die Augen aufzumachen. HALOT lässt offen, ob es ein Ortsname ist.
-- **„Sie war ihm nicht gegeben worden“** (nittena, נִתְּנָה): Nifal. Das Passiv nennt den Verantwortlichen nicht. Jehuda nennt ihn in Vers 26 selbst.
+- **„Sie verhüllte sich“** (wattit'allaf, וַתִּתְעַלָּף): Ein seltenes Verb. An ein Einhüllen denken HALOT, Hirsch und Alter. „Sie machte sich schön“ (ἐκαλλωπίσατο): Septuaginta und Peschitta. „Sie *parfümierte* sich“: Hamilton, der ähnliche Wörter im Ugaritischen und Arabischen findet. Raschi zur Stelle nennt den Zweck: Jehuda sollte sie nicht erkennen.
+- **„Am Eingang von Enajim“** (petach enajim, פֶתַח עֵינַיִם): *Enajim* ist wohl ein Ort. Das Wort heißt aber auch „Augen“, also „Öffnung der Augen“. Raschi zur Stelle denkt an eine Wegscheide, an der man die Augen aufmacht, um den Weg zu finden.
+- **Übersetzungen:** Ein *Ort*: Alter, Wenham, Buber-Rosenzweig („Zweibrunn“, denn *ajin* heißt auch „Quelle“). Eine Stelle mit *freiem Blick*: Hirsch („offene Aussicht“). Eine *Wegscheide*: Targum Onkelos, Peschitta. Hamilton hört zweierlei zugleich: den Ort und eine Einladung, die Augen aufzumachen.
+- **„Sie war ihm nicht gegeben worden“** (nittena, נִתְּנָה): Wer sie nicht gegeben hat, steht nicht da. Jehuda nennt ihn in Vers 26 selbst.
 
 Schlagworte: Wortspiel · Seltene Wörter
 
@@ -217,13 +197,12 @@ Schlagworte: Wortspiel · Seltene Wörter
 
 **Für Anfänger**
 
-- **„Er hielt sie für“** (wajachscheweha le-, וַיַּחְשְׁבֶהָ לְ): „Rechnen, halten für“ mit *le-*.
-- **„Prostituierte“** (sona, זוֹנָה): Partizip von זנה.
+- **„Prostituierte“** (sona, זוֹנָה): Jehuda *hält* sie nur dafür. Der Freund gebraucht in Vers 21 ein anderes Wort.
 
 **Für Fortgeschrittene**
 
-- **„*Denn* sie hatte ihr Gesicht bedeckt“** (ki chisseta, כִּי כִסְּתָה): Der Satz kann erklären, warum er sie für eine Prostituierte hielt. Er kann auch erklären, warum er sie nicht erkannte. **Davon hängt ab, ob der Schleier ein Zeichen des Gewerbes ist oder nur eine Verhüllung.** Vers 16 stützt die zweite Deutung: „denn er wusste nicht, dass …“. Auch die Septuaginta ergänzt hier: „und er erkannte sie nicht“ (καὶ οὐκ ἐπέγνω αὐτήν). Raschi zur Stelle erklärt so: Für eine Prostituierte hielt Jehuda sie, weil sie an der Wegscheide *saß*.
-- **Übersetzungen:** „*Denn* sie hatte ihr Gesicht bedeckt“: Hirsch, Buber-Rosenzweig, Alter, Wenham, NIV. „*Obwohl* sie ihr Gesicht bedeckt hatte“: Hamilton, NEB. *Ki* kann beides heißen. Hamiltons Grund: Dass Prostituierte in Kenaan Schleier trugen, ist kaum zu belegen. Assyrische Gesetze verboten es ihnen sogar.
+- **„*Denn* sie hatte ihr Gesicht bedeckt“** (ki chisseta, כִּי כִסְּתָה): Erklärt der Satz, warum er sie für eine Prostituierte hielt, oder warum er sie nicht erkannte? **Davon hängt ab, ob der Schleier ein Zeichen des Gewerbes ist oder nur eine Verhüllung.** Vers 16 stützt die zweite Deutung: „denn er wusste nicht, dass …“. Auch die Septuaginta ergänzt hier: „und er erkannte sie nicht“. Raschi zur Stelle erklärt: Für eine Prostituierte hielt Jehuda sie, weil sie an der Wegscheide *saß*.
+- **Übersetzungen:** „*Denn*“: Hirsch, Alter, Wenham. „*Obwohl* sie ihr Gesicht bedeckt hatte“: Hamilton, NEB. *Ki* kann beides heißen. Hamiltons Grund: Dass Prostituierte in Kenaan Schleier trugen, ist kaum zu belegen. Assyrische Gesetze verboten es ihnen sogar.
 
 Schlagworte: Übersetzungsfrage
 
@@ -236,20 +215,15 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Lass mich doch“** (hawa na, הָבָה־נָּא): In 11,3 spricht *hawa* mehreren Mut zu. Hier bittet Jehuda eine einzelne Frau um Erlaubnis (Joüon S. 324). Die männliche Form bleibt dabei stehen, denn das Wort ist zum Ausruf erstarrt.
-- **„*Dass* du zu mir kommst“** (ki tawo, כִּי תָבוֹא): *Ki* steht dreimal im Vers: zuerst „denn“, dann „dass“, zuletzt „wenn“ oder „dafür, dass“.
+- **„Lass mich doch“** (hawa na, הָבָה־נָּא): In 11,3 spricht *hawa* mehreren Mut zu. Hier bittet Jehuda eine einzelne Frau um Erlaubnis (Joüon S. 324).
 
 ## Genesis 38,17
 
 **Für Anfänger**
 
-- **„Ziegenböckchen“** (gedi issim, גְּדִי־עִזִּים): „Böckchen von Ziegen“.
+- **„Ziegenböckchen“** (gedi issim, גְּדִי־עִזִּים): Wörtlich „Böckchen von Ziegen“.
 - **„Pfand“** (erawon, עֵרָבוֹן): Das Wort steht nur dreimal im Tanach, alle drei Male in diesem Kapitel (Verse 17, 18 und 20).
-
-**Für Fortgeschrittene**
-
-- **„*Ich* werde schicken“** (anochi aschallach, אָנֹכִי אֲשַׁלַּח): Das „ich“ wäre nicht nötig. Es klingt nach „ich persönlich“ (Merwe S. 295).
-- **„Wenn du ein Pfand gibst …“** (im titten, אִם־תִּתֵּן): Der Satz bricht ab. „Dann bin ich einverstanden“ muss man ergänzen (Joüon S. 594).
+- **„Wenn du ein Pfand gibst …“** (im titten, אִם־תִּתֵּן): Der Satz bricht ab. „Dann bin ich einverstanden“ muss man ergänzen.
 
 Schlagworte: Seltene Wörter · Ellipse
 
@@ -258,47 +232,39 @@ Schlagworte: Seltene Wörter · Ellipse
 **Für Anfänger**
 
 - **„Dein Siegel“** (chotamcha, חֹתָמְךָ): Mit dem Siegel bestätigte man, wer man war. Man trug es an einer Schnur um den Hals. Sie ist das zweite Pfand (petil, פְּתִיל).
-- **Übersetzungen:** „*Schnur*“: Hirsch, Buber-Rosenzweig, Wenham, Hamilton. Alter macht aus Siegel und Schnur *einen* Gegenstand, das Siegel an der Schnur. „*Gewand*“: Targum Onkelos, und so versteht es auch Raschi zur Stelle.
 - **„Dein Stab“** (mattecha, מַטְּךָ): *Matte* heißt „Stab“ und an anderen Stellen auch „Stamm“.
 
 **Für Fortgeschrittene**
 
 - **Drei Pfänder, dreimal „dein“:** Alle drei gehören zur Person. Deshalb kann Tamar in Vers 25 mit ihnen beweisen, wer der Mann ist.
-- **„Sie wurde *ihm* schwanger“** (wattahar lo, וַתַּהַר לוֹ): *Le-* nennt den Mann, von dem sie schwanger ist (Joüon S. 455). Ebenso in Vers 25.
+- **Übersetzungen:** „*Schnur*“: Hirsch, Wenham, Hamilton. Alter macht aus Siegel und Schnur *einen* Gegenstand, das Siegel an der Schnur. „*Gewand*“: Targum Onkelos, und so versteht es auch Raschi zur Stelle.
 
 ## Genesis 38,19
 
 **Für Anfänger**
 
-- **„Sie legte ihren Schleier ab“** (wattasar, וַתָּסַר): Hifil von „weichen“ (סור): weichen lassen, ablegen.
-
-**Für Fortgeschrittene**
-
-- **Vers 14 rückwärts:** Dort legt sie die Witwenkleider ab und nimmt den Schleier. Hier legt sie den Schleier ab und zieht die Witwenkleider an. Nach außen ist alles wie vorher.
+- **„Sie legte ihren Schleier ab“** (wattasar, וַתָּסַר): Der Vers ist Vers 14 rückwärts. Dort legt sie die Witwenkleider ab und nimmt den Schleier, hier umgekehrt. Nach außen ist alles wie vorher.
 
 ## Genesis 38,20
 
 **Für Anfänger**
 
-- **„Durch seinen Freund“** (be-jad re'ehu, בְּיַד רֵעֵהוּ): Wörtlich „in der Hand seines Freundes“. *Be-jad* heißt oft „durch, mittels“.
+- **„Durch seinen Freund“** (be-jad re'ehu, בְּיַד רֵעֵהוּ): Wörtlich „in der *Hand* seines Freundes“. Das Pfand soll „aus der *Hand* der Frau“ zurückkommen (mi-jad, מִיַּד).
 
 **Für Fortgeschrittene**
 
-- **„Hand“ zweimal:** „In der *Hand* seines Freundes“ geht das Böckchen hin. „Aus der *Hand* der Frau“ soll das Pfand zurückkommen (mi-jad, מִיַּד).
 - **„Die Frau“** (ha-ischa, הָאִשָּׁה): Der Erzähler nennt sie so, wie die beiden Männer sie kennen: ohne Namen.
 
 ## Genesis 38,21
 
 **Für Anfänger**
 
-- **„Wo ist?“** (ajje, אַיֵּה): Fragt nach einer Person oder Sache.
-- **„Hier“** (wa-se, בָזֶה): Wörtlich „in diesem“.
+- **„Hier“** (wa-se, בָזֶה): Wörtlich „in diesem“. Gemeint ist der Ort.
 
 **Für Fortgeschrittene**
 
-- **Ein anderes Wort** (kedescha, קְדֵשָׁה): Jehuda hielt sie in Vers 15 für eine *sona*. Der Freund fragt nach einer *kedescha*. Das Wort kommt von „heilig“ (קדשׁ) und bedeutet eigentlich „Geweihte“. HALOT und viele andere denken an Prostitution im Dienst eines Heiligtums. Septuaginta und Peschitta sagen einfach „Hure“ (πόρνη). In Hosea 4,14 stehen beide Wörter nebeneinander. Ob der Freund nur vornehmer spricht oder etwas anderes meint, sagt der Text nicht.
-- **Übersetzungen:** „*Buhlerin*“: Hirsch. Einfach „*Prostituierte*“: JB. „*Weihdirne*“, damit das „heilig“ hörbar bleibt: Buber-Rosenzweig. „*Heilige Frau*“, in Anführungszeichen: Wenham. „*Kultdirne*“: Alter, Hamilton, NJPS. Hamilton meint trotzdem, dass der Freund nur höflich redet. Mathews hält den Tempeldienst für möglich, aber nicht für erwiesen.
-- **„Enajim“** (עֵינַיִם): Die Endung sieht wie eine Zweizahl aus. Bei Ortsnamen ist sie nach Joüon eine Ortsendung (S. 253).
+- **Ein anderes Wort** (kedescha, קְדֵשָׁה): Jehuda hielt sie in Vers 15 für eine *sona*. Der Freund fragt nach einer *kedescha*. Das Wort kommt von „heilig“ (קדשׁ) und bedeutet eigentlich „Geweihte“. HALOT und viele andere denken an Prostitution im Dienst eines Heiligtums. Mathews hält das für möglich, aber nicht für erwiesen. In Hosea 4,14 stehen beide Wörter nebeneinander.
+- **Übersetzungen:** Einfach „*Hure*“ (πόρνη): Septuaginta, Peschitta. Mit dem „heilig“ darin: Buber-Rosenzweig („Weihdirne“), Wenham („heilige Frau“), Alter und Hamilton („Kultdirne“). Hamilton meint trotzdem, dass der Freund nur höflich redet.
 
 **Für Profis**
 
@@ -313,22 +279,17 @@ Schlagworte: Wortwahl · Textvarianten
 
 **Für Anfänger**
 
-- **„Ich habe sie nicht gefunden“** (lo mezatiha, לֹא מְצָאתִיהָ): „Ich“ und „sie“ stecken beide in den Endungen des Verbs.
-
-**Für Fortgeschrittene**
-
-- **„Und auch“** (we-gam, וְגַם): Fügt einen zweiten Grund hinzu (Merwe S. 403). Der Freund gibt die Antwort der Leute wörtlich wieder.
+- **„Ich habe sie nicht gefunden“** (lo mezatiha, לֹא מְצָאתִיהָ): „Ich“ und „sie“ stecken beide im Ende des Verbs.
 
 ## Genesis 38,23
 
 **Für Anfänger**
 
 - **„Sie nehme es für sich“** (tikkach lah, תִּקַּח־לָהּ): „Soll sie es behalten.“ Gemeint ist das Pfand.
-- **„Zum Spott“** (la-bus, לָבוּז): Von *bus*, „Verachtung“.
+- **„Zum Spott“** (la-bus, לָבוּז): Wörtlich „zur Verachtung“. Jehuda fürchtet das Gerede.
 
 **Für Fortgeschrittene**
 
-- **„Damit *wir* nicht …“** (pen nihje, פֶּן נִהְיֶה): Jehuda schließt den Freund ein. *Pen* nennt wieder eine Sorge, wie in Vers 11.
 - **„*Ich* habe geschickt, *du* aber hast nicht gefunden“** (we-atta, וְאַתָּה): Das betonte „du“ stellt beide einander gegenüber. Jehuda hält fest, dass er seinen Teil getan hat.
 
 ## Genesis 38,24
@@ -336,28 +297,25 @@ Schlagworte: Wortwahl · Textvarianten
 **Für Anfänger**
 
 - **„Nach etwa drei Monaten“** (ke-mi-schlosch chodaschim, כְּמִשְׁלֹשׁ חֳדָשִׁים): *Ke-* heißt „ungefähr“, *mi-* „nach“.
-- **„Führt sie hinaus“** (hozi'uha, הוֹצִיאוּהָ): Hifil von „hinausgehen“, Befehl an mehrere.
+- **„Führt sie hinaus“** (hozi'uha, הוֹצִיאוּהָ): Jehudas Urteil besteht im Hebräischen aus zwei Wörtern: „Führt sie hinaus, sie werde verbrannt“ (wetissaref, וְתִשָּׂרֵף).
 
 **Für Fortgeschrittene**
 
-- **„Durch Unzucht“** (li-snunim, לִזְנוּנִים): Von derselben Wurzel wie „sie hat Unzucht getrieben“ (saneta, זָנְתָה) und wie *sona* in Vers 15. *Le-* gibt hier die Ursache an.
-- **Eine ungewöhnliche Zahlform:** „Monat“ ist sonst männlich, und dazu gehört *schloscha*. Hier steht *schlosch* wie bei einem weiblichen Wort. Der samaritanische Text gleicht es an.
-- **Kurzes Urteil:** Jehudas Antwort besteht im Hebräischen aus zwei Wörtern: „Führt sie hinaus, sie werde verbrannt“ (wetissaref, וְתִשָּׂרֵף).
+- **„Durch Unzucht“** (li-snunim, לִזְנוּנִים): Von derselben Wurzel wie „sie hat Unzucht getrieben“ (saneta, זָנְתָה) und wie *sona* in Vers 15.
 
-Schlagworte: Zahlen · Textvarianten
+Schlagworte: Zahlen
 
 ## Genesis 38,25
 
 **Für Anfänger**
 
-- **„Erkenne doch“** (hakker na, הַכֶּר־נָא): Hifil von נכר, „genau ansehen, erkennen“.
-- **„Siegel“** (chotemet, חֹתֶמֶת): Weibliche Nebenform zu *chotam* in Vers 18. Sie steht nur hier.
+- **„Erkenne doch“** (hakker na, הַכֶּר־נָא): Dieselben zwei Wörter sagten die Brüder in 37,32, als sie ihrem Vater Josefs Rock hinhielten. Jehuda war dabei.
+- **„Siegel“** (chotemet, חֹתֶמֶת): In Vers 18 hieß es *chotam*. Diese weibliche Form steht nur hier.
 
 **Für Fortgeschrittene**
 
-- **„*Während* sie hinausgeführt wurde, *da* schickte sie“** (hi muzet we-hi schalecha, הִוא מוּצֵאת וְהִיא שָׁלְחָה): Partizip für das, was andauert, Perfekt für das, was plötzlich geschieht (Gesenius § 116v, Joüon S. 382, Merwe S. 508). Die Nachricht kommt im letzten Augenblick.
-- **Dieselben Worte wie in 37,32:** Dort hielten die Brüder ihrem Vater Josefs Rock hin: „Erkenne doch!“ Jehuda war dabei. Schon der Talmud verbindet die beiden Stellen (Sota 10b). Auch die Masora stellt sie zusammen: „*Hakker na*: zweimal“ (London, Add. Ms. 15282).
-- **Zweimal „sie“, zweimal anders geschrieben:** Erst mit Waw, wie meist in der Tora, dann mit Jod. Gesprochen wird beides *hi*.
+- **„*Während* sie hinausgeführt wurde, *da* schickte sie“** (hi muzet we-hi schalecha, הִוא מוּצֵאת וְהִיא שָׁלְחָה): Die erste Form beschreibt, was andauert, die zweite, was plötzlich geschieht (Gesenius § 116v). Die Nachricht kommt im letzten Augenblick.
+- **Zweimal *hakker na*:** Schon der Talmud verbindet die Stelle mit 37,32 (Sota 10b). Auch die Masora stellt beide zusammen: „*Hakker na*: zweimal“ (London, Add. Ms. 15282).
 
 **Für Profis**
 
@@ -366,7 +324,7 @@ Schlagworte: Zahlen · Textvarianten
   - *Wie kam es dazu?* Die Einzahl gleicht den Vers an Vers 18 an.
   - *Urteil:* Wenham übersetzt die Mehrzahl. Hamilton erklärt sie: Vielleicht war die eine Schnur aus zwei Fäden gedreht. Das Wort kommt ja von „drehen“ (פתל).
 
-Schlagworte: Leitwort · Partizip · Textvarianten
+Schlagworte: Leitwort · Textvarianten
 
 ## Genesis 38,26
 
@@ -377,10 +335,9 @@ Schlagworte: Leitwort · Partizip · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Sie ist gerechter *als ich*“ oder „sie ist im Recht *gegen mich*“** (zadeka mimmenni, צָדְקָה מִמֶּנִּי): *Min* bildet sonst den Vergleich. Gesenius sieht hier keinen Vergleich, sondern das Verhältnis zweier Gegner: Sie hat Recht, er nicht (Gesenius § 133l, ebenso Waltke S. 265). **Im ersten Fall vergleicht Jehuda zwei Schuldige, im zweiten spricht er Tamar frei.**
-- **Übersetzungen:** „*Mehr* als ich“: Hirsch („gerechter als ich“), Buber-Rosenzweig, Alter („mehr im Recht“), NIV und HALOT. „Sie ist im Recht, *nicht ich*“: Wenham, Hamilton. Hamilton vergleicht Schauls Worte an David in 1 Samuel 24,18. Auch dort erkennt der Ankläger, dass der andere unschuldig ist und er selbst schuldig.
+- **„Sie ist gerechter *als ich*“ oder „sie ist im Recht *gegen mich*“** (zadeka mimmenni, צָדְקָה מִמֶּנִּי): *Min* bildet sonst den Vergleich. Gesenius sieht hier das Verhältnis zweier Gegner: Sie hat Recht, er nicht (§ 133l). **Im ersten Fall vergleicht Jehuda zwei Schuldige, im zweiten spricht er Tamar frei.**
+- **Übersetzungen:** „*Mehr* als ich“: Hirsch, Buber-Rosenzweig, Alter. „Sie ist im Recht, *nicht ich*“: Wenham, Hamilton. Hamilton vergleicht Schauls Worte an David in 1 Samuel 24,18. Auch dort erkennt der Ankläger, dass der andere unschuldig ist und er selbst schuldig.
 - **Eine dritte Lesung:** Raschi zur Stelle trennt die Wörter: „Sie hat Recht. Von mir“, nämlich von mir ist sie schwanger. So übersetzt auch Targum Onkelos.
-- **„Denn darum“** (ki al ken, כִּי־עַל־כֵּן): Jehuda nennt seinen eigenen Fehler als Grund.
 - **„Er fuhr nicht fort“ oder „er hörte nicht auf“?** (we-lo jasaf, וְלֹא־יָסַף): Meist versteht man: Er schlief nicht mehr mit ihr. Daʿat Mikra nennt auch die Gegenmeinung: Er hörte nicht mehr damit auf. **Davon hängt ab, ob die beiden danach als Paar lebten.**
 
 Schlagworte: Übersetzungsfrage · Leitwort
@@ -389,23 +346,18 @@ Schlagworte: Übersetzungsfrage · Leitwort
 
 **Für Anfänger**
 
-- **„Zwillinge“** (te'omim, תְאוֹמִים): In 25,24 bei Riwka ist das Wort kürzer geschrieben, ohne Alef.
-
-**Für Fortgeschrittene**
-
-- **„Und siehe“** (we-hinne, וְהִנֵּה): Der Leser sieht es im selben Moment wie die Anwesenden. Fast derselbe Satz steht in 25,24, auch dort geht es danach um den Vorrang unter Zwillingen.
+- **„Zwillinge“** (te'omim, תְאוֹמִים): Fast derselbe Satz steht in 25,24 bei Riwka. Auch dort geht es danach um den Vorrang unter Zwillingen.
 
 ## Genesis 38,28
 
 **Für Anfänger**
 
-- **„Hebamme“** (mejalledet, מְיַלֶּדֶת): Partizip Piel von „gebären“ (ילד): „die gebären hilft“.
+- **„Hebamme“** (mejalledet, מְיַלֶּדֶת): Wörtlich „die gebären hilft“. In dem Wort steckt „gebären“ (ילד).
 - **„Karmesin“** (schani, שָׁנִי): Ein roter Farbstoff. Hier ist ein roter Faden gemeint.
 
 **Für Fortgeschrittene**
 
 - **„Er gab eine Hand“** (wajitten jad, וַיִּתֶּן־יָד): „Er streckte eine Hand heraus.“ Ein Subjekt ist nicht genannt. Aus dem Zusammenhang ist es eines der Kinder.
-- **„Zuerst“** (rischona, רִאשֹׁנָה): Weibliche Form als Umstandswort. Der samaritanische Text hat die männliche Form, also „*als Erster*“.
 
 ## Genesis 38,29
 
@@ -415,9 +367,9 @@ Schlagworte: Übersetzungsfrage · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Was hast du *für dich* einen Riss gerissen!“** (ma parazta alecha parez, מַה־פָּרַצְתָּ עָלֶיךָ פָּרֶץ): Verb und Nomen haben dieselbe Wurzel. *Ma* kann fragen („warum?“) oder staunen („wie!“). Schwierig ist „*auf dir*“ (alecha). Es kann heißen: „für dich“ oder „auf dich komme es“. Der samaritanische Text hat „auf *uns*“.
-- **Übersetzungen:** *Für dich*: Buber-Rosenzweig, Alter, Hamilton, ähnlich Hirsch („deinetwegen“). *Auf dich*: Wenham und der griechische Übersetzer Aquila (ἐπὶ σέ). Luzzatto teilt den Satz nach den Akzenten: „Warum bist du durchgebrochen? Die Verantwortung liegt bei dir.“ **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
-- **„Als er seine Hand zurückzog“** (ke-meschiw, כְּמֵשִׁיב): *Ke-* steht sonst vor einem Infinitiv, hier vor einem Partizip (Gesenius § 164g). Das Partizip passt zu einer Bewegung, die noch im Gang ist. So Hirsch: „Kaum aber wollte er seine Hand zurückziehen“. Die Masora vermerkt die Form als einmalig (Vatikan, hebr. Hs. 14).
+- **„Was hast du *für dich* einen Riss gerissen!“** (ma parazta alecha parez, מַה־פָּרַצְתָּ עָלֶיךָ פָּרֶץ): *Ma* kann fragen („warum?“) oder staunen („wie!“). Schwierig ist „*auf dir*“ (alecha). Es kann heißen: „für dich“ oder „auf dich komme es“. Der samaritanische Text hat „auf *uns*“.
+- **Übersetzungen:** *Für dich*: Buber-Rosenzweig, Alter, Hamilton. *Auf dich*: Wenham und Aquila (ἐπὶ σέ). Luzzatto teilt den Satz nach den Akzenten: „Warum bist du durchgebrochen? Die Verantwortung liegt bei dir.“ **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
+- **„Als er seine Hand zurückzog“** (ke-meschiw, כְּמֵשִׁיב): Die Form passt zu einer Bewegung, die noch im Gang ist. So Hirsch: „Kaum aber wollte er seine Hand zurückziehen“. Die Masora vermerkt sie als einmalig (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 
@@ -425,12 +377,12 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Serach“** (זָרַח): Die Wurzel זרח heißt „aufstrahlen“, zum Beispiel von der Sonne.
+- **„Serach“** (זָרַח): In dem Namen steckt „aufstrahlen“, wie von der Sonne. Anders als bei Perez erklärt der Text den Namen nicht.
 
 **Für Fortgeschrittene**
 
-- **Ein Name ohne Erklärung:** Bei Perez erklärt der Text den Namen, bei Serach nicht. Raschi zur Stelle denkt an das Leuchten des roten Fadens.
-- **„Er nannte“** (wajikra, וַיִּקְרָא): Bei beiden Zwillingen steht „*er* nannte“. Der samaritanische Text hat beide Male „*sie* nannte“ (vgl. Vers 3).
-- **Übersetzungen:** *Jehuda* gibt den Namen: Hirsch. *Man* gibt ihn: Buber-Rosenzweig, Wenham, Hamilton. *Sie*, also Tamar: Alter. Hamilton denkt eher an die Hebamme als an Jehuda, der nach Vers 26 nicht mehr vorkommt.
+- **Leuchten wovon?** Raschi zur Stelle denkt an das Leuchten des roten Fadens.
+- **„Er nannte“** (wajikra, וַיִּקְרָא): *Jehuda* gibt den Namen: Hirsch. *Man* gibt ihn: Buber-Rosenzweig, Wenham, Hamilton. Hamilton denkt eher an die Hebamme als an Jehuda, der nach Vers 26 nicht mehr vorkommt. *Sie*, also Tamar: Alter. „Sie nannte“ hat bei beiden Zwillingen auch der samaritanische Text (vgl. Vers 3).
 
 Schlagworte: Namen
+

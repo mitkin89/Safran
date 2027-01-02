@@ -2,12 +2,12 @@
 
 **Für Anfänger**
 
-- **„Nach dem Tod“** (achare mot, אַחֲרֵי מוֹת): *Mot* ist die kurze Form von *mawet*, „Tod“, vor einem weiteren Nomen: „der Tod *der* zwei Söhne Aharons“. Nach diesen Worten heißt der Wochenabschnitt.
+- **„Nach dem Tod“** (achare mot, אַחֲרֵי מוֹת): *Mot* ist die kurze Form von *mawet*, „Tod“: „der Tod *der* zwei Söhne Aharons“. Nach diesen Worten heißt der Wochenabschnitt.
 
 **Für Fortgeschrittene**
 
-- **„Als sie nahe traten“** (be-korwatam, בְּקָרְבָתָם): Infinitiv Qal von „nahe sein“ (קרב) mit der Endung „ihr“. Ibn Esra erklärt die Form: Der Infinitiv hat hier eine weibliche Endung, wie in Exodus 36,2 (*le-korwa*). Vor dem Suffix wird aus ihrem He ein Taw. Ein gewöhnliches Nomen, „ihre Nähe“, sei es nicht. Ebenso steht das Wort in Exodus 40,32. Nach dem Infinitiv geht der Satz in der Erzählform weiter: „und sie starben“ (Waltke S. 562).
-- **Zeitangabe oder Grund?** (achare mot, אַחֲרֵי מוֹת) Der Vers nennt keinen Inhalt der Rede. Raschi hört in der Angabe eine Warnung, wie bei einem Arzt, der sagt: „damit du nicht stirbst wie jener“. Hirsch legt den Grund in den Satzbau: „in ihrem Nahetreten vor Gott *lag es*“. Targum Onkelos, Septuaginta und Peschitta ergänzen das „fremde Feuer“ aus 10,1 (siehe unten).
+- **„Als sie nahe traten“** (be-korwatam, בְּקָרְבָתָם): Ibn Esra erklärt die Form: kein gewöhnliches Nomen, „ihre Nähe“, sondern ein Infinitiv mit weiblicher Endung wie in Exodus 36,2 (*le-korwa*). Vor dem Suffix wird aus ihrem He ein Taw. Ebenso steht das Wort in Exodus 40,32.
+- **Zeitangabe oder Grund?** (achare mot, אַחֲרֵי מוֹת) Der Vers nennt keinen Inhalt der Rede. Raschi hört in der Angabe eine Warnung, wie bei einem Arzt, der sagt: „damit du nicht stirbst wie jener“. Hirsch: „in ihrem Nahetreten vor Gott *lag es*“. Targum Onkelos, Septuaginta und Peschitta ergänzen das „fremde Feuer“ aus 10,1 (siehe unten).
 
 **Für Profis**
 
@@ -27,11 +27,11 @@ Schlagworte: Infinitiv · Satzbau · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Nie oder nicht beliebig?** (be-chol et, בְכָל־עֵת) „Nicht … zu aller Zeit“ kann „zu keiner Zeit“ heißen oder „nicht jederzeit“. Luzzatto versteht „zu keiner Zeit“. Ebenso Ramban, der Vers 3 als einzige Ausnahme liest. Joüon versteht „nicht, wann immer er will“ (S. 571).
-- **Übersetzungen:** „Zu keiner Zeit“: Hoffmann. „Nicht zu jeder Zeit“: Hirsch, Buber-Rosenzweig, ähnlich NJPS („nach Belieben“).
+- **Nie oder nicht beliebig?** (be-chol et, בְכָל־עֵת) „Nicht … zu aller Zeit“ lässt beides zu.
+  - *Zu keiner Zeit:* Luzzatto, Hoffmann und Ramban, der Vers 3 als einzige Ausnahme liest.
+  - *Nicht, wann immer er will:* Joüon (S. 571), ähnlich die NJPS („nach Belieben“).
 - **Welche Wolke?** (be-anan, בֶּעָנָן) Raschi und Raschbam denken nach dem einfachen Sinn an Gottes Wolkensäule: *Weil* Gott sich dort zeigt, ist der Ort gefährlich. Luzzatto: Selbst wenn er sich zeigt, bleibt er in der Wolke verhüllt. Ibn Esra denkt an den Rauch aus Vers 13, der dem Priester den Anblick nimmt. Milgrom hält beides für möglich, zieht aber den Rauch vor. **Davon hängt ab, ob der Satz das Verbot begründet oder die Bedingung für den Eintritt nennt.**
-- **Deckel oder Sühne?** (ha-kapporet, הַכַּפֹּרֶת) Hoffmann lehnt „Deckel“ ab und sagt „Sühngerät“. Er verweist auf 1 Chronik 28,11, wo der Raum „Haus der Kapporet“ heißt. Daʿat Mikra hört beides, Decken und Sühnen.
-- **Übersetzungen:** „Deckel“: Hirsch, NJPS. „Verdeck“: Buber-Rosenzweig. „Sühngerät“: Hoffmann.
+- **Deckel oder Sühne?** (ha-kapporet, הַכַּפֹּרֶת) „Deckel“: Hirsch, NJPS. „Sühngerät“: Hoffmann. Er verweist auf 1 Chronik 28,11, wo der Raum „Haus der Kapporet“ heißt. Daʿat Mikra hört beides, Decken und Sühnen.
 
 Schlagworte: Verneinung · Übersetzungsfrage
 
@@ -44,20 +44,19 @@ Schlagworte: Verneinung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Mit einem Stier“** (be-far, בְּפַר): *Be-* heißt „in“ und „mit“. Es klingt, als käme der Stier mit ins Heiligtum. Das weist Ibn Esra ab: Aharon stellt das Tier vorher aus eigenem Besitz bereit. Hineingetragen wird später nur das Blut. Die NJPS übersetzt freier: „nur so“.
+- **„Mit einem Stier“** (be-far, בְּפַר): Es klingt, als käme der Stier mit ins Heiligtum. Das weist Ibn Esra ab: Aharon stellt das Tier vorher aus eigenem Besitz bereit. Hineingetragen wird später nur das Blut.
 
 ## Levitikus 16,4
 
 **Für Anfänger**
 
-- **„Leinen“** (bad, בַּד): Viermal in diesem Vers, bei jedem Kleidungsstück. HALOT versteht „wahrscheinlich Leinen“, die Herkunft ist unsicher. Raschi sagt Byssus, also feines Leinen. Ein gleich geschriebenes Wort heißt „Stange“, so bei der Lade in Exodus 25,13.
+- **„Leinen“** (bad, בַּד): Viermal in diesem Vers, bei jedem Kleidungsstück. Raschi sagt Byssus, also feines Leinen. Ein gleich geschriebenes Wort heißt „Stange“, so bei der Lade in Exodus 25,13.
 - **Vier Stücke:** Leibrock (ketonet, כְּתֹנֶת), Beinkleider (michnese, מִכְנְסֵי), Gürtel (awnet, אַבְנֵט), Kopfbund (miznefet, מִצְנֶפֶת). Sonst trägt der Hohepriester acht Stücke, darunter goldene (Raschi).
 
 **Für Fortgeschrittene**
 
-- **„Er wickelt sich um“** (jiznof, יִצְנֹף): Qal von „wickeln“. *Miznefet* kommt von derselben Wurzel, also „mit einem Wickel wickelt er sich“. Das Verb steht nur hier und zweimal in Jesaja 22,18. Raschi folgt Onkelos: Er setzt den Kopfbund auf.
-- **Übersetzungen:** „Umwinden“: Hirsch, Buber-Rosenzweig. „Aufsetzen“ oder „tragen“: Targum Onkelos, Hoffmann, NJPS.
-- **Erst baden, dann anziehen** (we-rachaz … u-lewescham, וְרָחַץ … וּלְבֵשָׁם): Der Vers nennt das Anziehen zuerst und das Bad danach. Das letzte Verb stellt die Folge klar: „und *dann erst* zieht er sie an“ (Joüon S. 360). „Sie“ steckt in der Endung -am.
+- **„Er wickelt sich um“** (jiznof, יִצְנֹף): *Miznefet* kommt von derselben Wurzel, also „mit einem Wickel wickelt er sich“. Das Verb steht nur hier und zweimal in Jesaja 22,18. Hirsch und Buber-Rosenzweig bleiben beim „Umwinden“. Targum Onkelos, Raschi und Hoffmann sagen „aufsetzen“.
+- **Erst baden, dann anziehen** (we-rachaz … u-lewescham, וְרָחַץ … וּלְבֵשָׁם): Der Vers nennt das Anziehen zuerst und das Bad danach. Das letzte Verb stellt die Folge klar: „und *dann erst* zieht er sie an“ (Joüon S. 360).
 
 **Für Profis**
 
@@ -88,8 +87,7 @@ Schlagworte: Kleidung · Reihenfolge · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Bringt er den Stier schon dar?** (we-hikriw, וְהִקְרִיב) Das Verb heißt „nahe bringen“ und „opfern“. Geschlachtet wird erst in Vers 11. Hier führt Aharon das Tier also nur heran (Raschbam: in den Vorhof). Schwierig ist dann „und er schafft Sühne“ (we-chipper, וְכִפֶּר). Raschi versteht das Bekenntnis der Schuld über dem Stier. Ibn Esra liest es als Vorausblick: Damit *wird* er sühnen, nachdem er ihn geschlachtet hat. **Davon hängt ab, ob das Wort eine Handlung an dieser Stelle nennt oder den Zweck des Ganzen.**
-- **Übersetzungen:** „Heranbringen“: Hirsch, Hoffmann. „Opfern, *um* Sühne zu schaffen“: NJPS.
+- **Bringt er den Stier schon dar?** (we-hikriw, וְהִקְרִיב) Das Verb heißt „nahe bringen“ und „opfern“. Geschlachtet wird erst in Vers 11. Hier führt Aharon das Tier also nur heran (Raschbam, Hirsch, Hoffmann). Schwierig ist dann „und er schafft Sühne“ (we-chipper, וְכִפֶּר). Raschi versteht das Bekenntnis der Schuld über dem Stier. Ibn Esra liest es als Vorausblick: Damit *wird* er sühnen. Ähnlich die NJPS: opfern, *um* Sühne zu schaffen. **Davon hängt ab, ob das Wort eine Handlung an dieser Stelle nennt oder den Zweck des Ganzen.**
 - **„Sein Haus“** (beto, בֵּיתוֹ): Hoffmann versteht hier die Familie, in Vers 11 alle Priester. Milgrom denkt beide Male an alle Priester.
 
 Schlagworte: Sühne · Wortbedeutung
@@ -98,17 +96,17 @@ Schlagworte: Sühne · Wortbedeutung
 
 **Für Anfänger**
 
-- **„Er stellt auf“** (we-he'emid, וְהֶעֱמִיד): Hifil von „stehen“ (עמד), „er lässt stehen“. In Vers 10 kommt das Passiv dazu.
+- **„Er stellt auf“** (we-he'emid, וְהֶעֱמִיד): Wörtlich „er lässt stehen“. In dem Wort steckt „stehen“ (עמד). In Vers 10 kehrt es wieder: „er wird hingestellt“.
 
 **Für Fortgeschrittene**
 
-- **„Vor dem EWIGEN, am Eingang“** (lifne … petach, לִפְנֵי … פֶּתַח): Zwei Ortsangaben ohne „und“. Die zweite erklärt die erste. Beide Böcke stehen gleich da, noch ohne Unterschied. „Am“ steht nicht im Text (siehe 3,2).
+- **„Vor dem EWIGEN, am Eingang“** (lifne … petach, לִפְנֵי … פֶּתַח): Zwei Ortsangaben ohne „und“. Die zweite erklärt die erste. „Am“ steht nicht im Text (siehe 3,2).
 
 ## Levitikus 16,8
 
 **Für Anfänger**
 
-- **„Lose“** (goralot, גּוֹרָלוֹת): *Goral* ist das Los. Gemeint sind Steine, die man wirft, um etwas zu entscheiden (HALOT). Luzzatto vergleicht ein arabisches Wort für „Stein“.
+- **„Lose“** (goralot, גּוֹרָלוֹת): Gemeint sind Steine, die man wirft, um etwas zu entscheiden. Luzzatto vergleicht ein arabisches Wort für „Stein“.
 - **„Ein Los … und ein Los“** (goral echad … we-goral echad, גּוֹרָל אֶחָד … וְגוֹרָל אֶחָד): So sagt das Hebräische „das eine … das andere“.
 
 **Für Fortgeschrittene**
@@ -143,21 +141,19 @@ Schlagworte: Seltene Wörter · Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er macht ihn zum Sündopfer“** (we-asahu chattat, וְעָשָׂהוּ חַטָּאת): Das Verb „machen“ hat zwei Ergänzungen, „ihn“ und „Sündopfer“. Raschi: Aharon *nennt* ihn so und spricht die Worte „dem EWIGEN ein Sündopfer“. Ibn Esra: Er *schlachtet* ihn. Das Schlachten folgt allerdings erst in Vers 15.
-- **Übersetzungen:** „Bestimmen“: Hirsch, Hoffmann. „Machen“: Buber-Rosenzweig. „Opfern“: NJPS.
+- **„Er macht ihn zum Sündopfer“** (we-asahu chattat, וְעָשָׂהוּ חַטָּאת): Raschi: Aharon *nennt* ihn so und spricht die Worte „dem EWIGEN ein Sündopfer“. Ähnlich Hirsch und Hoffmann: Er „bestimmt“ ihn. Ibn Esra: Er *schlachtet* ihn. So versteht auch die NJPS „opfern“. Das Schlachten folgt allerdings erst in Vers 15.
 
 ## Levitikus 16,10
 
 **Für Anfänger**
 
-- **„Er wird hingestellt“** (jo'omad, יָעֳמַד): Hofal, das Passiv zu „hinstellen“ in Vers 7. Der erste Vokal ist ein kurzes *o*, kein *a*. Ibn Esra erwartet ein *u*, das vor dem Kehllaut Ajin zu *o* wird. Er vergleicht *jochoram* in Esra 10,8.
+- **„Er wird hingestellt“** (jo'omad, יָעֳמַד): Dasselbe Verb wie „er stellt auf“ in Vers 7, jetzt vom Bock her gesehen. Der erste Vokal ist ein kurzes *o*, kein *a*.
 - **„In die Wüste“** (ha-midbara, הַמִּדְבָּרָה): Mit der Richtungsendung (siehe Karte „Die Richtungsendung -a“).
 
 **Für Fortgeschrittene**
 
-- **„*Lebend*“** (chai, חַי): Ein Adjektiv ohne Artikel, das den Zustand nennt: „als lebender“. Raschi hört eine Grenze mit: lebend nur so lange, bis man ihn wegschickt. Raschbam liest anders: Er wird lebend in die Berge der Wüste geschickt, wie der Vogel in 14,7 auf das freie Feld.
-- **„Für ihn“, „über ihm“ oder „durch ihn“?** (le-chapper alaw, לְכַפֵּר עָלָיו) Bei Menschen heißt *kipper al* „Sühne schaffen *für*“. Der Bock braucht aber selbst keine Sühne. Raschi versteht das Bekenntnis *über* ihm in Vers 21. Ibn Esra liest „ihn wegzuschicken“ als Erklärung: Eben darin besteht die Sühne. Dazu passt, dass die zwei Infinitive ohne „und“ nebeneinander stehen.
-- **Übersetzungen:** „*Über* ihm“, „*auf* ihm“: Hirsch, Hoffmann, Buber-Rosenzweig. „*Mit* ihm“: NJPS.
+- **„*Lebend*“** (chai, חַי): Raschi hört eine Grenze mit: lebend nur so lange, bis man ihn wegschickt. Raschbam liest anders: Er wird lebend in die Berge der Wüste geschickt, wie der Vogel in 14,7 auf das freie Feld.
+- **„Für ihn“, „über ihm“ oder „durch ihn“?** (le-chapper alaw, לְכַפֵּר עָלָיו) Bei Menschen heißt *kipper al* „Sühne schaffen *für*“. Der Bock braucht aber selbst keine Sühne. Raschi versteht das Bekenntnis *über* ihm in Vers 21. „Über“ oder „auf“ sagen auch Hirsch und Hoffmann. Ibn Esra liest „ihn wegzuschicken“ als Erklärung: Eben darin besteht die Sühne. Dazu passt die NJPS: „*mit* ihm“.
 
 **Für Profis**
 
@@ -182,14 +178,13 @@ Schlagworte: Passiv · Sühne · Textvarianten
 
 **Für Anfänger**
 
-- **„Die Pfanne voll“** (melo ha-machta, מְלֹא־הַמַּחְתָּה): *Melo* ist ein Nomen, „die Füllung, das, was hineingeht“. Wörtlich: „die Füllung der Pfanne an Feuerkohlen“. Dieselbe Bauweise folgt bei den Händen.
-- **„Seine beiden hohlen Hände“** (chofnaw, חָפְנָיו): Dual, die Form für Paare. *Chofen* ist die Hand, die man zum Schöpfen wölbt. So nehmen Mosche und Aharon in Exodus 9,8 den Ruß.
+- **„Die Pfanne voll“** (melo ha-machta, מְלֹא־הַמַּחְתָּה): Wörtlich „die Füllung der Pfanne“, also so viel, wie hineingeht. Ebenso heißt es danach bei den Händen.
+- **„Seine beiden hohlen Hände“** (chofnaw, חָפְנָיו): *Chofen* ist die Hand, die man zum Schöpfen wölbt. So nehmen Mosche und Aharon in Exodus 9,8 den Ruß.
 
 **Für Fortgeschrittene**
 
-- **„Fein“** (dakka, דַּקָּה): Das Adjektiv ist weiblich und Einzahl. Es gehört also zu „Räucherwerk“ (ketoret, קְטֹרֶת), nicht zu „Spezereien“ (sammim, סַמִּים). Die Wurzel דקק heißt „zerkleinern“. Raschi fragt, wozu das Wort hier steht. Fein zerstoßen ist das Räucherwerk nach Exodus 30,36 ja immer. Seine Antwort: hier „das Feinste vom Feinen“, denn man zerstieß es am Vortag noch einmal.
-- **„Vom Altar, von vor dem EWIGEN“** (me-al … mil-lifne, מֵעַל … מִלִּפְנֵי): Beide Wörter bestehen aus mehreren Präpositionen, „von auf“ und „von vor“. Raschi versteht den äußeren Altar, und zwar die Seite, die zum Zelt hin liegt.
-- **Übersetzungen:** Der *Altar* steht vor dem EWIGEN: Hoffmann, NJPS. Von der *Seite*, die Gott zugewandt ist: Hirsch, ähnlich Buber-Rosenzweig.
+- **„Fein“** (dakka, דַּקָּה): Das Adjektiv gehört zu „Räucherwerk“ (ketoret, קְטֹרֶת), nicht zu „Spezereien“ (sammim, סַמִּים). Raschi fragt, wozu es hier steht. Fein zerstoßen ist das Räucherwerk nach Exodus 30,36 ja immer. Seine Antwort: hier „das Feinste vom Feinen“, denn man zerstieß es am Vortag noch einmal.
+- **„Vom Altar, von vor dem EWIGEN“** (me-al … mil-lifne, מֵעַל … מִלִּפְנֵי): Raschi versteht den äußeren Altar. Steht nun der *Altar* vor dem EWIGEN? So Hoffmann und die NJPS. Oder nimmt Aharon die Kohlen von der *Seite*, die Gott zugewandt ist, also zum Zelt hin? So Raschi und Hirsch, ähnlich Buber-Rosenzweig.
 
 Schlagworte: Seltene Wörter · Präpositionen
 
@@ -197,24 +192,24 @@ Schlagworte: Seltene Wörter · Präpositionen
 
 **Für Anfänger**
 
-- **„Sie bedeckt“** (we-chissa, וְכִסָּה): Piel von כסה. Subjekt ist die Wolke (*anan*, männlich). Mit demselben Verb bedeckt die Wolke in Exodus 40,34 das Zelt.
+- **„Sie bedeckt“** (we-chissa, וְכִסָּה): Gemeint ist die Wolke des Räucherwerks. Mit demselben Verb bedeckt die Wolke in Exodus 40,34 das Zelt.
 - **„Das Zeugnis“** (ha-edut, הָעֵדוּת): Die Tafeln, die in der Lade liegen. Darum liegt die Kapporet „auf dem Zeugnis“.
 
 **Für Fortgeschrittene**
 
-- **„Damit er nicht stirbt“** (we-lo jamut, וְלֹא יָמוּת): Wörtlich nur „und er stirbt nicht“. Nach einem Gebot drückt dieses „und“ oft das Ziel aus. So verstehen es Hirsch, Hoffmann und die NJPS. Dieselben Worte stehen in Vers 2.
+- **„Damit er nicht stirbt“** (we-lo jamut, וְלֹא יָמוּת): Wörtlich nur „und er stirbt nicht“. Nach einem Gebot drückt dieses „und“ oft das Ziel aus. Dieselben Worte stehen in Vers 2.
 
 ## Levitikus 16,14
 
 **Für Anfänger**
 
-- **„Er spritzt“** (we-hissa, וְהִזָּה): Hifil von נזה. So heißt das Spritzen mit dem Finger. Das Ausschütten aus dem Gefäß heißt *sarak* (siehe 1,5).
+- **„Er spritzt“** (we-hissa, וְהִזָּה): So heißt das Spritzen mit dem Finger. Das Ausschütten aus dem Gefäß heißt *sarak* (siehe 1,5).
 - **„Siebenmal“** (schewa pe'amim, שֶׁבַע פְּעָמִים): *Pa'am* heißt eigentlich „Tritt“, dann „Mal“.
 
 **Für Fortgeschrittene**
 
-- **„Auf die Vorderseite“** (al pene, עַל־פְּנֵי) **und „vor“** (li-fne, לִפְנֵי): Beide Ausdrücke enthalten *panim*, „Gesicht“. Der erste nennt die Fläche, der zweite den Boden davor. „Nach Osten“ (kedma, קֵדְמָה) bestimmt die Seite: Der Eingang liegt im Osten, also trifft es die Kante, die dem Priester zugewandt ist.
-- **Wie oft oben?** (we-hissa … jasse, וְהִזָּה … יַזֶּה) „Siebenmal“ steht nur beim zweiten Verb. Raschi schließt daraus: oben einmal, unten siebenmal. Milgrom stimmt zu: Sonst wäre das zweite „er spritzt“ überflüssig. Der Vers ist über Kreuz gebaut: spritzen, Kapporet, Kapporet, spritzen (Olam ha-Tanach).
+- **„Auf die Vorderseite“** (al pene, עַל־פְּנֵי) **und „vor“** (li-fne, לִפְנֵי): Beide Ausdrücke enthalten *panim*, „Gesicht“. Der erste nennt die Fläche, der zweite den Boden davor. „Nach Osten“ (kedma, קֵדְמָה) bestimmt die Seite. Der Eingang liegt im Osten, also trifft es die Kante, die dem Priester zugewandt ist.
+- **Wie oft oben?** (we-hissa … jasse, וְהִזָּה … יַזֶּה) „Siebenmal“ steht nur beim zweiten Verb. Raschi schließt daraus: oben einmal, unten siebenmal. Milgrom stimmt zu: Sonst wäre das zweite „er spritzt“ überflüssig.
 
 **Für Profis**
 
@@ -229,11 +224,11 @@ Schlagworte: Zahlen · Wortstellung · Textvarianten
 
 **Für Anfänger**
 
-- **„Hinter den Vorhang“** (el mi-bet la-parochet, אֶל־מִבֵּית לַפָּרֹכֶת): „Hin zu innerhalb des Vorhangs“. *Mi-bet la-* ist ein fester Ausdruck, vor den noch *el*, „zu“, tritt.
+- **„Hinter den Vorhang“** (el mi-bet la-parochet, אֶל־מִבֵּית לַפָּרֹכֶת): Wörtlich „hin zu innerhalb des Vorhangs“, siehe Vers 2.
 
 **Für Fortgeschrittene**
 
-- **„Er tut *mit* seinem Blut“** (we-asa et damo, וְעָשָׂה אֶת־דָּמוֹ): „Machen“ steht zuerst mit *et*, „mit dem Blut verfahren“. Danach steht es mit *le-*: „wie er es *dem* Blut des Stiers tat“ (le-dam, לְדַם). Der Sinn ist gleich. „Wie er tat“ holt nach, was hier fehlt: Raschi versteht wieder einmal oben, siebenmal unten.
+- **„Er tut *mit* seinem Blut“** (we-asa et damo, וְעָשָׂה אֶת־דָּמוֹ): „Wie er es dem Blut des Stiers tat“ holt nach, was hier fehlt: Raschi versteht wieder einmal oben, siebenmal unten.
 
 **Für Profis**
 
@@ -248,13 +243,15 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Von den Unreinheiten“** (mi-tum'ot, מִטֻּמְאֹת): Mehrzahl von *tum'a*. *Min* heißt „von … weg“: Das Heiligtum wird davon befreit.
+- **„Von den Unreinheiten“** (mi-tum'ot, מִטֻּמְאֹת): Das *mi-* heißt „von … weg“: Das Heiligtum wird davon befreit.
 - **„Ihre Vergehen“** (pisch'ehem, פִּשְׁעֵיהֶם): *Pescha* ist ein starkes Wort. Milgrom erklärt es aus der Politik: der Aufstand eines Untergebenen gegen seinen Herrn.
 
 **Für Fortgeschrittene**
 
-- **„Das wohnt“ oder „dessen, der wohnt“?** (ha-schochen, הַשֹּׁכֵן) Das Partizip mit Artikel steht direkt hinter „Zelt der Begegnung“ und passt zu *ohel*, „Zelt“. Dann wohnt das *Zelt* unter ihnen. So auch HALOT. Raschi hört Gott selbst: Obwohl sie unrein sind, ist die *Schechina* bei ihnen. Dieses Wort für Gottes Gegenwart kommt von derselben Wurzel. Auch in Numeri 5,3 heißt es von Gott, dass er in ihrer Mitte wohnt, und auch dort geht es um Unreinheit. **Davon hängt ab, ob der Vers sagt, wo das Zelt steht, oder wer trotz allem bleibt.**
-- **Übersetzungen:** Das *Zelt*: Hirsch, Hoffmann, NJPS. *Gott*: Buber-Rosenzweig („des, der einwohnt“).
+- **„Das wohnt“ oder „dessen, der wohnt“?** (ha-schochen, הַשֹּׁכֵן)
+  - *Das Zelt* wohnt unter ihnen: Das Wort steht direkt hinter „Zelt der Begegnung“. So HALOT, Hirsch, Hoffmann und die NJPS.
+  - *Gott:* So Buber-Rosenzweig. Raschi: Obwohl sie unrein sind, ist die *Schechina* bei ihnen. Dieses Wort für Gottes Gegenwart kommt von derselben Wurzel. Auch in Numeri 5,3 wohnt Gott in ihrer Mitte, und auch dort geht es um Unreinheit.
+  - **Davon hängt ab, ob der Vers sagt, wo das Zelt steht, oder wer trotz allem bleibt.**
 - **„Sühne schaffen über“ einem Raum?** (we-chipper al, וְכִפֶּר עַל) Milgrom geht beim Sündopfer von „abwischen“ aus: Das Blut nimmt die Unreinheit fort. Hoffmann bleibt bei „bedecken“, siehe 1,4. Ibn Esra denkt an *kofer*, „Lösegeld“: Das Blut bewahrt den Ort vor dem Verderben.
 - **„Bei allen ihren Sünden“** (le-chol chattotam, לְכָל־חַטֹּאתָם): *Le-* heißt hier „was … betrifft“. Raschi versteht *chattat* genau: Sünden aus Versehen.
 
@@ -265,13 +262,11 @@ Schlagworte: Bild von Gott · Sühne
 **Für Anfänger**
 
 - **„Kein Mensch“** (kol adam lo, כָל־אָדָם לֹא): Wörtlich „jeder Mensch nicht“. Zusammen mit „nicht“ wird „jeder“ zu „kein“, wie in 3,17.
-- **„Wenn er hineingeht … bis er herauskommt“** (be-wo'o … ad zeto, בְּבֹאוֹ … עַד־צֵאתוֹ): Zwei Infinitive mit der Endung „sein“: „bei seinem Kommen … bis zu seinem Herausgehen“ (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“).
+- **„Wenn er hineingeht … bis er herauskommt“** (be-wo'o … ad zeto, בְּבֹאוֹ … עַד־צֵאתוֹ): Wörtlich „bei seinem Kommen … bis zu seinem Herausgehen“. Das „sein“ steckt beide Male in der Endung *-o* (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“).
 
 **Für Fortgeschrittene**
 
-- **Wohin gehört „und er schafft Sühne“?** (we-chipper, וְכִפֶּר) Die Akzente setzen davor die große Pause. Dann beginnt ein neuer Satz. Man kann ihn aber auch an „bis“ anschließen oder schon als Einleitung zu Vers 18 lesen.
-- **Übersetzungen:** Neuer Satz: Hoffmann, Buber-Rosenzweig. Noch abhängig von „bis“: Hirsch. Einleitung zu Vers 18: NJPS („wenn er … hat“).
-- **„Für *sich*“** (ba'ado, בַּעֲדוֹ): Das Hebräische hat kein eigenes „sich“. Die Endung „ihn“ kann auf das Subjekt zurückweisen (Joüon S. 511).
+- **Wohin gehört „und er schafft Sühne“?** (we-chipper, וְכִפֶּר) Die Akzente setzen davor die große Pause, dann beginnt ein neuer Satz. So Hoffmann und Buber-Rosenzweig. Hirsch schließt es noch an „bis“ an. Die NJPS liest es als Einleitung zu Vers 18: „wenn er … hat“.
 
 Schlagworte: Satzbau · Verneinung
 
@@ -284,7 +279,7 @@ Schlagworte: Satzbau · Verneinung
 **Für Fortgeschrittene**
 
 - **Welcher Altar?** (we-jaza el ha-misbeach, וְיָצָא אֶל־הַמִּזְבֵּחַ) „Er geht hinaus“: Ibn Esra und Milgrom schließen daraus auf den großen Altar im Vorhof. Raschi, Luzzatto und Hoffmann verstehen den goldenen Altar *im* Zelt, wie in Exodus 30,10. Raschi erklärt das Verb so: Beim Spritzen gegen den Vorhang stand Aharon auf der inneren Seite des Altars, jetzt tritt er auf die äußere. **Davon hängt ab, ob „hinaus“ das Zelt meint oder nur den innersten Teil.**
-- **„Er schafft Sühne … und er nimmt“** (we-chipper … we-lakach, וְכִפֶּר … וְלָקַח): Das zweite Verb erklärt das erste. Raschi fragt: „Worin besteht seine Sühne?“ Antwort: Er nimmt vom Blut. Hirsch und Hoffmann fügen darum „nämlich“ ein.
+- **„Er schafft Sühne … und er nimmt“** (we-chipper … we-lakach, וְכִפֶּר … וְלָקַח): Das zweite Verb erklärt das erste. Raschi fragt: „Worin besteht seine Sühne?“ Antwort: Er nimmt vom Blut.
 
 Schlagworte: Wortbedeutung · Satzbau
 
@@ -292,22 +287,22 @@ Schlagworte: Wortbedeutung · Satzbau
 
 **Für Anfänger**
 
-- **„Er reinigt ihn und heiligt ihn“** (we-tiharo we-kiddescho, וְטִהֲרוֹ וְקִדְּשׁוֹ): Zweimal Piel mit der Endung „ihn“. Der Piel macht hier aus einer Eigenschaft eine Handlung: „rein *machen*“, „heilig *machen*“.
+- **„Er reinigt ihn und heiligt ihn“** (we-tiharo we-kiddescho, וְטִהֲרוֹ וְקִדְּשׁוֹ): Wörtlich „er macht ihn rein und macht ihn heilig“. Das „ihn“ steckt beide Male in der Endung *-o* und meint den Altar.
 
 **Für Fortgeschrittene**
 
 - **Warum zwei Verben?** (we-tiharo we-kiddescho, וְטִהֲרוֹ וְקִדְּשׁוֹ) Raschi verteilt sie auf die Zeit: rein von dem, was war, heilig für das, was kommt. Milgrom verteilt sie auf die Handlungen: Das Bestreichen in Vers 18 reinigt, das Spritzen weiht neu.
-- **„Heiligen *von*“** (mi-tum'ot, מִטֻּמְאֹת): Zu „reinigen“ passt „von“ gut, zu „heiligen“ weniger. Gemeint ist: Er macht ihn wieder heilig, indem er ihn von der Unreinheit löst. Die NJPS stellt um und verbindet „von“ nur mit „reinigen“.
+- **„Heiligen *von*“** (mi-tum'ot, מִטֻּמְאֹת): Zu „reinigen“ passt „von“ gut, zu „heiligen“ weniger. Gemeint ist: Er macht ihn wieder heilig, indem er ihn von der Unreinheit löst.
 
 ## Levitikus 16,20
 
 **Für Anfänger**
 
-- **„Er ist fertig mit Sühnen“** (we-chilla mi-kapper, וְכִלָּה מִכַּפֵּר): „Vollenden“ (Piel von כלה) mit *min*, „von“, und Infinitiv. Man hört „von etwas“ auf. So hört Mosche in Exodus 34,33 auf zu reden.
+- **„Er ist fertig mit Sühnen“** (we-chilla mi-kapper, וְכִלָּה מִכַּפֵּר): Wörtlich „er vollendet *von* sühnen“. So hört Mosche in Exodus 34,33 auf zu reden.
 
 **Für Fortgeschrittene**
 
-- **„Er sühnt *das Heiligtum*“** (kapper et ha-kodesch, כַּפֵּר אֶת־הַקֹּדֶשׁ): In den Versen 16 und 18 stand *al*, „über, für“. Hier ist das Heiligtum direktes Objekt, mit *et*. So steht es in Levitikus nur noch in Vers 33. Das Verb nähert sich damit „reinigen“, so auch die NJPS. Buber-Rosenzweig bleibt beim „Bedecken“.
+- **„Er sühnt *das Heiligtum*“** (kapper et ha-kodesch, כַּפֵּר אֶת־הַקֹּדֶשׁ): In den Versen 16 und 18 stand *al*, „über, für“. Hier ist das Heiligtum direktes Objekt, mit *et*. So steht es in Levitikus nur noch in Vers 33. Das Verb nähert sich damit „reinigen“, so auch die NJPS.
 
 Schlagworte: Sühne · Präpositionen
 
@@ -315,13 +310,15 @@ Schlagworte: Sühne · Präpositionen
 
 **Für Anfänger**
 
-- **„Er bekennt“** (we-hitwadda, וְהִתְוַדָּה): Hitpael von ידה. Der Hifil derselben Wurzel heißt „danken, preisen“. Verwandt ist *Widduj*, das Sündenbekenntnis.
+- **„Er bekennt“** (we-hitwadda, וְהִתְוַדָּה): Von derselben Wurzel wie „danken, preisen“ (ידה). Verwandt ist *Widduj*, das Sündenbekenntnis.
 - **„Seine beiden Hände“** (schete jadaw, שְׁתֵּי יָדָיו): Geschrieben steht ידו, wie „seine Hand“. Gelesen wird „seine Hände“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“). „Beide“ lässt keinen Zweifel. In 1,4 steht nur „seine Hand“.
 
 **Für Fortgeschrittene**
 
-- **„Ein Mann, der bereitsteht“** (isch itti, אִישׁ עִתִּי): *Itti* steht nur hier. Es kommt von *et*, „Zeit“, mit der Endung -i, die Zugehörigkeit ausdrückt. Ibn Esra vergleicht *penimi*, „der innere“. Was heißt dann „der Zeitliche“? Raschi: seit gestern dafür bereit. Luzzatto stützt das: Auch *mesumman*, „bereitgestellt“, kommt von *seman*, „Zeit“. Ibn Esra lässt noch eine zweite Möglichkeit zu: einer, der *jedes Mal* geht. Raschbam verbindet das mit der Sache: ein Mann, der die Wege der Wüste kennt. Die Deutung „weise“ lehnt Ibn Esra ab. **Davon hängt ab, ob das Wort die Bestellung für diesen Tag meint oder die Erfahrung.**
-- **Übersetzungen:** „Bestimmt“, „bereit“: Targum Onkelos, Hirsch, Hoffmann, Buber-Rosenzweig, NJPS.
+- **„Ein Mann, der bereitsteht“** (isch itti, אִישׁ עִתִּי): *Itti* steht nur hier. Es kommt von *et*, „Zeit“, mit der Endung -i, die Zugehörigkeit ausdrückt. Was heißt „der Zeitliche“?
+  - *Seit gestern bestellt:* Raschi, so auch die Übersetzungen („bestimmt“, „bereit“). Luzzatto stützt das: Auch *mesumman*, „bereitgestellt“, kommt von *seman*, „Zeit“.
+  - *Einer, der jedes Mal geht:* Das lässt Ibn Esra ebenfalls zu. Raschbam verbindet es mit der Sache: ein Mann, der die Wege der Wüste kennt.
+  - **Davon hängt ab, ob das Wort die Bestellung für diesen Tag meint oder die Erfahrung.**
 - **Drei Wörter für Schuld:** *Awon* (עֲוֺנֹת) verstehen die Weisen als bewusstes Vergehen, *pescha* (פִּשְׁעֵיהֶם) als Auflehnung, *chattat* (חַטֹּאתָם) als Versehen (Hoffmann). In Vers 16 stand statt *awon* „Unreinheit“. Milgrom folgert: Das Blut reinigt das Heiligtum, der Bock trägt die Schuld selbst fort.
 
 Schlagworte: Seltene Wörter · Wortbedeutung
@@ -334,9 +331,13 @@ Schlagworte: Seltene Wörter · Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **„Abgeschnittenes Land“** (erez gesera, אֶרֶץ גְּזֵרָה): *Gesera* steht in dieser Bedeutung nur hier. Es kommt von „schneiden“ (גזר). Abgeschnitten *wovon*? Raschi denkt zu Vers 8 an einen schroffen Felsen. Raschbam: von allem Guten, ein dürres Land ohne Ertrag. Ebenso HALOT, das ein arabisches Wort für unfruchtbaren Boden vergleicht. Hoffmann und Milgrom: von den Menschen. Olam ha-Tanach hört den Tod mit, denn in Klagelieder 3,54 heißt „ich bin abgeschnitten“: „ich bin verloren“. **Davon hängt ab, ob das Wort die Form des Geländes beschreibt oder seine Einsamkeit.**
-- **Übersetzungen:** *Steil*: Hirsch. *Unbewohnt* oder *unzugänglich*: Targum Onkelos, NJPS. „Abgeschieden“: Buber-Rosenzweig.
-- **„*In* der Wüste“** (ba-midbar, בַּמִּדְבָּר): In Vers 21 stand „in die Wüste *hin*“, hier steht *be-*, „in“. Das passt zu „freilassen“, der zweiten Bedeutung des Piel von „schicken“ (we-schillach, וְשִׁלַּח): Dort angekommen, lässt man ihn laufen.
+- **„Abgeschnittenes Land“** (erez gesera, אֶרֶץ גְּזֵרָה): *Gesera* steht in dieser Bedeutung nur hier. Es kommt von „schneiden“ (גזר). Abgeschnitten *wovon*?
+  - *Steil:* Raschi denkt zu Vers 8 an einen schroffen Felsen. So auch Hirsch.
+  - *Von allem Guten:* ein dürres Land ohne Ertrag. So Raschbam und HALOT, das ein arabisches Wort für unfruchtbaren Boden vergleicht.
+  - *Von den Menschen:* Targum Onkelos, Hoffmann, Milgrom, ähnlich NJPS („unzugänglich“).
+  - *Vom Leben:* Olam ha-Tanach hört den Tod mit, denn in Klagelieder 3,54 heißt „ich bin abgeschnitten“: „ich bin verloren“.
+  - **Davon hängt ab, ob das Wort die Form des Geländes beschreibt oder seine Einsamkeit.**
+- **„*In* der Wüste“** (ba-midbar, בַּמִּדְבָּר): In Vers 21 stand „in die Wüste *hin*“, hier „in“. Das passt zu „freilassen“, der zweiten Bedeutung von „schicken“ (we-schillach, וְשִׁלַּח): Dort angekommen, lässt man ihn laufen.
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
 
@@ -345,12 +346,11 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Er zieht aus“** (u-faschat, וּפָשַׁט): Das Gegenwort zu „anziehen“ (lawasch, לָבַשׁ). Beide stehen hier in einem Vers.
-- **„Er legt sie dort hin“** (we-hinnicham scham, וְהִנִּיחָם שָׁם): Von „ruhen“ (נוח). Der Hifil mit verdoppeltem n heißt „hinlegen, liegen lassen“.
+- **„Er legt sie dort hin“** (we-hinnicham scham, וְהִנִּיחָם שָׁם): In dem Wort steckt „ruhen“ (נוח). Er lässt die Kleider dort liegen.
 
 **Für Fortgeschrittene**
 
-- **„Die er angezogen *hatte*“** (ascher lawasch, אֲשֶׁר לָבַשׁ): *Lawasch* kann einen Zustand nennen, „bekleidet sein“, oder eine Handlung, „anziehen“. Hier zeigt „als er hineinging“, dass die Handlung gemeint ist (Waltke S. 367, Merwe S. 76).
-- **Wozu geht er noch einmal hinein?** (u-wa Aharon, וּבָא אַהֲרֹן) Der Vers sagt nur, dass er sich dort umzieht. Raschi folgt den Weisen: Er holt Schale und Pfanne heraus. Der Vers stehe nicht an seinem Platz in der Zeitfolge. Hirsch verdeutlicht mit „*noch einmal*“.
+- **Wozu geht er noch einmal hinein?** (u-wa Aharon, וּבָא אַהֲרֹן) Der Vers sagt nur, dass er sich dort umzieht. Raschi folgt den Weisen: Er holt Schale und Pfanne heraus. Der Vers stehe nicht an seinem Platz in der Zeitfolge.
 
 Schlagworte: Kleidung · Reihenfolge
 
@@ -358,7 +358,7 @@ Schlagworte: Kleidung · Reihenfolge
 
 **Für Anfänger**
 
-- **„An heiligem Ort“** (be-makom kadosch, בְּמָקוֹם קָדוֹשׁ): Ohne Artikel, also „an *einem* heiligen Ort“. Raschi und Ibn Esra verstehen eine Stelle im Bereich des Vorhofs.
+- **„An heiligem Ort“** (be-makom kadosch, בְּמָקוֹם קָדוֹשׁ): Also „an *einem* heiligen Ort“. Raschi und Ibn Esra verstehen eine Stelle im Bereich des Vorhofs.
 - **„Er macht sein Ganzopfer“** (we-asa et olato, וְעָשָׂה אֶת־עֹלָתוֹ): „Machen“ heißt bei Opfern „darbringen“. Gemeint ist der Widder aus Vers 3.
 
 **Für Fortgeschrittene**
@@ -369,33 +369,33 @@ Schlagworte: Kleidung · Reihenfolge
 
 **Für Anfänger**
 
-- **„Zum Altar“** (ha-misbecha, הַמִּזְבֵּחָה): „Altar“ mit der Richtungsendung, wie in 1,9. Die Masora zählt diese Form 32-mal (Vatikan, hebr. Hs. 14). „In Rauch aufgehen lassen“ ist ebenfalls in 1,9 erklärt.
+- **„Zum Altar“** (ha-misbecha, הַמִּזְבֵּחָה): „Altar“ mit der Richtungsendung *-a*, wie in 1,9. Dort ist auch „in Rauch aufgehen lassen“ erklärt.
 
 **Für Fortgeschrittene**
 
-- **„*Das* Sündopfer“: eines oder zwei?** (ha-chattat, הַחַטָּאת) Das Wort steht in der Einzahl. Raschi und Ibn Esra verstehen Stier *und* Bock. Luzzatto kennt eine Raschi-Handschrift, die dafür das Targum anführt. Targum Onkelos hat tatsächlich die Mehrzahl. Die Einzahl nennt also die Art des Opfers.
+- **„*Das* Sündopfer“: eines oder zwei?** (ha-chattat, הַחַטָּאת) Das Wort steht in der Einzahl. Raschi und Ibn Esra verstehen Stier *und* Bock. Targum Onkelos hat tatsächlich die Mehrzahl. Die Einzahl nennt also die Art des Opfers.
 
 ## Levitikus 16,26
 
 **Für Anfänger**
 
-- **„Wer fortschickt“** (we-ha-meschalleach, וְהַמְשַׁלֵּחַ): Partizip Piel mit Artikel, „der Fortschickende“. Im Deutschen passt „wer …“. Es ist der Mann aus Vers 21.
+- **„Wer fortschickt“** (we-ha-meschalleach, וְהַמְשַׁלֵּחַ): Wörtlich „der Fortschickende“. Es ist der Mann aus Vers 21.
 - **„Er wäscht … er badet“** (jechabbes … we-rachaz, יְכַבֵּס … וְרָחַץ): *Kibbes* sagt man von Kleidern, *rachaz* vom Körper.
 
 **Für Fortgeschrittene**
 
-- **„Und danach *darf* er kommen“** (we-achare chen jawo, וְאַחֲרֵי־כֵן יָבוֹא): Die Form *jawo* kann „er kommt“, „er soll“ und „er darf“ heißen. Hier erlaubt sie. So Hoffmann, Buber-Rosenzweig und die NJPS. Ibn Esra bemerkt, was fehlt: „unrein bis zum Abend“. Das Bad allein genügt.
+- **„Und danach *darf* er kommen“** (we-achare chen jawo, וְאַחֲרֵי־כֵן יָבוֹא): Die Form *jawo* kann „er kommt“, „er soll“ und „er darf“ heißen. Hier erlaubt sie. Ibn Esra bemerkt, was fehlt: „unrein bis zum Abend“. Das Bad allein genügt.
 
 ## Levitikus 16,27
 
 **Für Anfänger**
 
-- **„Ihr Mageninhalt“** (pirscham, פִּרְשָׁם): *Peresch* ist der unverdaute Inhalt des Magens. Hoffmann sagt „Mist“. Das Wort steht siebenmal im Tanach, meist bei Opfertieren.
+- **„Ihr Mageninhalt“** (pirscham, פִּרְשָׁם): *Peresch* ist der unverdaute Inhalt des Magens. Das Wort steht siebenmal im Tanach, meist bei Opfertieren.
 
 **Für Fortgeschrittene**
 
-- **Passiv mit Objektzeichen** (huwa et damam, הוּבָא אֶת־דָּמָם): „Es wurde gebracht *ihr Blut*“. „Blut“ ist im Deutschen Subjekt, hat aber im Hebräischen das Zeichen *et*, das sonst vor dem Objekt steht. Der Satz denkt noch an den, der das Blut brachte. Genauso gebaut ist 10,18.
-- **Wer bringt hinaus?** (jozi, יוֹצִיא … we-sarefu, וְשָׂרְפוּ) Erst steht die Einzahl, dann die Mehrzahl, beide ohne Subjekt. Beides meint „man“. So Hoffmann und Buber-Rosenzweig. Hirsch behält Aharon als Subjekt: Er „läßt … hinausbringen“. Für die NJPS sind beide Verben passiv.
+- **Passiv mit Objektzeichen** (huwa et damam, הוּבָא אֶת־דָּמָם): „Es wurde gebracht *ihr Blut*“. „Blut“ trägt das Zeichen *et*, das sonst vor dem Objekt steht. Der Satz denkt noch an den, der das Blut brachte. Genauso gebaut ist 10,18.
+- **Wer bringt hinaus?** (jozi, יוֹצִיא … we-sarefu, וְשָׂרְפוּ) Erst steht die Einzahl, dann die Mehrzahl, beide ohne Subjekt. Beides meint „man“, so Hoffmann und Buber-Rosenzweig. Hirsch behält Aharon als Subjekt: Er „läßt … hinausbringen“.
 
 Schlagworte: Passiv · Objektzeichen
 
@@ -403,24 +403,22 @@ Schlagworte: Passiv · Objektzeichen
 
 **Für Anfänger**
 
-- **„Wer sie verbrennt“** (we-ha-soref otam, וְהַשֹּׂרֵף אֹתָם): Partizip Qal mit Artikel, gebaut wie „wer fortschickt“ in Vers 26. „Sie“ meint die Teile von Stier und Bock.
-
-**Für Fortgeschrittene**
-
 - **Dieselben Worte wie in Vers 26:** Von „er wäscht“ (jechabbes, יְכַבֵּס) an stimmen beide Verse wörtlich überein. Ibn Esra überträgt auch die Folgerung: Nach dem Bad darf er sofort ins Lager. Sonst wäre der Schluss „danach darf er kommen“ unnötig.
 
 ## Levitikus 16,29
 
 **Für Anfänger**
 
-- **„Am zehnten“** (be-asor, בֶּעָשׂוֹר): *Asor* ist ein Nomen, „die Zehn“. Gemeint ist der zehnte Tag. Der siebte Monat heißt heute *Tischri*.
+- **„Am zehnten“** (be-asor, בֶּעָשׂוֹר): Gemeint ist der zehnte Tag. Der siebte Monat heißt heute *Tischri*.
 - **„Euch“** (lachem, לָכֶם): Ab hier spricht der Text das Volk an, vorher ging es um Aharon in der dritten Person.
 - **„Der Einheimische“** (ha-esrach, הָאֶזְרָח): Das Gegenwort ist der *ger* (הַגֵּר), „der Fremde, der bei euch wohnt“. „Der wohnt“ (ha-gar, הַגָּר) hat dieselbe Wurzel (גור).
 
 **Für Fortgeschrittene**
 
-- **Was heißt „eure Seelen demütigen“?** (te'annu et nafschotechem, תְּעַנּוּ אֶת־נַפְשֹׁתֵיכֶם) Piel von ענה, „niederdrücken, demütigen“. *Nefesch* ist hier nicht die Seele im Gegensatz zum Körper, sondern der ganze Mensch, auch sein Verlangen nach Essen. Ibn Esra stellt eine Regel auf: Wo dieses Verb bei *nefesch* steht, heißt es fasten. Er und Luzzatto verweisen auf Jesaja 58,10. Dort steht die „gebeugte“ *nefesch* neben dem Hungrigen. Milgrom fasst die Wendung weiter. In Psalm 35,13 stehe eigens „mit Fasten“ dabei, also gebe es auch andere Formen. Ibn Esra kennt diese Stelle, lässt sie aber nicht als Beweis gelten. **Davon hängt ab, ob der Vers nur das Fasten fordert oder jede Art von Verzicht.**
-- **Übersetzungen:** „*Darben* lassen“: Hirsch. „Sich kasteien“, „Selbstverzicht üben“: Hoffmann, NJPS. „Seelen beugen“: Buber-Rosenzweig.
+- **Was heißt „eure Seelen demütigen“?** (te'annu et nafschotechem, תְּעַנּוּ אֶת־נַפְשֹׁתֵיכֶם) Das Verb heißt „niederdrücken, demütigen“. *Nefesch* ist hier der ganze Mensch, auch sein Verlangen nach Essen.
+  - *Fasten:* Ibn Esra stellt eine Regel auf: Wo dieses Verb bei *nefesch* steht, heißt es fasten. Er und Luzzatto verweisen auf Jesaja 58,10. Dort steht die „gebeugte“ *nefesch* neben dem Hungrigen. So auch Hirsch („*darben* lassen“).
+  - *Jede Art von Verzicht:* So Milgrom, ähnlich die NJPS. In Psalm 35,13 stehe eigens „mit Fasten“ dabei, also gebe es auch andere Formen. Ibn Esra kennt diese Stelle, lässt sie aber nicht als Beweis gelten.
+  - **Davon hängt ab, ob der Vers nur das Fasten fordert oder jede Art von Verzicht.**
 - **Wer ist der „ger“?** (we-ha-ger, וְהַגֵּר) Targum Onkelos, Peschitta und Hoffmann verstehen den, der zum Judentum übergetreten ist, Milgrom den Nichtisraeliten, der im Land wohnt.
 
 Schlagworte: Wortbedeutung · Übersetzungsfrage
@@ -429,12 +427,11 @@ Schlagworte: Wortbedeutung · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ihr werdet rein“** (titharu, תִּטְהָרוּ): Qal von „rein sein“ (טהר). Das lange *a* zeigt die Pause am Versende (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Vorher steht der Piel: „euch zu reinigen“ (le-taher, לְטַהֵר).
+- **„Ihr werdet rein“** (titharu, תִּטְהָרוּ): Kurz davor steht dieselbe Wurzel: „euch zu *reinigen*“ (le-taher, לְטַהֵר). Das lange *a* zeigt die Pause am Versende (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 **Für Fortgeschrittene**
 
-- **Wer sühnt?** (jechapper, יְכַפֵּר) Das Verb steht ohne Subjekt. Ibn Esra und Luzzatto ergänzen den Priester. Man kann auch „man“ lesen. Der Sifra betont „an diesem Tag“ und schließt: Der Tag selbst sühnt, auch ohne Opfer.
-- **Übersetzungen:** „Er“: Hirsch. „Man“: Hoffmann, Buber-Rosenzweig. Passiv: NJPS.
+- **Wer sühnt?** (jechapper, יְכַפֵּר) Das Verb steht ohne Subjekt. Den Priester ergänzen Ibn Esra und Luzzatto. „Man“ sagen Hoffmann und Buber-Rosenzweig. Der Sifra betont „an diesem Tag“ und schließt: Der Tag selbst sühnt, auch ohne Opfer.
 - **Wohin gehört „von allen euren Sünden“?** (mi-kol chattotechem, מִכֹּל חַטֹּאתֵיכֶם) Die Akzente setzen die große Pause davor. Dann heißt es: „*Von allen euren Sünden* werdet ihr vor dem EWIGEN rein.“ So Hirsch, Hoffmann und Buber-Rosenzweig. Die NJPS zieht die Worte nach vorn: „euch von allen euren Sünden zu reinigen“.
 - **„Vor dem EWIGEN“** (lifne, לִפְנֵי): Luzzatto denkt an Sünden, die der Mensch vergessen oder gar nicht bemerkt hat.
 
@@ -448,8 +445,7 @@ Schlagworte: Subjekt · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Was fügt „schabbaton“ hinzu?** (schabbaton, שַׁבָּתוֹן) Das Wort steht elfmal, nur in Exodus und Levitikus, sechsmal davon hinter *schabbat*. HALOT vermutet: ein einzelner, besonders streng oder festlich begangener Schabbat. Ibn Esra nennt zwei Deutungen: Ruhe für Seele *und* Körper oder „die Ruhe aller Ruhe“, über die nichts hinausgeht. So heißen der siebte Tag (23,3), der Versöhnungstag und das siebte Jahr (25,4).
-- **Übersetzungen:** *Ruhe*: Septuaginta (ἀνάπαυσις), Hoffmann, NJPS. „*Feier*“: Buber-Rosenzweig. *Einstellen der Arbeit*: Hirsch.
+- **Was fügt „schabbaton“ hinzu?** (schabbaton, שַׁבָּתוֹן) Das Wort steht elfmal, nur in Exodus und Levitikus, sechsmal davon hinter *schabbat*. HALOT vermutet einen einzelnen, besonders streng oder festlich begangenen Schabbat. Ibn Esra nennt zwei Deutungen: Ruhe für Seele *und* Körper oder „die Ruhe aller Ruhe“, über die nichts hinausgeht. So heißen der siebte Tag (23,3), der Versöhnungstag und das siebte Jahr (25,4).
 - **„*Sie* ist euch“** (hi, הִיא): Das Fürwort ist weiblich, in 23,32 beim selben Tag männlich (הוּא). *Schabbat* kommt in beiden Geschlechtern vor.
 
 Schlagworte: Feste · Wortbedeutung
@@ -463,18 +459,17 @@ Schlagworte: Feste · Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **„Den *man* salbt“** (ascher jimschach oto, אֲשֶׁר־יִמְשַׁח אֹתוֹ): Wörtlich „den er salbt“. Wer salbt, bleibt offen. Ibn Esra ergänzt „der Salbende“. Das Deutsche sagt „man“ oder das Passiv.
-- **Satz ohne Namen** (ha-kohen, הַכֹּהֵן): Bisher hieß der Handelnde Aharon. Raschbam erklärt: Der Vers öffnet die Vorschrift für die Zeit, in der es Aharon nicht mehr gibt.
+- **Satz ohne Namen** (ha-kohen, הַכֹּהֵן): Bisher hieß der Handelnde Aharon. Raschbam erklärt: Der Vers öffnet die Vorschrift für die Zeit, in der es Aharon nicht mehr gibt. Auch wer ihn salbt, bleibt offen: wörtlich „den er salbt“.
 
 ## Levitikus 16,33
 
 **Für Anfänger**
 
-- **„Das Heiligste des Heiligtums“** (mikdasch ha-kodesch, מִקְדַּשׁ הַקֹּדֶשׁ): Zwei Nomen von derselben Wurzel (קדשׁ). Die Verbindung steht nur hier. Ibn Esra erklärt sie mit „innerhalb des Vorhangs“, also mit dem innersten Raum.
+- **„Das Heiligste des Heiligtums“** (mikdasch ha-kodesch, מִקְדַּשׁ הַקֹּדֶשׁ): In beiden Wörtern steckt „heilig“ (קדשׁ). Zusammen stehen sie nur hier. Ibn Esra erklärt: „innerhalb des Vorhangs“, also der innerste Raum.
 
 **Für Fortgeschrittene**
 
-- **Dreimal „sühnen“, zwei Bauweisen** (we-chipper … jechapper … jechapper, וְכִפֶּר … יְכַפֵּר … יְכַפֵּר): Vor Räumen und Geräten steht *et*, das Zeichen des Objekts, vor Menschen *al*, „für“. Orte werden gesühnt, *für* Menschen wird gesühnt. Hirsch bildet das genau nach. Die NJPS wählt zwei Verben, „reinigen“ und „Sühne schaffen“. Zu *et* siehe Vers 20.
+- **Dreimal „sühnen“, zwei Bauweisen** (we-chipper … jechapper … jechapper, וְכִפֶּר … יְכַפֵּר … יְכַפֵּר): Vor Räumen und Geräten steht *et*, das Zeichen des Objekts, vor Menschen *al*, „für“. Orte werden gesühnt, *für* Menschen wird gesühnt. Die NJPS wählt zwei Verben, „reinigen“ und „Sühne schaffen“.
 - **„Volk der Versammlung“** (am ha-kahal, עַם הַקָּהָל): Auch diese Verbindung steht nur hier. Ibn Esra rechnet die Lewiten zum Volk: Jeder Priester ist Lewit, aber nicht jeder Lewit ist Priester.
 
 Schlagworte: Sühne · Präpositionen
@@ -483,12 +478,13 @@ Schlagworte: Sühne · Präpositionen
 
 **Für Anfänger**
 
-- **„*Einmal* im Jahr“** (achat ba-schana, אַחַת בַּשָּׁנָה): *Achat* ist die weibliche „eins“. Ausgefallen ist das weibliche Wort *pa'am*, „Mal“ (Joüon S. 305). Dieselben Worte stehen zweimal in Exodus 30,10.
-- **„Und dies sei euch“** (we-hajeta sot lachem, וְהָיְתָה־זֹּאת לָכֶם): *Sot*, „dies“, ist weiblich und fasst das ganze Kapitel zusammen. Das Verb richtet sich danach. In Vers 29 fehlte *sot*.
+- **„*Einmal* im Jahr“** (achat ba-schana, אַחַת בַּשָּׁנָה): *Achat* heißt „eine“. Das Wort „Mal“ muss man ergänzen. Dieselben Worte stehen zweimal in Exodus 30,10.
+- **„Und dies sei euch“** (we-hajeta sot lachem, וְהָיְתָה־זֹּאת לָכֶם): *Sot*, „dies“, fasst das ganze Kapitel zusammen.
 
 **Für Fortgeschrittene**
 
 - **„Und *er* tat“: wer?** (wa-ja'as, וַיַּעַשׂ) Nach der langen Vorschrift steht wieder die Erzählform. Einen Namen nennt der Satz nicht. Raschi, Raschbam und Ibn Esra ergänzen Aharon: Als der Tag kam, tat er es. Die NJPS setzt Mosche ein. **Davon hängt ab, ob der Satz vom Dienst am Versöhnungstag erzählt oder davon, dass Mosche den Auftrag weitergab.**
-- **Übersetzungen:** „*Er*“, offen gelassen: Hirsch, Hoffmann, Buber-Rosenzweig. „*Sie* taten“: Peschitta. Als Vorschrift, „es soll getan werden“: Septuaginta (ποιηθήσεται).
+- **Andere Lesungen:** „*Sie* taten“: Peschitta. Als Vorschrift, „es soll getan werden“: Septuaginta (ποιηθήσεται).
 
 Schlagworte: Zahlen · Subjekt
+

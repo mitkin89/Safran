@@ -9,22 +9,21 @@
 **Für Fortgeschrittene**
 
 - **„Adam“ zweimal, mit zwei Bedeutungen:** Am Anfang ist es der Name des Mannes, denn seine Nachkommen folgen. Bei der Erschaffung kann es auch „Mensch“ heißen, so wie in Vers 2. „Den *Menschen*“ schreiben an dieser Stelle Buber-Rosenzweig, Alter und Hamilton, „Adam“ Hirsch und Wenham.
-- **„Am Tag, da Gott erschuf“** (be-jom bero, בְּיוֹם בְּרֹא): „Tag“ mit einem Infinitiv, wörtlich „am Tag des Erschaffens Gottes“. Oft heißt das einfach „als“. Ebenso in 2,4.
-- **Übersetzungen:** *Toledot* als Abstammung: Buber-Rosenzweig („Zeugungen“), Alter, Hamilton („Nachkommen“). Als „*Familiengeschichte*“: Wenham. Mit dieser Überschrift beginnt nach ihm jeder neue Teil der Genesis. Als das, was aus Adam wurde: Hirsch („Entwicklungen“).
+- **Übersetzungen:** *Toledot* als Abstammung: Buber-Rosenzweig („Zeugungen“), Alter, Hamilton. Als „*Familiengeschichte*“: Wenham. Mit dieser Überschrift beginnt nach ihm jeder neue Teil der Genesis. Als das, was aus Adam wurde: Hirsch („Entwicklungen“).
 
-Schlagworte: Namen · Infinitiv
+Schlagworte: Namen
 
 ## Genesis 5,2
 
 **Für Anfänger**
 
 - **„Männlich und weiblich“** (sachar unekewa, זָכָר וּנְקֵבָה): Wörtlich aus 1,27.
-- **„Als sie erschaffen wurden“** (be-jom hibbare'am, בְּיוֹם הִבָּרְאָם): Nifal, das Passiv von „erschaffen“, mit der Endung „ihr“: „am Tag ihres Erschaffenwerdens“.
+- **„Als sie erschaffen wurden“** (be-jom hibbare'am, בְּיוֹם הִבָּרְאָם): Wörtlich „am Tag ihres Erschaffenwerdens“. Das „ihr“ steckt in der Endung *-am*.
 
 **Für Fortgeschrittene**
 
 - **„Er nannte *ihren* Namen Adam“** (schemam, שְׁמָם): Die Endung ist Mehrzahl. Mann und Frau heißen gemeinsam *adam*. **Das Wort ist hier also kein Männername, sondern bedeutet „Mensch“.**
-- **Übersetzungen:** „Mensch“ oder „Menschheit“: Alter, Hamilton. Alter begründet es mit „*ihren* Namen“: Das Wort meint nicht nur den Mann. Der Name „Adam“: Hirsch, Wenham. Wenham hält daran fest, weil hier ausdrücklich ein *Name* gegeben wird. Beides nebeneinander: Buber-Rosenzweig („Adam, Mensch!“).
+- **Übersetzungen:** „Mensch“ oder „Menschheit“: Alter, Hamilton. Der Name „Adam“: Hirsch, Wenham, weil hier ausdrücklich ein *Name* gegeben wird. Beides nebeneinander: Buber-Rosenzweig („Adam, Mensch!“).
 
 Schlagworte: Übersetzungsfrage
 
@@ -32,13 +31,13 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er zeugte“** (wajoled, וַיּוֹלֶד): Hifil von „gebären“, wörtlich „er ließ gebären“. So heißt in diesem Kapitel der Beitrag des Vaters.
+- **„Er zeugte“** (wajoled, וַיּוֹלֶד): Wörtlich „er ließ gebären“. So heißt in diesem Kapitel der Beitrag des Vaters. In 4,18 stand dafür noch das einfache „gebären“ (ילד).
 - **„130 Jahre“:** „Jahr“ steht nach „dreißig“ und nach „hundert“ in der Einzahl (schana, שָׁנָה). So ist es bei großen Zahlen üblich. Nach drei bis zehn steht die Mehrzahl, zum Beispiel „fünf Jahre“ in Vers 6.
 
 **Für Fortgeschrittene**
 
 - **Ein Objekt fehlt:** „Er zeugte in seiner Ähnlichkeit“. Wen, sagt erst die Namensgebung. Hendel vermutet, dass „einen Sohn“ (ben, בן) beim Abschreiben ausfiel, weil das nächste Wort mit demselben Buchstaben beginnt. Eine Handschrift dafür gibt es nicht. Wenham lässt den Text stehen: Das Kind ist im Verb „zeugen“ schon mitgedacht.
-- **Bild und Ähnlichkeit vertauscht:** In 1,26 hieß es „*in* unserem Bild, *wie* unsere Ähnlichkeit“. Hier steht „*in* seiner Ähnlichkeit, *wie* sein Bild“ (bi-demuto ke-zalmo, בִּדְמוּתוֹ כְּצַלְמוֹ). Die Wörter und ihre Präpositionen lassen sich offenbar austauschen.
+- **Bild und Ähnlichkeit vertauscht:** In 1,26 hieß es „*in* unserem Bild, *wie* unsere Ähnlichkeit“. Hier steht „*in* seiner Ähnlichkeit, *wie* sein Bild“ (bi-demuto ke-zalmo, בִּדְמוּתוֹ כְּצַלְמוֹ). Die Wörter lassen sich offenbar austauschen.
 - **Andere Zahlen in der Septuaginta:** Adam ist hier 230 Jahre alt, nicht 130. Auch bei Schet, Enosch, Kenan, Mahalalel und Chanoch kommt der Sohn dort hundert Jahre später. Die restlichen Jahre sind um hundert kürzer, die Lebenszeit bleibt gleich. So liegen zwischen Schöpfung und Flut rund 600 Jahre mehr (siehe unten).
 - **Wessen Bild?** „*Sein*“ meint Adam. In Vers 1 ging es um die Ähnlichkeit mit Gott, hier um die des Sohnes mit dem Vater.
 
@@ -53,40 +52,31 @@ Schlagworte: Übersetzungsfrage
   - *Wie kam es dazu?* Angleichung: In 1,26 steht *be-* zuerst beim „Bild“ und *ke-* bei der „Ähnlichkeit“. Die Schreiber hatten den bekannten Vers im Ohr (Wenham).
   - *Urteil:* Wenham bleibt beim überlieferten Text.
 
-Schlagworte: Zahlen · Hifil · Präpositionen · Textvarianten
+Schlagworte: Zahlen · Präpositionen · Textvarianten
 
 ## Genesis 5,4
 
 **Für Anfänger**
 
-- **„Nachdem er Schet gezeugt hatte“** (achare holido et schet, אַחֲרֵי הוֹלִידוֹ אֶת שֵׁת): Infinitiv mit der Endung „sein“: „nach seinem Zeugen den Schet“.
+- **„Nachdem er Schet gezeugt hatte“** (achare holido et schet, אַחֲרֵי הוֹלִידוֹ אֶת שֵׁת): Wörtlich „nach seinem Zeugen den Schet“. Das „sein“ steckt in der Endung *-o*.
 - **„Söhne und Töchter“** (banim uwanot, בָּנִים וּבָנוֹת): Sie bleiben ohne Namen.
 
 **Für Fortgeschrittene**
 
 - **Die Formel des Kapitels:** Drei Schritte kehren bei jedem Vater wieder. „Er lebte … und zeugte X. Er lebte nach X … und zeugte Söhne und Töchter. Alle seine Tage waren … und er starb.“ Wo der Text davon abweicht, lohnt der zweite Blick.
-- **Hifil als „verursachen“:** Der Vater bewirkt, dass Kinder geboren werden (Waltke S. 447). In 4,18 stand für den Vater noch die einfache Form *jalad*.
 
 ## Genesis 5,5
 
 **Für Anfänger**
 
 - **„Und er starb“** (wajamot, וַיָּמֹת): Dieses eine Wort schließt die Formel ab. Es steht achtmal im Kapitel.
-
-**Für Fortgeschrittene**
-
-- **„Es *waren* alle Tage“** (wajihju, וַיִּהְיוּ): Das Verb richtet sich nach „Tage“, nicht nach „alle“ (kol). *Kol* wirkt wie ein Beiwort (Gesenius § 146c).
-- **„Die er lebte“** (chaj, חַי): Das Perfekt fasst ein ganzes Leben als eine Einheit zusammen (Waltke S. 482). Nur bei Adam steht dieser Zusatz im Kapitel.
+- **„Die er lebte“** (chaj, חַי): Nur bei Adam steht dieser Zusatz im Kapitel.
 
 ## Genesis 5,6
 
 **Für Anfänger**
 
-- **„Fünf Jahre und hundert Jahr“** (chamesch schanim um'at schana, חָמֵשׁ שָׁנִים וּמְאַת שָׁנָה): Nach „fünf“ steht die Mehrzahl, nach „hundert“ die Einzahl. „Jahr“ wird bei jedem Teil der Zahl wiederholt.
-
-**Für Fortgeschrittene**
-
-- **Reihenfolge der Zahl:** Die kleine Zahl steht vor der großen. In diesem Kapitel ist das die Regel. Nur in Vers 5 bei Adam kommt die große zuerst: „neunhundert Jahr und dreißig Jahr“.
+- **„Fünf Jahre und hundert Jahr“** (chamesch schanim um'at schana, חָמֵשׁ שָׁנִים וּמְאַת שָׁנָה): Die kleine Zahl steht vor der großen, und „Jahr“ wird bei jedem Teil wiederholt. So ist es in diesem Kapitel die Regel. Nur in Vers 5 bei Adam kommt die große Zahl zuerst.
 
 Schlagworte: Zahlen
 
@@ -106,7 +96,7 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Kenan“** (קֵינָן): Der Name klingt an *Kajin* (קַיִן) an. HALOT leitet ihn davon ab und vermutet in *-an* eine Verkleinerung, also etwa „kleiner Kajin“.
+- **„Kenan“** (קֵינָן): Der Name klingt an *Kajin* (קַיִן) an. Vielleicht ist er davon abgeleitet, und die Endung *-an* verkleinert: „kleiner Kajin“.
 
 **Für Fortgeschrittene**
 
@@ -118,7 +108,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Fünfzehn“** (chamesch esre, חֲמֵשׁ עֶשְׂרֵה): „Fünf-zehn“, wie im Deutschen. Nach den Zahlen ab elf steht „Jahr“ in der Einzahl.
+- **„Fünfzehn“** (chamesch esre, חֲמֵשׁ עֶשְׂרֵה): „Fünf-zehn“, wie im Deutschen.
 
 ## Genesis 5,11
 
@@ -130,7 +120,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Mahalalel“** (מַהֲלַלְאֵל): Der Name enthält „loben“ (הלל) und „Gott“ (El). Man kann ihn „Lob Gottes“ übersetzen. HALOT nennt daneben „Gott strahlt“, von einem zweiten Verb mit denselben Buchstaben.
+- **„Mahalalel“** (מַהֲלַלְאֵל): Der Name enthält „loben“ (הלל) und „Gott“ (El). Man kann ihn „Lob Gottes“ übersetzen. Ein zweites Verb mit denselben Buchstaben heißt „strahlen“. Dann bedeutet er „Gott strahlt“.
 
 ## Genesis 5,13
 
@@ -148,11 +138,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Jared“ oder „Jered“?** (יָרֶד): Derselbe Name. Am Versende wird der Vokal gedehnt: *Jared*. In Vers 16 steht die gewöhnliche Form *Jered* (Pausa, die Form vor einem Einschnitt).
-
-**Für Fortgeschrittene**
-
-- **Klang:** Der Name klingt wie „hinabsteigen“ (ירד). Der Text selbst erklärt ihn nicht.
+- **„Jared“ oder „Jered“?** (יָרֶד): Derselbe Name. Am Versende wird der Vokal gedehnt: *Jared*. In Vers 16 steht die gewöhnliche Form *Jered* (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Der Name klingt wie „hinabsteigen“ (ירד). Der Text selbst erklärt ihn nicht.
 
 ## Genesis 5,16
 
@@ -171,10 +157,6 @@ Schlagworte: Namen
 **Für Anfänger**
 
 - **„Chanoch“** (חֲנוֹךְ): Henoch. Er trägt denselben Namen wie Kajins Sohn in 4,17.
-
-**Für Fortgeschrittene**
-
-- **„Zweiundsechzig Jahr und hundert Jahr“:** Das gezählte Wort wird in längeren Zahlen oft wiederholt (Merwe S. 319).
 
 **Für Profis**
 
@@ -195,10 +177,6 @@ Schlagworte: Textvarianten · Zahlen
 
 ## Genesis 5,20
 
-**Für Anfänger**
-
-- **„Zweiundsechzig“** (schtajim weschischim, שְׁתַּיִם וְשִׁשִּׁים): Die Einer stehen vor den Zehnern (Waltke S. 280).
-
 **Für Fortgeschrittene**
 
 - **Variante:** Samaritanisch lebt Jered 847 Jahre, nicht 962.
@@ -213,14 +191,13 @@ Schlagworte: Textvarianten · Zahlen
 
 **Für Anfänger**
 
-- **„Er wandelte“** (wajithallech, וַיִּתְהַלֵּךְ): Hitpael von „gehen“: hin und her gehen, umhergehen. Derselbe Verbstamm beschreibt in 3,8, wie sich Gott im Garten bewegt.
-- **„Mit Gott“** (et ha-elohim, אֶת הָאֱלֹהִים): *Et* ist hier nicht das Objektzeichen, sondern „mit“ (Merwe S. 336).
+- **„Er wandelte“** (wajithallech, וַיִּתְהַלֵּךְ): In dem Wort steckt „gehen“ (הלך). Hier heißt es: hin und her gehen, umhergehen. In 3,8 steht dasselbe Wort für Gott, der sich im Garten bewegt.
+- **„Mit Gott“** (et ha-elohim, אֶת הָאֱלֹהִים): *Et* ist hier nicht das Objektzeichen, sondern „mit“.
 
 **Für Fortgeschrittene**
 
 - **Die Formel bricht:** Bei allen anderen heißt es nach der Geburt des Sohnes „er *lebte*“. Hier steht an derselben Stelle „er *wandelte mit Gott*“. Das dauert 300 Jahre.
-- **Umgang mit Gott:** Das Gehen meint hier einen vertrauten Umgang (Waltke S. 427). So auch Buber-Rosenzweig: Chanoch „ging … mit Gott um“.
-- **Darf man das so sagen?** Septuaginta und Peschitta meiden das Bild vom Menschen, der mit Gott geht: Chanoch „*gefiel* Gott“ (εὐηρέστησεν). Targum Onkelos sagt: „Er wandelte in der *Furcht* des EWIGEN.“
+- **Darf man das so sagen?** Gemeint ist ein vertrauter Umgang, so auch Buber-Rosenzweig: Chanoch „ging … mit Gott um“. Septuaginta und Peschitta meiden das Bild: Chanoch „*gefiel* Gott“ (εὐηρέστησεν). Targum Onkelos sagt: „Er wandelte in der *Furcht* des EWIGEN.“
 
 **Für Profis**
 
@@ -229,7 +206,7 @@ Schlagworte: Textvarianten · Zahlen
   - *Wie kam es dazu?* Angleichung an die Formel. Bei allen anderen Vätern heißt es hier „er lebte“, und das vermisste man.
   - *Urteil:* Wenham bleibt beim hebräischen Text. Auch Hendel hält den Wechsel für beabsichtigt: **„Er wandelte mit Gott“ steht gerade dort, wo man „er lebte“ erwartet.**
 
-Schlagworte: Hitpael · et · Textvarianten
+Schlagworte: et · Textvarianten
 
 ## Genesis 5,23
 
@@ -239,7 +216,7 @@ Schlagworte: Hitpael · et · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Es *war*“ statt „es *waren*“** (wajehi, וַיְהִי): Hier und in Vers 31 steht das Verb in der Einzahl. Die Masora zählt genau diese zwei Stellen: Chanoch und Lemech (Vatikan, hebr. Hs. 14). Bei allen anderen steht die Mehrzahl. Auch die Einzahl ist grammatisch möglich (Gesenius § 146c).
+- **„Es *war*“ statt „es *waren*“** (wajehi, וַיְהִי): Hier und in Vers 31 steht das Verb in der Einzahl. Die Masora zählt genau diese zwei Stellen: Chanoch und Lemech (Vatikan, hebr. Hs. 14). Bei allen anderen steht die Mehrzahl.
 
 **Für Profis**
 
@@ -260,7 +237,6 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Gott hat ihn genommen“** (lakach, לָקַח): Das Verb selbst heißt nur „nehmen“. HALOT stellt die Stelle neben 2 Könige 2,3, wo Gott Elija wegnimmt. Es kann auch schonend vom Sterben reden. So Raschi zur Stelle: Gott ließ Chanoch vor seiner Zeit sterben, weil er leicht wieder hätte sündigen können. Targum Onkelos sagt dagegen: „Der EWIGE ließ ihn *nicht* sterben.“ Wenham führt das Targum mit dem Gegenteil an: „Der EWIGE ließ ihn sterben.“ Das wäre eine Abwehr der vielen Legenden über Chanoch. **Davon hängt ab, ob Chanoch starb oder lebend zu Gott kam.**
-- **„Der Gott“ und „Gott“:** Erst steht *ha-elohim* mit Artikel, dann *elohim* ohne. Beides meint denselben (siehe Karte „Mehrzahlform für einen“).
 
 Schlagworte: Übersetzungsfrage · Verneinung
 
@@ -312,14 +288,14 @@ Schlagworte: Textvarianten
 
 - **„Noach“ und „er wird uns trösten“** (נֹחַ, jenachamenu, יְנַחֲמֵנוּ): „Trösten“ ist die Wurzel *n-ch-m*. Der Name klingt nur ähnlich. Genauer passt „ruhen“ (נוח).
 - **„Mühe“** (izzawon, עִצְּבוֹן): Das Wort steht im Tanach nur noch in 3,16 und 3,17.
+- **Der Gottesname:** „Der EWIGE“ steht in diesem Kapitel nur hier.
 
 **Für Fortgeschrittene**
 
 - **Rückgriff auf 3,17:** Mühe, Erdboden, verfluchen: Lemech nimmt Wort für Wort das Urteil über Adam auf.
 - **„Trösten *von*“** (min): Gemeint ist: Trost, der von der Mühe entlastet. Die Septuaginta las „er wird uns *Ruhe* geben“ (διαναπαύσει ἡμᾶς) (*janichenu*), passend zum Namen (siehe unten). Raschi zur Stelle hört dasselbe im hebräischen Text: „Er wird uns die Mühe *abnehmen*.“ Bei „trösten“, sagt er, müsste der Sohn Menachem heißen.
-- **Übersetzungen:** „Trösten“: Targum Onkelos, Hirsch, Alter, ähnlich Buber-Rosenzweig („leidtrösten“). „*Erleichterung* verschaffen“: Wenham, Hamilton, die NJPS. Meist klingt der Satz wie eine Vorhersage. Wenham macht daraus einen Wunsch: „*Möge* dieser …“ Auch Cassuto versteht ihn so.
+- **Übersetzungen:** „Trösten“: Targum Onkelos, Hirsch, Alter. „*Erleichterung* verschaffen“: Wenham, Hamilton, die NJPS. Meist klingt der Satz wie eine Vorhersage. Wenham und Cassuto verstehen ihn als Wunsch: „*Möge* dieser …“
 - **Zwei Wörter, eine Sache:** „Unsere Arbeit *und* die Mühe unserer Hände“ zieht Alter zusammen: „die *schmerzliche* Arbeit unserer Hände“. Denn „Arbeit der Hände“ ist eine geläufige Wendung, „Mühe der Hände“ steht nur hier.
-- **Der Gottesname:** „Der EWIGE“ steht in diesem Kapitel nur hier.
 
 **Für Profis**
 
@@ -334,7 +310,7 @@ Schlagworte: Namen · Wortspiel · Textvarianten
 
 **Für Anfänger**
 
-- **„Fünfhundert“** (chamesch me'ot, חֲמֵשׁ מֵאֹת): Das erste Wort steht in der verbundenen Form *chamesch* mit kurzem ersten Vokal: „eine Fünfzahl von Hunderten“.
+- **„Fünfhundert“** (chamesch me'ot, חֲמֵשׁ מֵאֹת): Wörtlich „fünf Hunderte“, wie die „acht Hunderte“ in Vers 13.
 
 **Für Fortgeschrittene**
 
@@ -345,10 +321,6 @@ Schlagworte: Namen · Wortspiel · Textvarianten
 **Für Anfänger**
 
 - **„777 Jahre“:** „Sieben und siebzig Jahr und siebenhundert Jahr“. In 4,24 sprach der andere Lemech von „siebenundsiebzig“.
-
-**Für Fortgeschrittene**
-
-- **„Es *war*“** (wajehi, וַיְהִי): Einzahl wie bei Chanoch in Vers 23.
 
 **Für Profis**
 

@@ -2,12 +2,11 @@
 
 **Für Anfänger**
 
-- **„Mosche versammelte“** (wajakhel, וַיַּקְהֵל): Hifil von קהל, „zusammenkommen lassen“. In 32,1 stand mit denselben Buchstaben der Nifal *wajikkahel*: Das Volk *versammelte sich* gegen Aharon und verlangte ein Götterbild. Raschi zur Stelle zum Hifil: Mosche holt niemanden mit Händen herbei, sie kommen auf sein Wort.
+- **„Mosche versammelte“** (wajakhel, וַיַּקְהֵל): Wörtlich „er ließ zusammenkommen“. In 32,1 stehen dieselben Buchstaben, *wajikkahel*: Das Volk *versammelte sich* gegen Aharon und verlangte ein Götterbild. Raschi zur Stelle: Mosche holt niemanden mit Händen herbei, sie kommen auf sein Wort.
 
 **Für Fortgeschrittene**
 
-- **Welche „Worte“?** (ele ha-dewarim, אֵלֶּה הַדְּבָרִים) *Dawar* heißt „Wort“ und „Sache“. Cassuto bezieht den Satz auf den Bau, denn es heißt „um sie zu *tun*“. Der Schabbat ist dann eine Einschaltung.
-- **Übersetzungen:** „Dinge“ oder „Gegenstände“: Hirsch, Alter, die NJPS. „Worte“ oder „Rede“: Buber-Rosenzweig, Propp. Propp hört in *dawar* auch „Anweisung“, denn in Vers 4 beginnt der Auftrag zum Bau mit demselben Wort.
+- **Welche „Worte“?** (ele ha-dewarim, אֵלֶּה הַדְּבָרִים) *Dawar* heißt „Wort“ und „Sache“. Cassuto bezieht den Satz auf den Bau, denn es heißt „um sie zu *tun*“. Der Schabbat ist dann eine Einschaltung. „Dinge“ übersetzen Alter und die NJPS, „Worte“ Propp. Er hört darin auch „Anweisung“, denn in Vers 4 beginnt der Auftrag zum Bau mit demselben Wort.
 
 Schlagworte: Stiftszelt · Übersetzungsfrage
 
@@ -15,7 +14,7 @@ Schlagworte: Stiftszelt · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Soll Arbeit getan werden“** (te'asse melacha, תֵּעָשֶׂה מְלָאכָה): Nifal von „machen“. Hier ist das Verb weiblich wie *melacha*. In 31,15 stand im selben Satz die männliche Form *je'ase*. Zu *schabbat schabbaton* (שַׁבַּת שַׁבָּתוֹן) siehe dort.
+- **„Soll Arbeit getan werden“** (te'asse melacha, תֵּעָשֶׂה מְלָאכָה): *Melacha* ist weiblich, das Verb hier auch. In 31,15 stand im selben Satz die männliche Form *je'ase*. Zu *schabbat schabbaton* (שַׁבַּת שַׁבָּתוֹן) siehe dort.
 
 **Für Fortgeschrittene**
 
@@ -34,15 +33,13 @@ Schlagworte: Schabbat · Textvarianten
 
 **Für Anfänger**
 
-- **„Ihr sollt nicht anzünden“** (lo tewa'aru, לֹא תְבַעֲרוּ): Piel von בער. Im Kal heißt das Verb „brennen“, so vom Dornbusch in 3,2. Der Piel macht daraus „brennen lassen, anzünden“. *Lo* mit Imperfekt ist ein Verbot auf Dauer.
+- **„Ihr sollt nicht anzünden“** (lo tewa'aru, לֹא תְבַעֲרוּ): Mit demselben Verb „brannte“ in 3,2 der Dornbusch. Hier heißt es „brennen *lassen*“. Das *lo* macht daraus ein Verbot auf Dauer.
 - **„In all euren Wohnsitzen“** (be-chol moschwotechem, בְּכֹל מֹשְׁבֹתֵיכֶם): Von „wohnen“ (ישב), wie in 12,20. Das Verbot gilt also überall, nicht nur auf der Baustelle. So Cassuto und Propp.
 
 **Für Fortgeschrittene**
 
 - **Warum gerade das Feuer?** Raschi zur Stelle nennt zwei Meinungen aus dem Talmud (Schabbat 70). Die eine: Das Feuer ist herausgehoben, weil darauf nur ein einfaches Verbot steht, nicht die Todesstrafe aus Vers 2. Die andere: Es steht als Beispiel und trennt, denn jede verbotene Arbeit zählt für sich. Raschbam vergleicht die Festtage. Dort ist Feuer zum Kochen erlaubt (12,16), am Schabbat nicht einmal dafür. **Davon hängt ab, ob Feuer eine Ausnahme unter den Arbeiten ist oder ihr Muster.**
-- **Anzünden oder unterhalten?** In Levitikus 6,5 steht derselbe Piel für das Nachlegen von Holz auf ein Feuer, das schon brennt. Das Verb umfasst also mehr als den ersten Funken.
-- **Schreibung:** „Eure Wohnsitze“ ist ohne das erste Waw geschrieben. Das kommt dreimal vor, sonst nur in Levitikus 23,14 und 23,31. So zählt auch die Masora (Vatikan, hebr. Hs. 14).
-- **Übersetzungen:** „Anzünden“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Propp hält eine zweite Übersetzung für ebenso möglich: „nicht brennen *lassen*“. **Davon hängt ab, ob ein Licht, das schon vor dem Schabbat brennt, erlaubt ist.** Die Rabbinen erlaubten es, die Karäer verboten es. Aus dem Wort allein lässt sich der Streit nach Propp nicht entscheiden.
+- **Anzünden oder brennen lassen?** In Levitikus 6,5 steht derselbe Piel für das Nachlegen von Holz auf ein Feuer, das schon brennt. Propp hält darum auch „nicht brennen *lassen*“ für möglich. Hirsch, Buber-Rosenzweig und Alter sagen „anzünden“. **Davon hängt ab, ob ein Licht, das schon vor dem Schabbat brennt, erlaubt ist.** Die Rabbinen erlaubten es, die Karäer verboten es. Aus dem Wort allein lässt sich der Streit nach Propp nicht entscheiden.
 
 Schlagworte: Schabbat · Wortwahl · Schreibung
 
@@ -54,21 +51,19 @@ Schlagworte: Schabbat · Wortwahl · Schreibung
 
 **Für Fortgeschrittene**
 
-- **Zweimal *lemor*** (לֵאמֹר): Das erste leitet Mosches Rede ein, wörtlich „um zu sagen“. Das zweite am Versende gehört zu „geboten“. Raschi zur Stelle versteht: Er hat *mir* geboten, es *euch* zu sagen.
-- **Übersetzungen:** „Er sprach“ oder „sagend“, als Einleitung zu Gottes Worten: Buber-Rosenzweig, Alter, Propp. „Euch zu sagen“, wie Raschi: Propp nennt das als zweite Möglichkeit. Hirsch und die NJPS lassen das zweite *lemor* weg.
+- **Zweimal *lemor*** (לֵאמֹר): Das erste leitet Mosches Rede ein, wörtlich „um zu sagen“. Das zweite gehört zu „geboten“. Meist versteht man es als „sagend“, vor Gottes Worten. Raschi zur Stelle: Er hat *mir* geboten, es *euch* zu sagen. Propp nennt das als zweite Möglichkeit.
 
 ## Exodus 35,5
 
 **Für Anfänger**
 
 - **„Nehmt von euch“** (kechu me'ittechem, קְחוּ מֵאִתְּכֶם): In 25,2 hieß es „*sie* sollen für mich nehmen“. Jetzt redet Mosche die Spender selbst an.
-- **„Jeder, der willigen Herzens ist“** (kol nediw libbo, כֹּל נְדִיב לִבּוֹ): *Nadiw*, „willig“, ist das Eigenschaftswort zu dem Verb „antreiben“ (נדב) aus 25,2. Es steht im Status constructus: „willig *an* seinem Herzen“. Ebenso gebaut ist „weise am Herzen“ in Vers 10. Raschi zur Stelle: Er heißt so, weil sein Herz ihn willig macht.
+- **„Jeder, der willigen Herzens ist“** (kol nediw libbo, כֹּל נְדִיב לִבּוֹ): *Nadiw*, „willig“, gehört zu dem Verb „antreiben“ (נדב) aus 25,2. Wörtlich „willig *an* seinem Herzen“. Raschi zur Stelle: Er heißt so, weil sein Herz ihn willig macht.
 
 **Für Fortgeschrittene**
 
-- **Vom Willigen zum Edlen:** Ohne „Herz“ bezeichnet *nadiw* oft den Vornehmen, so in 1 Samuel 2,8. HALOT erklärt: einer, der aus eigenem Willen austeilt.
-- **Das Objekt steht doppelt:** „Er bringe *sie*, *die Abgabe* des EWIGEN“ (jewi'eha et terumat, יְבִיאֶהָ אֵת תְּרוּמַת). Die Endung *-eha* greift vor, das Nomen folgt (Joüon S. 508). Der samaritanische Text, die Septuaginta und die Peschitta glätten: Sie lassen „sie“ weg. Die Masora hält die Form als „einmalig“ fest (Berlin, Ms. or. quart. 9).
-- **Übersetzungen:** „Willig“ oder „vom Herzen getrieben“: Buber-Rosenzweig, Hirsch, Alter, die NJPS. „Jeder, der *edlen* Herzens ist“: Propp. Er hört auch hier schon den Edlen.
+- **Vom Willigen zum Edlen:** Ohne „Herz“ bezeichnet *nadiw* oft den Vornehmen, so in 1 Samuel 2,8. HALOT erklärt: einer, der aus eigenem Willen austeilt. Propp hört das auch hier: „Jeder, der *edlen* Herzens ist“.
+- **Das Objekt steht doppelt:** „Er bringe *sie*, *die Abgabe* des EWIGEN“ (jewi'eha et terumat, יְבִיאֶהָ אֵת תְּרוּמַת). Die Endung *-eha* greift vor, das Nomen folgt (Joüon S. 508). Der samaritanische Text, die Septuaginta und die Peschitta lassen „sie“ weg.
 
 Schlagworte: Freiwillige Gabe · Satzbau
 
@@ -78,19 +73,15 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 - **Wort für Wort wie 25,4:** Dort sind die drei Farben, *schesch* und die „Ziegen“ (issim, עִזִּים) erklärt. Neu ist nur der Satz, zu dem die Reihe gehört: Alles hängt an „er bringe sie“ aus Vers 5.
 
-**Für Fortgeschrittene**
-
-- **Das „und“ zählt mit:** Es steht fünfmal, für fünf Stoffe. „Karmesin“ (tola'at schani, תוֹלַעַת שָׁנִי) hat zwei Wörter, aber nur ein „und“. Es ist eine einzige Sache im Status constructus.
-
 ## Exodus 35,7
 
 **Für Anfänger**
 
-- **„Felle von Widdern“** (orot elim, עֹרֹת אֵילִם): Der Vers steht so schon in 25,5, auch zum *tachasch* siehe dort. *Or*, „Haut, Fell“, ist männlich, obwohl die Mehrzahl auf *-ot* endet. Man sieht es an „rot gefärbt“ (me'oddamim, מְאָדָּמִים) mit männlicher Endung.
+- **„Felle von Widdern“** (orot elim, עֹרֹת אֵילִם): Der Vers steht so schon in 25,5, auch zum *tachasch* siehe dort. *Or*, „Haut, Fell“, ist männlich, obwohl die Mehrzahl auf *-ot* endet. Man sieht es an „rot gefärbt“ (me'oddamim, מְאָדָּמִים).
 
 **Für Fortgeschrittene**
 
-- **Womit gefärbt?** HALOT versteht das Partizip genauer: mit Rötel eingerieben, einer roten Erde.
+- **Womit gefärbt?** HALOT versteht *me'oddamim* genauer: mit Rötel eingerieben, einer roten Erde.
 
 ## Exodus 35,8
 
@@ -100,17 +91,13 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Zwei Wörter für Duftendes:** *Besamim* sind die Stoffe, die man bringt. *Sammim* (הַסַּמִּים) steht hier nur in der festen Verbindung „Räucherwerk aus Spezereien“. Raschbam zur Stelle ergänzt den Zweck: Für das Räucherwerk sollt ihr die *sammim* bringen.
+- **Zwei Wörter für Duftendes:** *Besamim* sind die Stoffe, die man bringt. *Sammim* (הַסַּמִּים) steht hier nur in der festen Verbindung „Räucherwerk aus Spezereien“.
 
 ## Exodus 35,9
 
 **Für Anfänger**
 
-- **„Für den Efod und für den Brustschild“** (la-efod we-la-choschen, לָאֵפוֹד וְלַחֹשֶׁן): Die Steine sind in 25,7 erklärt. Neu ist nur „und“ am Anfang. Im *la-* steckt der Artikel: „für *den* Efod“.
-
-**Für Fortgeschrittene**
-
-- **Schluss der Stoffliste:** Seit „er bringe sie“ in Vers 5 stand kein Verb mehr. Vers 10 geht von den Stoffen zu den Menschen über.
+- **„Für den Efod und für den Brustschild“** (la-efod we-la-choschen, לָאֵפוֹד וְלַחֹשֶׁן): Die Steine sind in 25,7 erklärt. Mit ihnen endet die Liste der Stoffe. Vers 10 geht zu den Menschen über.
 
 ## Exodus 35,10
 
@@ -120,7 +107,7 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Einzahl, dann Mehrzahl:** „Jeder Weise … *sie* sollen kommen“ (jawo'u, יָבֹאוּ). *Kol* meint viele, darum folgt das Verb dem Sinn. Der samaritanische Text gleicht an: „er komme und mache“. Ebenso die Septuaginta.
+- **Einzahl, dann Mehrzahl:** „Jeder Weise … *sie* sollen kommen“ (jawo'u, יָבֹאוּ). *Kol* meint viele, darum folgt das Verb dem Sinn. Der samaritanische Text und die Septuaginta gleichen an: „er komme und mache“.
 
 Schlagworte: Handwerk · Leitwort
 
@@ -132,8 +119,7 @@ Schlagworte: Handwerk · Leitwort
 
 **Für Fortgeschrittene**
 
-- **Eine lange Reihe von Objekten:** Von hier bis Vers 19 steht 41-mal das Objektzeichen *et*. Alles hängt an „sie sollen machen“ in Vers 10 (siehe Karte „Das Objektzeichen et“).
-- **Schreibung:** „Ihre Riegel“ (berichaw, בְּרִיחָו) ist ohne das Jod der Mehrzahl geschrieben. Gelesen wird die Mehrzahl. In 39,33 steht dafür eine eigene Leseangabe.
+- **Eine lange Reihe:** Von hier bis Vers 19 steht 41-mal das Objektzeichen *et*. Alles hängt an „sie sollen machen“ in Vers 10 (siehe Karte „Das Objektzeichen et“).
 
 Schlagworte: Stiftszelt · Schreibung
 
@@ -151,13 +137,13 @@ Schlagworte: Stiftszelt · Schreibung
 
 **Für Anfänger**
 
-- **„*Das* Brot des Angesichts“** (lechem ha-panim, לֶחֶם הַפָּנִים): In 25,30 fehlte der Artikel: „Brot des Angesichts“ wurde erst eingeführt. Jetzt ist es ein fester Name. Der Artikel steht im Status constructus nur beim zweiten Wort und macht die ganze Verbindung bestimmt. Zur Bedeutung siehe 25,30.
+- **„*Das* Brot des Angesichts“** (lechem ha-panim, לֶחֶם הַפָּנִים): In 25,30 fehlte der Artikel, das Brot wurde erst eingeführt. Jetzt ist es ein fester Name. Zur Bedeutung siehe 25,30.
 
 ## Exodus 35,14
 
 **Für Anfänger**
 
-- **„Der Leuchter des Lichts“** (menorat ha-ma'or, מְנֹרַת הַמָּאוֹר): *Menorat* ist der Status constructus von *menora*. Die Verbindung steht nur hier und in Numeri 4,9.
+- **„Der Leuchter des Lichts“** (menorat ha-ma'or, מְנֹרַת הַמָּאוֹר): *Menorat* ist die verbundene Form von *menora*: „Leuchter *von* …“. So heißt er nur hier und in Numeri 4,9.
 
 **Für Fortgeschrittene**
 
@@ -202,7 +188,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Seine Säulen und ihre Sockel“** (ammudaw, עַמֻּדָיו; adaneha, אֲדָנֶיהָ): Beide Endungen meinen den „Hof“ (chazer, הֶחָצֵר), erst männlich, dann weiblich. Raschi zur Stelle: Das Wort wird hier mit beiden Geschlechtern gebraucht, und so sei es bei vielen Wörtern.
+- **„Seine Säulen und ihre Sockel“** (ammudaw, עַמֻּדָיו; adaneha, אֲדָנֶיהָ): Beide Endungen meinen den „Hof“ (chazer, הֶחָצֵר), erst männlich, dann weiblich. Raschi zur Stelle: Bei vielen Wörtern ist beides möglich.
 
 **Für Fortgeschrittene**
 
@@ -222,13 +208,13 @@ Schlagworte: Seltenes Wort
 
 **Für Anfänger**
 
-- **„Um im Heiligtum zu dienen“** (le-scharet ba-kodesch, לְשָׁרֵת בַּקֹּדֶשׁ): Infinitiv Piel von שרת. Dieser Zusatz fehlte in 31,10.
+- **„Um im Heiligtum zu dienen“** (le-scharet ba-kodesch, לְשָׁרֵת בַּקֹּדֶשׁ): Dieser Zusatz fehlte in 31,10. *Scharet*, „dienen“, klingt ähnlich wie *serad* davor.
 
 **Für Fortgeschrittene**
 
 - **Die Serad-Kleider** (bigde ha-serad, בִּגְדֵי הַשְּׂרָד): Der Streit um das Wort ist in 31,10 erklärt. Der neue Zusatz stützt die Deutung „Dienstkleider“. Raschi und Raschbam bleiben bei Hüllen: Auch das Zudecken der Geräte auf der Reise ist ein Dienst.
-- **Ein „und“ fehlt:** In 31,10 hieß es „die Serad-Kleider *und* die heiligen Kleider“. Hier folgt das Zweite ohne „und“. Der samaritanische Text setzt es ein. **Davon hängt ab, ob „die heiligen Kleider“ ein weiteres Stück sind oder erklären, was „Serad-Kleider“ heißt.**
-- **Übersetzungen:** Mit Doppelpunkt, also dasselbe: Hirsch, Propp. Mit Strichpunkt, also eher zweierlei: Buber-Rosenzweig. Auch *serad* selbst wird verschieden übersetzt: „Dienst“ (Alter, die NJPS), „Auszeichnung“ (Hirsch), „Schongewänder“ (Buber-Rosenzweig), „Gewebe“ (Propp). Alter hört in *serad* und *scharet*, „dienen“, einen Gleichklang, vielleicht ein Wortspiel.
+- **Ein „und“ fehlt:** In 31,10 hieß es „die Serad-Kleider *und* die heiligen Kleider“. Hier folgt das Zweite ohne „und“. Der samaritanische Text setzt es ein. Hirsch und Propp lesen: beides ist dasselbe. Buber-Rosenzweig trennen eher. **Davon hängt ab, ob „die heiligen Kleider“ ein weiteres Stück sind oder erklären, was „Serad-Kleider“ heißt.**
+- **Übersetzungen zu „serad“:** „Dienst“: Alter, die NJPS. Alter hört den Gleichklang mit *scharet*, vielleicht ein Wortspiel. „Auszeichnung“: Hirsch. „Schongewänder“: Buber-Rosenzweig. „Gewebe“: Propp.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -238,21 +224,16 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 - **„Sie gingen hinaus von Mosche“** (wajez'u … mi-lifne, וַיֵּצְאוּ … מִלִּפְנֵי): *Mi-lifne* ist „von vor“, also „vom Angesicht weg“. Auf „sie gingen hinaus“ folgt in Vers 21 und 22 gleich zweimal „sie kamen“. Cassuto hört darin Eile.
 
-**Für Fortgeschrittene**
-
-- **Mehrzahl beim Sammelwort:** „Gemeinde“ (edat, עֲדַת) ist weiblich und steht in der Einzahl. Das Verb meint die vielen Menschen und steht in der männlichen Mehrzahl. Hirsch behält das bei: „die ganze Gemeinde … *gingen*“.
-
 ## Exodus 35,21
 
 **Für Anfänger**
 
-- **„Den sein Herz erhob“** (nesa'o libbo, נְשָׂאוֹ לִבּוֹ): Von „heben, tragen“ (נשא), mit der Endung „ihn“. Das Herz ist Subjekt, der Mensch wird von ihm *emporgetragen*. HALOT versteht: Sein Herz treibt ihn an.
-- **„Den sein Geist willig machte“** (nadwa rucho oto, נָדְבָה רוּחוֹ אֹתוֹ): Der Kal von נדב wie in 25,2. Das Verb ist weiblich, denn *ruach*, „Geist“, ist es auch.
+- **„Den sein Herz erhob“** (nesa'o libbo, נְשָׂאוֹ לִבּוֹ): Von „heben, tragen“ (נשא). Nicht der Mensch hebt sein Herz. Das Herz hebt *ihn* empor und treibt ihn an.
+- **„Den sein Geist willig machte“** (nadwa rucho oto, נָדְבָה רוּחוֹ אֹתוֹ): Dasselbe Verb „antreiben“ wie in 25,2. Es ist weiblich, denn *ruach*, „Geist“, ist es auch.
 
 **Für Fortgeschrittene**
 
-- **Zweimal dasselbe oder zweierlei?** Cassuto und Daʿat Mikra hören in beiden Sätzen denselben Gedanken: innerer Antrieb zum Geben. Ibn Esra (bei Propp) unterscheidet: Das erhobene Herz haben die *Handwerker*, die ihr Können über andere erhebt. Dafür spricht Vers 26, denn dort steht der Ausdruck bei den Spinnerinnen. **Davon hängt ab, ob schon hier Könner neben den Spendern stehen.**
-- **Übersetzungen:** „Trug“: Buber-Rosenzweig. „Erhoben“: Hirsch. „Bewegte“: Alter. „Adelte“: Propp, in beiden Hälften, weil auch *nadiw* den Edlen meint. Die NJPS denkt beim ersten Satz an die Könner, wie Ibn Esra: „jeder, der sich durch *Können* auszeichnete“.
+- **Zweimal dasselbe oder zweierlei?** Cassuto und Daʿat Mikra hören in beiden Sätzen denselben Gedanken: innerer Antrieb zum Geben. Ibn Esra (bei Propp) unterscheidet: Das erhobene Herz haben die *Handwerker*, die ihr Können über andere erhebt. So auch die NJPS. Dafür spricht Vers 26, denn dort steht der Ausdruck bei den Spinnerinnen. **Davon hängt ab, ob schon hier Könner neben den Spendern stehen.**
 
 **Für Profis**
 
@@ -268,14 +249,16 @@ Schlagworte: Freiwillige Gabe · Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Jeder, der willigen Herzens ist“** (kol nediw lew, כֹּל נְדִיב לֵב): Wie in Vers 5, hier ohne „sein“.
-- **Der Schmuck:** *Chach* (חָח) heißt sonst „Haken“, so in 2 Könige 19,28 der Haken in der Nase. HALOT versteht hier eine Gewandnadel. *Nesem* (נֶזֶם) ist ein Ring für Nase oder Ohr, *tabbaat* (טַבַּעַת) der Fingerring. *Kumas* (כוּמָז) steht nur hier und in Numeri 31,50.
+- **Der Schmuck:** *Chach* (חָח) heißt sonst „Haken“, so in 2 Könige 19,28 der Haken in der Nase. Hier ist wohl eine Gewandnadel gemeint. *Nesem* (נֶזֶם) ist ein Ring für Nase oder Ohr, *tabbaat* (טַבַּעַת) der Fingerring. *Kumas* (כוּמָז) steht nur hier und in Numeri 31,50.
 
 **Für Fortgeschrittene**
 
-- **„Die Männer *auf* die Frauen“** (al ha-naschim, עַל־הַנָּשִׁים): *Al* heißt meist „auf, über“. Drei Deutungen gibt es. Erstens „*zusammen mit* den Frauen“: So Raschi, Cassuto, HALOT und Waltke (S. 217). Genesis 32,12 stützt das: „die Mutter *samt* (al) den Kindern“. Zweitens „*zusätzlich zu* den Frauen“: Diese waren schon vorher da. So Alter. Drittens „*zu* den Frauen hin“: Die Männer holten den Schmuck bei ihnen. So Bechor Schor (bei Propp). **Davon hängt ab, ob alle gemeinsam kommen oder ob die Frauen den Anfang machen.**
-- **Übersetzungen:** „Samt“ oder „nebst“: Hirsch, Buber-Rosenzweig. „Neben, außer“: Alter. „Zusätzlich zu“: Propp. In seiner Erklärung neigt er aber zu Bechor Schor: Die Männer gehen zu ihren Frauen und holen deren Schmuck. Nur „Männer *und* Frauen“: die NJPS.
-- **Was ist *kumas*?** Schmuck für Hals und Brust, sagt HALOT. Raschi folgt dem Talmud (Schabbat 64a): ein Schmuckstück für den Schoß der Frau.
-- **Übersetzungen zu „kumas“** (כוּמָז): Am Hals: Buber-Rosenzweig. „Anhänger“: Alter, die NJPS. „Halter“: Hirsch. Propp übersetzt gar nicht. Er nennt noch zwei alte Vorschläge: ein Armband (Ibn Esra) und einen Gürtel (Saadja).
+- **„Die Männer *auf* die Frauen“** (al ha-naschim, עַל־הַנָּשִׁים): *Al* heißt meist „auf, über“. Was meint es hier?
+  - *„Zusammen mit“:* Raschi, Cassuto, Hirsch, HALOT, Waltke (S. 217). Genesis 32,12 stützt das: „die Mutter *samt* (al) den Kindern“.
+  - *„Zusätzlich zu“:* Die Frauen waren schon vorher da. So Alter.
+  - *„Zu den Frauen hin“:* Die Männer holten den Schmuck bei ihnen. So Bechor Schor (bei Propp), dem auch Propp zuneigt.
+  - **Davon hängt ab, ob alle gemeinsam kommen oder ob die Frauen den Anfang machen.**
+- **Was ist *kumas*?** Schmuck für Hals und Brust, sagt HALOT. Ähnlich Buber-Rosenzweig, Alter und die NJPS. Raschi folgt dem Talmud (Schabbat 64a): ein Schmuckstück für den Schoß der Frau. Propp übersetzt gar nicht. Er nennt noch zwei alte Vorschläge: ein Armband (Ibn Esra) und einen Gürtel (Saadja).
 - **„Eine *tenufa* von Gold“** (tenufat sahaw, תְּנוּפַת זָהָב): Verb und Nomen von נוף, wie in 29,24. Hier ist es keine Opferbewegung, sondern eine feierliche Gabe.
 
 **Für Profis**
@@ -295,7 +278,7 @@ Schlagworte: Übersetzungsfrage · Schmuck · Seltenes Wort · Textvarianten
 
 **Für Anfänger**
 
-- **„Bei dem sich fand“** (nimza itto, נִמְצָא אִתּוֹ): Nifal von „finden“, dann einfach „vorhanden sein“. Das Verb steht in der Einzahl, obwohl sieben Stoffe folgen. Es steht voran und richtet sich nicht nach ihnen.
+- **„Bei dem sich fand“** (nimza itto, נִמְצָא אִתּוֹ): „Gefunden werden“ heißt hier einfach „vorhanden sein“. Das Verb steht in der Einzahl, obwohl sieben Stoffe folgen.
 
 **Für Fortgeschrittene**
 
@@ -314,12 +297,11 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Wer eine Abgabe abhob“** (merim terumat, מֵרִים תְּרוּמַת): Partizip Hifil von „hoch sein“ (רום), mit dem Nomen *teruma* von derselben Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
+- **„Wer eine Abgabe abhob“** (merim terumat, מֵרִים תְּרוּמַת): In beiden Wörtern steckt „hoch sein“ (רום): „wer ein Hochgehobenes hochhebt“ (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
 
 **Für Fortgeschrittene**
 
-- **Zwei Arten von „Abgabe *des*“:** „Abgabe des Silbers“ nennt den Stoff, „Abgabe des EWIGEN“ nennt den Empfänger. Der Status constructus sagt nicht, welches Verhältnis gemeint ist (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
-- **„Jeder … *sie* brachten“** (hewi'u, הֵבִיאוּ): Mehrzahl nach *kol*, wie in Vers 10. Von Vers 21 bis 29 steht diese Form siebenmal.
+- **Zwei Arten von „Abgabe *des*“:** „Abgabe des Silbers“ nennt den Stoff, „Abgabe des EWIGEN“ nennt den Empfänger (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
 
 Schlagworte: Leitwort
 
@@ -327,13 +309,13 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Jede Frau weisen Herzens“** (chachmat lew, חַכְמַת־לֵב): Die weibliche Form zu *chacham lew*. Mit a in der ersten Silbe ist es das Eigenschaftswort „weise“. In Vers 35 steht mit denselben Buchstaben *chochmat lew*, „*Weisheit* des Herzens“. Raschbam zur Stelle macht auf den Unterschied aufmerksam.
-- **„Sie spannen“** (tawu, טָווּ): Kal von טוה. Das Verb steht nur in diesen zwei Versen, das Nomen „Gesponnenes“ (matwe, מַטְוֶה) nur hier.
+- **„Jede Frau weisen Herzens“** (chachmat lew, חַכְמַת־לֵב): „Weise am Herzen“ heißt kunstfertig. In Vers 35 steht mit denselben Buchstaben *chochmat lew*, „*Weisheit* des Herzens“. Raschbam zur Stelle macht auf den Unterschied aufmerksam.
+- **„Sie spannen“** (tawu, טָווּ): Das Verb steht nur in diesen zwei Versen, das Nomen „Gesponnenes“ (matwe, מַטְוֶה) nur hier.
 
 **Für Fortgeschrittene**
 
 - **„Mit *ihren* Händen spannen *sie*“** (be-jadeha, בְּיָדֶיהָ): Die Endung meint eine einzelne Frau, das Verb viele. Raschbam: jede Einzelne mit ihren eigenen Händen.
-- **Übersetzungen:** Wer „brachte“ das Garn? Die *Frauen*: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Die *Männer*: So erklärt es Propp, denn „sie brachten“ (wajawi'u, וַיָּבִיאוּ) hat die männliche Form. Auch *matwe* ist für ihn offen: das fertige Garn oder die gefärbte Wolle, die erst noch gesponnen wird.
+- **Wer „brachte“ das Garn?** (wajawi'u, וַיָּבִיאוּ) Die *Frauen*: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Die *Männer*: So erklärt es Propp, denn das Verb hat die männliche Form. Auch *matwe* ist für ihn offen: das fertige Garn oder die gefärbte Wolle, die erst noch gesponnen wird.
 
 Schlagworte: Vokale · Seltenes Wort · Handwerk
 
@@ -341,11 +323,11 @@ Schlagworte: Vokale · Seltenes Wort · Handwerk
 
 **Für Anfänger**
 
-- **„Deren Herz sie in Weisheit erhob“** (nasa libban otana, נָשָׂא לִבָּן אֹתָנָה): Wie in Vers 21, nun in der weiblichen Mehrzahl. *Otana*, „sie“, ist eine seltene lange Form von *otan* (Gesenius § 103b).
+- **„Deren Herz sie in Weisheit erhob“** (nasa libban otana, נָשָׂא לִבָּן אֹתָנָה): Derselbe Ausdruck wie in Vers 21, nun für die Frauen.
 
 **Für Fortgeschrittene**
 
-- **„Sie spannen *die Ziegen*“** (tawu et ha-issim, טָווּ אֶת־הָעִזִּים): „Ziegen“ steht für ihr Haar, wie in 25,4. Raschi zur Stelle nimmt es beim Wort und bringt eine Erklärung aus dem Talmud (Schabbat 74): Sie spannen das Haar, während es noch *auf* den Ziegen war. Das sei eine besondere Kunst gewesen. Dazu passt, dass gerade hier das „erhobene“ Herz steht.
+- **„Sie spannen *die Ziegen*“** (tawu et ha-issim, טָווּ אֶת־הָעִזִּים): „Ziegen“ steht für ihr Haar, wie in 25,4. Raschi zur Stelle nimmt es beim Wort, nach dem Talmud (Schabbat 74): Sie spannen das Haar, während es noch *auf* den Ziegen war, eine besondere Kunst. Dazu passt, dass gerade hier das „erhobene“ Herz steht.
 
 Schlagworte: Seltene Formen · Handwerk
 
@@ -365,7 +347,7 @@ Schlagworte: Schreibung
 
 **Für Anfänger**
 
-- **„Der Duftstoff“** (ha-bossem, הַבֹּשֶׂם): Einzahl für die ganze Gattung. In Vers 8 stand die Mehrzahl *besamim*. Der Artikel weist auf die Liste zurück: der Duftstoff, der dort verlangt war.
+- **„Der Duftstoff“** (ha-bossem, הַבֹּשֶׂם): Einzahl für die ganze Gattung. In Vers 8 stand die Mehrzahl *besamim*.
 
 **Für Fortgeschrittene**
 
@@ -379,8 +361,7 @@ Schlagworte: Schreibung
 
 **Für Fortgeschrittene**
 
-- **Zwei Anfänge:** „Jeder Mann und jede Frau“ steht voran, dann folgt ein langer Nebensatz. Beim Verb nennt der Satz sein Subjekt neu: „die Kinder Jisraels“.
-- **„Durch Mosche“** (be-jad mosche, בְּיַד־מֹשֶׁה): Wörtlich „durch die *Hand* Mosches“. Es steht hinter „zu machen“, gehört dem Sinn nach aber zu „geboten“: Gott gab die Gebote durch ihn. So lesen Buber-Rosenzweig und die NJPS. Hirsch stellt „durch Mosche“ vor „anzufertigen“ und lässt beides offen.
+- **„Durch Mosche“** (be-jad mosche, בְּיַד־מֹשֶׁה): Wörtlich „durch die *Hand* Mosches“. Es steht hinter „zu machen“, gehört dem Sinn nach aber zu „geboten“: Gott gab die Gebote durch ihn. So lesen Buber-Rosenzweig und die NJPS. Hirsch lässt beides offen.
 
 Schlagworte: Freiwillige Gabe · Satzbau
 
@@ -398,11 +379,7 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 **Für Anfänger**
 
-- **„Und er erfüllte ihn“** (wajemalle, וַיְמַלֵּא): Dritte Person. Gott sagte in 31,3 „*ich* erfüllte ihn“ (wa'amalle). Die übrigen Wörter sind dieselben, dort sind auch *chochma*, *tewuna* und *daat* erklärt.
-
-**Für Fortgeschrittene**
-
-- **Kein „und“ vor „Einsicht“** (bi-twuna, בִּתְבוּנָה): In 31,3 stand *u-wi-twuna*. Hier rücken Weisheit und Einsicht enger zusammen. Der samaritanische Text hat auch hier „und“.
+- **„Und er erfüllte ihn“** (wajemalle, וַיְמַלֵּא): In 31,3 sagte Gott „*ich* erfüllte ihn“ (wa'amalle). Jetzt erzählt es Mosche. Dort sind auch *chochma*, *tewuna* und *daat* erklärt.
 
 ## Exodus 35,32
 
@@ -412,17 +389,13 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** „Planen, entwerfen“: Buber-Rosenzweig, Alter, die NJPS, Propp. Hirsch versteht das Verb als „verbinden“: Bezalel verbindet *Ideen*. Propp hält auch „Erfindungen erfinden“ für möglich.
+- **Übersetzungen:** „Planen, entwerfen“: Buber-Rosenzweig, Alter, die NJPS, Propp. Hirsch versteht das Verb als „verbinden“: Bezalel verbindet *Ideen*.
 
 ## Exodus 35,33
 
 **Für Anfänger**
 
-- **„In jeder durchdachten Arbeit“** (melechet machaschewet, מְלֶאכֶת מַחֲשָׁבֶת): Wörtlich „Arbeit des Gedankens“. In 31,5 stand nur „in jeder Arbeit“. Das neue Wort nimmt „Entwürfe“ aus Vers 32 auf. Cassuto versteht: Arbeit nach einem Plan, der vorher bedacht ist.
-
-**Für Fortgeschrittene**
-
-- **Eine einmalige Verbindung:** So steht sie nur hier im Tanach. „Zum Einsetzen“ und „Bearbeitung“ sind in 31,5 erklärt.
+- **„In jeder durchdachten Arbeit“** (melechet machaschewet, מְלֶאכֶת מַחֲשָׁבֶת): Wörtlich „Arbeit des Gedankens“. So steht es nur hier im Tanach. In 31,5 hieß es bloß „in jeder Arbeit“. Dort sind auch „Einsetzen“ und „Bearbeitung“ erklärt. Cassuto versteht: Arbeit nach einem Plan, der vorher bedacht ist.
 
 Schlagworte: Handwerk
 
@@ -430,12 +403,11 @@ Schlagworte: Handwerk
 
 **Für Anfänger**
 
-- **„Und zu unterweisen“** (u-lehorot, וּלְהוֹרֹת): Infinitiv Hifil von ירה, „den Weg weisen, lehren“. Von dieser Wurzel kommt *tora*, „Weisung“. In Kapitel 31 fehlte das. Ibn Esra (bei Propp und Sarna) bemerkt: Nicht jeder, der etwas kann, kann es auch lehren.
+- **„Und zu unterweisen“** (u-lehorot, וּלְהוֹרֹת): Von ירה, „den Weg weisen, lehren“. Davon kommt *tora*, „Weisung“. In Kapitel 31 fehlte das. Ibn Esra bemerkt: Nicht jeder, der etwas kann, kann es auch lehren.
 
 **Für Fortgeschrittene**
 
-- **„In sein Herz, er und Oholiaw“** (be-libbo hu we-oholiaw, בְּלִבּוֹ הוּא וְאָהֳלִיאָב): Das Fürwort *hu*, „er“, nimmt die Endung „sein“ auf und macht Platz für den zweiten Namen. Beide bekommen also die Gabe zu lehren.
-- **Übersetzungen:** „*Ihm* und Oholiab“, noch zum Lehren gezogen: Hirsch. Ähnlich Alter: „er und Oholiab“. Neuer Satz, der bis in Vers 35 reicht: Buber-Rosenzweig („*Er* und Oholiab“, dann „die erfüllte er“), Propp, die NJPS. **Davon hängt ab, ob ausdrücklich beide lehren können oder ob nur ihr Können gemeinsam genannt ist.**
+- **„In sein Herz, er und Oholiaw“** (be-libbo hu we-oholiaw, בְּלִבּוֹ הוּא וְאָהֳלִיאָב): „Er“ (hu) nimmt „sein“ auf und macht Platz für den zweiten Namen. Gehört das noch zum Lehren? So Hirsch und Alter. Oder beginnt ein neuer Satz, der bis in Vers 35 reicht? So Buber-Rosenzweig, Propp, die NJPS. **Davon hängt ab, ob ausdrücklich beide lehren können oder ob nur ihr Können gemeinsam genannt ist.**
 
 Schlagworte: Satzbau · Handwerk
 
@@ -443,13 +415,11 @@ Schlagworte: Satzbau · Handwerk
 
 **Für Anfänger**
 
-- **Vier Berufe:** Der *charasch* (חָרָשׁ) bearbeitet harte Stoffe, der *choschew* (חֹשֵׁב) webt Bilder, der *rokem* (רֹקֵם) arbeitet in bunten Farben, der *oreg* (אֹרֵג) webt einfach. Die letzten drei sind Partizipien: „ein Planender“, „ein Buntwirkender“, „ein Webender“. Siehe 26,1 und 26,36.
-- **„Weisheit des Herzens“** (chochmat lew, חָכְמַת־לֵב): Hier das Nomen, anders als in Vers 25.
+- **Vier Berufe:** Der *charasch* (חָרָשׁ) bearbeitet harte Stoffe, der *choschew* (חֹשֵׁב) webt Bilder, der *rokem* (רֹקֵם) arbeitet in bunten Farben, der *oreg* (אֹרֵג) webt einfach. *Choschew* heißt wörtlich „der Denkende“. Siehe 26,1 und 26,36.
 
 **Für Fortgeschrittene**
 
-- **Mehrzahl am Schluss:** „*Macher* jeder Arbeit und Ersinner von Entwürfen“ (ose, עֹשֵׂי; choschwe machaschawot, חֹשְׁבֵי מַחֲשָׁבֹת). Das passt nicht mehr zum „Weber“ in der Einzahl. Es fasst zusammen, entweder „sie“, die beiden Meister, oder alle genannten Berufe.
-- **Übersetzungen:** Eigener Satz mit „sie“, den beiden Meistern: Hirsch. „*Als* Arbeiter in allen Handwerken“: die NJPS. Eine lose Reihe, „Macher“ und „Planer“: Buber-Rosenzweig, ähnlich Alter und Propp.
+- **Mehrzahl am Schluss:** „*Macher* jeder Arbeit und Ersinner von Entwürfen“ (ose, עֹשֵׂי; choschwe machaschawot, חֹשְׁבֵי מַחֲשָׁבֹת). Das passt nicht zum „Weber“ in der Einzahl. Gemeint sind entweder die beiden Meister, so Hirsch, oder alle genannten Berufe.
 
 **Für Profis**
 

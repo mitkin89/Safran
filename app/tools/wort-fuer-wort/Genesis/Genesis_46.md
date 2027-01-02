@@ -3,12 +3,11 @@
 **Für Anfänger**
 
 - **„Er brach auf“** (wajisa, וַיִּסַּע): Von *nasa* (נסע), „weiterziehen“. Das Wort gehört zum Leben mit Zelten.
-- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“). Die Septuaginta übersetzt den Ortsnamen: „Brunnen des Eides“ (φρέαρ τοῦ ὅρκου).
+- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“).
 
 **Für Fortgeschrittene**
 
-- **„Er schlachtete Schlachtopfer“** (wajisbach sewachim, וַיִּזְבַּח זְבָחִים): Verb und Nomen haben dieselbe Wurzel. Das Nomen ist unbestimmt, seine Zahl bleibt offen.
-- **„Dem Gott seines Vaters Jizchak“:** Nur Jizchak wird genannt, Awraham nicht.
+- **„Dem Gott seines Vaters Jizchak“:** Nur Jizchak wird genannt, Awraham nicht. Die Septuaginta übersetzt auch den Ortsnamen: „Brunnen des Eides“ (φρέαρ τοῦ ὅρκου).
 
 ## Genesis 46,2
 
@@ -19,7 +18,7 @@
 
 **Für Fortgeschrittene**
 
-- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen im Hebräischen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein. Septuaginta und Peschitta setzen die Einzahl (ἐν ὁράματι).
+- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein.
 - **„Jaakow, Jaakow“:** Der doppelte Anruf wie bei Awraham in 22,11 und bei Mosche in Exodus 3,4. Der Erzähler sagt im selben Satz „Jisrael“, Gott ruft den alten Namen.
 
 Schlagworte: Namen · Mehrzahl
@@ -28,53 +27,48 @@ Schlagworte: Namen · Mehrzahl
 
 **Für Anfänger**
 
-- **„Fürchte dich nicht“** (al tira, אַל־תִּירָא): *Al* verneint eine Aufforderung.
-- **„Zu einem großen Volk“** (le-goj gadol, לְגוֹי גָּדוֹל): *Le-* nennt, wozu etwas gemacht wird.
+- **„Fürchte dich nicht“** (al tira, אַל־תִּירָא): Von Furcht hatte Jaakow nichts gesagt. Gott spricht sie von sich aus an.
 
 **Für Fortgeschrittene**
 
-- **„Hinabzuziehen“** (mereda, מֵרְדָה): *Min* mit Infinitiv: „sich fürchten *vor dem* Hinabziehen“. Der gewöhnliche Infinitiv von *jarad* ist *redet*. Die Form *reda* kommt nur hier vor (Gesenius § 69m). Die Masora vermerkt „einmalig“ (Vatikan, hebr. Hs. 14). Der samaritanische Text hat die gewöhnliche Form.
-- **„Ich bin der Gott, der Gott deines Vaters“** (ha-el elohe awicha, הָאֵל אֱלֹהֵי אָבִיךָ): Zwei Wörter für Gott nebeneinander. Das zweite erklärt das erste (Waltke S. 234).
-- **Übersetzungen:** Ein *Name* Gottes: „Ich bin *El*, der Gott deines Vaters“, so Wenham. Ein allgemeines Wort: „der Gott“ bei Hirsch und Hamilton, „die Gottheit“ bei Buber-Rosenzweig. Hamilton achtet auf den Artikel *ha-*: Er nimmt dem Wort wohl den Klang eines Namens.
+- **„Hinabzuziehen“** (mereda, מֵרְדָה): „Sich fürchten *vor dem* Hinabziehen“. Gewöhnlich heißt die Form *redet*. *Reda* kommt so nur hier vor (Gesenius § 69m), und die Masora vermerkt „einmalig“ (Vatikan, hebr. Hs. 14).
+- **„Ich bin der Gott, der Gott deines Vaters“** (ha-el elohe awicha, הָאֵל אֱלֹהֵי אָבִיךָ): Zwei Wörter für Gott nebeneinander.
+  - Ein *Name*: „Ich bin *El*, der Gott deines Vaters“ (Wenham).
+  - Ein *allgemeines Wort*: „der Gott“ (Hirsch, Hamilton). Hamilton achtet auf den Artikel *ha-*: Er nimmt dem Wort wohl den Klang eines Namens.
 
-Schlagworte: Infinitiv · Seltene Formen · Übersetzungsfrage
+Schlagworte: Seltene Formen · Übersetzungsfrage
 
 ## Genesis 46,4
 
 **Für Anfänger**
 
-- **„Ich ziehe hinab … ich führe dich herauf“** (ered, אֵרֵד; a'alcha, אַעַלְךָ): *Jarad* und *ala* sind Gegensätze. Nach Ägypten geht man hinab, ins Land Kenaan hinauf.
+- **„Ich ziehe hinab … ich führe dich herauf“** (ered, אֵרֵד; a'alcha, אַעַלְךָ): Zwei Gegensätze. Nach Ägypten geht man hinab, ins Land Kenaan hinauf.
 - **„Er wird seine Hand auf deine Augen legen“:** Josef wird dem Toten die Augen schließen.
+- **Zweimal betontes „ich“** (anochi, אָנֹכִי): Gott selbst geht mit, und er selbst bringt zurück.
 
 **Für Fortgeschrittene**
 
-- **„Ja, auch herauf“** (gam alo, גַם־עָלֹה): Ein verstärkender Infinitiv nach dem Verb. Das Verb steht im Hifil („heraufführen“), der Infinitiv im Kal („heraufziehen“). Solche Mischung ist möglich (Joüon S. 396, Waltke S. 582). Waltke übersetzt mit „gewiss“ (S. 586).
-- **Zweimal betontes „ich“** (anochi, אָנֹכִי): Gott selbst geht mit, und er selbst bringt zurück.
+- **„Ja, auch herauf“** (gam alo, גַם־עָלֹה): Das Verb wird zur Verstärkung wiederholt. Zuerst steht „herauf*führen*“, dann „herauf*ziehen*“. Solche Mischung ist möglich (Joüon S. 396, Waltke S. 582).
 - **„Dich“:** Jaakow kommt nur als Toter zurück. „Dich“ kann seinen Leichnam meinen oder das Volk, das aus ihm wird. Raschi zur Stelle denkt an das Begräbnis im Land.
 
-Schlagworte: Infinitiv · Gegensatz
+Schlagworte: Gegensatz
 
 ## Genesis 46,5
 
 **Für Anfänger**
 
-- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten. In 45,27 heißt es, *Josef* habe sie geschickt. Die Septuaginta schreibt auch hier „Josef“ (Ἰωσήφ).
+- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten.
 - **„Ihre Kleinen“** (tappam, טַפָּם): *Taf* ist Einzahl und meint alle kleinen Kinder zusammen.
 
 **Für Fortgeschrittene**
 
-- **Wer handelt?** Jaakow steht auf, danach „tragen“ ihn seine Söhne. Er ist nun Objekt des Satzes: „*den* Jaakow, ihren Vater“.
-- **„Söhne Jisraels“ und „Jaakow“** in einem Satz: Beide Namen meinen denselben Mann.
+- **Wer handelt?** Jaakow steht auf, danach „tragen“ ihn seine Söhne. Im selben Satz heißen sie „Söhne *Jisraels*“ und er „*Jaakow*, ihr Vater“.
 
 ## Genesis 46,6
 
 **Für Anfänger**
 
 - **„Ihre Habe, die sie erworben hatten“** (rechuscham ascher rachschu, רְכוּשָׁם אֲשֶׁר רָכְשׁוּ): Nomen und Verb von derselben Wurzel. Die Wendung steht schon bei Awram in 12,5.
-
-**Für Fortgeschrittene**
-
-- **„Sie kamen … Jaakow und all sein Same“:** Das Verb steht in der Mehrzahl, bevor die Personen genannt sind. „Same“ (sera, זַרְעוֹ) meint die Nachkommen.
 
 ## Genesis 46,7
 
@@ -85,7 +79,6 @@ Schlagworte: Infinitiv · Gegensatz
 **Für Fortgeschrittene**
 
 - **Wie passt die Mehrzahl?** „Töchter“ kann Schwiegertöchter einschließen. Das Wort kann auch allgemein „weibliche Nachkommen“ heißen. Enkelinnen nennt der Vers eigens: „Töchter seiner Söhne“.
-- **Rahmen:** „Mit ihm“ (itto, אִתּוֹ) steht in Vers 6 und zweimal in Vers 7. Niemand bleibt zurück.
 
 ## Genesis 46,8
 
@@ -95,7 +88,6 @@ Schlagworte: Infinitiv · Gegensatz
 
 **Für Fortgeschrittene**
 
-- **„Die Kommenden“** (ha-ba'im, הַבָּאִים): Partizip mit Artikel, wo das Deutsche einen Nebensatz braucht: „die kamen“.
 - **Ordnung der Liste:** Sie geht nach den Müttern: Lea, Silpa, Rachel, Bilha. Nach jeder Gruppe steht eine Summe.
 
 Schlagworte: Namen · Listen
@@ -104,7 +96,7 @@ Schlagworte: Namen · Listen
 
 **Für Fortgeschrittene**
 
-- **Überall „und“:** Hier steht „und“ vor jedem Namen nach dem ersten. In 1 Chronik 5,3 ist dieselbe Reihe anders verbunden (Joüon S. 613).
+- **Überall „und“:** Hier steht „und“ vor jedem Namen nach dem ersten.
 
 ## Genesis 46,10
 
@@ -114,7 +106,7 @@ Schlagworte: Namen · Listen
 
 **Für Fortgeschrittene**
 
-- **Andere Namensformen:** Statt *Jemuel* steht in Numeri 26,12 *Nemuel*, statt *Zochar* in 26,13 *Serach*.
+- **Andere Namensformen:** In Numeri 26,12 und 26,13 heißen zwei der Söhne *Nemuel* und *Serach* statt *Jemuel* und *Zochar*.
 
 ## Genesis 46,11
 
@@ -126,18 +118,17 @@ Schlagworte: Namen · Listen
 
 **Für Anfänger**
 
-- **„Perez“ und „Serach“** (פֶרֶץ, זָרַח): Die Zwillinge der Tamar aus Kapitel 38. *Sarach* hat ein langes *a*, weil es am Einschnitt des Verses steht (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
+- **„Perez“ und „Serach“** (פֶרֶץ, זָרַח): Die Zwillinge der Tamar aus Kapitel 38. Im Vers steht *Sarach* mit langem *a*, weil dort der Satz einschneidet (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 **Für Fortgeschrittene**
 
-- **Ein Satz unterbricht die Liste:** „Es starb (wajamot, וַיָּמָת) Er und Onan“. Das Verb steht in der Einzahl vor zwei Personen und richtet sich nach der ersten.
-- **Zwei Enkel des Jehuda:** Chezron und Chamul stehen mit einem eigenen „es waren“ (wajihju, וַיִּהְיוּ). Sie sind so von den Söhnen abgehoben.
+- **Ein Satz unterbricht die Liste:** „Es starb (wajamot, וַיָּמָת) Er und Onan“. Danach stehen zwei Enkel, Chezron und Chamul, mit einem eigenen „es waren“ (wajihju, וַיִּהְיוּ). Sie sind so von den Söhnen abgehoben.
 
 ## Genesis 46,13
 
 **Für Fortgeschrittene**
 
-- **„Jow“** (יוֹב): In Numeri 26,24 heißt dieser Sohn *Jaschuw*. Hirsch und Buber-Rosenzweig bleiben hier bei der kurzen Form (siehe unten).
+- **„Jow“** (יוֹב): In Numeri 26,24 heißt dieser Sohn *Jaschuw* (siehe unten).
 
 **Für Profis**
 
@@ -150,7 +141,7 @@ Schlagworte: Textvarianten
 
 ## Genesis 46,14
 
-**Für Fortgeschrittene**
+**Für Anfänger**
 
 - **„Jachleel“** (יַחְלְאֵל): Der Name endet auf *-el*, „Gott“, wie Jemuel in Vers 10 und Jachzeel in Vers 24.
 
@@ -162,8 +153,10 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Und Dina, seine Tochter“** (we-et dina, וְאֵת דִּינָה): Das Objektzeichen *et* zeigt, dass sie noch zu „sie gebar“ gehört.
-- **Die Summe 33:** Die Verse 9 bis 14 nennen mit Er und Onan genau 33 Namen, ohne Dina. Lässt man die beiden Toten weg und zählt Dina mit, sind es 32. Raschi zur Stelle ergänzt dann Jochewed, die Tochter Lewis, die beim Einzug nach Ägypten geboren wurde. Ibn Esra, Luzzatto und Daʿat Mikra zählen Jaakow mit. Sarna wendet ein: Der Satz spricht von *Leas* Kindern. **Davon hängt ab, wen die Zahl meint: alle Genannten oder nur die, die wirklich ankamen.**
+- **Die Summe 33:** Die Verse 9 bis 14 nennen mit Er und Onan genau 33 Namen, ohne Dina. Lässt man die beiden Toten weg und zählt Dina mit, sind es 32.
+  - *Jochewed* ergänzt Raschi zur Stelle: Lewis Tochter, geboren beim Einzug nach Ägypten.
+  - *Jaakow* zählen Ibn Esra, Luzzatto und Daʿat Mikra mit. Sarna wendet ein: Der Satz spricht von *Leas* Kindern.
+  - **Davon hängt ab, wen die Zahl meint: alle Genannten oder nur die, die wirklich ankamen.**
 
 Schlagworte: Zahlen
 
@@ -171,13 +164,13 @@ Schlagworte: Zahlen
 
 **Für Fortgeschrittene**
 
-- **„Zifjon“** (צִפְיוֹן): In Numeri 26,15 heißt er *Zefon*. Statt *Arodi* (אֲרוֹדִי) steht in 26,17 *Arod*. Die Endung *-i* kann eine Familie bezeichnen: „der von Arod“.
+- **„Arodi“** (אֲרוֹדִי): In Numeri 26,17 heißt er *Arod*. Die Endung *-i* kann eine Familie bezeichnen: „der von Arod“. *Zifjon* heißt in 26,15 *Zefon*.
 
 ## Genesis 46,17
 
 **Für Anfänger**
 
-- **„Serach, ihre Schwester“** (serach achotam, שֶׂרַח אֲחֹתָם): Die einzige Enkelin mit Namen. Sie schreibt sich mit Sin und Chet, anders als Serach, der Sohn Jehudas (זָרַח).
+- **„Serach, ihre Schwester“** (serach achotam, שֶׂרַח אֲחֹתָם): Die einzige Enkelin mit Namen. Ihr Name beginnt mit Sin, der von Jehudas Sohn Serach in Vers 12 mit Sajin (זָרַח).
 
 **Für Fortgeschrittene**
 
@@ -187,11 +180,7 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Sechzehn“** (schesch esre, שֵׁשׁ עֶשְׂרֵה): Weibliche Zahlform, weil *nefesch* meist weiblich ist.
-
-**Für Fortgeschrittene**
-
-- **„Sie gebar *diese*“** (et elle, אֶת־אֵלֶּה): Das Fürwort „diese“ gilt als bestimmt. Darum kann das Objektzeichen davorstehen (Joüon S. 415).
+- **„Silpa“** (silpa, זִלְפָּה): Lawan hatte sie Lea gegeben. Ihre Kinder und Enkel zählt die Liste direkt nach denen Leas.
 
 ## Genesis 46,19
 
@@ -203,11 +192,10 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Es wurde geboren“** (wajiwaled, וַיִּוָּלֵד): Nifal von „gebären“.
+- **„Es wurde geboren“** (wajiwaled, וַיִּוָּלֵד): In dem Wort steckt „gebären“ (ילד). Menasche und Efrajim sind schon in Ägypten geboren.
 
 **Für Fortgeschrittene**
 
-- **Passiv mit Objektzeichen:** Wörtlich „es wurde dem Josef geboren … *den* Menasche und *den* Efrajim“. Das *et* bleibt trotz des Passivs, wie in 4,18.
 - **„On“** (אֹן): Eine Stadt in Unterägypten, wie in 41,45.
 
 Schlagworte: Passiv
@@ -216,7 +204,7 @@ Schlagworte: Passiv
 
 **Für Fortgeschrittene**
 
-- **Zehn Söhne Binjamins:** In Numeri 26,38–40 sieht die Liste anders aus. Dort stehen *Achiram*, *Schefufam* und *Chufam*, wo hier *Echi*, *Muppim* und *Chuppim* stehen (אֵחִי, מֻפִּים, חֻפִּים). Naaman und Ard sind in Numeri 26,40 Söhne *Belas*, also Enkel Binjamins. Auch die Septuaginta ordnet die Namen anders (siehe unten).
+- **Zehn Söhne Binjamins:** In Numeri 26,38–40 stehen *Achiram*, *Schefufam* und *Chufam*, wo hier *Echi*, *Muppim* und *Chuppim* stehen (אֵחִי, מֻפִּים, חֻפִּים). Naaman und Ard sind dort Söhne *Belas*, also Enkel Binjamins. Auch die Septuaginta ordnet die Namen anders (siehe unten).
 
 **Für Profis**
 
@@ -231,7 +219,7 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Wurde geboren“** (jullad, יֻלַּד): Passive Form in der Einzahl, obwohl von mehreren Söhnen die Rede ist.
+- **„Wurde geboren“** (jullad, יֻלַּד): Einzahl, obwohl von mehreren Söhnen die Rede ist.
 
 **Für Profis**
 
@@ -262,7 +250,7 @@ Schlagworte: Passiv · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Sieben“ in männlicher Zahlform** (schiw'a, שִׁבְעָה): *Nefesch* ist sonst weiblich. Hier richtet sich die Zahl nach dem Sinn, denn gemeint sind Männer (Joüon S. 465). In Vers 18 stand die weibliche Form. Der samaritanische Text hat sie auch hier.
+- **„Sieben“ in männlicher Zahlform** (schiw'a, שִׁבְעָה): *Nefesch* ist sonst weiblich. Hier richtet sich die Zahl nach dem Sinn, denn gemeint sind Männer (Joüon S. 465). In Vers 18 stand die weibliche Form.
 
 Schlagworte: Zahlen · Kongruenz
 
@@ -273,21 +261,17 @@ Schlagworte: Zahlen · Kongruenz
 - **„Die aus seiner Hüfte hervorgingen“** (joz'e jerecho, יֹצְאֵי יְרֵכוֹ): Bild für leibliche Nachkommen. Es steht auch in Exodus 1,5.
 - **„Außer“** (mi-lewad, מִלְּבַד): Die Frauen der Söhne sind nicht mitgezählt.
 
-**Für Fortgeschrittene**
-
-- **Zwei Geschlechter für dieselben Leute:** „Die kommende“ (ha-ba'a, הַבָּאָה) ist weiblich und Einzahl, passend zu *nefesch*. „Die Hervorgehenden“ ist männlich und Mehrzahl, passend zum Sinn.
-
 Schlagworte: Kongruenz · Bildsprache
 
 ## Genesis 46,27
 
 **Für Anfänger**
 
-- **„Zwei Seelen“** (nefesch schenajim, נֶפֶשׁ שְׁנָיִם): „Seele“ steht in der Einzahl, „zwei“ dahinter. *Nefesch* zählt hier als Sammelwort (Gesenius § 132g, Waltke S. 277).
+- **„Zwei Seelen“** (nefesch schenajim, נֶפֶשׁ שְׁנָיִם): „Seele“ steht in der Einzahl, „zwei“ dahinter. *Nefesch* zählt Menschen, wie im Deutschen „zwei Mann“.
 
 **Für Fortgeschrittene**
 
-- **Der Ton entscheidet:** In Vers 26 liegt er auf der letzten Silbe (*ha-ba'á*). Das ist ein Partizip. Hier liegt er auf der vorletzten (*ha-bá'a*, הַבָּאָה). Das ist ein Perfekt: „die gekommen ist“. Der Artikel steht dann für „die“ im Nebensatz, was selten ist. Waltke liest auch hier ein Partizip (S. 622). Dann stammt der Unterschied nur aus der Betonung.
+- **Der Ton entscheidet** (ha-ba'a, הַבָּאָה): In Vers 26 liegt er auf der letzten Silbe (*ha-ba'á*): „die kommende“. Hier liegt er auf der vorletzten (*ha-bá'a*): „die gekommen *ist*“. Der Artikel vertritt dann ein „die“ vor dem Verb, was selten ist. Waltke liest auch hier „die kommende“ (S. 622).
 - **Von 66 zu 70:** Zu Josef und seinen zwei Söhnen fehlt noch einer. Man kann Jaakow selbst dazuzählen.
 
 **Für Profis**
@@ -303,13 +287,16 @@ Schlagworte: Zahlen · Betonung · Textvarianten
 
 **Für Anfänger**
 
-- **„Den Jehuda schickte er“:** Das Objekt steht vorn und ist betont. Jehuda ist der Sprecher der Brüder seit 43,3.
-- **„Nach Goschen“** (goschna, גֹּשְׁנָה): Wieder mit der Endung *-a* für „nach“.
+- **„Den Jehuda schickte er“:** Jehuda steht vorn und ist betont. Seit 43,3 spricht er für die Brüder.
+- **„Nach Goschen“** (goschna, גֹּשְׁנָה): Das „nach“ steckt wieder in der Endung *-a*.
 
 **Für Fortgeschrittene**
 
-- **„Um zu weisen“** (le-horot, לְהוֹרֹת): Infinitiv Hifil von ירה, „zeigen, unterweisen“. Daher kommt auch das Wort „Tora“. Wer hier wem etwas zeigt, ist nicht gesagt. **Davon hängt ab, ob Jehuda dem Vater den Weg bereiten oder Josef ihm den Weg zeigen soll.**
-- **Übersetzungen:** *Jehuda* geht voraus und zeigt dem Vater den Weg: Alter, Hamilton, die NJPS. Er soll sich nach dem Weg oder dem Land *erkundigen*: Wenham, die NIV. Er soll Josef die Ankunft *melden*: die REB, ebenso Mathews. *Josef* soll dem Vater den Ort anweisen: Hirsch. Jehuda soll *Platz schaffen*: Targum Onkelos. Ihm folgt Raschi zur Stelle. „*Weisung* gäbe“: Buber-Rosenzweig. Das passt zum Midrasch bei Raschi: Jehuda sollte ein Lehrhaus einrichten, aus dem Weisung kommt.
+- **„Um zu weisen“** (le-horot, לְהוֹרֹת): Von ירה, „zeigen, unterweisen“. Daher kommt auch das Wort „Tora“. Wer hier wem etwas zeigt, ist nicht gesagt.
+  - *Jehuda dem Vater* den Weg: Alter, Hamilton, die NJPS.
+  - *Josef dem Vater* den Ort: Hirsch.
+  - *Jehuda soll Platz schaffen:* Targum Onkelos, ihm folgt Raschi zur Stelle.
+  - *Er soll „Weisung“ geben:* Buber-Rosenzweig. Das passt zum Midrasch bei Raschi: Jehuda sollte ein Lehrhaus einrichten.
 
 **Für Profis**
 
@@ -330,8 +317,10 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Er erschien ihm“** (wajera, וַיֵּרָא): Nifal von „sehen“. In der Genesis steht diese Form sonst nur von Gott, zum Beispiel in 12,7 und 17,1.
-- **Wer weint?** Nach „er erschien ihm“ kann „er“ Josef oder Jaakow sein. Raschi zur Stelle denkt an Josef, Ramban zur Stelle an den Vater. **Davon hängt ab, wer wem um den Hals fällt.**
-- **Übersetzungen:** *Josef* zeigt sich dem Vater: Alter, Wenham, die NJPS, wie Raschi. Der *Vater* zeigt sich Josef: Hirsch. Josef *sieht* den Vater: Buber-Rosenzweig, Hamilton („als er ihn sah“). Alter begründet seine Wahl: Josef kommt im königlichen Gewand auf dem Wagen, und das wirkt auf Jaakow fast wie eine Erscheinung.
+- **Wer erscheint wem, und wer weint?**
+  - *Josef* zeigt sich dem Vater und weint: Raschi zur Stelle, Alter, Wenham. Alter begründet es: Josef kommt im königlichen Gewand auf dem Wagen, das wirkt fast wie eine Erscheinung.
+  - Der *Vater* weint: Ramban zur Stelle. Hirsch lässt den Vater sich Josef zeigen.
+  - **Davon hängt ab, wer wem um den Hals fällt.**
 - **„Immerzu“** (od, עוֹד): Sonst „noch“, hier „lange, anhaltend“. Hirsch bleibt bei „noch“ und verbindet es mit Vers 30: Er weinte noch, da sprach Jisrael schon.
 
 Schlagworte: Übersetzungsfrage · Nifal
@@ -341,13 +330,15 @@ Schlagworte: Übersetzungsfrage · Nifal
 **Für Anfänger**
 
 - **„Diesmal“** (ha-paam, הַפָּעַם): „*Das* Mal“, hier „nun endlich“. Dasselbe Wort sagt Adam in 2,23.
-- **„Dass du noch lebst“** (odcha chaj, עוֹדְךָ חָי): „Noch du lebendig“, ohne Verb.
+- **„Dass du noch lebst“** (odcha chaj, עוֹדְךָ חָי): Wörtlich „noch du lebendig“, ohne Verb.
 
 **Für Fortgeschrittene**
 
-- **„Jetzt will ich gern sterben“** (amuta, אָמוּתָה): Die Endung *-a* macht aus „ich werde sterben“ einen Wunsch oder ein Einverständnis. Joüon hört darin „gern“ (S. 346). Die Masora vermerkt die Form als einmalig (Vatikan, hebr. Hs. 14).
+- **„Jetzt will ich gern sterben“** (amuta, אָמוּתָה): Die Endung *-a* macht aus „ich werde sterben“ einen Wunsch oder ein Einverständnis.
+  - *Wunsch:* „Jetzt möchte ich sterben“ (Hirsch).
+  - *Bereitschaft:* „nun kann ich sterben“ (Buber-Rosenzweig, Hamilton). Joüon hört „gern“ (S. 346).
+  - *Annahme:* „Wenn ich jetzt stürbe, wäre ich getröstet“ (Targum Onkelos). Dass Jaakow sich den Tod wünscht, schien nicht passend (Hamilton).
 - **Antwort auf 45,28:** Dort wollte er Josef sehen, „bevor ich sterbe“.
-- **Übersetzungen:** Ein *Wunsch*: „Jetzt möchte ich sterben“, so Hirsch. *Bereitschaft*: „nun kann ich sterben“, so Buber-Rosenzweig, Hamilton, die NJPS, ähnlich Wenham und Alter. Eine bloße *Annahme*: „Wenn ich jetzt stürbe, wäre ich getröstet“, so Targum Onkelos. Hamilton erklärt das so: Dass Jaakow sich den Tod wünscht, schien nicht passend.
 
 Schlagworte: Kohortativ · Übersetzungsfrage
 
@@ -359,7 +350,6 @@ Schlagworte: Kohortativ · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Ich will hinaufgehen und melden“** (e'ele we-aggida, אֶעֱלֶה וְאַגִּידָה): Beide Verben drücken eine Absicht aus. Nur das zweite hat die Endung *-a* dafür. Verben wie *ala*, deren Wurzel auf He endet, bekommen sie fast nie (Joüon S. 193).
 - **„Hinauf“ zu Pharao:** Hier meint *ala* den Weg zum Hof, nicht den nach Kenaan.
 
 ## Genesis 46,32
@@ -371,32 +361,24 @@ Schlagworte: Kohortativ · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Sie sind es immer gewesen“** (haju, הָיוּ): Das Perfekt sagt, was bis jetzt gilt. Joüon versteht: Sie waren schon immer Viehzüchter und haben ihre Herden mitgebracht (S. 550).
-- **Die Herden zuerst:** „Ihr Kleinvieh, ihre Rinder und alles Ihre“ steht vor dem Verb „haben sie gebracht“. Sie kommen also nicht mit leeren Händen.
+- **„Sie sind es immer gewesen“** (haju, הָיוּ): Joüon versteht: Sie waren schon immer Viehzüchter und haben ihre Herden mitgebracht (S. 550). „Ihr Kleinvieh, ihre Rinder“ steht betont vor dem Verb: Sie kommen nicht mit leeren Händen.
 
 ## Genesis 46,33
 
 **Für Anfänger**
 
-- **„Wenn“** (ki, כִּי): *We-haja ki* leitet einen Fall ein, der eintreten wird: „und es wird sein, wenn“.
-- **„Was ist euer Tun?“** (ma maasechem, מַה־מַּעֲשֵׂיכֶם): Die Frage nach dem Beruf, ohne „ist“.
-
-**Für Fortgeschrittene**
-
-- **Fast wörtlich erfüllt:** In 47,3 stellt Pharao genau diese Frage.
+- **„Was ist euer Tun?“** (ma maasechem, מַה־מַּעֲשֵׂיכֶם): Die Frage nach dem Beruf, ohne „ist“. In 47,3 stellt Pharao genau diese Frage.
 
 ## Genesis 46,34
 
 **Für Anfänger**
 
-- **„Von unserer Jugend an“** (mi-ne'urenu, מִנְּעוּרֵינוּ): Das Wort für „Jugend“ ist im Hebräischen eine Mehrzahl.
 - **„Damit“** (baawur, בַּעֲבוּר): Nennt den Zweck des Ganzen: in Goschen wohnen.
 
 **Für Fortgeschrittene**
 
-- **„Ein Gräuel für Ägypten“** (toawat mizrajim, תוֹעֲבַת מִצְרַיִם): „Gräuel *Ägyptens*“ heißt „was die Ägypter verabscheuen“. In 43,32 galt dasselbe Wort dem gemeinsamen Essen.
-- **Wer sagt den letzten Satz?** Er kann noch zu Josefs Rede gehören. Er kann auch eine Erklärung des Erzählers sein.
-- **„Jeder Hirte“** (kol ro'e zon, כָּל־רֹעֵה צֹאן): Einzahl. Der samaritanische Text hat die Mehrzahl.
-- **Übersetzungen:** Verabscheut wird der *Mensch*, „jeder Hirte“: Hirsch, Alter, Wenham, Hamilton. Verabscheut wird der *Beruf*, „alles Schafhirtentum“: Buber-Rosenzweig. Targum Onkelos mildert: Die Ägypter *halten* Hirten von sich *fern*. So wird über die Väter Israels nichts Verächtliches gesagt (Hamilton).
+- **„Ein Gräuel für Ägypten“** (toawat mizrajim, תוֹעֲבַת מִצְרַיִם): Was die Ägypter verabscheuen. In 43,32 galt dasselbe Wort dem gemeinsamen Essen. Der Satz kann noch zu Josefs Rede gehören oder eine Erklärung des Erzählers sein.
+- **Übersetzungen:** Verabscheut wird der *Mensch*, „jeder Hirte“: Hirsch, Alter. Verabscheut wird der *Beruf*, „alles Schafhirtentum“: Buber-Rosenzweig. Targum Onkelos mildert: Die Ägypter *halten* Hirten von sich *fern*. So wird über die Väter Israels nichts Verächtliches gesagt (Hamilton).
 
 Schlagworte: Ägypten · Übersetzungsfrage
+

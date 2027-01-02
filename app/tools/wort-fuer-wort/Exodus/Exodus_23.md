@@ -3,12 +3,14 @@
 **Für Anfänger**
 
 - **„Leeres Gerücht“** (schema schaw, שֵׁמַע שָׁוְא): *Schema* ist das, was man hört. *Schaw* heißt „nichtig, falsch“.
-- **„Leg nicht deine Hand“** (al taschet jadecha, אַל־תָּשֶׁת יָדְךָ): „Die Hand mit jemandem legen“ heißt „gemeinsame Sache machen“. Nach *al* steht der verkürzte Jussiv. Die Betonung rückt dabei nach vorn (Gesenius § 73e, Joüon S. 129).
+- **„Leg nicht deine Hand“** (al taschet jadecha, אַל־תָּשֶׁת יָדְךָ): „Die Hand mit jemandem legen“ heißt „gemeinsame Sache machen“.
 
 **Für Fortgeschrittene**
 
-- **Verbreiten oder annehmen?** (tissa, תִשָּׂא) *Nasa* heißt „heben, tragen“. Man kann ein Gerücht „auf die Lippen nehmen“ oder „aufnehmen“. Raschi zur Stelle folgt Targum Onkelos: nicht *annehmen*. Er denkt an üble Nachrede und an den Richter, der eine Partei ohne die andere anhört. HALOT versteht „verbreiten“. **Davon hängt ab, ob der Vers den Redenden warnt oder den Hörenden.**
-- **Übersetzungen:** *Annehmen*: Targum Onkelos, Septuaginta (παραδέξῃ), Hirsch („nimm … nicht auf“). *Umtragen* oder *aussprechen*: Buber-Rosenzweig, ähnlich Alter, Propp und die NJPS. Propp bemerkt, dass das Verb beides heißen kann, „tragen“ und „aufnehmen“.
+- **Verbreiten oder annehmen?** (tissa, תִשָּׂא) *Nasa* heißt „heben, tragen“. Man kann ein Gerücht „auf die Lippen nehmen“ oder „aufnehmen“.
+  - *Nicht annehmen:* Targum Onkelos, Septuaginta (παραδέξῃ), Hirsch, Raschi zur Stelle. Er denkt an üble Nachrede und an den Richter, der eine Partei ohne die andere anhört.
+  - *Nicht verbreiten:* HALOT, Alter, Propp, die NJPS.
+  - **Davon hängt ab, ob der Vers den Redenden warnt oder den Hörenden.**
 - **„Zeuge der Gewalt“** (ed chamas, עֵד חָמָס): *Chamas* ist Unrecht mit Gewalt. Das falsche Zeugnis ist selbst eine Gewalttat.
 
 Schlagworte: Übersetzungsfrage · Recht
@@ -25,7 +27,7 @@ Schlagworte: Übersetzungsfrage · Recht
 - **Zweimal dieselbe Wurzel** (lintot, לִנְטֹת; lehattot, לְהַטֹּת): Beide kommen von נטה, „neigen“. Im Kal neigt man *sich*, im Hifil *beugt* man etwas, hier das Recht. Das Wort „Recht“ fehlt und muss ergänzt werden. Wer sich der Menge zuneigt, verbiegt das Urteil.
 - **Die Mehrheit: Warnung oder Regel?** Die Weisen lesen das Ende für sich: „nach der Mehrheit soll man neigen“. Daraus lernen sie, dass die Mehrheit der Richter entscheidet. Raschi zur Stelle berichtet das und sagt offen, der Wortlaut füge sich dem nicht glatt. Er erklärt nach dem einfachen Sinn: Beugen viele das Recht, geh nicht mit, nur weil sie viele sind. Ebenso Raschbam. **Davon hängt ab, ob der letzte Teil verbietet oder gebietet.** Sarna hört in *rabbim* zuerst „Große, Mächtige“. Dann stünde der „Arme“ in Vers 3 als Gegenstück daneben.
 - **„Streit“ ohne Jod** (riw, רִב): So geschrieben kann man auch *raw* lesen, „der Oberste“. Die Weisen leiten daraus ab: Man widerspricht dem Obersten nicht. Darum stimmen die Jüngeren zuerst ab.
-- **Übersetzungen:** Warnung vor der *Mehrheit*: Buber-Rosenzweig, Alter, Propp. Propp hört in „zum Bösen“ ein anderes Verb, „sich gesellen“: „Halte dich nicht zu einer Menge.“ Warnung vor den *Mächtigen*: die NJPS, passend zum „Armen“ in Vers 3. Am Ende die *Regel*, dass die Mehrheit den „Ausschlag“ gibt: Targum Onkelos, Hirsch.
+- **Übersetzungen:** Warnung vor der *Mehrheit*: Buber-Rosenzweig, Alter, Propp. Warnung vor den *Mächtigen*: die NJPS, passend zum „Armen“ in Vers 3. Am Ende die *Regel*, dass die Mehrheit den „Ausschlag“ gibt: Targum Onkelos, Hirsch.
 
 Schlagworte: Übersetzungsfrage · Recht · Wortspiel
 
@@ -33,7 +35,7 @@ Schlagworte: Übersetzungsfrage · Recht · Wortspiel
 
 **Für Anfänger**
 
-- **„Du sollst nicht bevorzugen“** (lo tehdar, לֹא תֶהְדַּר): Von הדר, „ehren, schmücken“, verwandt mit *hadar*, „Pracht“. Im Gericht heißt es „begünstigen“.
+- **„Du sollst nicht bevorzugen“** (lo tehdar, לֹא תֶהְדַּר): Eigentlich „ehren, schmücken“, verwandt mit *hadar*, „Pracht“. Im Gericht heißt es „begünstigen“.
 
 **Für Fortgeschrittene**
 
@@ -45,25 +47,27 @@ Schlagworte: Recht
 
 **Für Anfänger**
 
-- **„Zurückbringen, ja zurückbringen“** (haschew teschiwennu, הָשֵׁב תְּשִׁיבֶנּוּ): Doppeltes Verb im Hifil von „zurückkehren“ (שוב).
+- **„Zurückbringen, ja zurückbringen“** (haschew teschiwennu, הָשֵׁב תְּשִׁיבֶנּוּ): Wörtlich „zurückkehren lassen“. Das Verb steht doppelt und verstärkt das Gebot (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
-- **„Umherirrend“** (to'e, תֹּעֶה): Zwei Tiere sind genannt, das Partizip steht aber in der Einzahl. Nach „oder“ ist das möglich (Joüon S. 515). Es beschreibt den Zustand, in dem man das Tier findet: „*während* es umherirrt“ (Joüon S. 427).
-- **„Dein Feind“** (ojiwcha, אֹיִבְךָ): Partizip, „der dir feind ist“. In Deuteronomium 22,1 steht statt „Feind“ „dein Bruder“.
+- **„Dein Feind“** (ojiwcha, אֹיִבְךָ): In Deuteronomium 22,1 steht an dieser Stelle „dein Bruder“.
 
 ## Exodus 23,5
 
 **Für Anfänger**
 
-- **„Der dich hasst“** (sona'acha, שֹׂנַאֲךָ): Partizip mit der Endung „dich“. Nach „Feind“ in Vers 4 das zweite Wort eines festen Paares.
+- **„Der dich hasst“** (sona'acha, שֹׂנַאֲךָ): Nach „Feind“ in Vers 4 das zweite Wort eines festen Paares. Das „dich“ steckt in der Endung *-cha*.
 - **„Liegend unter seiner Last“** (rowez, רֹבֵץ): *Rawaz* sagt man vom Lagern der Tiere. Hier ist der Esel zusammengebrochen.
 
 **Für Fortgeschrittene**
 
-- **Dreimal *asaw*** (me-asow, מֵעֲזֹב; asow taasow, עָזֹב תַּעֲזֹב): Das Verb heißt sonst „verlassen“. Als Befehl ergibt das kaum Sinn: „verlassen sollst du mit ihm“. Drei Lösungen stehen nebeneinander. Erstens: Es sind *zwei* gleich klingende Verben. Das zweite heißt „herrichten, in Ordnung bringen“, wie wohl in Nehemia 3,8. So HALOT, Cassuto und Sarna. Dann ist der Vers ein Wortspiel: *Verlass* ihn nicht, *richte* es mit ihm. Zweitens: „loslassen“ im Sinn von „die Last lösen“. So Luzzatto. Drittens: „helfen“. So Raschi und Raschbam, ebenfalls mit Nehemia 3,8.
+- **Dreimal *asaw*** (me-asow, מֵעֲזֹב; asow taasow, עָזֹב תַּעֲזֹב): Das Verb heißt sonst „verlassen“. Als Befehl ergibt das kaum Sinn: „verlassen sollst du mit ihm“.
+  - *Zwei gleich klingende Verben:* Das zweite heißt „herrichten, in Ordnung bringen“, wie wohl in Nehemia 3,8. So HALOT, Cassuto und Sarna. Dann ist der Vers ein Wortspiel: *Verlass* ihn nicht, *richte* es mit ihm.
+  - *„Loslassen“,* also die Last lösen: Luzzatto.
+  - *„Helfen“:* Raschi und Raschbam, ebenfalls mit Nehemia 3,8.
 - **Eine Frage?** (we-chadalta, וְחָדַלְתָּ) „Und du unterlässt es“ steht einfach da. Raschi hört eine empörte Frage: „Und da wolltest du ihm *nicht* helfen?“ Sonst versteht man: „*Hüte dich* davor, ihn damit allein zu lassen.“ **Davon hängt ab, ob das erste *asaw* „im Stich lassen“ heißt oder „helfen“.**
-- **Übersetzungen:** *Aufheben*: Septuaginta (συνεγερεῖς), Peschitta, NJPS. *Herunterlassen*: Buber-Rosenzweig. *Beistehen*: Alter, ähnlich Hirsch: alles liegen lassen und „beispringen“. *Überlassen*: Propp. Er bleibt beim gewöhnlichen Sinn von *asaw*: „Du musst es bei ihm lassen.“ Das kann heißen: Misch dich nicht ein. Oder: Binde die Last los, aber nimm nichts davon mit. Targum Onkelos deutet zweifach: Lass, was du gegen ihn im Herzen hast, und lade mit ihm ab.
+- **Übersetzungen:** *Aufheben*: Septuaginta (συνεγερεῖς), Peschitta, NJPS. *Beistehen*: Alter, ähnlich Hirsch. *Überlassen*: Propp, „Du musst es bei ihm lassen.“ Das kann heißen: Misch dich nicht ein. Oder: Binde die Last los, aber nimm nichts davon mit. Targum Onkelos deutet zweifach: Lass, was du gegen ihn im Herzen hast, und lade mit ihm ab.
 
 Schlagworte: Wortspiel · Gleicher Klang · Übersetzungsfrage
 
@@ -71,7 +75,7 @@ Schlagworte: Wortspiel · Gleicher Klang · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Du sollst nicht beugen“** (lo tatte, לֹא תַטֶּה): Hifil von נטה, dasselbe Verb wie „beugen“ in Vers 2. Hier steht „Recht“ dabei.
+- **„Du sollst nicht beugen“** (lo tatte, לֹא תַטֶּה): Dasselbe Verb wie „beugen“ in Vers 2. Hier steht „Recht“ dabei.
 
 **Für Fortgeschrittene**
 
@@ -83,14 +87,13 @@ Schlagworte: Wortherkunft · Recht
 
 **Für Anfänger**
 
-- **„Halte dich fern“** (tirchak, תִּרְחָק): Von „fern sein“ (רחק). Es heißt nicht nur „lüge nicht“, sondern „bleib weit weg davon“.
+- **„Halte dich fern“** (tirchak, תִּרְחָק): In dem Wort steckt „fern“ (רחק). Es heißt nicht nur „lüge nicht“, sondern „bleib weit weg davon“.
 - **„Unschuldig und gerecht“** (naki we-zaddik, נָקִי וְצַדִּיק): *Zaddik* ist im Gericht der, der recht hat.
 
 **Für Fortgeschrittene**
 
-- **„Wort“ oder „Sache“?** (dewar, דְּבַר) *Dawar* heißt beides. Raschbam denkt an einen Prozess: Riecht er nach Betrug, dann richte nicht mit.
-- **Übersetzungen:** „Wort“: Hirsch, Alter, Propp. „Sache“: Buber-Rosenzweig, ähnlich die NJPS („falsche Anklage“). Sarna verweist auf 18,16, wo *dawar* ein Rechtsfall ist.
-- **„Ich spreche den Schuldigen nicht gerecht“** (lo azdik rascha, לֹא־אַצְדִּיק רָשָׁע): Hifil von „gerecht sein“, aber nicht „gerecht machen“, sondern „für gerecht erklären“ (Waltke S. 439). Der Satz ist eine Begründung: Gott selbst wird richten. Zur Septuaginta siehe unten.
+- **„Wort“ oder „Sache“?** (dewar, דְּבַר) *Dawar* heißt beides. Von einem „Wort“ der Lüge sprechen Hirsch, Alter und Propp. Raschbam denkt an eine „Sache“, einen Prozess: Riecht er nach Betrug, dann richte nicht mit. Ähnlich die NJPS („falsche Anklage“) und Sarna. Er verweist auf 18,16.
+- **„Ich spreche den Schuldigen nicht gerecht“** (lo azdik rascha, לֹא־אַצְדִּיק רָשָׁע): Nicht „gerecht machen“, sondern „für gerecht erklären“ (Waltke S. 439). Der Satz ist eine Begründung: Gott selbst wird richten. Zur Septuaginta siehe unten.
 
 **Für Profis**
 
@@ -106,12 +109,13 @@ Schlagworte: Recht · Textvarianten
 **Für Anfänger**
 
 - **„Bestechung“** (schochad, שֹׁחַד): Das Wort kommt zweimal vor, zuerst betont am Satzanfang.
-- **„Sie macht Sehende blind“** (je'awwer pikchim, יְעַוֵּר פִּקְחִים): Piel, verwandt mit *iwwer*, „blind“. *Pikchim* sind Menschen mit offenen Augen. Das Imperfekt nennt, was immer wieder geschieht (Gesenius § 107g, Joüon S. 338).
+- **„Sie macht Sehende blind“** (je'awwer pikchim, יְעַוֵּר פִּקְחִים): Verwandt mit *iwwer*, „blind“. *Pikchim* sind Menschen mit offenen Augen.
 
 **Für Fortgeschrittene**
 
-- **„Die Worte der Gerechten“ oder „gerechte Worte“?** (diwre zaddikim, דִּבְרֵי צַדִּיקִים) Der Status constructus lässt beides zu. Entweder verdreht die Gabe, was der bisher redliche Richter sagt. So Cassuto. Oder sie verdreht, was an sich wahr und gerecht ist. So Raschi mit Targum Onkelos.
-- **Übersetzungen:** „Die Worte der *Gerechten*“: Hirsch, Propp, ähnlich Buber-Rosenzweig („der Bewährten“). „Die Worte der *Unschuldigen*“: Alter, ähnlich die NJPS („derer, die im Recht sind“). Auch Propp denkt nicht an den Richter: Vor Gericht ist der *zaddik* meist der, der freigesprochen wird. „Gerechte *Worte*“ (ῥήματα δίκαια): Septuaginta, Targum Onkelos.
+- **„Die Worte der Gerechten“ oder „gerechte Worte“?** (diwre zaddikim, דִּבְרֵי צַדִּיקִים)
+  - *Die Worte der Gerechten:* Die Gabe verdreht, was der bisher redliche Richter sagt. So Cassuto. Alter, Propp und die NJPS denken an den, der vor Gericht im Recht ist.
+  - *Gerechte Worte:* Sie verdreht, was an sich wahr ist. So Raschi, Targum Onkelos und die Septuaginta (ῥήματα δίκαια).
 - **Ein Sprichwort:** Mit kleinen Änderungen kehrt der Satz in Deuteronomium 16,19 wieder. Dort stehen „die Augen der Weisen“.
 
 **Für Profis**
@@ -128,12 +132,12 @@ Schlagworte: Status constructus · Recht · Textvarianten
 **Für Anfänger**
 
 - **„Du sollst nicht bedrücken“** (lo tilchaz, לֹא תִלְחָץ): Dasselbe Verb wie in 22,20.
-- **„Ihr kennt“** (jedatem, יְדַעְתֶּם): Ein Perfekt mit Gegenwartssinn: Ihr habt es erfahren und wisst es seitdem.
+- **„Ihr kennt“** (jedatem, יְדַעְתֶּם): Ihr habt es erfahren und wisst es seitdem (siehe Karte „Perfekt mit Gegenwartssinn“).
 
 **Für Fortgeschrittene**
 
 - **„Die *nefesch* des Fremden“** (nefesch ha-ger, נֶפֶשׁ הַגֵּר): Gemeint ist, wie ihm innerlich zumute ist (HALOT). Raschi zur Stelle: wie schwer es ihm wird, wenn man ihn drückt.
-- **„*Und* ihr kennt“** (we-attem, וְאַתֶּם): Das „und“ gibt den Grund an, „denn“ (Joüon S. 599, Waltke S. 651). Danach folgt mit *ki* ein zweiter Grund. Der erste ist das Mitgefühl, der zweite die eigene Geschichte.
+- **Zwei Gründe:** Das „und“ in „*und* ihr kennt“ (we-attem, וְאַתֶּם) heißt hier „denn“ (Joüon S. 599). Danach folgt mit *ki* ein zweiter Grund. Der erste ist das Mitgefühl, der zweite die eigene Geschichte.
 
 Schlagworte: Fremder
 
@@ -141,8 +145,8 @@ Schlagworte: Fremder
 
 **Für Anfänger**
 
-- **„Du sammelst ein“** (we-asafta, וְאָסַפְתָּ): Von אסף. Raschi zur Stelle: ins Haus bringen. Davon kommt der Name „Fest der Einsammlung“ in Vers 16.
-- **„Ihren Ertrag“** (tewu'atah, תְּבוּאָתָהּ): Von „kommen“: was hereinkommt. „Ihren“ bezieht sich auf das Land, das im Hebräischen weiblich ist.
+- **„Du sammelst ein“** (we-asafta, וְאָסַפְתָּ): Raschi zur Stelle: ins Haus bringen. Davon kommt der Name „Fest der Einsammlung“ in Vers 16.
+- **„Ihren Ertrag“** (tewu'atah, תְּבוּאָתָהּ): In dem Wort steckt „kommen“: was hereinkommt. „Ihren“ meint das Land, das im Hebräischen weiblich ist.
 
 **Für Fortgeschrittene**
 
@@ -152,7 +156,7 @@ Schlagworte: Fremder
 
 **Für Anfänger**
 
-- **„Lass es los“** (tischmetenna, תִּשְׁמְטֶנָּה): Von שמט, „fallen lassen, loslassen“. Davon heißt das siebte Jahr *Schmitta*.
+- **„Lass es los“** (tischmetenna, תִּשְׁמְטֶנָּה): Wörtlich „fallen lassen“ (שמט). Davon heißt das siebte Jahr *Schmitta*.
 
 **Für Fortgeschrittene**
 
@@ -165,14 +169,13 @@ Schlagworte: Schmitta
 
 **Für Anfänger**
 
-- **„Du sollst aufhören“** (tischbot, תִּשְׁבֹּת): Von שבת, „aufhören“. Der Name *Schabbat* klingt mit, steht aber nicht da.
-- **„Er atmet auf“** (we-jinnafesch, וְיִנָּפֵשׁ): Nifal zu *nefesch*, „Leben, Atem“. Das Verb steht im Tanach nur dreimal, in 31,17 von Gott.
+- **„Du sollst aufhören“** (tischbot, תִּשְׁבֹּת): Der Name *Schabbat* klingt mit, steht aber nicht da.
+- **„Er atmet auf“** (we-jinnafesch, וְיִנָּפֵשׁ): In dem Wort steckt *nefesch*, „Leben, Atem“. Das Verb steht im Tanach nur dreimal, in 31,17 von Gott.
 
 **Für Fortgeschrittene**
 
 - **„*Damit* ruhe“** (lemaan januach, לְמַעַן יָנוּחַ): Hier ruht *du*, damit *andere* ruhen können. Dabei stehen zwei Verben: Tiere „ruhen“, Menschen „atmen auf“. Radak hört im zweiten auch die geistige Erholung.
 - **„Der Sohn deiner Magd“** (ben amatecha, בֶּן־אֲמָתְךָ): Raschi zur Stelle versteht einen nicht beschnittenen Knecht. Luzzatto denkt an den im Haus geborenen Sklaven, der am wenigsten gilt. Gerade er wird genannt. Der samaritanische Text gleicht an die Zehn Worte an: „dein Knecht und deine Magd *wie du*“.
-- **Übersetzungen:** „Atem holen“, nach *nefesch*, „Atem“: Alter, Propp, ähnlich Buber-Rosenzweig („eratme“). „Erquickt werden“: die NJPS. „Zu sich kommen“: Hirsch. Alter vergleicht den Arbeiter, der keucht und sich nach einem langen Atemzug sehnt.
 
 Schlagworte: Schabbat · Seltenes Verb
 
@@ -180,8 +183,8 @@ Schlagworte: Schabbat · Seltenes Verb
 
 **Für Anfänger**
 
-- **„Ihr sollt achtgeben“** (tischameru, תִּשָּׁמֵרוּ): Nifal von „hüten“, rückbezüglich: „hütet *euch*“ (Waltke S. 388).
-- **„Ihr sollt nicht erwähnen“** (lo taskiru, לֹא תַזְכִּירוּ): Hifil von „gedenken“ (זכר): „ins Gedächtnis rufen, nennen“.
+- **„Ihr sollt achtgeben“** (tischameru, תִּשָּׁמֵרוּ): In dem Wort steckt „hüten“ (שמר), also „hütet *euch*“.
+- **„Ihr sollt nicht erwähnen“** (lo taskiru, לֹא תַזְכִּירוּ): In dem Wort steckt „gedenken“ (זכר), also „ins Gedächtnis rufen“.
 
 **Für Fortgeschrittene**
 
@@ -192,12 +195,11 @@ Schlagworte: Schabbat · Seltenes Verb
 
 **Für Anfänger**
 
-- **„Du sollst feiern“** (tachog, תָּחֹג): Von חגג, „ein Wallfahrtsfest feiern“. Das Nomen dazu ist *chag* in Vers 15.
+- **„Du sollst feiern“** (tachog, תָּחֹג): Gemeint ist ein Fest, zu dem man hinzieht. Dazu gehört *chag*, „Fest“, in Vers 15.
 
 **Für Fortgeschrittene**
 
-- **„Drei Füße“?** (schalosch regalim, שָׁלֹשׁ רְגָלִים) *Regel* heißt „Fuß“. Hier heißt es „Mal“ (Joüon S. 497). So steht es sonst nur bei Bilams Eselin in Numeri 22. Darauf verweist Raschi. In Vers 17 steht das gewöhnliche Wort (pe'amim). Erst später nannte man die drei Feste selbst *regalim*. Vielleicht soll man schon hier den Fußweg der Pilger mithören.
-- **Übersetzungen:** „Dreimal“: Alter, NJPS, Buber-Rosenzweig („zu dreien Malen“). „Wanderfeste“: Hirsch. „Drei *Füße*“, ganz wörtlich: Propp. Er hält für möglich, dass der Weg zu Fuß mitklingen soll. Alter erklärt den Übergang von „Fuß“ zu „Mal“ anders: Man zählte, indem man mit dem Fuß klopfte.
+- **„Drei Füße“?** (schalosch regalim, שָׁלֹשׁ רְגָלִים) *Regel* heißt „Fuß“. Hier heißt es „Mal“. So steht es sonst nur bei Bilams Eselin in Numeri 22. Darauf verweist Raschi. In Vers 17 steht das gewöhnliche Wort (pe'amim). Erst später nannte man die drei Feste selbst *regalim*. Vielleicht soll man schon hier den Fußweg der Pilger mithören, so auch Propp. Alter erklärt den Übergang anders: Man zählte, indem man mit dem Fuß klopfte.
 
 Schlagworte: Feste · Seltene Bedeutung
 
@@ -210,8 +212,7 @@ Schlagworte: Feste · Seltene Bedeutung
 
 **Für Fortgeschrittene**
 
-- **„Mein Angesicht wird nicht mit leeren Händen gesehen“** (jera'u fanaj rekam, יֵרָאוּ פָנַי רֵיקָם): Wörtlich „mein Angesicht (Mehrzahl) wird gesehen“. *Rekam* gehört nicht zu „Angesicht“, sondern zu den Besuchern: *Sie* sollen nicht leer kommen. Raschi zur Stelle erklärt: Bringt Opfer mit, wenn ihr kommt. Zum Verb siehe Vers 17.
-- **Übersetzungen:** „Erscheinen“ vor Gott: Targum Onkelos, Alter, NJPS. Sein Angesicht wird „erblickt“ oder gesehen: Hirsch, Buber-Rosenzweig, Propp.
+- **„Mein Angesicht wird nicht mit leeren Händen gesehen“** (jera'u fanaj rekam, יֵרָאוּ פָנַי רֵיקָם): Nicht das Angesicht ist „leer“, sondern die Besucher: *Sie* sollen nicht leer kommen. Raschi zur Stelle erklärt: Bringt Opfer mit, wenn ihr kommt. Alter und die NJPS übersetzen „vor mir erscheinen“. Zum Verb siehe Vers 17.
 
 Schlagworte: Feste
 
@@ -219,8 +220,8 @@ Schlagworte: Feste
 
 **Für Anfänger**
 
-- **„Fest der Ernte“** (chag ha-kazir, חַג הַקָּצִיר): Von „schneiden, ernten“ (קצר). Raschi zur Stelle: das Wochenfest, Schawuot.
-- **„Fest der Einsammlung“** (chag ha-asif, חַג הָאָסִף): Von „einsammeln“ (אסף). Es ist Sukkot. Das Verb steht gleich danach noch einmal.
+- **„Fest der Ernte“** (chag ha-kazir, חַג הַקָּצִיר): In dem Wort steckt „schneiden“ (קצר). Raschi zur Stelle: das Wochenfest, Schawuot.
+- **„Fest der Einsammlung“** (chag ha-asif, חַג הָאָסִף): Es ist Sukkot. Das Verb „einsammeln“ (אסף) steht gleich danach noch einmal.
 - **„Deine Arbeiten“** (maasecha, מַעֲשֶׂיךָ): Hier das, was die Arbeit hervorbringt.
 
 **Für Fortgeschrittene**
@@ -233,12 +234,12 @@ Schlagworte: Feste · Zeitrechnung
 
 **Für Anfänger**
 
-- **„All deine Männer“** (kol sechurcha, כָּל־זְכוּרְךָ): Von „männlich“ (sachar), als Sammelwort in der Einzahl.
+- **„All deine Männer“** (kol sechurcha, כָּל־זְכוּרְךָ): Wörtlich „all dein Männliches“, ein Wort in der Einzahl für alle.
 - **„Vor dem Herrn, dem EWIGEN“** (ha-adon, הָאָדֹן): *Adon* ist der Herr als Besitzer. Mit Artikel steht das Wort selten. Raschbam: Das Land gehört ihm.
 
 **Für Fortgeschrittene**
 
-- **„Erscheinen“ oder „sehen“?** (jera'e, יֵרָאֶה) Punktiert ist der Nifal: „er wird gesehen, erscheint“. Dieselben Buchstaben kann man als Kal lesen: *jir'e*, „er *sieht* das Angesicht“. Luzzatto, Alter und Sarna halten das für die ältere Lesung. Aus Ehrfurcht habe man sie vermieden, denn wer kann Gott sehen? „Das Angesicht des Königs sehen“ war im Alten Orient das Wort für eine Audienz.
+- **„Erscheinen“ oder „sehen“?** (jera'e, יֵרָאֶה) Die Vokale sagen: „er wird gesehen, erscheint“. Dieselben Buchstaben kann man auch *jir'e* lesen: „er *sieht* das Angesicht“. Luzzatto, Alter und Sarna halten das für die ältere Lesung. Aus Ehrfurcht habe man sie vermieden, denn wer kann Gott sehen? „Das Angesicht des Königs sehen“ war im Alten Orient das Wort für eine Audienz.
 - **„Vor“ oder nichts davor?** (el pene, אֶל־פְּנֵי) In 34,23 und Deuteronomium 16,16 steht an dieser Stelle *et*. Das ist sonst das Zeichen des Objekts und passt gut zu „sehen“. Nur hier steht *el*, „zu, vor“. Eine Masoranotiz warnt wohl deshalb: Hier irrt man sich leicht, weil sonst *et* geschrieben ist (Berlin, Ms. or. quart. 9). Zum samaritanischen Text siehe unten.
 
 **Für Profis**
@@ -255,7 +256,7 @@ Schlagworte: Vokale entscheiden · Textvarianten
 **Für Anfänger**
 
 - **„Bei Gesäuertem“** (al chamez, עַל־חָמֵץ): *Al* heißt sonst „auf“, hier „zusammen mit, solange noch da ist“.
-- **„Es bleibe nicht über Nacht“** (lo jalin, לֹא־יָלִין): Von לין, „übernachten“. Das „Fett“ (chelew) wird wie ein Gast behandelt, der nicht bleiben darf.
+- **„Es bleibe nicht über Nacht“** (lo jalin, לֹא־יָלִין): Das Verb heißt „übernachten“. Das „Fett“ (chelew) wird wie ein Gast behandelt, der nicht bleiben darf.
 
 **Für Fortgeschrittene**
 
@@ -268,13 +269,13 @@ Schlagworte: Pessach
 **Für Anfänger**
 
 - **„Das Erste der Erstlinge“** (reschit bikkure, רֵאשִׁית בִּכּוּרֵי): *Bikkurim* sind die Früchte, die zuerst reifen, verwandt mit *bechor*, „Erstgeborener“.
-- **„Koche nicht“** (lo tewaschel, לֹא־תְבַשֵּׁל): Piel von בשל. *Gedi* (גְּדִי) ist ein Zicklein.
+- **„Koche nicht“** (lo tewaschel, לֹא־תְבַשֵּׁל): Das *lo* verbietet auf Dauer, nicht nur für den Augenblick. *Gedi* (גְּדִי) ist ein Zicklein.
 
 **Für Fortgeschrittene**
 
 - **Das „Erste“ oder das „Beste“?** (reschit, רֵאשִׁית) Das Wort kommt von „Kopf“ und kann beides heißen. HALOT, Luzzatto und Cassuto verstehen „das Beste“, ebenso Alter und die NJPS. Beim „Ersten“ oder „Anfang“ bleiben Hirsch und Buber-Rosenzweig.
 - **„In der Milch seiner Mutter“** (ba-chalew immo, בַּחֲלֵב אִמּוֹ): Der Satz steht wörtlich gleich in 34,26 und Deuteronomium 14,21, nie mit einer Begründung. Raschi zur Stelle: *Gedi* allein ist jedes junge Tier, auch Kalb und Lamm. Sonst stünde „Ziegenböcklein“, wie in Genesis 38,17. Die drei Stellen verbieten nacheinander Essen, Nutzen und Kochen. Raschbam sucht den Grund in der Sitte: Es sei gierig, die Milch der Mutter mit dem Jungen zu essen. Er vergleicht das Vogelnest.
-- **Übersetzungen:** „Böcklein“ oder „Zicklein“: Buber-Rosenzweig, Alter, Propp, NJPS. „Lamm“ (ἄρνα): Septuaginta. „Tierfleisch“, nach der Auslegung der Weisen: Hirsch. „Esst nicht Fleisch mit Milch“: Targum Onkelos.
+- **Übersetzungen:** „Zicklein“: Alter, Propp, NJPS. „Lamm“ (ἄρνα): Septuaginta. „Tierfleisch“, nach der Auslegung der Weisen: Hirsch. „Esst nicht Fleisch mit Milch“: Targum Onkelos.
 
 **Für Profis**
 
@@ -289,12 +290,11 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Siehe, ich sende“** (hinne anochi scholeach, הִנֵּה אָנֹכִי שֹׁלֵחַ): Nach *hinne* steht oft ein Partizip für etwas, das gleich beginnt (siehe Karte „Partizip für die nahe Zukunft“).
+- **„Siehe, ich sende“** (hinne anochi scholeach, הִנֵּה אָנֹכִי שֹׁלֵחַ): Mit *hinne*, „siehe“, geht es um etwas, das gleich beginnt (siehe Karte „Partizip für die nahe Zukunft“).
 
 **Für Fortgeschrittene**
 
-- **„Engel“ oder „Bote“?** (mal'ach, מַלְאָךְ) Das Wort nennt nur eine Aufgabe: „der Gesandte“. Ob ein Mensch oder ein himmlisches Wesen gemeint ist, zeigt erst der Zusammenhang. Raschbam verweist auf Josua 5,14. Dort stellt sich der „Fürst des Heeres des EWIGEN“ vor. Der samaritanische Text sagt „*meinen* Boten“, wie der hebräische in Vers 23.
-- **Übersetzungen:** „Engel“: die NJPS. „Bote“: Hirsch, Buber-Rosenzweig, Alter, Propp. Alter denkt an ein furchterregendes Wesen in Menschengestalt. Propp lässt offen, ob ein Engel oder ein Mensch gemeint ist: Gott lege sich absichtlich nicht fest.
+- **„Engel“ oder „Bote“?** (mal'ach, מַלְאָךְ) Das Wort nennt nur eine Aufgabe: „der Gesandte“. „Engel“ sagt die NJPS, „Bote“ sagen Hirsch, Alter und Propp. Alter denkt an ein furchterregendes Wesen in Menschengestalt. Raschbam verweist auf Josua 5,14. Dort stellt sich der „Fürst des Heeres des EWIGEN“ vor. Propp: Gott lege sich absichtlich nicht fest, ob es ein Engel oder ein Mensch ist.
 - **„Der Ort, den ich bereitet habe“** (ha-makom, הַמָּקוֹם): Raschi: das Land, das Gott ihnen bestimmt hat. Septuaginta und Peschitta schreiben „das Land“ (τὴν γῆν). Raschi nennt daneben einen Midrasch, der an den Ort des Heiligtums denkt.
 
 Schlagworte: Engel · Übersetzungsfrage
@@ -303,13 +303,16 @@ Schlagworte: Engel · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Hüte dich“** (hischamer, הִשָּׁמֶר): Nifal von *schamar*. In Vers 20 *hütet* der Bote das Volk. Jetzt soll das Volk sich *hüten*.
-- **„Höre auf seine Stimme“** (schema be-kolo, שְׁמַע בְּקֹלוֹ): *Schama be-* heißt „gehorchen“.
+- **„Hüte dich“** (hischamer, הִשָּׁמֶר): In Vers 20 *hütet* der Bote das Volk. Jetzt soll das Volk sich *hüten*, mit demselben Verb.
+- **„Höre auf seine Stimme“** (schema be-kolo, שְׁמַע בְּקֹלוֹ): „Hören auf“ heißt „gehorchen“.
 
 **Für Fortgeschrittene**
 
-- **„Sei nicht widerspenstig“** (al tammer, אַל־תַּמֵּר): Die Form ist schwierig. Nach den Vokalen gehört sie zu מרר, „bitter sein“. Dem Sinn nach erwartet man מרה, „sich auflehnen“ (Gesenius § 67y). So versteht Raschi. Raschbam widerspricht: Dann müsste es *tamre* heißen. Er leitet die Form von „vertauschen“ (המיר) ab: Tausche ihn nicht ein. Auch der Talmud hört „vertauschen“ (Sanhedrin 38b): Verwechsle mich nicht mit ihm. **Davon hängt ab, ob der Satz vor Ungehorsam warnt oder vor der Verehrung des Boten.**
-- **Übersetzungen:** „Sich auflehnen, trotzen“: Septuaginta (μὴ ἀπείθει), Targum Onkelos, Buber-Rosenzweig, Alter, Propp, NJPS. „Bitterkeiten“: Hirsch, ähnlich der griechische Übersetzer Symmachus (μὴ παραπίκραινε).
+- **„Sei nicht widerspenstig“** (al tammer, אַל־תַּמֵּר): Die Form ist schwierig.
+  - *„Sich auflehnen“* (מרה): Das erwartet man nach dem Sinn (Gesenius § 67y). So Raschi, Targum Onkelos, die Septuaginta (μὴ ἀπείθει) und die meisten.
+  - *„Bitter sein“* (מרר): Dazu passen die Vokale. So Hirsch und der griechische Übersetzer Symmachus (μὴ παραπίκραινε).
+  - *„Vertauschen“* (המיר): Raschbam: Tausche ihn nicht ein. Ähnlich der Talmud (Sanhedrin 38b): Verwechsle mich nicht mit ihm.
+  - **Davon hängt ab, ob der Satz vor Ungehorsam warnt oder vor der Verehrung des Boten.**
 - **„Er wird euer Vergehen nicht vergeben“** (lo jissa le-fisch'achem, לֹא יִשָּׂא לְפִשְׁעֲכֶם): *Nasa* heißt „tragen“, hier „Schuld wegtragen“. Raschi: Er ist nur ein Gesandter und darf nichts erlassen.
 - **„Mein Name ist in ihm“** (schemi be-kirbo, שְׁמִי בְּקִרְבּוֹ): Raschi schließt den Satz an den Anfang an: Hüte dich vor ihm, *denn* mein Name ist mit ihm verbunden. Raschbam: Er befiehlt in meinem Namen. HALOT: In ihm ist Gott gegenwärtig.
 
@@ -330,7 +333,7 @@ Schlagworte: Schwierige Form · Engel · Textvarianten
 
 **Für Anfänger**
 
-- **„Ich werde Feind sein deinen Feinden“** (we-ajawti et ojewecha, וְאָיַבְתִּי אֶת־אֹיְבֶיךָ) und **„bedrängen deine Bedränger“** (we-zarti et zorerecha, וְצַרְתִּי אֶת־צֹרְרֶיךָ): Verb und Objekt klingen beide Male gleich (Waltke S. 181, Merwe S. 278). Das Verb zu „Feind“ gibt es im Tanach in gebeugter Form nur hier.
+- **„Ich werde Feind sein deinen Feinden“** (we-ajawti et ojewecha, וְאָיַבְתִּי אֶת־אֹיְבֶיךָ) und **„bedrängen deine Bedränger“** (we-zarti et zorerecha, וְצַרְתִּי אֶת־צֹרְרֶיךָ): Zweimal klingen Verb und Objekt gleich.
 
 **Für Fortgeschrittene**
 
@@ -357,8 +360,7 @@ Schlagworte: Wortspiel · Klang · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Wenn“ oder „denn“?** (ki, כִּי) Als „wenn“ macht *ki* diesen Vers zum Vordersatz. Der Hauptsatz folgt erst in Vers 24: „… dann sollst du dich nicht niederwerfen“. Raschbam versteht „denn“, also eine Begründung von Vers 22.
-- **Übersetzungen:** „Wenn“: Hirsch, Buber-Rosenzweig, NJPS. „Denn“: Septuaginta (γάρ), Alter, Propp.
+- **„Wenn“ oder „denn“?** (ki, כִּי) Als „wenn“ macht *ki* diesen Vers zum Vordersatz. Der Hauptsatz folgt erst in Vers 24: „… dann sollst du dich nicht niederwerfen“. So Hirsch und die NJPS. „Denn“, also eine Begründung von Vers 22, verstehen Raschbam, die Septuaginta (γάρ), Alter und Propp.
 - **Sechs Völker:** Dieselben sechs stehen in 3,8 in anderer Reihe. Andere Zeugen zählen sieben (siehe unten).
 
 **Für Profis**
@@ -374,13 +376,12 @@ Schlagworte: Völkernamen · Satzbau · Textvarianten
 
 **Für Anfänger**
 
-- **„Ihre Steinmale“** (mazzewotehem, מַצֵּבֹתֵיהֶם): Von „aufstellen“ (נצב): aufrecht gesetzte Steine. In Genesis 28,18 stellte Jaakow selbst einen auf.
+- **„Ihre Steinmale“** (mazzewotehem, מַצֵּבֹתֵיהֶם): In dem Wort steckt „aufstellen“ (נצב): aufrecht gesetzte Steine. In Genesis 28,18 stellte Jaakow selbst einen auf.
 
 **Für Fortgeschrittene**
 
-- **„Und du sollst ihnen nicht dienen“** (we-lo ta'owdem, וְלֹא תָעָבְדֵם): Die Vokale sind auffällig, ebenso in 20,5. Man kann sie als Passiv verstehen: „lass dich nicht dazu bringen, ihnen zu dienen“. So HALOT.
 - **„Nach ihren Werken“** (ke-maasehem, כְּמַעֲשֵׂיהֶם): „Ihre“ können die Völker sein: ihre Bräuche. Dillmann (bei Propp) denkt an gemachte Dinge: Macht keine Götterbilder wie sie. Propp wendet ein, dass das Wort sonst nie ein Götterbild meint.
-- **Eine Form in den Handschriften** (teharsem, תְּהָרְסֵם): „Niederreißen“ steht hier im Piel. Raschbam berichtet, er habe in französischen Handschriften eine Kalform gefunden und sie als junger Mann aus eigener Einsicht verbessert, passend zum Infinitiv davor (הָרֵס). Später fand er den Piel in Handschriften aus Spanien und Deutschland bestätigt.
+- **Eine Form in den Handschriften** (teharsem, תְּהָרְסֵם): Raschbam berichtet, er habe in französischen Handschriften eine andere Form von „niederreißen“ gefunden und sie als junger Mann aus eigener Einsicht verbessert, passend zum Infinitiv davor (הָרֵס). Später fand er den Piel in Handschriften aus Spanien und Deutschland bestätigt.
 
 Schlagworte: Schreibung · Schwierige Form
 
@@ -392,7 +393,7 @@ Schlagworte: Schreibung · Schwierige Form
 
 **Für Fortgeschrittene**
 
-- **Wer spricht?** „*Er* segnet“ (u-werach, וּבֵרַךְ), dann „*ich* entferne“ (wa-hasiroti, וַהֲסִרֹתִי). Mitten im Vers geht die Rede *über* Gott in seine eigene Rede über. Die Septuaginta hat von Anfang an „ich werde segnen“ (εὐλογήσω). Auch die Angeredeten wechseln: „*ihr* sollt dienen“, dann „*dein* Brot“. Die Aufgabe hat das Volk, den Segen spürt der Einzelne.
+- **Wer spricht?** „*Er* segnet“ (u-werach, וּבֵרַךְ), dann „*ich* entferne“ (wa-hasiroti, וַהֲסִרֹתִי). Mitten im Vers geht die Rede *über* Gott in seine eigene Rede über. Die Septuaginta hat von Anfang an „ich werde segnen“ (εὐλογήσω). Auch die Angeredeten wechseln von „ihr“ zu „du“: Die Aufgabe hat das Volk, den Segen spürt der Einzelne.
 
 Schlagworte: Wechsel der Person
 
@@ -400,11 +401,11 @@ Schlagworte: Wechsel der Person
 
 **Für Anfänger**
 
-- **„Eine Fehlgebärende“** (meschakkela, מְשַׁכֵּלָה): Partizip Piel von שכל, „Kinder verlieren“. Raschi zur Stelle: durch Fehlgeburt oder frühen Tod.
+- **„Eine Fehlgebärende“** (meschakkela, מְשַׁכֵּלָה): In dem Wort steckt „Kinder verlieren“ (שכל). Raschi zur Stelle: durch Fehlgeburt oder frühen Tod.
 
 **Für Fortgeschrittene**
 
-- **„Die Zahl deiner Tage mache ich voll“** (mispar jamecha amalle, מִסְפַּר יָמֶיךָ אֲמַלֵּא): Piel von „voll sein“. Jeder soll die ihm bestimmten Tage wirklich leben. Raschbam: bis ins hohe Alter. Das Objekt steht voran.
+- **„Die Zahl deiner Tage mache ich voll“** (mispar jamecha amalle, מִסְפַּר יָמֶיךָ אֲמַלֵּא): Jeder soll die ihm bestimmten Tage wirklich leben. Raschbam: bis ins hohe Alter.
 
 ## Exodus 23,27
 
@@ -415,7 +416,7 @@ Schlagworte: Wechsel der Person
 
 **Für Fortgeschrittene**
 
-- **„Ich verwirre“, nicht „ich töte“** (we-hammoti, וְהַמֹּתִי): Von המם, „in Verwirrung bringen“, wie am Schilfmeer in 14,24. Die Form erinnert an „töten“ (mut). Raschi zur Stelle widerspricht ausführlich einem Übersetzer, der so verstand. Er zeigt es an drei Zeichen: am ersten Vokal, am Dagesch im Mem und am *o* danach. Bei „ich töte“ sähe alles drei anders aus.
+- **„Ich verwirre“, nicht „ich töte“** (we-hammoti, וְהַמֹּתִי): Von המם, „in Verwirrung bringen“, wie am Schilfmeer in 14,24. Die Form erinnert an „töten“ (mut). Raschi zur Stelle widerspricht ausführlich einem Übersetzer, der so verstand. Er zeigt es am ersten Vokal, am Dagesch im Mem und am *o* danach.
 
 Schlagworte: Schwierige Form · Schreibung
 
@@ -423,12 +424,17 @@ Schlagworte: Schwierige Form · Schreibung
 
 **Für Anfänger**
 
-- **„Sie vertreibt“** (we-gerescha, וְגֵרְשָׁה): Piel von גרש. Das Verb kehrt in den Versen 29, 30 und 31 wieder.
+- **„Sie vertreibt“** (we-gerescha, וְגֵרְשָׁה): Das Leitwort der nächsten Verse. Es kehrt in den Versen 29, 30 und 31 wieder.
 
 **Für Fortgeschrittene**
 
-- **Was ist die *zira*?** (ha-zira, הַצִּרְעָה) Das Wort steht nur noch in Deuteronomium 7,20 und Josua 24,12. Im späteren Hebräisch heißt es „Hornisse“. So Raschi: Sie stach die Feinde in die Augen. Andere denken an „Schrecken“ oder „Mutlosigkeit“, weil in Vers 27 „mein Schrecken“ ausgeschickt wird. HALOT hält das nicht für beweiskräftig und bleibt bei der Hornisse. Ibn Esra verbindet das Wort mit „Aussatz“ (zaraat), also mit einer Krankheit. Sarna erwägt auch ein Bild für die Feldzüge der Pharaonen, die Kenaan geschwächt hatten. Der Artikel mit der Einzahl meint nicht ein einzelnes Tier, sondern den Schwarm, um den es hier geht (Gesenius § 126t). **Davon hängt ab, ob Gott Tiere schickt oder ein Gefühl.**
-- **Übersetzungen:** „Hornisse“: Septuaginta (σφηκίας, „Wespen“), Targum Onkelos, Hirsch, Alter. „Plage“: die NJPS. „Verzagtheit“: Buber-Rosenzweig. Propp lässt das Wort stehen, denkt aber an stechende Insekten wie bei den Plagen in Mizrajim. Alter schlägt daneben etwas Neues vor: ein Wesen namens „Zerschmetterer“, nach dem Verb *raaz*, „zerschmettern“, mit vertauschten Buchstaben.
+- **Was ist die *zira*?** (ha-zira, הַצִּרְעָה) Das Wort steht nur noch in Deuteronomium 7,20 und Josua 24,12.
+  - *„Hornisse“,* wie im späteren Hebräisch: Raschi, HALOT, ähnlich die Septuaginta (σφηκίας, „Wespen“).
+  - *„Schrecken“ oder „Mutlosigkeit“,* weil in Vers 27 „mein Schrecken“ ausgeschickt wird: Buber-Rosenzweig („Verzagtheit“).
+  - *„Aussatz“* (zaraat), also eine Krankheit: Ibn Esra.
+  - *Ein Bild* für die Feldzüge der Pharaonen, die Kenaan geschwächt hatten: So erwägt es Sarna.
+  - **Davon hängt ab, ob Gott Tiere schickt oder ein Gefühl.**
+- **Übersetzungen:** „Hornisse“: Targum Onkelos, Hirsch, Alter. „Plage“: die NJPS. Propp lässt das Wort stehen, denkt aber an stechende Insekten wie bei den Plagen in Mizrajim. Alter schlägt daneben ein Wesen namens „Zerschmetterer“ vor, nach dem Verb *raaz*, „zerschmettern“, mit vertauschten Buchstaben.
 - **Drei Völker statt sechs:** Sie stehen wohl für alle. Der samaritanische Text füllt die Liste auf.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
@@ -441,13 +447,13 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Es wird zahlreich *gegen dich*“** (rabba alecha, רַבָּה עָלֶיךָ): *Al* nennt hier den, der den Schaden hat (Joüon S. 460). Das Perfekt mit „und“ setzt „damit nicht“ fort.
+- **„Es wird zahlreich *gegen dich*“** (rabba alecha, רַבָּה עָלֶיךָ): *Al*, sonst „auf“, nennt hier den, der den Schaden hat (Joüon S. 460).
 
 ## Exodus 23,30
 
 **Für Anfänger**
 
-- **„Nach und nach“** (me'at me'at, מְעַט מְעַט): „Wenig, wenig“. Die Wiederholung drückt den langsamen Fortgang aus (Gesenius § 133k, Waltke S. 116).
+- **„Nach und nach“** (me'at me'at, מְעַט מְעַט): Wörtlich „wenig, wenig“. Die Wiederholung malt den langsamen Fortgang.
 - **„Bis du fruchtbar bist“** (tifre, תִּפְרֶה): Verwandt mit *peri*, „Frucht“. So begann das Buch in 1,7: Sie „waren fruchtbar“.
 
 **Für Fortgeschrittene**
@@ -458,7 +464,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ich setze deine Grenze“** (we-schatti, וְשַׁתִּי): Von *schit*, „setzen“. Raschi zur Stelle erklärt das Dagesch: In dem einen Taw stecken zwei, eines von der Wurzel und eines von der Endung „ich“.
+- **„Ich setze deine Grenze“** (we-schatti, וְשַׁתִּי): Raschi zur Stelle erklärt den Punkt im Buchstaben: In dem einen Taw stecken zwei, eines von „setzen“ (schit) und eines von der Endung „ich“.
 - **„Der Strom“** (ha-nahar, הַנָּהָר): Mit Artikel und ohne Namen ist es der Eufrat (Raschi).
 
 **Für Fortgeschrittene**
@@ -479,7 +485,7 @@ Schlagworte: Grenzen · Alte Formen · Textvarianten
 
 **Für Anfänger**
 
-- **„Einen Bund schließen“** (tichrot … berit, תִכְרֹת … בְּרִית): Wörtlich „einen Bund *schneiden*“. Man denkt an die zerteilten Tiere wie in Genesis 15.
+- **„Einen Bund schließen“** (tichrot … berit, תִכְרֹת … בְּרִית): Wörtlich „einen Bund *schneiden*“. Man denkt an die zerteilten Tiere in Genesis 15.
 
 **Für Fortgeschrittene**
 
@@ -491,12 +497,12 @@ Schlagworte: Bund
 
 **Für Anfänger**
 
-- **„Dass sie dich nicht zur Sünde bringen“** (pen jachati'u, פֶּן־יַחֲטִיאוּ): Hifil von „sündigen“ (חטא).
+- **„Dass sie dich nicht zur Sünde bringen“** (pen jachati'u, פֶּן־יַחֲטִיאוּ): Wörtlich „dich sündigen *lassen*“. In dem Wort steckt „sündigen“ (חטא).
 - **„Zur Falle“** (le-mokesch, לְמוֹקֵשׁ): Eine Falle, wie man sie Vögeln stellt. In 10,7 nannten Pharaos Diener Mosche so.
 
 **Für Fortgeschrittene**
 
-- **Zweimal *ki*** (ki taawod, כִּי תַעֲבֹד; ki jihje, כִּי־יִהְיֶה): Jedes kann „denn“ oder „wenn“ heißen. „*Wenn* du ihren Göttern dienst, *dann* wird es dir zur Falle.“ Oder: „*Denn* du würdest ihnen dienen, *denn* es würde dir zur Falle.“ Raschi zur Stelle versteht *ki* hier wie *ascher*, nicht als „denn“. **Davon hängt ab, ob der Götzendienst die Falle ist oder das Zusammenleben, das dazu führt.** Das Subjekt von „es wird“ steht nicht da. Der samaritanische Text hat die Mehrzahl: „*sie* werden dir zur Falle“.
-- **Übersetzungen:** Zweimal „denn“: Hirsch, Buber-Rosenzweig, ähnlich die NJPS. „*Wenn* du ihren Göttern dienst“: Septuaginta (ἐάν), Alter, Propp.
+- **Zweimal *ki*** (ki taawod, כִּי תַעֲבֹד; ki jihje, כִּי־יִהְיֶה): Jedes kann „denn“ oder „wenn“ heißen. „*Wenn* du ihren Göttern dienst, *dann* wird es dir zur Falle“: Septuaginta (ἐάν), Alter, Propp. Oder: „*Denn* du würdest ihnen dienen, *denn* es würde dir zur Falle“: Hirsch, Buber-Rosenzweig, ähnlich die NJPS. Raschi zur Stelle versteht *ki* hier wie *ascher*, nicht als „denn“. **Davon hängt ab, ob der Götzendienst die Falle ist oder das Zusammenleben, das dazu führt.** Der samaritanische Text sagt: „*sie* werden dir zur Falle“.
 
 Schlagworte: Übersetzungsfrage
+
