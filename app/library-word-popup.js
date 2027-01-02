@@ -581,7 +581,7 @@ window.LibraryWordPopup = (() => {
   }
   // Wer oder was ist gemeint? Subjekt des Verbs, Bezug eines Pronomens (MACULA) – je Bezug eine Zeile, dazu die Stelle des genannten Namens
   function whoSection(w, refs, context, head) {
-    const KEY = { s: 'Wer?', p: 'Gemeint', n: 'Im Kapitel' }, bare = x => String(x || '').replace(/[^א-ת]/g, '');
+    const KEY = { s: 'Wer?', p: 'Gemeint', n: 'Gemeint' }, bare = x => String(x || '').replace(/[^א-ת]/g, '');
     const targets = (context?.roles || []).flatMap(x => x.referents.map(t => t)), section = document.createElement('div'); section.className = 'refSec';
     const line = (key, l) => { const d = document.createElement('div'); d.className = 'wkv refLine'; d.innerHTML = `<span class="wk">${esc(I18N.t(key))}</span><div class="wv">${l ? `${l.gloss ? esc(l.gloss) + ' ' : ''}<bdi lang="he" dir="rtl">${esc(l.he)}</bdi> ` : ''}</div>`; section.append(d); return d.lastChild; };
     let linked = false;
@@ -590,7 +590,7 @@ window.LibraryWordPopup = (() => {
       if (!linked && l.kind === 's') { targets.forEach(t => addSyntaxLink(v, context, t, true, true)); linked = targets.length > 0; }
       if (l.n < 2 && l.kind === 'n') { v.parentElement.remove(); continue; }
       const b = document.createElement('button'); b.type = 'button'; b.className = 'refMarkBtn'; b.dataset.refGroup = l.g;
-      b.textContent = I18N.t('{}× markieren', l.n);
+      b.textContent = I18N.t(l.kind === 'n' ? '{}× mit Pronomen markieren' : '{}× markieren', l.n);
       b.title = I18N.t('Alle Wörter dieses Kapitels markieren, die dasselbe meinen: Name, Pronomen, Suffixe und Verbformen');
       b.onclick = () => { refMarker().mark(l.book, l.chap, l.g); closeWpop(); };
       v.append(' ', b);
@@ -704,6 +704,13 @@ window.LibraryWordPopup = (() => {
       here.textContent = text; if (x) { here.lang = x.lang; here.dir = 'ltr'; const vt = I18N.t({ JPS1985: 'JPS (1985)', BuberRosenzweig: 'Buber/Rosenzweig', Hirsch: 'S. R. Hirsch', JuliusHirsch: 'Julius Hirsch' }[x.name] || x.name); here.title = I18N.t('Übersetzung an dieser Stelle: {}', vt); }
       place();
     });
+    if (wInfo.lemma && wInfo.place) loadForms().then(D => { // wie oft das Wort hier im Kapitel, im Buch und im übrigen Tanach steht
+      const m = window.Forms.model(D, wInfo.lemma), { book, chap } = wInfo.place, main = pop.querySelector('.wseg.main'); if (!alive() || !m || !main) return;
+      const rs = window.Forms.refsIn(D, m, book), sum = l => l.reduce((n, r) => n + r.n, 0), B = sum(rs), K = sum(rs.filter(r => r.ch === +chap)); if (!B) return;
+      const z = (name, n) => `<span>${esc(I18N.t(name))} <b>${n.toLocaleString(I18N.loc)}</b></span>`, r = document.createElement('template');
+      r.innerHTML = row(esc(I18N.t('Vorkommen')), `<span class="wzahl">${z('Kapitel', K)} · ${z('Buch', B)} · ${z('übriger Tanach', m.total - B)}</span>`);
+      main.insertBefore(r.content, main.querySelector(':scope > .refSec')); place();
+    }).catch(() => {});
     wInfo.syntax = syntaxContext(w);
     Promise.all([Promise.resolve(wInfo.syntax).catch(() => null), referentsOf(w).catch(() => null)]).then(([context, refs]) => {
       if (!alive()) return;
