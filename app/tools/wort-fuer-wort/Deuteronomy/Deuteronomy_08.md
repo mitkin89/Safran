@@ -39,8 +39,7 @@
 
 **Für Fortgeschrittene**
 
-- **Ein Wunder?** Ibn Esra sammelt Erklärungen: ein Zeichen; sie nahmen viele Kleider aus Mizrajim mit; das Man ließ sie nicht schwitzen. Für den Fuß erwägt er: Gott führte sie langsam.
-- **„Von dir ab“** (me-alecha, מֵעָלֶיךָ): Luzzatto achtet auf dieses Wort: Die Kleider zerfielen nicht *an deinem Leib*, weil du immer neue hattest. Dann braucht es kein Wunder. Beim Fuß denkt er an Schwielen. Die bekommt, wer keine Schuhe hat.
+- **„Von dir ab“** (me-alecha, מֵעָלֶיךָ): Luzzatto achtet auf dieses Wort: Die Kleider zerfielen nicht *an deinem Leib*, weil du immer neue hattest. Dann braucht es kein Wunder.
 
 ## Deuteronomium 8,5
 
@@ -66,7 +65,6 @@
 
 **Für Anfänger**
 
-- **„Ein gutes Land“** (erez towa, אֶרֶץ טוֹבָה): Von hier bis Vers 10 fällt „Land“ siebenmal. Es beginnt mit „ein gutes Land“ und endet mit „das gute Land“.
 - **„Tiefen“** (tehomot, תְהֹמֹת): Die Mehrzahl von *tehom*, der „Urflut“ aus Genesis 1,2. Hier quillt das Wasser der Tiefe als Segen hervor.
 
 **Für Fortgeschrittene**
@@ -78,12 +76,12 @@
 
 **Für Anfänger**
 
-- **„Öl-Oliven“** (set schemen, זֵית שֶׁמֶן): Oliven, aus denen man Öl presst. Mit Honig nennt der Vers sieben Erzeugnisse des Landes.
+- **„Öl-Oliven“** (set schemen, זֵית שֶׁמֶן): Oliven, aus denen man Öl presst.
 
 **Für Fortgeschrittene**
 
 - **„Honig“** (dwasch, דְבָשׁ): Alles andere in der Liste wächst am Halm oder am Baum. Darum denken Hoffmann und Daʿat Mikra an Dattelhonig. Hirsch übersetzt gleich „Dattelland“.
-- **Zweimal „Land“** (erez, אֶרֶץ): Das Wort teilt die Liste in zwei Reihen. Im Talmud (Berachot 41b) bestimmt das die Reihenfolge beim Segen: Je näher eine Frucht bei „Land“ steht, desto eher kommt sie.
+- **Zweimal „Land“** (erez, אֶרֶץ): Das Wort teilt die Liste in zwei Reihen.
 
 ## Deuteronomium 8,9
 
@@ -168,7 +166,6 @@
 **Für Fortgeschrittene**
 
 - **„Dir Gutes zu tun“** (le-hetiwcha, לְהֵיטִבְךָ): Der Netziv liest anders: „*dich* gut zu machen“. Die Prüfung soll den Menschen bessern. Hoffmann widerspricht: In 28,63 und 30,5 heißt dieselbe Form „Gutes tun“. **Davon hängt ab, ob am Ende ein Geschenk steht oder ein besserer Mensch.**
-- **Speise, die beugt?** Das Man war Nahrung und doch Demütigung. Tigay erwägt: Es war auf Dauer eintönig. Oder das „Beugen“ meint die ganze Zeit in der Wüste.
 
 ## Deuteronomium 8,17
 
@@ -188,7 +185,6 @@
 
 **Für Fortgeschrittene**
 
-- **„Um seinen Bund zu halten“** (lemaan hakim, לְמַעַן הָקִים): Hoffmann: Auch der Erfolg ist kein Zeugnis für Jisraels Güte. Er beruht auf dem Versprechen an die Väter. In 9,5 wird das ausgeführt.
 - **„Wie an diesem Tag“** (ka-jom ha-se, כַּיּוֹם הַזֶּה): Hoffmann: Man sieht es schon jetzt, denn das Land östlich des Jarden ist gewonnen. Daʿat Mikra: einfach „so klar wie der heutige Tag“.
 
 ## Deuteronomium 8,19

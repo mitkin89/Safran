@@ -7,7 +7,6 @@
 
 **Für Fortgeschrittene**
 
-- **„Aharons *und Mosches*“, aber nur Aharons Söhne folgen:** Raschi: Wer jemanden Tora lehrt, gilt, als hätte er ihn gezeugt. Darum heißen Aharons Söhne auch Mosches Nachkommen. Raschbam sucht Mosches Söhne weiter unten: Sie sind in Vers 27 in der „Sippe der Amramiter“ mitgezählt. Luzzatto: Mosche hatte Nachkommen, aber sie bekamen kein Amt. Darum nennt der Text nur ihn und nicht sie.
 - **„Am *Berg* Sinai“** (be-har Sinai, בְּהַר סִינָי): Raschbam hört eine Zeitangabe. Damals lebten noch alle vier Söhne. Zwei sterben nach Vers 4 „in der *Wüste* Sinai“.
 
 Schlagworte: Wortbedeutung
@@ -159,7 +158,7 @@ Schlagworte: Satzbezug
 
 **Für Fortgeschrittene**
 
-- **„Mustere … sollst du sie mustern“** (pekod, פְּקֹד; tifkedem, תִּפְקְדֵם): Der Befehl rahmt den Vers. Dazwischen steht, was anders ist als in Kapitel 1: ein Monat statt zwanzig Jahre. Raschbam erklärt: Die Lewiten sollen Erstgeborene ersetzen, und die löst man ab einem Monat aus.
+- **„Mustere … sollst du sie mustern“** (pekod, פְּקֹד; tifkedem, תִּפְקְדֵם): Der Befehl rahmt den Vers. Dazwischen steht, was anders ist als in Kapitel 1: ein Monat statt zwanzig Jahre.
 
 Schlagworte: Rahmen
 
@@ -171,7 +170,7 @@ Schlagworte: Rahmen
 
 **Für Fortgeschrittene**
 
-- **Befehl oder Auskunft?** Milgrom hört im „Mund“ einen Gottesbescheid: Gott nennt die *Zahl*. Sonst sagte der Vers zweimal dasselbe, denn es folgt „wie ihm befohlen war“. Ähnlich erzählt Raschi: Mosche blieb am Zelteingang stehen, und eine Stimme nannte die Zahl der Säuglinge. Alter hält beide Ausdrücke für gleichbedeutend und verweist auf Vers 51.
+- **Befehl oder Auskunft?** Milgrom hört im „Mund“ einen Gottesbescheid: Gott nennt die *Zahl*. Sonst sagte der Vers zweimal dasselbe, denn es folgt „wie ihm befohlen war“. Alter hält beide Ausdrücke für gleichbedeutend und verweist auf Vers 51.
 - **„Ihm war befohlen“** (zuwwa, צֻוָּה): Ein Passiv, das den Befehlenden nicht nennt. Die Masora zählt die Form zweimal, hier und in 36,2 (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Redewendung · Masora
@@ -382,7 +381,7 @@ Schlagworte: Präposition
 **Für Fortgeschrittene**
 
 - **Was sagen die Punkte?** Raschi: Aharon selbst war nicht unter den Gezählten. Ramban erwägt: Er zählte mit, war aber nicht ausdrücklich beauftragt, denn in Vers 14 redet Gott nur zu Mosche. Milgrom: Man war sich des Wortes nicht sicher. Im samaritanischen Text und in der Peschitta fehlt es.
-- **Die Summe:** 7500, 8600 und 6200 ergeben 22 300, nicht 22 000. Raschi nennt die Antwort des Talmud (Bechorot 5a): Dreihundert Lewiten waren selbst Erstgeborene und konnten niemanden auslösen. Milgrom verweist auf eine griechische Lesart mit 8300 in Vers 28. „Drei“ (שלש) und „sechs“ (שש) unterscheidet nur ein Buchstabe.
+- **Die Summe:** 7500, 8600 und 6200 ergeben 22 300, nicht 22 000. Milgrom verweist auf eine griechische Lesart mit 8300 in Vers 28. „Drei“ (שלש) und „sechs“ (שש) unterscheidet nur ein Buchstabe.
 
 Schlagworte: Punkte im Text · Zahlen
 
@@ -397,10 +396,6 @@ Schlagworte: Punkte im Text · Zahlen
 - **„Jeder männliche Erstgeborene“** (bechor sachar, בְּכֹר זָכָר): Ibn Esra bestimmt *sachar* hier als Eigenschaftswort. Das Wort ist nötig, weil das erste Kind der Mutter auch ein Mädchen sein kann.
 
 ## Numeri 3,41
-
-**Für Anfänger**
-
-- **„Nimm die Lewiten für mich“** (we-lakachta … li, וְלָקַחְתָּ … לִי): In Vers 12 nimmt Gott sie selbst, jetzt soll Mosche es tun. Milgrom: Gott hat gewählt, Mosche vollzieht es.
 
 **Für Fortgeschrittene**
 

@@ -381,7 +381,7 @@ Schlagworte: Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Dass Rachel sie *gestohlen hatte*“** (genawatam, גְּנָבָתַם): Der Erzähler blickt zurück. Der Leser weiß mehr als Jaakow.
+- **„Dass Rachel sie *gestohlen hatte*“** (genawatam, גְּנָבָתַם): Der Erzähler blickt zurück.
 - **Ein entschärfter Satz:** Targum Onkelos übersetzt: „*Der Ort*, an dem du deine Götter findest, soll nicht bestehen.“ Hamilton versteht den Grund: So spricht Jaakow kein Todesurteil über Rachel aus.
 
 Schlagworte: Vorzeitigkeit · Relativsatz
@@ -577,7 +577,6 @@ Schlagworte: Kongruenz · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zwei Sprachen, eine Sache:** „Lawan der Aramäer“ hieß er in den Versen 20 und 24. Jetzt spricht er auch so.
 - **Namensdeutung:** *Gal-ed* und der Landschaftsname *Gil'ad* haben dieselben Buchstaben und nur andere Vokale.
 
 Schlagworte: Aramäisch · Namen · Wortspiel
@@ -657,7 +656,6 @@ Schlagworte: Schwur · Verneinung
 **Für Anfänger**
 
 - **„Sie sollen richten“** (jischpetu, יִשְׁפְּטוּ): Hier steht das Verb zu „Gott“ in der Mehrzahl.
-- **Jaakow schwört anders** (wajischawa, וַיִּשָּׁבַע): Er übernimmt Lawans Formel nicht. Er schwört nur beim „Schrecken seines Vaters Jizchak“.
 
 **Für Fortgeschrittene**
 

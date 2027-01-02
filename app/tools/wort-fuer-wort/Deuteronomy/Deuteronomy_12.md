@@ -52,7 +52,7 @@
 **Für Fortgeschrittene**
 
 - **„Seine Wohnung“** (le-schichno, לְשִׁכְנוֹ): Das Wort *schechen* gibt es im Tanach nur hier. Man kann es als Nomen lesen, „zu seiner Wohnung“, oder als Infinitiv von „wohnen“ (שׁכן).
-- **Wozu gehört es?** (le-schichno tidreschu, לְשִׁכְנוֹ תִדְרְשׁוּ) Die Akzente ziehen es zum Folgenden. Luzzatto stützt das: „Suchen“ (דרשׁ) steht auch in Vers 30 mit *le-*. Das Zelt wanderte ja noch, man musste fragen, wo es gerade stand.
+- **Wozu gehört es?** (le-schichno tidreschu, לְשִׁכְנוֹ תִדְרְשׁוּ) Die Akzente ziehen es zum Folgenden. Luzzatto stützt das: „Suchen“ (דרשׁ) steht auch in Vers 30 mit *le-*.
 - **Übersetzungen:** „Seine Wohnung sollt ihr aufsuchen“: Targum Onkelos, Hoffmann, Buber-Rosenzweig. Zum Vorigen gezogen, der Ort „als seine Wohnung“: NJPS.
 
 ## Deuteronomium 12,6
@@ -158,7 +158,6 @@
 
 - **„Nach aller Lust deiner Seele“** (be-chol awwat nafschecha, בְּכָל־אַוַּת נַפְשְׁךָ): *Nefesch* heißt „Seele, Leben“, aber auch „Verlangen“. Hier meint es den Appetit.
 - **„Schlachten“** (tisbach, תִּזְבַּח): Sonst meist „ein Opfer schlachten“. Hier geht es um gewöhnliches Fleisch.
-- **„Die Gazelle und der Hirsch“** (ka-zewi we-cha-ajjal, כַּצְּבִי וְכָאַיָּל): Beide darf man essen, aber nicht opfern.
 
 **Für Fortgeschrittene**
 
@@ -246,7 +245,6 @@
 
 **Für Fortgeschrittene**
 
-- **Warum so viel Nachdruck?** (rak chasak, רַק חֲזַק) Raschi nennt zwei Antworten. Rabbi Jehuda: Die Leute waren versessen auf Blut. Ben Asai: Niemand hat Lust darauf. Braucht schon dieses leichte Verbot Kraft, wie sehr dann erst die anderen! Raschbam denkt praktisch: Blut sitzt in allen Gliedern und ist mühsam zu entfernen.
 - **„Nicht zu essen“** (lewilti achol, לְבִלְתִּי אֲכֹל): Diese Form von „essen“ steht zweimal in der Tora, sagt die Masora (Vatikan, hebr. Hs. 14): hier und in Genesis 3,11, beim Baum im Garten.
 
 ## Deuteronomium 12,24

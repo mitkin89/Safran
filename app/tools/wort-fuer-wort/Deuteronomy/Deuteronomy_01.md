@@ -228,7 +228,6 @@
 
 **Für Fortgeschrittene**
 
-- **Leitwort „hinaufziehen“** (ale, עֲלֵה): Neunmal steht das Verb in den Versen 21 bis 43. Erst sollen sie hinauf und wollen nicht, dann dürfen sie nicht und tun es doch.
 - **„Du“ statt „ihr“:** In Vers 20 stand „ihr“, hier redet Mosche das Volk wie eine Person an. Septuaginta und Peschitta gleichen an.
 
 ## Deuteronomium 1,22
@@ -239,7 +238,6 @@
 
 **Für Fortgeschrittene**
 
-- **„Ihr alle“, ein Tadel?** In 5,20 kommen „alle Häupter eurer Stämme und eure Ältesten“, hier einfach alle. Raschi: in Unordnung, die Jungen stießen die Alten beiseite. Daʿat Mikra versteht nüchtern: mit Zustimmung aller. **Davon hängt ab, ob schon die Bitte verkehrt war.**
 - **„Sie bringen uns Wort zurück, *den Weg*“** (we-jaschiwu otanu dawar, וְיָשִׁבוּ אֹתָנוּ דָּבָר): „Wort zurückbringen“ ist zu *einem* Verb verschmolzen, „berichten“. Darum kann „den Weg“ als weiteres Objekt folgen (Joüon S. 425).
 
 ## Deuteronomium 1,23
@@ -268,10 +266,6 @@
 **Für Anfänger**
 
 - **„Sie brachten hinab“** (wajoridu, וַיּוֹרִדוּ): Das Gegenstück zu „sie stiegen hinauf“ in Vers 24.
-
-**Für Fortgeschrittene**
-
-- **Wer sagt „gut“?** Raschi: Nur Jehoschua und Kalew. Vom schlechten Bericht erfährt man erst in Vers 28, aus dem Mund des Volkes.
 
 ## Deuteronomium 1,26
 
@@ -400,7 +394,6 @@
 **Für Fortgeschrittene**
 
 - **„Euretwegen“** (biglalchem, בִּגְלַלְכֶם): Dreimal sagt Mosche, es sei um des Volkes willen geschehen, jedes Mal mit einem anderen Ausdruck (hier, 3,26 und 4,21).
-- **Wofür?** Ramban und Hoffmann denken an Meriwa, das Mosche hier gleich mit aufzählt. Tigay denkt an die Kundschafter: Gottes Zorn traf Mosche mit. **Davon hängt ab, ob der Vers zeitlich vorgreift.**
 
 ## Deuteronomium 1,38
 
@@ -423,7 +416,6 @@
 **Für Fortgeschrittene**
 
 - **„*Sie* … *ihnen* … *sie*“** (hemma, הֵמָּה): Dreimal steht das Fürwort vorn. Es setzt die Kinder gegen die Eltern.
-- **Wer zählt zu den Kindern?** Luzzatto: alle unter zwanzig. Sie durften nicht mitbestimmen und sind darum ohne Schuld.
 
 ## Deuteronomium 1,40
 

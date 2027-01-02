@@ -425,7 +425,7 @@ Schlagworte: Stammformen · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Ein anderer Schluss:** Der gewohnte Satz „er hörte nicht auf sie“ fehlt. Stattdessen heißt es: „Er *schickte* das Volk *nicht weg*.“ Das nimmt sein eigenes Wort aus Vers 24 auf: „*Ich* schicke euch weg.“ Er missachtet nicht nur eine Forderung, er bricht sein Versprechen. So Cassuto.
+- **Ein anderer Schluss:** Der gewohnte Satz „er hörte nicht auf sie“ fehlt. Stattdessen heißt es: „Er *schickte* das Volk *nicht weg*.“ Das nimmt sein eigenes Wort aus Vers 24 auf: „*Ich* schicke euch weg.“ So Cassuto.
 
 Schlagworte: Leitwort
 

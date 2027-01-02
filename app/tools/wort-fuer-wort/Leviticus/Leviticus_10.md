@@ -63,7 +63,7 @@ Schlagworte: Wortbedeutung · Übersetzungsfrage · Masora
 
 **Für Fortgeschrittene**
 
-- **„Tretet heran, tragt!“** (kirwu se'u, קִרְבוּ שְׂאוּ): Zwei Befehle ohne „und“. Das klingt eilig. Mosche sagt nicht „geht *hinein*“. Daraus schließt Milgrom, dass die Toten im Vorhof lagen.
+- **„Tretet heran, tragt!“** (kirwu se'u, קִרְבוּ שְׂאוּ): Zwei Befehle ohne „und“. Das klingt eilig.
 - **„Vom Angesicht des Heiligtums weg“** (me'et pene ha-kodesch, מֵאֵת פְּנֵי־הַקֹּדֶשׁ): „Angesicht“ nennt die Vorderseite. Ibn Esra versteht den Hof davor. Er kennt auch die andere Ansicht: Sie lagen beim goldenen Altar, und Mosche selbst brachte sie aus dem Zelt.
 
 Schlagworte: Verwandtschaft · Ortsangabe
@@ -122,10 +122,6 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage · Verneinung · Textvariante
 
 - **„Der EWIGE redete zu Aharon“** (wajedabber … el Aharon, וַיְדַבֵּר … אֶל־אַהֲרֹן): Sonst heißt es „zu Mosche“ oder „zu Mosche und Aharon“. In Levitikus spricht Gott nur hier Aharon allein an. Raschi zu Vers 3 sieht darin den Lohn für sein Schweigen.
 
-**Für Fortgeschrittene**
-
-- **Unmittelbar oder durch Mosche?** (el Aharon, אֶל־אַהֲרֹן) Ibn Esra nennt beide Meinungen: Aharon war selbst Prophet, oder Mosche hat es überbracht.
-
 ## Levitikus 10,9
 
 **Für Anfänger**
@@ -173,7 +169,6 @@ Schlagworte: Satzbau · Heilig und gewöhnlich
 
 **Für Fortgeschrittene**
 
-- **Drei Glieder** (u-lehorot, וּלְהוֹרֹת): Luzzatto nimmt die Verse 9 bis 11 zusammen. Sie nennen drei Aufgaben, bei denen der Priester nüchtern sein muss: den Dienst im Heiligtum, die Entscheidung über Heiliges und Reines, die Unterweisung des Volkes.
 - **„Durch Mosche“** (be-jad Mosche, בְּיַד־מֹשֶׁה): Siehe 8,36. Aharon soll lehren, was Mosche empfangen hat.
 
 ## Levitikus 10,12
@@ -209,7 +204,6 @@ Schlagworte: Wortwiederholung
 **Für Fortgeschrittene**
 
 - **„Rein“ im Gegensatz wozu?** (tahor, טָהוֹר) Raschi fragt: Haben sie das Vorige etwa an einem unreinen Ort gegessen? Seine Antwort: „Rein“ ist hier *weniger* als „heilig“. Man darf außerhalb des Vorhofs essen, aber im Lager. Ebenso Ibn Esra.
-- **Töchter essen, Söhne bekommen** (chokcha we-chok banecha, חָקְךָ וְחָק־בָּנֶיךָ): Beim *Essen* nennt der Vers die Töchter, beim *Anteil* nur die Söhne. Raschi: Der Anspruch gehört den Söhnen, sie geben den Töchtern davon.
 
 ## Levitikus 10,15
 
@@ -290,7 +284,7 @@ Schlagworte: Satzbau
 - **„Äße ich“ oder „hätte ich gegessen“?** (we-achalti, וְאָכַלְתִּי) Ein „wenn“ fehlt, zwei Sätze nebeneinander drücken die Bedingung aus.
   - *Gegenwart:* „Und ich esse heute Sündopfer, gefiele es Gott?“ (Joüon S. 591), ähnlich Buber-Rosenzweig.
   - *Vergangen:* „*hätte* ich gegessen“, so Hirsch, Hoffmann, NJPS. Dafür spricht die Betonung auf der vorletzten Silbe, die auch die Masora anmerkt (Vatikan, hebr. Hs. 14).
-- **Was ist das Argument?** (hen ha-jom hikriwu, הֵן הַיּוֹם הִקְרִיבוּ) Wer sind „sie“, die „*ihr* Sündopfer“ darbrachten? Luzzatto versteht Aharon mit seinen Söhnen. Sie haben für sich selbst Sühne gesucht, und doch traf sie das Unglück. Wie könnten sie da die Schuld *anderer* wegnehmen? Raschbam hört die Trauer: Der Tag ihrer Einsetzung ist zerstört, wie sollte Aharon da das Hochheilige essen? **Davon hängt ab, ob Aharon sich für unwürdig hält oder für zu traurig.**
+- **Wer sind „sie“?** (hen ha-jom hikriwu, הֵן הַיּוֹם הִקְרִיבוּ) Sie brachten „*ihr* Sündopfer“ dar. Luzzatto versteht Aharon mit seinen Söhnen.
 
 Schlagworte: Seltene Formen · Satzbau · Masora
 

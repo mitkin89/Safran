@@ -291,7 +291,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Hier stimmt auch die Herkunft:** *Jossef* (יֹסֵף) im Satz und der Name sind dieselbe Verbform. Vers 23 schaut zurück, „weggenommen“, Vers 24 schaut voraus, „hinzufügen“.
-- **Wunsch oder Zusage?** „Der EWIGE *möge* hinzufügen“: Waltke (S. 569), Raschi zur Stelle und die meisten. „Er *wird* hinzufügen“: Hamilton. Es erfüllt sich in 35,18 mit Binjamin, bei dessen Geburt Rachel stirbt.
+- **Wunsch oder Zusage?** „Der EWIGE *möge* hinzufügen“: Waltke (S. 569), Raschi zur Stelle und die meisten. „Er *wird* hinzufügen“: Hamilton.
 - **Zwei Gottesnamen:** In Vers 23 sagt Rachel „Gott“, hier „der EWIGE“. Nicht alle Textzeugen machen diesen Unterschied (siehe unten).
 
 **Für Profis**
@@ -308,10 +308,6 @@ Schlagworte: Namen · Textvarianten
 **Für Anfänger**
 
 - **„Entlass mich!“** (schallecheni, שַׁלְּחֵנִי): In dem Wort steckt „schicken“, hier „gehen lassen“. So spricht ein Dienender zu seinem Herrn.
-
-**Für Fortgeschrittene**
-
-- **„An *meinen* Ort und in *mein* Land“:** Nach vielen Jahren bei Lawan ist Kenaan für Jaakow noch immer die Heimat.
 
 ## Genesis 30,26
 
@@ -443,7 +439,6 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Alles, woran *Weißes* war“** (lawan, לָבָן): „Weiß“ und der Name Lawan sind dasselbe Wort. Bei den meist dunklen Ziegen ist Weiß das Besondere.
-- **Schnell gehandelt:** „An jenem Tag“ übergibt Lawan die gefleckten Tiere seinen Söhnen. Jaakow beginnt also ohne ein einziges geflecktes Tier.
 - **Übersetzungen:** „Gestreift“: HALOT, Buber-Rosenzweig, Wenham. Gezeichnet an den *Füßen*, wo man Tiere bindet: Targum Onkelos, Symmachus (λευκόποδας), Hirsch.
 
 Schlagworte: Wortspiel · Namen
@@ -549,5 +544,4 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Der Mann breitete sich aus“** (wajifroz, וַיִּפְרֹץ): In Vers 30 stand das Verb für Lawans Vieh, jetzt für Jaakow selbst.
-- **Wie bei Awram:** Vieh, Mägde, Knechte, Kamele, Esel. Eine ähnliche Aufzählung steht in 12,16.
 

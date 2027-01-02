@@ -30,7 +30,6 @@
 **Für Fortgeschrittene**
 
 - **„Ein verzehrendes Feuer“** (esch ochla, אֵשׁ אֹכְלָה): Dem „Hinüberziehenden“ beigefügt: Er zieht *als* Feuer voran. In 4,24 war dasselbe Bild eine Warnung an Jisrael.
-- **„Schnell“** (maher, מַהֵר): In 7,22 heißt es „*nicht* schnell“. Raschbam gleicht aus: Jede einzelne Schlacht ist rasch gewonnen, aber nicht alle in einem Jahr.
 
 ## Deuteronomium 9,4
 
@@ -175,7 +174,6 @@
 **Für Fortgeschrittene**
 
 - **Nur noch „die Tafeln“** (ha-luchot, הַלֻּחֹת): In Vers 15 hießen sie noch „Tafeln des Bundes“. Darauf macht Hoffmann aufmerksam.
-- **Absicht oder Schwäche?** „Ich fasste“ klingt gewollt. Raschbam sagt dagegen, Mosche habe nicht mehr die Kraft gehabt, sie zu halten.
 
 ## Deuteronomium 9,18
 
@@ -186,7 +184,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Wie das erste Mal“** (ka-rischona, כָּרִאשֹׁנָה): Was wird verglichen? Nur die Dauer und das Fasten, nicht der Anlass. Mosche war also dreimal vierzig Tage vor Gott: für die ersten Tafeln, zum Gebet, für die zweiten Tafeln (10,10). So Raschi, Luzzatto und Hoffmann. Nach Ibn Esra (zu 10,1) ergibt der einfache Wortlaut nur zweimal.
+- **„Wie das erste Mal“** (ka-rischona, כָּרִאשֹׁנָה): Was wird verglichen? Nur die Dauer und das Fasten, nicht der Anlass.
 
 ## Deuteronomium 9,19
 
@@ -207,7 +205,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Ihn zu vernichten“** (lehaschmido, לְהַשְׁמִידוֹ): Raschi hört darin den Tod der Kinder und vergleicht Amos 2,9. Das Gebet habe die Hälfte abgewendet: Zwei Söhne starben, zwei blieben.
+- **„Ihn zu vernichten“** (lehaschmido, לְהַשְׁמִידוֹ): Raschi hört darin den Tod der Kinder und vergleicht Amos 2,9.
 
 ## Deuteronomium 9,21
 

@@ -41,7 +41,6 @@ Schlagworte: Recht
 
 **Für Fortgeschrittene**
 
-- **Warum steht der Monat da?** Raschi zur Stelle fragt: Wussten sie das nicht selbst? Er hört eine Güte darin: Gott wählte einen Monat ohne Hitze, Kälte und Regen.
 - **Name oder Beschreibung?** Ein *Name*, „Monat Abib“: die NJPS. Eine *Beschreibung*: „Ährentreiben“ (Buber-Rosenzweig), „neues Getreide“ (Alter, Propp). Propp gibt zu bedenken: In kanaanäischen Texten ist dieser Monatsname bisher nicht belegt. Vielleicht sagt das Wort nur, wie weit das Getreide ist.
 
 Schlagworte: Kalender
@@ -306,7 +305,7 @@ Schlagworte: Verdoppeltes Verb · Zitate
 **Für Anfänger**
 
 - **„Sie brachen auf“** (wajis'u, וַיִּסְעוּ): Mit „sie lagerten“ (wajachanu, וַיַּחֲנוּ) bildet es das feste Paar der Reiseberichte.
-- **„Am Rand der Wüste“** (bi-kze, בִּקְצֵה): *Kaze* ist das äußerste Ende. Nach Cassuto ist Etam (אֵתָם) die letzte Station im bewohnten Land. Die genaue Lage ist unbekannt.
+- **„Am Rand der Wüste“** (bi-kze, בִּקְצֵה): *Kaze* ist das äußerste Ende.
 
 Schlagworte: Ortsnamen
 

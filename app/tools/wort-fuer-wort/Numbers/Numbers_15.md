@@ -51,10 +51,6 @@
 
 ## Numeri 15,6
 
-**Für Anfänger**
-
-- **„Oder für den Widder“** (o la-ajil, אוֹ לָאַיִל): Das größere Tier braucht mehr. Beim Schaf war es ein Zehntel Mehl und je ein Viertel Hin Öl und Wein. Beim Widder sind es zwei Zehntel und je ein Drittel.
-
 **Für Fortgeschrittene**
 
 - **„Angerührt“, diesmal weiblich** (belula, בְּלוּלָה): In Vers 4 und 9 steht *balul* (בָּלוּל), männlich. Dort richtet sich das Wort nach „Zehntel“ (issaron), hier nach „Speiseopfer“ oder „feines Mehl“. Am Sinn ändert das nichts.
@@ -337,7 +333,7 @@
 
 **Für Anfänger**
 
-- **„In Gewahrsam“** (ba-mischmar, בַּמִּשְׁמָר): Von „bewachen“. Eine Strafe ist das nicht, man wartet auf die Entscheidung. Ebenso erging es dem Lästerer in Levitikus 24,12.
+- **„In Gewahrsam“** (ba-mischmar, בַּמִּשְׁמָר): Von „bewachen“. Eine Strafe ist das nicht, man wartet auf die Entscheidung.
 
 **Für Fortgeschrittene**
 
@@ -402,7 +398,7 @@
 
 **Für Fortgeschrittene**
 
-- **Noch einmal „erinnern“** (lema'an tiskeru, לְמַעַן תִּזְכְּרוּ): In Vers 39 erinnerte man sich an die Gebote. Jetzt ist das Erinnern selbst der Weg: *damit* ihr daran denkt, sie tut und heilig seid. Ibn Esra: Wer sich erinnert, wird nicht von Begierden beschmutzt.
+- **Noch einmal „erinnern“** (lema'an tiskeru, לְמַעַן תִּזְכְּרוּ): In Vers 39 erinnerte man sich an die Gebote. Jetzt ist das Erinnern selbst der Weg: *damit* ihr daran denkt, sie tut und heilig seid.
 
 ## Numeri 15,41
 

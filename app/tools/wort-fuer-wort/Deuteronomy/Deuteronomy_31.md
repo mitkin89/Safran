@@ -12,7 +12,7 @@
 
 **Für Anfänger**
 
-- **„Hundertzwanzig Jahre alt“** (ben mea we-essrim schana, בֶּן־מֵאָה וְעֶשְׂרִים שָׁנָה): Wörtlich „ein Sohn von hundertzwanzig Jahren“. „Heute“ nimmt Raschi genau: Es ist sein Geburtstag.
+- **„Hundertzwanzig Jahre alt“** (ben mea we-essrim schana, בֶּן־מֵאָה וְעֶשְׂרִים שָׁנָה): Wörtlich „ein Sohn von hundertzwanzig Jahren“.
 - **„Hinausgehen und hereinkommen“** (lazet we-lawo, לָצֵאת וְלָבוֹא): Zwei Gegensätze stehen für alles, was ein tätiger Mensch tut.
 
 **Für Fortgeschrittene**
@@ -92,7 +92,6 @@
 **Für Fortgeschrittene**
 
 - **Was schrieb Mosche auf?** (et ha-tora, אֶת־הַתּוֹרָה) Ramban: die ganze Tora von Genesis 1 an. Er räumt ein, dass derselbe Ausdruck in Vers 11 nach den Weisen nur dieses Buch meint.
-- **„Er gab sie“** (wajittenah, וַיִּתְּנָהּ): Raschi: Er übergab sie, als sie fertig war. Luzzatto: nur vorläufig, damit die Priester den folgenden Auftrag verstehen. Denn in Vers 24 schreibt Mosche weiter.
 
 ## Deuteronomium 31,10
 
@@ -113,7 +112,7 @@
 **Für Fortgeschrittene**
 
 - **„Um gesehen zu werden“** (lera'ot, לֵרָאוֹת): Eine verkürzte Form. Der samaritanische Text schreibt sie mit dem He aus, das man erwartet (להראות). „Das Angesicht“ dahinter nennt den, *vor* dem man erscheint.
-- **Wer soll lesen?** (tikra, תִּקְרָא) „Du“, ohne Namen. Raschi erklärt nach dem Talmud (Sota 41a): der König, auf einem hölzernen Podest im Tempelhof.
+- **Wer soll lesen?** (tikra, תִּקְרָא) „Du“, ohne Namen. Raschi erklärt nach dem Talmud (Sota 41a): der König.
 
 ## Deuteronomium 31,12
 

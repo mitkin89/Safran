@@ -1,9 +1,5 @@
 ## Numeri 9,1
 
-**Für Anfänger**
-
-- **„Im ersten Monat“** (ba-chodesch ha-rischon, בַּחֹדֶשׁ הָרִאשׁוֹן): Das Buch begann in 1,1 mit dem *zweiten* Monat desselben Jahres. Die Erzählung springt also zurück. Raschi zur Stelle schließt daraus: Die Tora ordnet nicht immer nach der Zeit.
-
 **Für Fortgeschrittene**
 
 - **„Monat“ oder „Neumond“?** (ba-chodesch, בַּחֹדֶשׁ) *Chodesch* kann beides heißen. Einen Tag nennt der Vers nicht. Versteht man „am ersten Neumond“, so ist es der erste Tag des Monats.
@@ -95,7 +91,6 @@ Schlagworte: Feste · Jussiv
 **Für Anfänger**
 
 - **„Jeder, der“** (isch isch, אִישׁ אִישׁ): Wörtlich „Mann, Mann“. Die Verdoppelung heißt „jeder einzelne“, wie in Levitikus 17,3.
-- **„Auf einem fernen Weg“** (we-derech rechoka, בְדֶרֶךְ רְחֹקָה): Danach hatte niemand gefragt. Die Antwort geht über die Frage hinaus.
 
 **Für Fortgeschrittene**
 
@@ -106,12 +101,11 @@ Schlagworte: Feste · Jussiv
 
 **Für Anfänger**
 
-- **„Im zweiten Monat“** (ba-chodesch ha-scheni, בַּחֹדֶשׁ הַשֵּׁנִי): Genau einen Monat später, am selben Tag und zur selben Stunde. Später heißt dieser Termin „das zweite Pessach“ (Pessach scheni).
 - **„Mit ungesäuerten Broten und Bitterkräutern“** (al mazzot u-merorim, עַל־מַצּוֹת וּמְרֹרִים): Wörtlich „auf“ ihnen. Zu den beiden Wörtern siehe Exodus 12,8.
 
 **Für Fortgeschrittene**
 
-- **Von der Einzahl zur Mehrzahl** (ja'asu, יַעֲשׂוּ): In Vers 10 war von „jedem einzelnen“ die Rede, jetzt heißt es „*sie* sollen machen“. Das ist grammatisch gewöhnlich. Die Weisen hören darin nach Daʿat Mikra einen Rat: Auch dieses Pessach soll man möglichst gemeinsam feiern.
+- **Von der Einzahl zur Mehrzahl** (ja'asu, יַעֲשׂוּ): In Vers 10 war von „jedem einzelnen“ die Rede, jetzt heißt es „*sie* sollen machen“. Das ist grammatisch gewöhnlich.
 
 ## Numeri 9,12
 

@@ -8,7 +8,6 @@
 **Für Fortgeschrittene**
 
 - **„Das ganze Land: den Gilead bis Dan“** (et kol ha-arez, אֶת כָּל הָאָרֶץ): Erst steht das Ganze, dann folgen bis Vers 3 die Teile, alle als Objekt zu „er zeigte ihm“.
-- **Wer schreibt hier?** Ibn Esra: von diesem Vers an Jehoschua, denn von oben schrieb Mosche nichts mehr. Raschi stellt die Frage erst bei Vers 5.
 
 ## Deuteronomium 34,2
 
@@ -52,7 +51,6 @@ Schlagworte: Zitat
 **Für Fortgeschrittene**
 
 - **Befehl oder Kuss?** (al pi adonaj, עַל פִּי יְהוָה): Wörtlich „auf dem Mund des EWIGEN“, gewöhnlich „auf Befehl“. Ibn Esra: Noch im Sterben gehorchte er als Diener. Raschi nimmt den „Mund“ wörtlich: Er starb durch einen *Kuss*.
-- **Konnte Mosche „und Mosche starb“ schreiben?** Raschi führt zwei Antworten an. Ab hier schrieb Jehoschua. Oder Gott sprach, und Mosche schrieb unter Tränen.
 
 ## Deuteronomium 34,6
 
@@ -90,7 +88,6 @@ Schlagworte: Seltenes Wort
 **Für Fortgeschrittene**
 
 - **„Die Söhne Jisraels“** (wene jisrael, בְנֵי יִשְׂרָאֵל): Um Aharon weinte „das *ganze Haus* Jisrael“. Raschi: Hier sind es die Männer, dort auch die Frauen, weil Aharon Frieden zwischen Mann und Frau stiftete.
-- **„Sie gingen zu Ende“** (wajittemu, וַיִּתְּמוּ): Luzzatto erklärt, wozu der Satz dient: Das Volk blieb so lange am Ort und brach erst danach auf.
 
 ## Deuteronomium 34,9
 
@@ -137,4 +134,4 @@ Schlagworte: Zählung
 **Für Fortgeschrittene**
 
 - **„Die große Furcht“** (ha-mora, הַמּוֹרָא): Von „fürchten“ (ירא). Targum Onkelos und die Peschitta hören „sehen“ (ראה): die große *Erscheinung*.
-- **Was sahen alle?** (le-ene, לְעֵינֵי): Raschi denkt an 9,17, wo Mosche die Tafeln „vor euren Augen“ zerbrach. Ibn Esra bezieht die „Hand“ auf das Schilfmeer und die „Furcht“ auf den Sinai.
+

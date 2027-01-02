@@ -448,7 +448,6 @@ Schlagworte: Verneinung
 
 - **Ein Punkt, der die Wörter verbindet** (ze'u, צְּאוּ): Das Zade trägt am Wortanfang ein Dagesch. So wird „zieht aus“ eng an „steht auf“ gebunden. Die Masora zählt zwei solche Stellen (Berlin, Ms. or. quart. 9). Die andere ist Genesis 19,14: Dort drängt Lot mit denselben zwei Wörtern zur Flucht aus Sedom.
 - **„Nach eurem Reden“** (ke-dabberchem, כְּדַבֶּרְכֶם): Raschi führt aus: alles, wie *ihr* gesagt habt, nicht wie ich. „Wer und wer geht?“ und „nur eure Schafe bleiben“ sind aufgehoben.
-- **„Söhne Jisraels“** (bene jisrael, בְּנֵי יִשְׂרָאֵל): Nach Sarna nennt dieser Pharao das Volk hier zum ersten Mal so.
 
 Schlagworte: Klang · Befehl
 
@@ -525,7 +524,7 @@ Schlagworte: Übersetzungsfrage · Seltene Form
 
 - **„Sie brachen auf“** (wajis'u, וַיִּסְעוּ): *Nasa* heißt eigentlich „die Zeltpflöcke ausreißen“. Von nun an ist es das Wort für jede Etappe.
 - **„Zu Fuß“** (ragli, רַגְלִי): Von „Fuß“ (regel). Nach Zahlen meint es oft das Fußvolk eines Heeres.
-- **„Ohne die Kinder“** (lewad mi-taf, לְבַד מִטָּף): Zu *taf* siehe 10,10. Dort wollte Pharao nur „die Männer“ (ha-gewarim) ziehen lassen, jetzt gehen alle.
+- **„Ohne die Kinder“** (lewad mi-taf, לְבַד מִטָּף): Zu *taf* siehe 10,10.
 
 **Für Fortgeschrittene**
 
@@ -565,7 +564,7 @@ Schlagworte: Seltenes Wort · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Sie wurden verjagt“** (goreschu, גֹרְשׁוּ): Ein Passiv. In 11,1 war es vorausgesagt. Andere Zeugen haben das Aktiv: „*Mizrajim* verjagte sie“ (siehe unten).
-- **Zweimal „denn“** (ki, כִּי): Der Teig war nicht gesäuert, *denn* sie wurden verjagt. Hier hat die Mazza einen anderen Grund als in Vers 8. Dort war sie schon vorher geboten.
+- **Zweimal „denn“** (ki, כִּי): Der Teig war nicht gesäuert, *denn* sie wurden verjagt.
 
 **Für Profis**
 
@@ -585,7 +584,6 @@ Schlagworte: Speisen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **430 Jahre in Mizrajim?** Der hebräische Satz sagt es so. Raschi rechnet nach: Kehat kam schon mit Jaakow nach Mizrajim. Nach 6,18 und 6,20 lebte er 133 Jahre, sein Sohn Amram 137. Mosche war 80. Selbst zusammengezählt ergibt das keine 400. Raschi beginnt deshalb früher: 400 Jahre seit Jizchaks Geburt, dazu 30 seit dem Bund mit Awraham in Genesis 15. In Mizrajim blieben 210. So auch Raschbam.
 - **Auch in Kenaan?** Manche Textzeugen rechnen die Zeit der Väter in Kenaan ausdrücklich mit (siehe unten). Raschi erwähnt nach dem Talmud (Megilla 9), dass die Weisen diese Stelle für König Ptolemäus änderten. **Davon hängt ab, ob Jisrael 430 Jahre in Mizrajim war oder nur etwa die Hälfte.**
 - **Dauer oder Lebensweise?** *Moschaw* verstehen die meisten als „Wohnzeit“. Hirsch liest: „die *Art und Weise*“, wie Jisrael wohnte. Hoffmann erwägt: das Leben als Fremde (toschaw). Das begann schon in Kenaan.
 
@@ -757,7 +755,6 @@ Schlagworte: Formel
 **Für Fortgeschrittene**
 
 - **Erst „sie zogen aus“, dann „er führte hinaus“** (hozi, הוֹצִיא): In Vers 41 handelt Jisrael selbst. Hier lässt der EWIGE sie ausziehen. Es ist dieselbe Wurzel.
-- **Warum noch einmal?** Raschbam verbindet den Vers mit dem nächsten Kapitel: An eben diesem Tag gebot Gott, ihm jeden Erstgeborenen zu heiligen.
 
 Schlagworte: Leitwort
 

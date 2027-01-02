@@ -15,7 +15,6 @@
 
 - **„Die Ärzte“** (ha-rofe'im, הָרֹפְאִים): Wörtlich „die Heilenden“. Hier heilen sie nicht, sie balsamieren einen Toten.
 - **„Einbalsamieren“** (la-chanot, לַחֲנֹט): In dieser Bedeutung steht das Verb nur in diesem Kapitel.
-- **„Seinen Vater“ und „Jisrael“:** Josef lässt seinen *Vater* einbalsamieren. In der Ausführung heißt der Tote *Jisrael*.
 
 ## Genesis 50,3
 
@@ -27,7 +26,6 @@
 **Für Fortgeschrittene**
 
 - **„Die Einbalsamierung“** (ha-chanutim, הַחֲנֻטִים): Das Wort steht nur hier. Die meisten verstehen den *Vorgang*: Alter, Wenham, HALOT. Hirsch denkt an die *Menschen* („der Einzubalsamierenden“).
-- **Vierzig und siebzig:** Kommen die siebzig Tage dazu, oder schließen sie die vierzig ein? Raschi zur Stelle rechnet vierzig für das Einbalsamieren und dreißig für das Weinen.
 
 ## Genesis 50,4
 
@@ -89,7 +87,7 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **Was zurückbleibt:** „Nur ihre Kinder, ihre Schafe und Rinder“ steht betont vor dem Verb. Kinder und Herden bleiben in Goschen, also ist die Rückkehr sicher.
+- **Betonte Stellung:** „Nur ihre Kinder, ihre Schafe und Rinder“ steht betont vor dem Verb.
 
 ## Genesis 50,9
 
@@ -244,7 +242,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Bin ich denn an Gottes Stelle?“** (ha-tachat elohim, הֲתַחַת אֱלֹהִים): Eine Frage, die „nein“ erwartet. Richten steht nur Gott zu. Fast denselben Satz sagt Jaakow in 30,2 zu Rachel, dort im Zorn. Hier ist er ein Trost.
+- **„Bin ich denn an Gottes Stelle?“** (ha-tachat elohim, הֲתַחַת אֱלֹהִים): Eine Frage, die „nein“ erwartet. Fast denselben Satz sagt Jaakow in 30,2 zu Rachel.
 - **Frage oder Aussage?** Einige alte Übersetzungen hören keine Frage. Josef sagt dann, wem er selbst untersteht. Targum Onkelos: „denn ich *fürchte* Gott“. Septuaginta: „denn ich *gehöre* Gott“ (τοῦ γὰρ θεοῦ εἰμι ἐγώ). Peschitta: „denn ich stehe *unter* Gott“. Sie nimmt *tachat* als „unter“.
 
 Schlagworte: Rhetorische Frage

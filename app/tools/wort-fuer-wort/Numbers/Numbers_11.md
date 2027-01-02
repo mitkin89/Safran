@@ -78,7 +78,6 @@ Schlagworte: Speisen · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **Wer spricht hier?** Raschi zur Stelle: Jisrael sagt das eine, Gott lässt das andere in die Tora schreiben. Er ruft der Welt gleichsam zu: Seht, worüber meine Kinder klagen!
 - **Übersetzungen zu „Bedolach“** (bedolach, בְּדֹלַח): Ein *Harz*: Buber-Rosenzweig („Edelharz“), HALOT, die NJPS. Ein *Kristall*: Hirsch, Raschi.
 
 ## Numeri 11,8
@@ -176,7 +175,7 @@ Schlagworte: Schreiberkorrektur
 **Für Anfänger**
 
 - **„Sammle mir“** (esfa li, אֶסְפָה־לִּי): Dasselbe „Sammeln“ (אסף) wie in „Gesindel“, *asafsuf*. Der zusammengelaufenen Menge stellt Gott eine gesammelte Gruppe entgegen.
-- **„Aufseher“** (schoteraw, שֹׁטְרָיו): In Exodus 5,14 heißen so die Männer, die für ihre Brüder geschlagen wurden. Raschi sieht hier ihren Lohn.
+- **„Aufseher“** (schoteraw, שֹׁטְרָיו): In Exodus 5,14 heißen so die Männer, die für ihre Brüder geschlagen wurden.
 
 **Für Fortgeschrittene**
 
@@ -252,7 +251,6 @@ Schlagworte: Wortspiel · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Wonach wird gefragt?** (ha-zon, הֲצֹאן) Die Frage steht vor dem ersten Verb, zielt aber auf das zweite: „*Wenn* man schlachtete, würde es reichen?“ (Joüon S. 576).
-- **Zweifelt Mosche?** Raschi bringt zwei Stimmen. Rabbi Akiwa nimmt die Frage wörtlich: Wer könnte genug geben? Rabbi Schimon kann sich das nicht denken. Mosche frage vielmehr, ob es recht sei, ihnen Fleisch zu geben und sie dann zu töten.
 
 ## Numeri 11,23
 
@@ -294,10 +292,6 @@ Schlagworte: Propheten · Übersetzungsfrage
 
 - **„Eldad“ und „Medad“** (eldad … medad, אֶלְדָּד … מֵידָד): Zwei Namen, die sich reimen. In beiden hört man wohl „lieben, Freund“.
 - **„Zum Zelt hinaus“** (ha-ohela, הָאֹהֱלָה): Die Endung *-a* zeigt die Richtung. Die siebzig gehen zum Geist, zu diesen beiden kommt er.
-
-**Für Fortgeschrittene**
-
-- **„Unter den Aufgeschriebenen“** (ba-ketuwim, בַּכְּתֻבִים): Raschi erzählt von einem Los: Sechs aus jedem Stamm wären zweiundsiebzig, also mussten zwei Zettel leer bleiben. Raschbam nennt ihren Grund fernzubleiben: Bescheidenheit. Luzzatto: Sie waren unter den siebzig gerufen und wollten nicht. Gerade ihr unfreiwilliges Reden beweist, dass der Geist echt ist.
 
 Schlagworte: Namen
 

@@ -8,7 +8,6 @@
 **Für Fortgeschrittene**
 
 - **„Viel“ und „gewaltig viel“** (raw, רַב; azum me'od, עָצוּם מְאֹד): Das zweite Beiwort kommt erst nach „Gad“. Der Netziv teilt auf: Reuwen hatte *viel* Vieh, Gad *gewaltig* viel. Man kann aber auch beides auf beide beziehen, so Hirsch.
-- **Reuwen zuerst:** Nur hier im Kapitel steht er vor Gad. Ibn Esra: wegen seiner Mutter, der Hauptfrau.
 
 Schlagworte: Wortspiel
 
@@ -40,10 +39,6 @@ Schlagworte: Namen
 
 - **„Das Land … ein Viehland ist es“** (erez mikne hi, אֶרֶץ מִקְנֶה הִוא): „Das Land“ steht vorn, und am Ende nimmt „es“ das Wort wieder auf.
 - **„Und deine Diener haben Vieh“** (we-la-awadecha mikne, וְלַעֲבָדֶיךָ מִקְנֶה): Ein Verb „haben“ kennt das Hebräische nicht. Wörtlich: „und deinen Dienern (ist) Vieh“. „Deine Diener“ heißt höflich „wir“.
-
-**Für Fortgeschrittene**
-
-- **„Das der EWIGE geschlagen hat“** (hikka, הִכָּה): In 21,24 schlug *Jisrael* den König Sichon. Die Stämme setzen Gott an diese Stelle. Milgrom hört darin ein Argument: Was Gott selbst erobert hat, ist ebenso sein Land wie das im Westen.
 
 ## Numeri 32,5
 
@@ -86,10 +81,6 @@ Schlagworte: Frage · Wortstellung
 Schlagworte: Ketiv und Qere
 
 ## Numeri 32,8
-
-**Für Anfänger**
-
-- **„So taten eure Väter“** (ko assu, כֹּה עָשׂוּ): Mosche vergleicht die beiden Stämme mit den Kundschaftern aus Kapitel 13. „Das Land sehen“ kennen wir schon aus Vers 1: Auch Gad und Reuwen „sahen“.
 
 **Für Fortgeschrittene**
 
@@ -176,7 +167,6 @@ Schlagworte: Seltene Wörter · Präpositionen
 **Für Anfänger**
 
 - **„Wenn ihr euch abkehrt“** (ki teschuwun, כִּי תְשׁוּבֻן): In dem Verb steckt „umkehren“ (שוב), sonst oft etwas Gutes. Hier kommt es auf das „*von* ihm weg“ an.
-- **„Ihr richtet zugrunde“** (we-schichattem, וְשִׁחַתֶּם): Die Schuld liegt bei zwei Stämmen, der Schaden trifft „dieses *ganze* Volk“.
 
 **Für Fortgeschrittene**
 
@@ -192,7 +182,6 @@ Schlagworte: Seltene Wörter · Präpositionen
 
 **Für Fortgeschrittene**
 
-- **Erst das Vieh, dann die Kinder?** Raschi sieht darin einen Fehler. Mosche dreht in Vers 24 die Reihenfolge um: „Macht die Hauptsache zur Hauptsache!“ Milgrom hält die Umkehrung für ein Stilmittel: Vers 24 antwortet spiegelbildlich. Luzzatto nennt einen einfachen Grund: Um des Viehs willen hatten sie überhaupt gebeten.
 - **„Hier“** (po, פֹּה): Sie greifen Mosches Vorwurf „*hier* sitzen“ aus Vers 6 auf. Hier bleiben nur Herden und Familien.
 
 ## Numeri 32,17
@@ -372,10 +361,6 @@ Schlagworte: Nifal
 
 ## Numeri 32,31
 
-**Für Anfänger**
-
-- **„Was der EWIGE geredet hat“** (ascher dibber adonaj, אֲשֶׁר דִּבֶּר יְהוָה): In Vers 25 hieß es noch „was *mein Herr* befiehlt“. Milgrom: Was Mosche sagt, gilt ihnen als Gottes Wort.
-
 **Für Fortgeschrittene**
 
 - **„Und sie antworteten“** (wajaanu, וַיַּעֲנוּ): Ibn Esra: Die zweite Zusage bekräftigt die erste. Diesmal hören auch Elasar, Jehoschua und die Häupter zu.
@@ -395,12 +380,11 @@ Schlagworte: Nifal
 
 **Für Anfänger**
 
-- **„Und dem halben Stamm Menasche“** (chazi schewet menasche, חֲצִי שֵׁבֶט מְנַשֶּׁה): Bisher war nur von Gad und Reuwen die Rede. „Halb“ kann auch einfach „ein Teil“ bedeuten, so Ramban.
+- **„Und dem halben Stamm Menasche“** (chazi schewet menasche, חֲצִי שֵׁבֶט מְנַשֶּׁה): „Halb“ kann auch einfach „ein Teil“ bedeuten, so Ramban.
 
 **Für Fortgeschrittene**
 
 - **„Er gab *ihnen*, den Söhnen Gads …“** (lahem, לָהֶם): Erst das Fürwort, dann die Namen. Dabei wird *le-* vor jedem Namen wiederholt (Joüon S. 509).
-- **Warum erst jetzt Menasche?** Ramban: Das Land war für zwei Stämme zu groß, und Mosche suchte weitere Siedler. Luzzatto: Die Söhne Machirs hatten sich Gilad erobert (Vers 39). Der Vers nimmt das Ende der Geschichte vorweg.
 
 Schlagworte: Namen
 
@@ -490,10 +474,6 @@ Schlagworte: Hifil
 Schlagworte: Namen
 
 ## Numeri 32,41
-
-**Für Anfänger**
-
-- **„Die Zeltdörfer Jairs“** (chawwot ja'ir, חַוֺּת יָאִיר): Raschi: Er gab ihnen seinen Namen, weil er keine Söhne hatte, die ihn weitertragen konnten.
 
 **Für Fortgeschrittene**
 

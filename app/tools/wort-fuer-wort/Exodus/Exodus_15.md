@@ -350,7 +350,6 @@ Schlagworte: Zeitformen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Denn“ oder „als“?** (ki, כִּי): Mit „denn“ begründet der Vers das Lied davor. So Propp. Raschi zur Stelle versteht „als“. Raschbam verbindet den Vers dann mit dem folgenden: *Als* Pharaos Rosse ins Meer kamen, *da* nahm Mirjam die Pauke. **Davon hängt ab, ob der Vers das Lied abschließt oder Mirjams Lied einleitet.**
-- **Dreimal „Meer“ am Schluss:** Jeder der drei Sätze endet mit *hajam* oder *bajam*. Darauf macht Cassuto aufmerksam.
 
 Schlagworte: Satzbau
 
@@ -363,7 +362,6 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Aharons Schwester“** (achot aharon, אֲחוֹת אַהֲרֹן): Warum nicht Mosches? Raschbam erklärt es als Sitte: Man nennt eine Frau nach dem ältesten Bruder. Er vergleicht die Schwester Newajots in Genesis 28,9 und die Schwester Lotans in Genesis 36,22.
 - **„Mit Reigentänzen“ oder ein Instrument?** (u-wi-mecholot, וּבִמְחֹלֹת): HALOT und die Übersetzungen verstehen den Tanz im Kreis. Luzzatto und Cassuto halten es wegen der Pauken daneben für ein Instrument. Propp kennt den Einwand, hält es aber für wahrscheinlicher, dass die Frauen trommeln *und* tanzen.
 
 Schlagworte: Namen · Musik
@@ -436,7 +434,7 @@ Schlagworte: Ortsnamen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Er lehrte ihn ein Holz“** (wajorehu, וַיּוֹרֵהוּ): Man erwartet „er *zeigte* ihm“. So haben es andere Texte (siehe unten), und so übersetzen Alter und die NJPS. Hier steht aber „er *wies* ihn an“, von ירה wie das Wort *Tora*. Cassuto sieht darin den Sinn der Geschichte: Kaum ist Jisrael frei, braucht es Gottes Weisung.
+- **„Er lehrte ihn ein Holz“** (wajorehu, וַיּוֹרֵהוּ): Man erwartet „er *zeigte* ihm“. So haben es andere Texte (siehe unten), und so übersetzen Alter und die NJPS. Hier steht aber „er *wies* ihn an“, von ירה wie das Wort *Tora*.
 - **„Holz“ oder „Baum“?** (ez, עֵץ): Das Wort heißt beides. Ein Stück Holz: Hirsch, Buber-Rosenzweig, die NJPS. Ein Baum: Alter, Propp. Propp vergleicht die heilenden Bäume am Wasser in Jecheskel 47.
 - **„Satzung und Recht“** (chok u-mischpat, חֹק וּמִשְׁפָּט): Einzahl, wie eine feste Formel. In Josua 24,25 tut Jehoschua mit denselben Worten dasselbe. Welche Gesetze es waren, sagt der Vers nicht. Raschi zur Stelle nennt nach dem Talmud (Sanhedrin 56) einige Abschnitte zum Lernen, darunter den Schabbat. Raschbam findet den Inhalt gleich in Vers 26: „Wenn du hörst …“
 - **Wer prüft wen?** (nissahu, נִסָּהוּ): „Er prüfte ihn“ nennt niemanden mit Namen.
@@ -465,7 +463,6 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Recht
 
 - **„Er sprach … *ich* bin“:** Zuerst redet jemand *über* Gott („seine Augen“, „seine Gebote“), dann spricht Gott selbst („die ich gelegt habe“). Solche Wechsel sind in Gottesreden häufig.
 - **„Keine der Krankheiten“** (kol ha-machala, כָּל־הַמַּחֲלָה): Wörtlich „*alle* die Krankheit … lege ich *nicht*“. „Alle … nicht“ heißt „keine“.
-- **Warum „Arzt“ nach dem Wasser?** Raschbam verbindet beides: Eben hat Gott das Wasser „geheilt“. In Mizrajim wurde das Trinkwasser untrinkbar, hier umgekehrt. Raschi denkt an einen Arzt, der vorbeugt: „Iss dies nicht, sonst wirst du krank.“ So bewahren die Gebote.
 
 Schlagworte: Verdoppeltes Verb · Bildsprache
 

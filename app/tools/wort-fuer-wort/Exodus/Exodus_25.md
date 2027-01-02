@@ -74,7 +74,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Zum ersten Mal ein Zweck:** Bei Gold und Wolle stand kein „für“. Öl und Gewürze gibt es in vielen Arten, darum wird hier gesagt, wozu sie dienen. So Cassuto. In der Septuaginta steht der Vers nicht (siehe unten).
+- **Zum ersten Mal ein Zweck:** Bei Gold und Wolle stand kein „für“. In der Septuaginta steht der Vers nicht (siehe unten).
 
 **Für Profis**
 
@@ -337,7 +337,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Kranz“** (ser, זֵר): Dasselbe Wort wie bei der Lade in Vers 11. Raschi zur Stelle deutet ihn hier als Zeichen der Königskrone, denn der Tisch steht für Reichtum und Größe: Man sagt „Tisch der Könige“.
+- **„Kranz“** (ser, זֵר): Dasselbe Wort wie bei der Lade in Vers 11.
 
 ## Exodus 25,25
 

@@ -5,10 +5,6 @@
 - **„Wie Mal um Mal“** (ke-fa'am be-fa'am, כְּפַעַם־בְּפַעַם): Also „wie sonst, wie gewohnt“. Gemeint sind die beiden ersten Versuche.
 - **„Vorzeichen“** (nechaschim, נְחָשִׁים): Die Mehrzahl des Wortes aus 23,23. Dort hatte Bilam gesagt, in Jaakow gebe es keine Zeichendeutung. Jetzt lässt er selbst davon ab.
 
-**Für Fortgeschrittene**
-
-- **Was will Bilam jetzt?** Raschbam: Von nun an wollte er mit ganzem Herzen segnen. Luzzatto: Er wollte ohne Gottes Willen fluchen, aus eigenem Kopf und mit bösem Blick. Darum fehle hier „Gott begegnete ihm“. **Davon hängt ab, ob „er richtete sein Gesicht zur Wüste“ freundlich oder feindlich gemeint ist.** In der Wüste lag Jisraels Lager, so Ibn Esra.
-
 ## Numeri 24,2
 
 **Für Anfänger**
@@ -78,7 +74,7 @@
 
 - **„Aus seinen Eimern“ oder „aus seinen Zweigen“?** (mi-daljaw, מִדָּלְיָו) *Deli* ist der Eimer, noch in Jesaja 40,15. Ibn Esra und Luzzatto denken an *dalijot*, „Zweige“: Der Baum aus Vers 6 trieft vor Nässe.
 - **Übersetzungen:** „Eimer“: Hirsch, HALOT. „Zweige“: Buber-Rosenzweig („Trieben“), die NJPS. Ein *Mensch*, der aus seinem Samen hervorgeht (ἄνθρωπος): Septuaginta, ähnlich die Peschitta. Dort wird das Bild zur Ankündigung eines Herrschers.
-- **Woher kennt Bilam Agag?** Ibn Esra: Es ist Weissagung auf Schaul. Raschbam: Alle Könige Amaleks hießen Agag, so wie die Ägyptens „Pharao“. Die Septuaginta und der samaritanische Text lesen „Gog“.
+- **Name oder Titel?** Raschbam: Alle Könige Amaleks hießen Agag, so wie die Ägyptens „Pharao“. Die Septuaginta und der samaritanische Text lesen „Gog“.
 
 ## Numeri 24,8
 
@@ -187,7 +183,6 @@
 - **„Die Schläfen Moaws“** (pa'ate mo'aw, פַּאֲתֵי מוֹאָב): *Pe'a* ist der Rand, auch der des Kopfes. HALOT und Buber-Rosenzweig verstehen Schläfen. Luzzatto: die zwei Ränder des Landes, also von einem Ende zum anderen.
 - **„Er reißt nieder“** (we-karkar, וְקַרְקַר): In Jesaja 22,5 steht dasselbe Verb bei „Mauer“. Dazu passt Hirsch („entmauert“). Der samaritanische Text hat *kodkod*, „Scheitel“, ebenso die ähnliche Stelle Jeremia 48,45. Dem folgen HALOT und Buber-Rosenzweig.
 - **„Alle Söhne Schets“** (bene schet, בְּנֵי־שֵׁת): Alle Menschen, denn sie stammen von Adams Sohn Schet ab: Targum Onkelos, Raschi. Ein Volk bei Moaw, in ägyptischen Texten *Schutu*: HALOT. „Söhne des Untergangs“: Luzzatto.
-- **Wer ist der Stern?** David, der Moaw besiegte (2 Samuel 8,2): Ibn Esra, für den ersten Teil auch Raschi. Der Messias: Targum Onkelos, bei den „Söhnen Schets“ auch Raschbam. **Viel hängt an „alle Söhne Schets“: Ein Nachbarvolk passt zu David, die ganze Menschheit eher zum Messias.**
 
 ## Numeri 24,18
 

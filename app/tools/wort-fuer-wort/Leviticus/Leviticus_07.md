@@ -86,7 +86,6 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„Die Haut“** (or, עוֹר): Vom Ganzopfer bekommt der Priester nur sie. Alles andere geht in Rauch auf.
 - **„Das Ganzopfer eines Mannes“** (olat isch, עֹלַת אִישׁ): Also das Opfer eines einzelnen Menschen. Die Verbindung steht nur hier.
 
 **Für Fortgeschrittene**
@@ -121,10 +120,6 @@ Schlagworte: Seltene Formen
 
 - **„Trocken“** (charewa, חֲרֵבָה): Hier heißt es „ohne Öl“, denn es steht im Gegensatz zu „mit Öl angerührt“ (belula, בְלוּלָה). Raschi und Ibn Esra nennen zwei solche Speiseopfer: das des Armen in 5,11 und das Opfer in Numeri 5,15. Sonst heißt das Wort meist „verwüstet“, etwa in Haggai 1,4.
 - **„Einer wie der andere“** (isch ke-achiw, אִישׁ כְּאָחִיו): Wörtlich „ein Mann wie sein Bruder“, also zu gleichen Teilen.
-
-**Für Fortgeschrittene**
-
-- **Widerspruch zu Vers 9?** (le-chol bene Aharon, לְכָל־בְּנֵי אַהֲרֹן) Dort bekommt das Speiseopfer der Priester, der es darbringt, hier bekommen es alle. Ramban trennt nach der Mühe: Beim Backen und Braten wird der eine belohnt. Luzzatto versteht „allen“ wörtlich, solange es nur wenige Priester gab. Was die beiden Verse unterscheidet, lässt er offen.
 
 ## Levitikus 7,11
 
@@ -268,7 +263,6 @@ Schlagworte: Wortbedeutung · Subjekt
 
 **Für Anfänger**
 
-- **„Unreinheit eines Menschen“** (tum'at adam, טֻמְאַת אָדָם): Sie überträgt sich durch Berührung, etwa von einem Toten oder von einem Menschen mit Ausfluss (Ibn Esra).
 - **„Gräuel“** (schekez, שֶׁקֶץ): Hier steht das Wort zum ersten Mal. Es bezeichnet Tiere, die man nicht essen darf und verabscheuen soll. Kapitel 11 führt sie auf.
 
 **Für Fortgeschrittene**

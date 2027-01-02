@@ -4,10 +4,6 @@
 
 - **„Auf dem Berg Sinai“** (be-har sinai, בְּהַר סִינַי): *Be-* heißt „in, an, auf“. Nach diesen Worten nennt man den Wochenabschnitt *Behar*.
 
-**Für Fortgeschrittene**
-
-- **Warum steht der Ort dabei?** (be-har sinai, בְּהַר סִינַי) In 1,1 redet Gott aus dem Zelt. Raschbam und Ibn Esra schließen: Diese Rede ist älter, sie erging noch vor dem Bau des Zeltes. Raschi fragt nach dem Sinn: Was hat das Ruhejahr mit dem Sinai zu tun? Seine Antwort nach den Weisen: Alle Gebote kamen vom Sinai, und zwar mit allen Einzelheiten.
-
 ## Levitikus 25,2
 
 **Für Anfänger**
@@ -82,7 +78,7 @@ Schlagworte: Schmitta · Wechsel der Anrede
 
 **Für Anfänger**
 
-- **„Zähle dir“** (we-safarta lecha, וְסָפַרְתָּ לְךָ): Wie beim Omer in 23,15. Dort heißt es „ihr“, hier „du“. Nach den Weisen zählt hier das oberste Gericht (Hoffmann).
+- **„Zähle dir“** (we-safarta lecha, וְסָפַרְתָּ לְךָ): Wie beim Omer in 23,15. Dort heißt es „ihr“, hier „du“.
 
 **Für Fortgeschrittene**
 
@@ -131,7 +127,7 @@ Schlagworte: Herkunft · Joweljahr · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Das Jahr der Fünfzig“** (schenat ha-chamischim schana, שְׁנַת הַחֲמִשִּׁים שָׁנָה): „Jahr“ steht zweimal, vor der Zahl und dahinter. Eine eigene Form für „fünfzigster“ hat das Hebräische nicht. Es nimmt die Grundzahl.
-- **Zwei Ruhejahre nacheinander** (jowel hi, יוֹבֵל הִוא): So rechnen Raschi und Milgrom: das neunundvierzigste und das fünfzigste. „Jowel“ steht betont voran.
+- **„Ein *Jowel* ist es“** (jowel hi, יוֹבֵל הִוא): „Jowel“ steht betont voran.
 
 ## Levitikus 25,12
 
@@ -277,7 +273,7 @@ Schlagworte: Rechtssprache · Herkunft
 
 **Für Fortgeschrittene**
 
-- **Auslösung ist nicht Jowel** (ge'ulla, גְּאֻלָּה): Ausgelöst wird *mit Geld*. Im Jowel kehrt das Land ohne Geld zurück (Raschi, Raschbam, Luzzatto). „Ihr sollt … *geben*“ (tittenu, תִּתְּנוּ) heißt hier „gewähren“: Der Käufer darf den Rückkauf nicht verweigern.
+- **„Ihr sollt Auslösung geben“** (ge'ulla, גְּאֻלָּה): „Ihr sollt … *geben*“ (tittenu, תִּתְּנוּ) heißt hier „gewähren“: Der Käufer darf den Rückkauf nicht verweigern.
 
 Schlagworte: Rechtssprache
 
@@ -291,7 +287,6 @@ Schlagworte: Rechtssprache
 **Für Fortgeschrittene**
 
 - **„Sein Löser“** (go'alo, גֹאֲלוֹ): Der nächste Verwandte, der zurückholt, was der Familie verloren ging. HALOT sieht den Kern des Verbs im „Beanspruchen, Zurückfordern“. Hirsch sagt „Annehmer“: Er nimmt sich des anderen an. In Exodus 6,6 sagt Gott von sich selbst: „Ich löse euch aus“.
-- **Wem gehört das Feld dann?** (we-ga'al, וְגָאַל) Der Vers sagt nur: Er löst es aus. Hoffmann und Milgrom: Der Verwandte nutzt es bis zum Jowel. „Er kehrt zu seinem Besitz zurück“ steht nämlich erst in Vers 27, wo der Eigentümer selbst zahlt. Daʿat Mikra gibt das Feld gleich dem Verarmten.
 
 Schlagworte: Seltene Wörter · Rechtssprache
 
@@ -338,7 +333,6 @@ Schlagworte: Seltene Wörter · Rechtssprache
 **Für Fortgeschrittene**
 
 - **„Tage“ für ein Jahr** (jamim, יָמִים): Der Vers sagt erst „bis das Jahr zu Ende ist“ und dann „*Tage* soll die Auslösung dauern“. Raschi und Ibn Esra verstehen ein volles Jahr: bis dieselben Tage wiederkehren. So übersetzen auch Hirsch, Hoffmann und die NJPS. Raschi vergleicht Genesis 24,55.
-- **Warum nicht wie beim Feld?** (ge'ullato, גְּאֻלָּתוֹ) Luzzatto: Vom Feld lebt man, vom Stadthaus nicht. Darum ist die Frist hier begrenzt.
 
 Schlagworte: Zeitangabe
 
@@ -500,7 +494,6 @@ Schlagworte: Verbalstämme · Recht
 **Für Fortgeschrittene**
 
 - **Umgestellt** (we-schaw … jaschuw, וְשָׁב … יָשׁוּב): „Er kehrt zurück zur Familie, und zum Besitz der Väter kehrt er zurück.“ So rücken Familie und Besitz in der Mitte zusammen, die beiden Ziele aus Vers 10.
-- **„Und seine Kinder mit ihm“** (u-wanaw, וּבָנָיו): Raschi fragt: Wer hat denn die Kinder verkauft? Er schließt: Der Herr musste auch für sie sorgen.
 
 Schlagworte: Wortstellung
 

@@ -6,7 +6,7 @@
 
 **Für Fortgeschrittene**
 
-- **Kommen, in Besitz nehmen, wohnen:** Alle drei gehören noch zum „wenn“. Erst Vers 2 beginnt mit „so nimm“. Raschi zur Stelle folgert: Die Pflicht gilt erst, wenn das Land erobert und verteilt ist.
+- **Kommen, in Besitz nehmen, wohnen:** Alle drei gehören noch zum „wenn“. Erst Vers 2 beginnt mit „so nimm“.
 
 ## Deuteronomium 26,2
 
@@ -104,7 +104,6 @@
 
 **Für Fortgeschrittene**
 
-- **Siebenmal „geben“:** So oft steht das Verb in den Versen 1 bis 11. Dreimal gibt Gott, dann „geben“ die Ägypter harte Arbeit, dann wieder dreimal Gott. Der Bauer, so Martin Buber, *bringt* nur.
 - **„Du stellst ihn hin“** (we-hinnachto, וְהִנַּחְתּוֹ): In Vers 4 tat das schon der Priester. Raschi: Der Bauer nahm den Korb während des Bekenntnisses wieder in die Hand. Tigay versteht hier „du *lässt* ihn *da*“. So auch die Septuaginta (ἀφήσεις, in Vers 4 θήσει).
 
 ## Deuteronomium 26,11
@@ -170,7 +169,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Er gebietet dir“** (mezawwecha, מְצַוְּךָ): Das Partizip beschreibt, was im Augenblick des Redens geschieht (Joüon S. 383). Raschi: Jeden Tag sollen die Gebote wie *heute* gegeben sein.
+- **„Er gebietet dir“** (mezawwecha, מְצַוְּךָ): Das Partizip beschreibt, was im Augenblick des Redens geschieht (Joüon S. 383).
 
 ## Deuteronomium 26,17
 

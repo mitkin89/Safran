@@ -34,10 +34,6 @@ Schlagworte: Waw
 
 - **„Zehn“** (assara, עֲשָׂרָה): Die Zahl steht hinten: „die Brüder Josefs, zehn“. Das hebt sie hervor, denn Binjamin fehlt.
 
-**Für Fortgeschrittene**
-
-- **„Die Brüder *Josefs*“:** In Vers 1 waren es Jaakows „Söhne“, in Vers 5 sind es „die Söhne Jisraels“. Der Erzähler wechselt die Bezeichnung und sieht sie hier von Josef her.
-
 ## Genesis 42,4
 
 **Für Anfänger**
@@ -245,7 +241,6 @@ Schlagworte: Wortspiel · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Sein Blut, siehe, es wird eingefordert“** (nidrasch, נִדְרָשׁ): Mit demselben Verb fordert Gott in 9,5 vergossenes Blut ein. Reuwen setzt also voraus, dass Josef tot ist.
-- **Ein anderer Wortlaut:** In 37,22 hatte Reuwen gesagt: „Vergießt kein Blut“. Den Satz, den er hier anführt, erzählt Kapitel 37 so nicht.
 
 ## Genesis 42,23
 
@@ -346,10 +341,6 @@ Schlagworte: Textvarianten
 - **„Wir sind keine Kundschafter“** (lo hajinu, לֹא הָיִינוּ): In Vers 11 hatten sie an dieser Stelle „deine Knechte“ gesagt. Vor dem Vater fällt die Unterwürfigkeit weg.
 
 ## Genesis 42,32
-
-**Für Anfänger**
-
-- **„Söhne *unseres Vaters*“** (bene awinu, בְּנֵי אָבִינוּ): In Vers 13 hieß es „Söhne *eines Mannes*“. Nun reden sie vor Jaakow selbst.
 
 **Für Fortgeschrittene**
 

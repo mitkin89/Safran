@@ -125,10 +125,6 @@
 
 - **„Beim Fluch“** (al ha-kelala, עַל הַקְּלָלָה): In Vers 12 hieß es „um das Volk zu *segnen*“. Hier steht nicht „um es zu verfluchen“. Die Sprache weicht aus.
 
-**Für Fortgeschrittene**
-
-- **Wer steht wo?** Ibn Esra (zu Vers 14) ordnet nach den Müttern: Für den Segen stehen Söhne von Lea und Rachel, für den Fluch die vier Söhne der Mägde, dazu Leas ältester und jüngster, Reuwen und Sewulun.
-
 ## Deuteronomium 27,14
 
 **Für Anfänger**
@@ -251,4 +247,5 @@
 
 **Für Fortgeschrittene**
 
-- **Aufrecht halten oder tun?** Ramban: Es heißt nicht „wer nicht *tut*“. Gemeint ist, wer ein Gebot nicht anerkennt, nicht wer es aus Schwäche übertritt. Luzzatto hält beide Verben zusammen: „aufrichten *und* tun“ (la'assot, לַעֲשׂוֹת). Ibn Esra: Die elf Flüche davor gelten Verboten, dieser gilt Geboten, die jemand heimlich unterlässt. **Davon hängt ab, ob der Fluch jeden trifft, der einmal versagt.**
+- **Aufrecht halten oder tun?** Ramban: Es heißt nicht „wer nicht *tut*“. Gemeint ist, wer ein Gebot nicht anerkennt, nicht wer es aus Schwäche übertritt. Luzzatto hält beide Verben zusammen: „aufrichten *und* tun“ (la'assot, לַעֲשׂוֹת). **Davon hängt ab, ob der Fluch jeden trifft, der einmal versagt.**
+

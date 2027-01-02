@@ -145,7 +145,6 @@ Schlagworte: Schabbat · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Woher „ging er hinaus“?** (wajeze, וַיֵּצֵא) Kein Ort ist genannt. Ibn Esra: aus seinem Zelt. Milgrom: Er trat öffentlich auf. Raschi führt Deutungen der Weisen an, etwa: Er kam verurteilt aus Mosches Gericht.
 - **„Und *der* israelitische Mann“** (we-isch ha-jisre'eli, וְאִישׁ הַיִּשְׂרְאֵלִי): Nur das zweite Wort hat den Artikel, nicht „Mann“. Ibn Esra vergleicht „der reiche Mann“ in 2 Samuel 12,4. Die Übersetzer sagen „ein“, denn der Mann ist neu in der Erzählung.
 
 **Für Profis**
@@ -203,7 +202,7 @@ Schlagworte: Wortbedeutung · Recht
 
 **Für Fortgeschrittene**
 
-- **„Sie stützen ihre Hände“** (we-samechu … jedehem, וְסָמְכוּ … יְדֵיהֶם): Dasselbe Verb wie beim Opfer in 1,4. „Die es hörten“ sind nach Raschi die Zeugen. Ihre Geste sagt: Dein Blut kommt auf dein eigenes Haupt. Luzzatto vergleicht den Bock in Kapitel 16, dem der Hohepriester so die Schuld auflegt.
+- **„Sie stützen ihre Hände“** (we-samechu … jedehem, וְסָמְכוּ … יְדֵיהֶם): Dasselbe Verb wie beim Opfer in 1,4. „Die es hörten“ sind nach Raschi die Zeugen.
 
 ## Levitikus 24,15
 

@@ -60,7 +60,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Und die Lager im Westen und Norden?** (terua jitke'u, תְּרוּעָה יִתְקְעוּ) Der Text nennt nur Osten und Süden. Das „Terua blase *man* zu ihren Aufbrüchen“ kann die beiden anderen einschließen. Die Septuaginta führt sie einzeln auf, mit einem dritten und vierten Signal. Ibn Esra meint: Mehr Signale gab es nicht. Die Priester, die bliesen, zogen da schon mit den Kehatitern.
+- **Und die Lager im Westen und Norden?** (terua jitke'u, תְּרוּעָה יִתְקְעוּ) Der Text nennt nur Osten und Süden. Das „Terua blase *man* zu ihren Aufbrüchen“ kann die beiden anderen einschließen. Die Septuaginta führt sie einzeln auf, mit einem dritten und vierten Signal.
 
 ## Numeri 10,7
 
@@ -121,10 +121,6 @@ Schlagworte: Feste
 
 - **„Zu ihren Zügen“** (le-mas'ehem, לְמַסְעֵיהֶם): Verb und Nomen gehören zusammen: „sie zogen ihre Züge“. Raschi versteht: in der festgelegten Ordnung, wer zuerst und wer zuletzt.
 
-**Für Fortgeschrittene**
-
-- **Das Ziel schon am Anfang** (midbar paran, מִדְבַּר פָּארָן): Erst nach mehreren Stationen kommt das Volk in 12,16 nach Paran. Raschi: Auch der erste Halt lag in dieser Wüste. Ibn Esra: „Paran“ fasst hier viele Lagerplätze zusammen.
-
 ## Numeri 10,13
 
 **Für Anfänger**
@@ -142,10 +138,6 @@ Schlagworte: Feste
 
 - **„Fahne“** (degel, דֶּגֶל): Gemeint sind auch die Menschen, die sich um sie sammeln: je drei Stämme unter einer Fahne.
 - **„Zuerst“** (ba-rischona, בָּרִאשֹׁנָה): Jehuda zieht voran, wie es 2,9 bestimmt.
-
-**Für Fortgeschrittene**
-
-- **Hintereinander oder im Viereck?** Luzzatto liest aus „zuerst“, dass die Lager einander in einer Reihe folgten. Wären sie im Viereck gezogen wie beim Lagern, wären alle zugleich aufgebrochen.
 
 ## Numeri 10,15
 

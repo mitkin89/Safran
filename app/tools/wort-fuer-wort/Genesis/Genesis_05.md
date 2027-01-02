@@ -210,10 +210,6 @@ Schlagworte: et · Textvarianten
 
 ## Genesis 5,23
 
-**Für Anfänger**
-
-- **365 Jahre:** Die kürzeste Lebenszeit der Liste. Die Zahl entspricht den Tagen eines Sonnenjahres. Der Text sagt dazu nichts.
-
 **Für Fortgeschrittene**
 
 - **„Es *war*“ statt „es *waren*“** (wajehi, וַיְהִי): Hier und in Vers 31 steht das Verb in der Einzahl. Die Masora zählt genau diese zwei Stellen: Chanoch und Lemech (Vatikan, hebr. Hs. 14). Bei allen anderen steht die Mehrzahl.

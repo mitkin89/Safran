@@ -2,7 +2,7 @@
 
 **Für Anfänger**
 
-- **„Mosche versammelte“** (wajakhel, וַיַּקְהֵל): Wörtlich „er ließ zusammenkommen“. In 32,1 stehen dieselben Buchstaben, *wajikkahel*: Das Volk *versammelte sich* gegen Aharon und verlangte ein Götterbild. Raschi zur Stelle: Mosche holt niemanden mit Händen herbei, sie kommen auf sein Wort.
+- **„Mosche versammelte“** (wajakhel, וַיַּקְהֵל): Wörtlich „er ließ zusammenkommen“. In 32,1 stehen dieselben Buchstaben, *wajikkahel*: Das Volk *versammelte sich* gegen Aharon und verlangte ein Götterbild.
 
 **Für Fortgeschrittene**
 
@@ -370,10 +370,6 @@ Schlagworte: Freiwillige Gabe · Satzbau
 **Für Anfänger**
 
 - **„Seht!“** (re'u, רְאוּ): Befehl in der Mehrzahl. In 31,2 sagte Gott zu Mosche allein „sieh!“ (re'e). Auch „ich habe gerufen“ wird zu „der EWIGE hat gerufen“ (kara, קָרָא).
-
-**Für Fortgeschrittene**
-
-- **Warum das ganze Volk?** Der Talmud (Berachot 55a, bei Sarna) lernt aus dem Wort eine Regel: Man setzt niemanden über eine Gemeinde, ohne sie zu fragen. Zum Namen Bezalel siehe 31,2.
 
 ## Exodus 35,31
 

@@ -103,7 +103,7 @@ Schlagworte: Präpositionen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Über Kreuz gestellt:** Prüfung, Streit, dann „wegen des Streitens“ (al riw, עַל־רִיב), „weil sie prüften“ (al nassotam, עַל נַסֹּתָם). In Vers 2 kam der Streit zuerst. Die Prüfung Gottes ist die schwerere Verfehlung und steht hier voran. In Deuteronomium 6,16 bleibt nur noch der Name Massa.
+- **Über Kreuz gestellt:** Prüfung, Streit, dann „wegen des Streitens“ (al riw, עַל־רִיב), „weil sie prüften“ (al nassotam, עַל נַסֹּתָם). In Vers 2 kam der Streit zuerst. In Deuteronomium 6,16 bleibt nur noch der Name Massa.
 - **Wer gibt den Namen?** (wajikra, וַיִּקְרָא) „Er nannte“, also Mosche: Hirsch, Alter, Propp. „Der Ort *wurde* genannt“: NJPS. Beides ist im Hebräischen möglich, wie auch Propp anmerkt.
 - **Was bezweifeln sie?** Das Volk fragt nicht, ob es Gott gibt, sondern ob er *bei ihnen* ist (be-kirbenu, בְּקִרְבֵּנוּ). Raschbam ergänzt: ob er uns Wasser gibt.
 
@@ -115,10 +115,6 @@ Schlagworte: Ortsnamen · Wortspiel
 
 - **„Er kämpfte“** (wajillachem, וַיִּלָּחֶם): Das Wort *milchama*, „Krieg“, in Vers 16 gehört dazu.
 - **„Amalek“** (עֲמָלֵק): Name eines Volkes. Er steht wie eine Person in der Einzahl.
-
-**Für Fortgeschrittene**
-
-- **Zwei Verse nebeneinander:** Eben fragte Jisrael: „Ist der EWIGE in unserer Mitte?“ Gleich darauf heißt es: „Da kam Amalek.“ Raschi zur Stelle versteht die Reihenfolge als Antwort. Er erzählt von einem Kind auf den Schultern des Vaters, das fragt: „Hast du meinen Vater gesehen?“
 
 ## Exodus 17,9
 
@@ -165,7 +161,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Er ließ ruhen“** (janiach, יָנִיחַ): In 16,24 hatte dasselbe Verb ein verdoppeltes Nun und hieß „hinlegen“. Der Punkt im Nun unterscheidet beide Bedeutungen.
-- **„Seine Hand“** (jado, יָדוֹ): Hier Einzahl, in Vers 12 „Hände“. Andere alte Texte haben schon hier die Mehrzahl (siehe unten). Raschbam erklärt die Einzahl aus der Sache: die Hand *mit dem Stab*. Er wirkte wie ein Feldzeichen. Solange Kämpfer es oben sehen, halten sie stand.
+- **„Seine Hand“** (jado, יָדוֹ): Hier Einzahl, in Vers 12 „Hände“. Andere alte Texte haben schon hier die Mehrzahl (siehe unten). Raschbam erklärt die Einzahl aus der Sache: die Hand *mit dem Stab*.
 
 **Für Profis**
 

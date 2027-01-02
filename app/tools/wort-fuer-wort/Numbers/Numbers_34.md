@@ -73,7 +73,6 @@ Schlagworte: Zweideutigkeit
 **Für Anfänger**
 
 - **„Markiert euch“** (teta'u, תְּתָאוּ): Ein seltenes Verb. Es steht im Tanach nur hier und im nächsten Vers. In dem Wort steckt wohl *taw*, „Zeichen“.
-- **„Der Berg Hor“** (Hor ha-har, הֹר הָהָר): Nicht der Berg, auf dem Aharon starb. Der lag bei Edom im Süden, dieser liegt im Norden.
 
 **Für Fortgeschrittene**
 
@@ -85,7 +84,7 @@ Schlagworte: Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **Ort oder Weg?** (Lewo Chamat, לְבֹא חֲמָת) Wörtlich „zum Hineinkommen nach Chamat“. Ein *Ortsname*: Milgrom, der an Lebwe denkt, und die NJPS. Eine *Wegangabe*: Hirsch („Wege nach Chamat“), Buber-Rosenzweig („wo es nach Chamat geht“), Daʿat Mikra. So weit kamen schon die Kundschafter (13,21).
+- **Ort oder Weg?** (Lewo Chamat, לְבֹא חֲמָת) Wörtlich „zum Hineinkommen nach Chamat“. Ein *Ortsname*: Milgrom, der an Lebwe denkt, und die NJPS. Eine *Wegangabe*: Hirsch („Wege nach Chamat“), Buber-Rosenzweig („wo es nach Chamat geht“), Daʿat Mikra.
 
 Schlagworte: Ortsnamen
 
@@ -149,7 +148,6 @@ Schlagworte: Gleichklang
 **Für Fortgeschrittene**
 
 - **„Der Reuweni“** (ha-Ruweni, הָראוּבֵנִי): Das Alef wird geschrieben, aber nicht mehr gesprochen (Gesenius § 23c).
-- **Dreimal „genommen“:** Der Netziv hört eine Sicherung für beide Seiten. Die einen können nicht zurück, die anderen dürfen nicht klagen.
 
 Schlagworte: Wiederholung
 
@@ -196,11 +194,6 @@ Schlagworte: Wiederholung
 **Für Anfänger**
 
 - **„Kalew“** (Kalew, כָּלֵב): Er und Jehoschua sind die beiden treuen Kundschafter. Nur diese zwei Namen der Liste kennt man aus Kapitel 13.
-
-**Für Fortgeschrittene**
-
-- **Kein Titel bei den ersten drei:** „Fürst“ (nasi, נָשִׂיא) steht erst ab Vers 22. Luzzatto: Kalew, Schemuel und Elidad waren keine Fürsten, Gott wählte sie eigens aus. Der Or ha-Chajim: Das Wort stand gerade erst in Vers 18 und versteht sich von selbst.
-- **Die Reihenfolge** geht im Großen von Süden nach Norden, wie die Stämme später wohnten (Milgrom, Daʿat Mikra).
 
 ## Numeri 34,20
 
@@ -262,7 +255,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Paltiel“** (Paltiel, פַּלְטִיאֵל): „Gott ist meine Rettung“. In dem Namen steckt „entkommen, retten“ (פלט). Den Namen seines Vaters, *Asan* (עַזָּן), kennt man auch von einem phönizischen Siegel.
+- **„Paltiel“** (Paltiel, פַּלְטִיאֵל): „Gott ist meine Rettung“. In dem Namen steckt „entkommen, retten“ (פלט).
 
 Schlagworte: Namen
 

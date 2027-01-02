@@ -191,7 +191,7 @@ Schlagworte: Verneinung · Zeitform
 **Für Fortgeschrittene**
 
 - **„Das gegessen wird“** (ascher je'achel, אֲשֶׁר יֵאָכֵל): Das Passiv sagt hier, was *erlaubt* ist: „essbar“. Raschi: Unreine Tiere sind damit ausgenommen.
-- **Wieder „vergießen“** (we-schafach, וְשָׁפַךְ): In Vers 4 war das Vergießen Schuld, hier ist es Gebot. Den Unterschied macht das Bedecken. Ibn Esra: Wer das Blut offen liegen sieht, soll nicht an ein Opfer für Götzen denken. Luzzatto führt eine andere Erklärung an: Man soll es nicht für Menschenblut halten. Raschbam sieht den Zweck nüchtern: So kann es niemand mehr essen.
+- **Wieder „vergießen“** (we-schafach, וְשָׁפַךְ): In Vers 4 war das Vergießen Schuld, hier ist es Gebot. Den Unterschied macht das Bedecken.
 
 Schlagworte: Blut · Passiv
 

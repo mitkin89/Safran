@@ -125,7 +125,6 @@
 **Für Fortgeschrittene**
 
 - **Was heißt „hüten“?** (Infinitivus absolutus als Gebot, Joüon S. 399) Luzzatto: auf den Tag *achten*, wie auf den Frühlingsmonat in 16,1. Dann sagt es dasselbe wie „gedenke“. Hoffmann: ihn *begehen*. Die Weisen beziehen „gedenke“ auf das Tun, „hüte“ auf das Lassen. Raschi führt ihre Lehre an: Beides wurde in einem einzigen Spruch gesagt.
-- **Wann geboten?** Raschi: in Mara, vor dem Sinai. Raschbam: in der ersten Fassung. Er bemerkt: Der Zusatz passt nur zu Geboten, nicht zu Verboten.
 
 ## Deuteronomium 5,13
 
@@ -157,7 +156,6 @@
 
 **Für Fortgeschrittene**
 
-- **Ein anderer Grund:** Exodus 20,11 begründet den Schabbat mit der Schöpfung, dieser Vers mit dem Auszug. Ibn Esra bezieht ihn zuerst auf den *Knecht*: Du warst einer, also lass ihn ruhen. Andere beziehen ihn nach seinem Bericht auf *dich*: Gott machte dich frei, damit du ruhst und dich erinnerst.
 - **„Den Schabbattag zu machen“** (la'asot, לַעֲשׂוֹת): Hirsch übersetzt „in Tat zu vollziehen“, Hoffmann und die NJPS einfach „halten“. In Exodus endet der Abschnitt damit, dass Gott den Tag segnet und heiligt, hier mit dem Tun des Menschen.
 
 ## Deuteronomium 5,16

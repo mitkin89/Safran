@@ -410,7 +410,6 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35 (siehe unten). So übersetzen hier auch Wenham, Hamilton und Alter. Die Masora schützt das Resch: „einmalig als Personenname“ (Vatikan, hebr. Hs. 14).
-- **Kein „und er starb“:** Beim letzten König fehlt die Todesnotiz. In der Chronik steht sie (1,51).
 - **„Me-Sahaw“** (מֵי זָהָב): Wörtlich „Goldwasser“. Ob ein Mann oder eine Frau gemeint ist, bleibt offen. Manche halten es für einen Ortsnamen. HALOT vergleicht *Di-Sahaw* in Deuteronomium 1,1.
 
 **Für Profis**
@@ -455,7 +454,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Land ihres Besitzes“** (erez achussatam, אֶרֶץ אֲחֻזָּתָם): *Achussa* ist Grundbesitz. Esaws Nachkommen haben ihr Land. Im nächsten Vers wohnt Jaakow dagegen im „Land der Fremdlingschaft“.
+- **„Land ihres Besitzes“** (erez achussatam, אֶרֶץ אֲחֻזָּתָם): *Achussa* ist Grundbesitz.
 
 **Für Fortgeschrittene**
 

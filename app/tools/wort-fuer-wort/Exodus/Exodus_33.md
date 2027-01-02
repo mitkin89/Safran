@@ -164,10 +164,6 @@ Schlagworte: Subjektwechsel
 - **„Stehend“** (omed, עֹמֵד): Man sieht die Säule *dastehen*, als dauerndes Bild.
 - **„Sie warfen sich nieder“** (we-hischtachawu, וְהִשְׁתַּחֲוּוּ): Das übliche Verb für die tiefe Verbeugung bis zum Boden.
 
-**Für Fortgeschrittene**
-
-- **Ein Leitwort:** In den Versen 7 bis 11 steht *ohel*, „Zelt“, elfmal. Zweimal ist das Zelt des Einzelnen gemeint, neunmal das Zelt draußen. Der „Eingang“ (petach, פֶּתַח) verbindet beide: An dem einen steht die Wolke, am anderen das Volk.
-
 Schlagworte: Wiederholte Handlung · Leitwort
 
 ## Exodus 33,11

@@ -245,7 +245,6 @@ Schlagworte: Gottesname · Übersetzungsfrage
 
 - **„Mein Name“ und „mein Gedenken“** (schemi, שְּׁמִי; sichri, זִכְרִי): *Secher* ist hier das Nennen im Gebet (HALOT), ähnlich Alter: „So werde ich *angerufen*“. Raschbam trennt beides: „Mein Name“ sei *ehje* aus Vers 14, „mein Gedenken“ der vierbuchstabige Name. Raschi zur Stelle achtet auf die Schreibung: *Le-olam* (לְעֹלָם) steht ohne Waw, als hieße es „verbergen“. Der Name wird anders gelesen als geschrieben.
 - **Übersetzungen:** Für den Namen aus vier Buchstaben setzt Hirsch „Gott“, Buber-Rosenzweig „ER“, Alter „der Herr“, wie man ihn liest.
-- **Ein neuer Name?** Der Vers nennt ihn „Gott eurer Väter“. Cassuto folgert: Der Name war alt, aber vergessen. Sarna: Ein unbekannter Name hätte Mosche vor dem Volk nicht geholfen. Neu ist nach Daʿat Mikra, dass Mosche die Bedeutung erfährt.
 
 Schlagworte: Gottesname
 
@@ -269,10 +268,6 @@ Schlagworte: Verdoppeltes Verb
 
 - **„Ich sagte“** (wa-omar, וָאֹמַר): „Sagen“ kann auch „zu sich sagen, beschließen“ heißen. So versteht es Daʿat Mikra hier.
 - **„Aus dem Elend“** (me-oni, מֵעֳנִי): Verwandt mit „bedrücken“ in 1,11 und 1,12.
-
-**Für Fortgeschrittene**
-
-- **Vers 8 in anderer Folge:** Dort kam das gute Land vor den Völkern, hier stehen „Milch und Honig“ am Schluss. Cassuto erklärt: So klingt die Botschaft gut aus.
 
 ## Exodus 3,18
 

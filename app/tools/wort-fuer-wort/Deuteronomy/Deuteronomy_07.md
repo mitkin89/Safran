@@ -6,7 +6,6 @@
 
 **Für Fortgeschrittene**
 
-- **Sieben Völker** (schiw'a gojim, שִׁבְעָה גוֹיִם): Die Zahl ist nicht fest. Alle sieben nennen nur dieser Vers und Josua 3,10 und 24,11, andere Listen haben etwa sechs oder zehn Namen (HALOT).
 - **Wo beginnt der Hauptsatz?** „Wenn er dich bringt … und ablöst“ läuft weiter bis in Vers 2. Erst dort folgt die Anweisung (Merwe S. 164).
 
 ## Deuteronomium 7,2
@@ -17,7 +16,6 @@
 
 **Für Fortgeschrittene**
 
-- **Wie weit reicht der Bann?** Der Sifre (zu 20,18) achtet auf die Begründung, „damit sie euch nicht lehren“. Wer vom Götzendienst umkehrt, wird danach nicht getötet.
 - **„Sei ihnen nicht *gnädig*“** (lo techonnem, לֹא תְחָנֵּם): In dem Wort steckt *chen*, „Gunst“. Raschi deutet: Rühme nicht ihre Anmut. Oder, nach „lagern“ (חנה): Gib ihnen keinen Platz im Land.
 - **Übersetzungen:** Kein *Erbarmen*, keine Begnadigung: Targum Onkelos, Hoffmann, die NJPS. Keine *Gunst*: Hirsch, Buber-Rosenzweig.
 
@@ -156,10 +154,6 @@
 
 - **„Die bösen Leiden Mizrajims“** (madwe mizrajim, מַדְוֵי מִצְרַיִם): Das Wort *madwe* steht nur hier und in 28,60. Dort droht das Gegenteil: Die Leiden kommen zurück.
 
-**Für Fortgeschrittene**
-
-- **Zweierlei Krankheit** (kol choli, כָּל חֹלִי): Ibn Esra unterscheidet: erst die gewöhnlichen, die es überall gibt, dann die ungewöhnlichen aus Mizrajim. Luzzatto denkt dabei an Leiden, die dem Land eigen sind, etwa den Aussatz.
-
 ## Deuteronomium 7,16
 
 **Für Anfänger**
@@ -231,7 +225,6 @@
 **Für Fortgeschrittene**
 
 - **Übersetzungen zu „lo tuchal“** (לֹא תוּכַל): Du *kannst* es nicht: Hirsch, die NJPS. Du *darfst* es nicht: Hoffmann, Buber-Rosenzweig. Der Grund, die wilden Tiere, passt zum Zweiten: Es wäre nicht gut für dich.
-- **Und „schnell“ in 9,3?** Dort heißt es, Jisrael werde sie „schnell“ vernichten. Hoffmann: Schnell fällt die Hauptmacht, langsam der Rest.
 
 ## Deuteronomium 7,23
 

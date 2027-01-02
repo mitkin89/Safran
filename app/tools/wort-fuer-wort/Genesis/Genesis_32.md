@@ -77,7 +77,6 @@ Schlagworte: Höflichkeit · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Zu deinem Bruder, zu Esaw“:** Jaakow hatte „mein Herr“ gesagt, die Boten sagen „dein Bruder“.
 - **„Vierhundert Mann“** (isch, אִישׁ): Ob es Krieger sind, sagt der Satz nicht.
 
 ## Genesis 32,8

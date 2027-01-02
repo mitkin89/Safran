@@ -60,7 +60,6 @@ Schlagworte: Kleidung · Satzbau · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Welche „anderen Kleider“?** (begadim acherim, בְּגָדִים אֲחֵרִים) Raschi: ebenfalls Priesterkleider, nur geringere. Wer für seinen Herrn gekocht hat, reicht ihm nicht in derselben Kleidung den Becher. Milgrom: gewöhnliche Kleider, denn die heiligen verlassen das Heiligtum nicht. **Davon hängt ab, ob das Hinaustragen der Asche noch Gottesdienst ist.**
 - **Zwei Verben für die Asche** (we-hozi, וְהוֹצִיא): In Vers 3 „hebt“ der Priester sie ab (*herim*), hier „bringt er sie hinaus“. Raschbam unterscheidet: Das Abheben geschieht jeden Tag, das Hinausbringen erst, wenn viel Asche liegt.
 
 ## Levitikus 6,5

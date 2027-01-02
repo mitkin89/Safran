@@ -5,10 +5,6 @@
 - **„Und dies ist der Segen“** (we-sot ha-beracha, וְזֹאת הַבְּרָכָה): Das „und“ knüpft an das Lied davor an. Raschbam zur Stelle: Dies war das *Lied*, und dies ist der *Segen*. Auf die Zurechtweisung folgt das Gute.
 - **„Der Mann Gottes“** (isch ha-elohim, אִישׁ הָאֱלֹהִים): So heißt Mosche in der Tora nur hier. Später steht es auch in Jehoschua 14,6 und Psalm 90,1.
 
-**Für Fortgeschrittene**
-
-- **Warum der Titel gerade hier?** Ibn Esra: Er sagt dem Leser, dass Mosche als Prophet segnet. Die Worte sind also mehr als gute Wünsche.
-
 ## Deuteronomium 33,2
 
 **Für Anfänger**
@@ -76,15 +72,10 @@ Schlagworte: Namen · Übersetzungsfrage
 
 - **„Und seine Leute seien eine Zahl“** (mispar, מִסְפָּר): Was man zählen kann, ist meist wenig, wie in Genesis 34,30. Ein Segen wäre das nicht. Daʿat Mikra lässt darum das „nicht“ weiterwirken: Sie seien *nicht* wenige. Andere hören „zählen“ im guten Sinn. Raschi: Reuwen wird mit seinen Brüdern mitgezählt. Luzzatto: Er ist stark genug, um für sich zu zählen.
 - **Übersetzungen:** *Gezählt*: Hirsch, Buber-Rosenzweig. *Auch wenn* es wenige sind: die NJPS.
-- **Schimon fehlt:** Er bekommt als einziger Stamm keinen Spruch (siehe Vers 7).
 
 Schlagworte: Verneinung
 
 ## Deuteronomium 33,7
-
-**Für Anfänger**
-
-- **„Höre, EWIGER, die Stimme Jehudas“** (schema, שְׁמַע): Kein Lob, sondern ein Gebet. Raschi zur Stelle findet darin auch einen versteckten Segen für Schimon, dessen Land in Jehudas Gebiet lag.
 
 **Für Fortgeschrittene**
 
@@ -117,7 +108,6 @@ Schlagworte: Wortspiel · Namen
 
 **Für Fortgeschrittene**
 
-- **Woran ist gedacht?** Raschi: an das Goldene Kalb (Exodus 32,27). Weil alle Lewiten treu blieben, ist „Vater“ für ihn der Großvater mütterlicherseits. Ibn Esra denkt an den Dienst fern der Familie, wie bei Schmuel.
 - **„Denn“ oder „sondern“** (ki, כִּי): Nach einer Verneinung kann *ki* „sondern“ heißen. So Luzzatto: Sie sahen nicht auf die Familie, *sondern* hüteten dein Wort.
 - **Von „er“ zu „sie“:** „Der da sagt“ ist Einzahl, „sie hüteten“ (schameru, שָׁמְרוּ) Mehrzahl. Erst spricht Mosche vom Stamm wie von *einem* Mann.
 
@@ -149,7 +139,6 @@ Schlagworte: Gleiche Wurzel
 - **„Seine Kraft“** (chelo, חֵילוֹ): *Chajil* heißt Kraft, Heer oder Vermögen. Vermögen: Targum Onkelos, Buber-Rosenzweig, die NJPS. Schar: Hirsch.
 - **„Zerschmettere Lenden seine Gegner“** (motnajim kamaw, מָתְנַיִם קָמָיו): Zwei Objekte, die Person und der getroffene Körperteil. Der Körperteil steht kühn voran (Gesenius § 117ll). Waltke liest lieber „die Lenden *seiner Gegner*“ (S. 160).
 - **„Dass sie nicht aufstehen“** (min jekumun, מִן־יְקוּמוּן): *Min*, „weg von“, vor einem gebeugten Verb ist ganz ungewöhnlich (Gesenius § 165b). Auch in „Gegner“ steckt „aufstehen“: Die Aufstehenden sollen nicht aufstehen.
-- **Hat Lewi Feinde?** Luzzatto verneint es und bezieht den Vers auf ganz Jisrael. Raschi denkt an Leute, die Aharons Söhnen das Priesteramt streitig machen.
 
 Schlagworte: Wortspiel · Wortstellung
 
@@ -228,7 +217,6 @@ Schlagworte: Seltenes Wort · Gottesname
 **Für Anfänger**
 
 - **„Hörner eines Wildstiers“** (karne re'em, קַרְנֵי רְאֵם): Der *re'em* ist ein mächtiger wilder Ochse. Das Horn steht für die Kraft.
-- **„Zehntausende … Tausende“** (riwewot, רִבְבוֹת; alfe, אַלְפֵי): Der jüngere Efrajim steht vor Menasche und bekommt die größere Zahl.
 
 **Für Fortgeschrittene**
 

@@ -297,7 +297,6 @@ Schlagworte: Seltene Wörter · Akzente · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Das Fett *und* den Fettschwanz“** (et ha-chelew we-et ha-alja, אֶת־הַחֵלֶב וְאֶת־הָאַלְיָה): In 3,9 fehlt das „und“. Dort folgert Ibn Esra, dass der Fettschwanz selbst „Fett“ heißt. Hier werden beide getrennt aufgezählt. Die NJPS liest trotzdem: „das Fett, *nämlich* den Fettschwanz …“.
-- **„Den rechten Schenkel“** (schok ha-jamin, שׁוֹק הַיָּמִין): Er gehört sonst den Priestern (7,32). Hier kommt er mit auf den Altar, siehe Vers 28.
 
 **Für Profis**
 
@@ -452,10 +451,6 @@ Schlagworte: Subjekt
 **Für Anfänger**
 
 - **„Durch Mosche“** (be-jad Mosche, בְּיַד־מֹשֶׁה): Wörtlich „durch die *Hand* Mosches“. „Hand“ steht für den, der etwas vermittelt.
-
-**Für Fortgeschrittene**
-
-- **Der Kehrvers schließt** (ziwwa, צִוָּה): Fünfmal hieß es gleich: „wie der EWIGE Mosche geboten hatte“. Jetzt ist der Satz abgewandelt. Das zeigt, dass der Abschnitt zu Ende ist (Olam ha-Tanach). Auch das Subjekt ist neu. Bisher tat Mosche alles, jetzt heißt es „Aharon und seine Söhne *taten*“ (waja'as, וַיַּעַשׂ).
 
 Schlagworte: Aufbau
 

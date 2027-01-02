@@ -93,7 +93,6 @@ Schlagworte: Recht
 **Für Fortgeschrittene**
 
 - **Wo beginnt der Hauptsatz?** (wejasafta, וְיָסַפְתָּ) Erst bei „dann füge hinzu“. Das *we-* heißt hier „dann“ (vgl. Joüon S. 369). Davor stehen zwei Bedingungen: Gott macht das Land weit, und du hältst das Gebot.
-- **Neun Städte oder sechs?** Raschi rechnet: drei jenseits des Jarden, drei in Kenaan, drei künftige, also neun. Alter zählt nur, was dieses Gesetz nennt, und kommt auf sechs.
 
 Schlagworte: Satzbau · Zufluchtsstädte
 
@@ -117,7 +116,6 @@ Schlagworte: Plural
 
 **Für Fortgeschrittene**
 
-- **Eine Kette von Verben:** hassen, auflauern, aufstehen, schlagen. Raschi fragt, warum der Hass überhaupt dasteht. Ein Schritt führt zum nächsten: Wer „du sollst nicht hassen“ übertritt, endet beim Blutvergießen.
 - **„Diese“** (ha-el, הָאֵל): Eine kurze Nebenform von *ha-elle*, das in Vers 5 steht.
 
 ## Deuteronomium 19,12
@@ -125,10 +123,6 @@ Schlagworte: Plural
 **Für Anfänger**
 
 - **„Und er stirbt“** (wa-met, וָמֵת): In Vers 4 und 5 endete die Flucht mit „und er lebt“. Dasselbe kurze Satzende sagt jetzt das Gegenteil.
-
-**Für Fortgeschrittene**
-
-- **Drei Verben für die Ältesten:** schicken, holen, übergeben. Luzzatto schließt daraus: Der Bluträcher darf den Mörder nicht selbst aus der Stadt holen.
 
 ## Deuteronomium 19,13
 
@@ -164,7 +158,6 @@ Schlagworte: Recht · Wortgeschichte
 **Für Fortgeschrittene**
 
 - **Drei Wörter für Schuld:** „Vergehen“ (awon, עָוֺן), „Sünde“ (chattat, חַטָּאת), „Verfehlung“ (chet, חֵטְא). Raschi hört in den ersten beiden schon die Folge: Strafe am Körper und Strafe am Geld. So auch Hoffmann („Strafe“, „Busse“). Hirsch bleibt bei der Tat: „Verbrechen“, „Vergehen“.
-- **Gilt ein einzelner Zeuge gar nichts?** Raschi: Zur Strafe reicht er nicht. In Geldsachen kann sein Wort den anderen aber zu einem Eid verpflichten.
 
 Schlagworte: Recht
 

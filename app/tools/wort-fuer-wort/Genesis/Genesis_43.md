@@ -250,10 +250,6 @@ Schlagworte: Passiv · Textvarianten
 
 - **„In seinem vollen Gewicht“** (be-mischkalo, בְּמִשְׁקָלוֹ): In dem Wort steckt „wiegen“ (שׁקל), wie in „Schekel“. Silber wurde gewogen, nicht gezählt.
 
-**Für Fortgeschrittene**
-
-- **Verkürzt erzählt:** Nach 42,27 öffnete im Nachtlager nur *einer* seinen Sack. Die anderen fanden ihr Geld erst zu Hause (42,35).
-
 ## Genesis 43,22
 
 **Für Anfänger**

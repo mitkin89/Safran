@@ -4,10 +4,6 @@
 
 - **„Bezalel machte die Lade“** (wajaas bezal'el et ha-aron, וַיַּעַשׂ בְּצַלְאֵל אֶת־הָאָרֹן): In 25,10 hieß es „*sie* sollen *eine* Lade machen“. Jetzt ist es „*die* Lade“, und einer macht sie. Holz und Maße sind dort erklärt.
 
-**Für Fortgeschrittene**
-
-- **Nur hier mit Namen:** Bei den übrigen Geräten heißt es bloß „er machte“. Raschi zur Stelle: Bezalel gab sich dieser Arbeit mehr hin als die anderen, darum trägt sie seinen Namen. Ramban (bei Sarna) schließt: Die Lade fertigte er selbst, das andere leitete er. Ibn Esra lässt ihn alles selbst machen.
-
 Schlagworte: Stiftszelt · Namen
 
 ## Exodus 37,2
@@ -41,7 +37,6 @@ Schlagworte: Stiftszelt · Namen
 **Für Fortgeschrittene**
 
 - **Zwei Auslassungen:** Am Ende fehlt „mit ihnen“ aus 25,14 (siehe unten). Auch „die Stangen sollen nicht weichen“ (25,15) und „lege das Zeugnis hinein“ (25,16) fehlen. Vom Zeugnis berichtet erst 40,20.
-- **Zweimal eingesetzt?** Hier bringt Bezalel die Stangen in die Ringe, in 40,20 setzt Mosche sie noch einmal ein. A. B. Ehrlich (bei Propp) erklärt: Bezalel *passte* sie nur an.
 
 **Für Profis**
 

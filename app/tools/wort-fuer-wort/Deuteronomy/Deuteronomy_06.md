@@ -71,7 +71,6 @@ Schlagworte: Seltene Formen · Übersetzungsfrage · Schma
 **Für Fortgeschrittene**
 
 - **Welche Worte?** (ha-dewarim ha-elle, הַדְּבָרִים הָאֵלֶּה) Ibn Esra berichtet von Leuten, die nur an die Zehn Worte dachten. Er widerspricht: Gemeint sind alle Gebote.
-- **„Heute“** (ha-jom, הַיּוֹם): Raschi hört darin: Sie sollen dir nicht wie ein alter Erlass vorkommen, sondern wie ein neuer, dem alle entgegenlaufen.
 
 ## Deuteronomium 6,7
 
@@ -109,7 +108,7 @@ Schlagworte: Seltenes Wort · Schma
 **Für Fortgeschrittene**
 
 - **„Und an deine Tore“** (u-wi-sche'arecha, וּבִשְׁעָרֶיךָ): Tigay denkt an Stadttore, denn Wohnhäuser hatten kaum eigene. Dort saß das Gericht, dort war Markt. Raschi schließt die Tore von Höfen, Provinzen und Städten ein.
-- **Auf Stein oder Pergament?** „Schreibe *auf* die Pfosten“ klingt nach Schrift am Bau selbst. So hielten es die Samaritaner. Der Talmud (Menachot 34a) liest aus dem Verb: erst vollständig schreiben, dann anbringen.
+- **Auf Stein oder Pergament?** „Schreibe *auf* die Pfosten“ klingt nach Schrift am Bau selbst. Der Talmud (Menachot 34a) liest aus dem Verb: erst vollständig schreiben, dann anbringen.
 
 ## Deuteronomium 6,10
 
@@ -160,15 +159,7 @@ Schlagworte: Seltenes Wort · Schma
 
 - **„Ihr sollt nicht hinter … hergehen“** (lo telchun acharej, לֹא תֵלְכוּן אַחֲרֵי): Ein Bild für Treue: Man geht dem nach, zu dem man gehört. Tigay hört auch den Liebhaber mit, dem jemand nachläuft.
 
-**Für Fortgeschrittene**
-
-- **„Die rings um euch sind“** (sewiwotechem, סְבִיבוֹתֵיכֶם): Und die Götter ferner Völker? Raschi: Für sie gilt dasselbe. Genannt werden die Nachbarn, weil ihr Beispiel täglich vor Augen steht.
-
 ## Deuteronomium 6,15
-
-**Für Anfänger**
-
-- **„In deiner Mitte“** (be-kirbecha, בְּקִרְבֶּךָ): Zusage und Warnung zugleich: Er ist nah, und er sieht alles.
 
 **Für Fortgeschrittene**
 
@@ -193,7 +184,7 @@ Schlagworte: Seltenes Wort · Schma
 
 **Für Fortgeschrittene**
 
-- **„Zeugnisse“ und „Satzungen“** (edotaw, עֵדֹתָיו; chukkaw, חֻקָּיו): Ramban unterscheidet. „Zeugnisse“ erinnern an Wunder, wie Pessach. „Satzungen“ sind Gebote, deren Grund man nicht kennt. Auch auf sie soll man sich verlassen, ohne Gott zu prüfen. So schließt der Vers an Vers 16 an.
+- **„Zeugnisse“ und „Satzungen“** (edotaw, עֵדֹתָיו; chukkaw, חֻקָּיו): Ramban unterscheidet. „Zeugnisse“ erinnern an Wunder, wie Pessach. „Satzungen“ sind Gebote, deren Grund man nicht kennt.
 
 ## Deuteronomium 6,18
 
@@ -232,10 +223,6 @@ Schlagworte: Seltenes Wort · Schma
 **Für Anfänger**
 
 - **„Sklaven waren wir“** (awadim hajinu, עֲבָדִים הָיִינוּ): „Sklaven“ steht vorn und trägt den Ton. Es heißt „wir“, nicht „unsere Väter“, auch wenn der Sprecher nicht mehr dabei war.
-
-**Für Fortgeschrittene**
-
-- **Die Antwort passt nicht zur Frage:** Der Sohn fragt nach Geboten, der Vater erzählt eine Geschichte. Die Gebote folgen erst in Vers 24. Ibn Esra löst es so: Der Sohn will wissen, warum wir dieses Joch tragen. Antwort: weil Gott uns befreit hat.
 
 ## Deuteronomium 6,22
 

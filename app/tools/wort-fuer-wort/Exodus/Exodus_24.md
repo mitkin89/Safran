@@ -106,7 +106,6 @@ Schlagworte: Seltenes Wort · Masora · Opfer
   - *„Hören“ meint, was noch kommt:* Raschbam: Wir tun, was er *gesagt hat*, und hören, was er uns noch *gebieten wird*.
   - *Die Reihenfolge ist das Besondere:* Die Weisen rühmen Jisrael, weil es zusagte, ehe es alles gehört hatte. Sie vergleichen die Engel in Psalm 103,20, die Gottes Wort „tun, um zu hören“.
   - **Davon hängt ab, ob das Volk zweimal dasselbe verspricht oder sich auch für Unbekanntes bindet.**
-- **Dreimal Ja:** In 19,8 und 24,3 sagte das Volk nur „wir wollen tun“. Das „Hören“ kommt erst hinzu, als das Buch verlesen ist.
 
 **Für Profis**
 
@@ -159,7 +158,7 @@ Schlagworte: Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Gott sehen?** Nach 33,20 kann kein Mensch Gott sehen und leben. Die Septuaginta weicht aus (siehe unten). Targum Onkelos: „die *Herrlichkeit*“. Raschbam vergleicht 33,23, wo Mosche Gott nur von hinten sieht. Cassuto bemerkt, wie vorsichtig der Text selbst ist: Er beschreibt nur, was *unter den Füßen* lag, und auch das nur mit „wie“. Raschi zur Stelle urteilt streng: Sie schauten zu dreist hin.
+- **Gott sehen?** Nach 33,20 kann kein Mensch Gott sehen und leben. Die Septuaginta weicht aus (siehe unten). Targum Onkelos: „die *Herrlichkeit*“.
 - **„Ziegel“ oder „Glanz“?** (liwnat ha-sappir, לִבְנַת הַסַּפִּיר) Die Form steht nur hier.
   - *Von lewena,* „Ziegel, Platte“: Septuaginta (πλίνθου), HALOT, Alter und Raschi. Er denkt an die Lehmziegel der Knechtschaft: Gott hatte das Leid Jisraels immer vor sich.
   - *Von lawan,* „weiß“, also das „Leuchten“: Raschbam, Luzzatto.
@@ -253,7 +252,7 @@ Schlagworte: Recht · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **Fast wörtlich wieder am Ende des Buches:** In 40,34 „bedeckt die Wolke“ das Zelt der Begegnung, mit derselben Form *wajechas*. Ramban folgert: Das Zelt setzt den Sinai fort.
+- **Fast wörtlich wieder am Ende des Buches:** In 40,34 „bedeckt die Wolke“ das Zelt der Begegnung, mit derselben Form *wajechas*.
 
 Schlagworte: Leitwort
 

@@ -34,7 +34,7 @@ Schlagworte: Leitwort · Seltene Formen · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Von *teruma* zu *nedawa*:** Was die Handwerker empfangen, heißt „Abgabe“ (teruma, תְּרוּמָה). Was danach noch kommt, heißt „freiwillige Gabe“ (nedawa, נְדָבָה). Daʿat Mikra hört darin, dass die Freude nicht nachließ.
+- **Von *teruma* zu *nedawa*:** Was die Handwerker empfangen, heißt „Abgabe“ (teruma, תְּרוּמָה). Was danach noch kommt, heißt „freiwillige Gabe“ (nedawa, נְדָבָה).
 
 ## Exodus 36,4
 
@@ -93,10 +93,6 @@ Schlagworte: Leitwort · Infinitiv · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Sie machten“** (wajaasu, וַיַּעֲשׂוּ): Jetzt beginnt der Bau. Aus „du sollst machen“ in 26,1 wird „sie machten“. Am Versende steht schon die Einzahl: „*er* machte sie“ (asa, עָשָׂה). Gemeint ist der jeweilige Handwerker. Die Fachwörter sind in 26,1 erklärt.
-
-**Für Fortgeschrittene**
-
-- **Andere Reihenfolge:** Der Auftrag begann mit der Lade (25,10), der Bau beginnt mit der Wohnung. Raschbam zur Stelle: zuerst das Zelt, danach die Geräte. Sarna sieht den Grund in der Praxis: Man baut erst das Haus und dann die Möbel. So argumentiert Bezalel schon im Talmud (Berachot 55a).
 
 **Für Profis**
 

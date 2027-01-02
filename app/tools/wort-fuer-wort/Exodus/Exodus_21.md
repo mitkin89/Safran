@@ -216,7 +216,7 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **Was fehlt:** In Vers 12 stand „und er stirbt“. Hier steht es nicht. Schon der Schlag ist gemeint. Raschi und Raschbam verlangen nach den Weisen, dass er eine Wunde hinterlässt.
+- **Was fehlt:** In Vers 12 stand „und er stirbt“. Hier steht es nicht. Schon der Schlag ist gemeint.
 
 ## Exodus 21,16
 

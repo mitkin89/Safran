@@ -186,10 +186,6 @@ Schlagworte: Satzbau · Übersetzungsfrage · Wortspiel
 - **„Ein Brandopfer“** (ola, עֹלָה): Raschi zur Stelle erklärt: das Opfer, das ganz verbrannt wird. Von den „Schlachtopfern“ (sewachim, זְבָחִים) essen auch die Menschen.
 - **„Brot essen“** (le-echol lechem, לֶאֱכָל־לֶחֶם): *Lechem* steht hier für die ganze Mahlzeit.
 
-**Für Fortgeschrittene**
-
-- **Wo ist Mosche?** Aharon und die Ältesten kommen, Mosche wird nicht genannt. Raschi: Er stand dabei und bediente. Raschbam: Er brauchte nicht zu kommen, denn es war sein eigenes Zelt.
-
 Schlagworte: Opfer
 
 ## Exodus 18,13
@@ -213,7 +209,7 @@ Schlagworte: Recht · Präpositionen
 
 **Für Fortgeschrittene**
 
-- **Leitwort *dawar*** (דָּבָר): „Wort, Sache, Rechtsfall“. In der Einzahl steht es in diesem Kapitel zehnmal, zuerst in Vers 11. Cassuto fragt, ob das schon auf die Zehn Worte in Kapitel 20 hinweist.
+- **Leitwort *dawar*** (דָּבָר): „Wort, Sache, Rechtsfall“. In der Einzahl steht es in diesem Kapitel zehnmal, zuerst in Vers 11.
 
 Schlagworte: Leitwort · Artikel
 
@@ -226,7 +222,7 @@ Schlagworte: Leitwort · Artikel
 **Für Fortgeschrittene**
 
 - **Vom Orakel zum Gericht:** In Genesis 25,22 ging Riwka, „den EWIGEN zu befragen“. Hier geht es um Streitfälle. Nach Sarna ist die Wendung zu einem Ausdruck des Rechts geworden: eine Entscheidung einholen. Ähnlich übersetzt die Septuaginta: „um *Recht* bei Gott zu suchen“ (ἐκζητῆσαι κρίσιν).
-- **„Weil“ oder „wenn“?** (ki, כִּי) Mosche begründet, was Jitro nicht versteht: „*Weil* das Volk zu mir kommt.“ So Alter, Propp und die NJPS. „*Wenn*“, verbunden mit Vers 16: Buber-Rosenzweig. Propp bemerkt: Mosche antwortet an der Frage vorbei. Jitro wollte wissen, warum er keine Helfer hat.
+- **„Weil“ oder „wenn“?** (ki, כִּי) Mosche begründet, was Jitro nicht versteht: „*Weil* das Volk zu mir kommt.“ So Alter, Propp und die NJPS. „*Wenn*“, verbunden mit Vers 16: Buber-Rosenzweig.
 
 Schlagworte: Recht
 

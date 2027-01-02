@@ -20,7 +20,7 @@ Schlagworte: Befehl · Anklang
 
 **Für Fortgeschrittene**
 
-- **„Stell dich mir dort hin“** (we-nizzawta li, וְנִצַּבְתָּ לִי): Dasselbe Wort wie in 33,21. Dort hieß es „auf den Felsen“, hier „auf den Gipfel“. So ist klar: Jetzt kommt die versprochene Begegnung.
+- **„Stell dich mir dort hin“** (we-nizzawta li, וְנִצַּבְתָּ לִי): Dasselbe Wort wie in 33,21. Dort hieß es „auf den Felsen“, hier „auf den Gipfel“.
 
 Schlagworte: Zeitangabe
 
@@ -111,7 +111,7 @@ Schlagworte: Eigenschaften Gottes · Verdoppeltes Verb
 
 **Für Anfänger**
 
-- **„Er eilte und verneigte sich“** (wajemaher … wajikkod, וַיְמַהֵר … וַיִּקֹּד): Das erste Verb sagt nur, *wie* er es tat: „eilends“. Raschi: Mosche tat es sofort, als er den Ruf hörte.
+- **„Er eilte und verneigte sich“** (wajemaher … wajikkod, וַיְמַהֵר … וַיִּקֹּד): Das erste Verb sagt nur, *wie* er es tat: „eilends“.
 - **„Zur Erde“** (arza, אַרְצָה): Siehe Karte „Die Richtungsendung -a“.
 
 **Für Fortgeschrittene**
@@ -246,7 +246,7 @@ Schlagworte: Verbstämme · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Das Wort vom Kalb:** In 32,4 und 32,8 heißt das Kalb *egel massecha*. Alter und Daʿat Mikra hören die Anspielung. Nach Cassuto sind Bilder aus jedem Stoff gemeint, auch solche, die den EWIGEN darstellen sollen.
+- **Das Wort vom Kalb:** In 32,4 und 32,8 heißt das Kalb *egel massecha*. Alter und Daʿat Mikra hören die Anspielung.
 
 Schlagworte: Leitwort · Götzendienst
 
@@ -433,7 +433,6 @@ Schlagworte: Subjektwechsel · Textvarianten
 - **Strahlen oder Hörner?** In Habakuk 3,4 sind *karnajim* Lichtstrahlen. Darauf stützt sich Raschbam: Wer an die Hörner eines Wildstiers denkt, rede Unsinn. Auch Cassuto, Alter und Daʿat Mikra lehnen „Hörner“ ab. Auf der *Haut* des Gesichts wachsen keine. Targum Onkelos spricht vom „Glanz der Herrlichkeit“, die Septuaginta sagt „verherrlicht“ (δεδόξασται).
 - **Übersetzungen:** „*Gehörnt*“: Aquila und die Vulgata, die lateinische Übersetzung. Propp nennt eine dritte Möglichkeit: Die Haut wurde *hart wie Horn*, versengt von Gottes Feuer. Alter bleibt bei „strahlen“. Er vergleicht den Lichtglanz um Götter und Könige in Mesopotamien.
 - **„Weil er mit ihm redete“** (be-dabbero itto, בְּדַבְּרוֹ אִתּוֹ): *Be-* kann den Grund nennen oder die Zeit. Und wer ist „er“? Hirsch denkt an Gott („indem Er mit ihm sprach“). Umgekehrt Alter und die NJPS: *Mosche* sprach mit Gott. Buber-Rosenzweig lassen „er“ offen.
-- **„Er wusste nicht“** (lo jada, לֹא יָדַע): In 33,12–17 stand „wissen, kennen“ sechsmal. Beim siebten Mal ist es Mosche, der etwas nicht weiß.
 
 Schlagworte: Seltenes Wort · Leitwort · Übersetzungsfrage
 
@@ -481,7 +480,6 @@ Schlagworte: Klang
 **Für Fortgeschrittene**
 
 - **„Eine Hülle“** (maswe, מַסְוֶה): Das Wort steht nur in diesen drei Versen. Raschi zur Stelle hält es für Aramäisch: ein Tuch vor Gesicht und Augen. Niemand sollte sich an dem Glanz einfach satt sehen. Raschbam versteht ein Kleidungsstück. Dazu passt HALOT: Es verweist auf *sut*, „Gewand“, in Genesis 49,11.
-- **Reden ohne Hülle:** *Zuerst* endet das Gespräch, *dann* legt er die Hülle an. Das Volk hört Gottes Gebote also von dem unverhüllten Gesicht.
 
 Schlagworte: Seltenes Wort · Zeitfolge
 
@@ -511,11 +509,6 @@ Schlagworte: Wiederholte Handlung · Textvarianten
 
 - **„Sie sahen das Gesicht Mosches, dass es strahlte“** (we-ra'u, וְרָאוּ): Erst nennt der Satz, *wen* sie sahen, dann, *was* daran auffiel. Auch „sahen“ meint: jedes Mal.
 - **„Er legte wieder an“** (we-heschiw, וְהֵשִׁיב): In dem Wort steckt „zurückkehren“ (שׁוב), also „zurücktun“.
-
-**Für Fortgeschrittene**
-
-- **Wann ist das Gesicht verhüllt?** Mosche trägt die Hülle, *bis* er zu Gott hineingeht. Vor Gott und beim Weitergeben der Worte ist er ohne sie. Verhüllt ist er nur in der Zeit dazwischen. So erklärt es Raschi zu Vers 33.
-- **Dreimal „Gesicht“** (pene, פְּנֵי; panaw, פָּנָיו): In 33,20 blieb *Gottes* Gesicht ungesehen. Das Kapitel endet mit dem *Gesicht Mosches*, das alle sehen.
 
 Schlagworte: Leitwort
 

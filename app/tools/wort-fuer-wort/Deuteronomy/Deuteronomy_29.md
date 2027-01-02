@@ -27,7 +27,6 @@
 **Für Fortgeschrittene**
 
 - **„Bis heute nicht“** (ad ha-jom ha-se, עַד הַיּוֹם הַזֶּה): Entweder fehlt das Herz *noch immer*, oder heute ist es *endlich* da. Für das Zweite sind Tigay, Alter und Daʿat Mikra. Sonst wäre die Rede vergeblich. Auch Raschi sagt: Heute verstand Mosche, dass das Volk an Gott hängt.
-- **Warum „*Gott* gab nicht“?** (lo natan, לֹא־נָתַן) Ibn Esra: weil letztlich alles von ihm als erster Ursache kommt. Luzzatto: Ihr habt euch verhalten, als hättet ihr nichts gesehen.
 
 ## Deuteronomium 29,4
 
@@ -46,10 +45,6 @@
 **Für Anfänger**
 
 - **„*Brot* habt ihr nicht gegessen“** (lechem, לֶחֶם): „Brot“ und „Wein“ stehen betont am Anfang. Was ihr hattet, kam nicht aus eurer Arbeit.
-
-**Für Fortgeschrittene**
-
-- **Gar kein Brot?** In 2,28 will das Volk doch Speise kaufen. Ramban: Einzelne kauften aus Lust. *Gelebt* hat das Volk vom Manna.
 
 ## Deuteronomium 29,6
 
@@ -101,7 +96,6 @@
 
 **Für Fortgeschrittene**
 
-- **Wer sind sie?** Raschi denkt an Kenaaniter, die sich schon zu Mosches Zeit anschlossen, wie später die Leute von Giwon. Diese werden in Josua 9,21 Holzhauer und Wasserschöpfer.
 - **„Dein Fremder“** (gercha, גֵרְךָ): Einzahl neben „eure Kinder, eure Frauen“. *Ger* steht fast immer so (Joüon S. 467, Waltke S. 114).
 
 ## Deuteronomium 29,11
@@ -224,7 +218,6 @@
 **Für Fortgeschrittene**
 
 - **„Und es wird sagen …“ – was?** (we-amar, וְאָמַר) Die Rede kommt erst in Vers 23, wo „sagen“ noch einmal einsetzt. Dazwischen steht, was die Betrachter sehen. Ibn Esra kennt diese Erklärung: Der Satz wurde zu lang, darum wird das Verb wiederholt.
-- **Wen trifft es?** (ha-dor ha-acharon, הַדּוֹר הָאַחֲרוֹן) Es gibt noch ein „späteres Geschlecht“, das fragt. Luzzatto schließt daraus: Gemeint ist nur eine Familie oder ein Stamm, nicht das ganze Volk.
 
 ## Deuteronomium 29,22
 

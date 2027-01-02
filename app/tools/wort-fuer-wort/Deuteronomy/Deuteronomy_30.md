@@ -202,7 +202,6 @@
 **Für Fortgeschrittene**
 
 - **„So wähle!“** (u-wacharta, וּבָחַרְתָּ): Der Form nach „und du wirst wählen“. Nach der Feststellung davor wird daraus eine Aufforderung (Waltke S. 533).
-- **Freie Wahl und doch ein Rat:** Raschi vergleicht einen Mann, der seinen Freund ein Stück von seinem Besitz wählen lässt. Er stellt ihn vor das schönste und sagt: „Das nimm dir!“
 
 ## Deuteronomium 30,20
 

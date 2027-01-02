@@ -122,10 +122,6 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung · Textvarianten
 - **„Himmel“** (schamajim, שָׁמָיִם): Steht immer in der Mehrzahlform.
 - **„Ein zweiter Tag“** (jom scheni, יוֹם שֵׁנִי): Wörtlich nur „zweiter Tag“, ohne „der“. So auch der dritte, vierte und fünfte. Erst der sechste Tag heißt „*der* sechste“ (V. 31).
 
-**Für Fortgeschrittene**
-
-- **Kein „gut“ am zweiten Tag:** Die Septuaginta ergänzt es (siehe unten). Raschi zu Vers 7 erklärt die Lücke: Die Arbeit am Wasser wird erst am dritten Tag fertig. Darum steht dort zweimal „gut“ (V. 10 und 12).
-
 **Für Profis**
 
 - **Ein „gut“ zu viel in der Septuaginta?**

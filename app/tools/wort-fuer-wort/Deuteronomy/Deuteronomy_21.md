@@ -11,10 +11,6 @@
 
 ## Deuteronomium 21,2
 
-**Für Anfänger**
-
-- **„Sie sollen messen“** (umadedu, וּמָדְדוּ): Man misst den Weg von dem Toten bis zu den Städten. Raschi: nach jeder Seite, um zu wissen, welche die nächste ist.
-
 **Für Fortgeschrittene**
 
 - **Wer sind „deine Ältesten“?** (sekenecha, זְקֵנֶיךָ) Welche Stadt betroffen ist, weiß man ja noch nicht. Raschi denkt an das oberste Gericht, Ibn Esra an die Ältesten der nahen Städte.

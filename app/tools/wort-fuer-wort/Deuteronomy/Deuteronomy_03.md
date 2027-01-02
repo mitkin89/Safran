@@ -89,7 +89,6 @@
 **Für Fortgeschrittene**
 
 - **Was heißt Senir?** Nach Onkelos „Schneeberg“. Auch Raschi und Ramban verstehen „Schnee“.
-- **Wozu die Namen?** Raschi: zum Lob des Landes, um dessen Berg sich jedes Reich riss. Ramban liest Geschichte: Erst hatten ihn die Sidonier, jetzt die Emori.
 
 Schlagworte: Namen
 
@@ -250,7 +249,6 @@ Schlagworte: Gebet
 
 **Für Fortgeschrittene**
 
-- **Womit begonnen?** Raschi nennt als einfachen Sinn den Krieg gegen Sichon und Og. Ramban denkt an Mosches erste Begegnung mit Gott.
 - **„Welcher Gott ist …?“** (mi el, מִי־אֵל): Die Antwort ist „keiner“. Davor steht *ascher*, sonst „welcher“. Buber-Rosenzweig sagen „denn“, Hoffmann „ja“. Die NJPS bezieht es auf die Anrede: „du, dessen Taten …“.
 
 ## Deuteronomium 3,25
@@ -306,6 +304,3 @@ Schlagworte: Wortspiel
 
 - **„Wir blieben“** (wanneschew, וַנֵּשֶׁב): In dem Wort steckt „sitzen, wohnen“ (ישב). Am Anfang des Rückblicks hieß es: „Lange genug habt ihr *gesessen*“ (1,6). Nun sitzt das Volk wieder.
 
-**Für Fortgeschrittene**
-
-- **Nur eine Ortsangabe?** Luzzatto hört Ergebung: Weil Gott nicht auf mich hörte, blieben wir hier, und hier sterbe ich. Ibn Esra sieht einen Übergang: Der Name Bet-Peor leitet zur Warnung vor dem Götzendienst in Kapitel 4 über.

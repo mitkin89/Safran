@@ -47,7 +47,7 @@ Schlagworte: Übersetzungsfrage · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Ararat ist hier eine Landschaft:** HALOT beschreibt ein Gebiet zwischen Vansee und Urmiasee. Der Vers nennt also keinen einzelnen Gipfel. Targum Onkelos und die Peschitta setzen dafür die „Berge von Kardu“, eine Gegend weiter südlich.
+- **Ararat ist hier eine Landschaft:** Der Vers nennt keinen einzelnen Gipfel. Targum Onkelos und die Peschitta setzen dafür die „Berge von Kardu“.
 - **Der siebzehnte Tag:** Am siebzehnten begann in 7,11 auch die Flut. Die Septuaginta nennt beide Male den *siebenundzwanzigsten* (siehe 7,11, „Für Profis“).
 - **Übersetzungen:** „Auf *den* Bergen“: Hirsch, Alter, Wenham. „Auf *einem* der Berge“: Hamilton. Die Mehrzahl kann auch einen Einzelnen meinen, den man nicht näher bestimmt (Gesenius § 124o).
 

@@ -39,7 +39,6 @@ Schlagworte: Übersetzungsfrage · Wortfeld · Textvarianten
 **Für Fortgeschrittene**
 
 - **Wer oder was wird beschnitten?** (besar orlato, בְּשַׂר עָרְלָתוֹ) *Das Fleisch* seiner Vorhaut: Buber-Rosenzweig, NJPS. Oder *der Junge*, und zwar „*am* Fleisch“: Hirsch, Hoffmann. Dafür spricht Genesis 17,25. Dort ist es Jischmael, der beschnitten wird, und vor „Fleisch“ steht das Objektzeichen *et*.
-- **Warum steht das hier?** „Und am achten Tag“ zählt vom selben Anfang wie die „sieben Tage“ in Vers 2. Luzzatto folgert: Erst wenn die sieben Tage der Mutter vorbei sind, wird das Kind beschnitten.
 
 Schlagworte: Satzbau · Übersetzungsfrage
 

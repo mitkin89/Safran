@@ -14,7 +14,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Das ich dir nennen werde“** (ascher omar elecha, אֲשֶׁר אֹמַר אֵלֶיךָ): Dieselben Worte wie in 22,2 beim Aufbruch zur Bindung Jizchaks. Dort geht es um einen Berg, hier um das Land. Das Ziel bleibt noch offen.
+- **„Das ich dir nennen werde“** (ascher omar elecha, אֲשֶׁר אֹמַר אֵלֶיךָ): Dieselben Worte wie in 22,2 beim Aufbruch zur Bindung Jizchaks.
 - **Übersetzungen:** „Wohne“: Hirsch, Buber-Rosenzweig. „*Lagere*“, also wohne im Zelt: Wenham, Hamilton. In der übrigen Tora meint das Verb fast immer ein Wohnen im Zelt (Wenham).
 
 ## Genesis 26,3
@@ -223,7 +223,7 @@ Schlagworte: Vergleich · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Er lagerte“** (wajichan, וַיִּחַן): Von חנה, „das Zelt aufschlagen“. Davon *machane*, „Lager“.
-- **„Tal“** (nachal, נַחַל): Ein Bachtal, das meist nur im Winter Wasser führt (Wadi). Dort gräbt man nach Grundwasser.
+- **„Tal“** (nachal, נַחַל): Ein Bachtal, das meist nur im Winter Wasser führt (Wadi).
 
 ## Genesis 26,18
 
@@ -323,7 +323,7 @@ Schlagworte: Namen · Wortspiel
 **Für Fortgeschrittene**
 
 - **Ein anderes Wort für „graben“** (wajichru, וַיִּכְרוּ): Von כרה. Sonst steht in diesem Kapitel siebenmal *chafar* (חפר).
-- **Dreimal „dort“** (scham, שָׁם): Altar, Zelt und Brunnen. Der Altar kommt zuerst. Die Wendungen für Altar, Anrufung und Zelt sind dieselben wie bei Awram in 12,8.
+- **Dreimal „dort“** (scham, שָׁם): Altar, Zelt und Brunnen. Die Wendungen für Altar, Anrufung und Zelt sind dieselben wie bei Awram in 12,8.
 
 Schlagworte: Wortwahl
 
@@ -419,7 +419,7 @@ Schlagworte: Schwur · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„An *eben diesem* Tag“** (ba-jom ha-hu, בַּיּוֹם הַהוּא): Am selben Tag wie der Schwur (Joüon S. 500). Der Fund schließt auch die Arbeit aus Vers 25 ab.
+- **„An *eben diesem* Tag“** (ba-jom ha-hu, בַּיּוֹם הַהוּא): Am selben Tag wie der Schwur (Joüon S. 500).
 
 **Für Profis**
 

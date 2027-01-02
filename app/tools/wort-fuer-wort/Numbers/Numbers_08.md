@@ -72,10 +72,6 @@ Schlagworte: Reinheit · Formen
 
 ## Numeri 8,8
 
-**Für Anfänger**
-
-- **„Ein zweiter Stier“** (par scheni, פַר־שֵׁנִי): Der zweite ist das Sündopfer. Wozu der erste dient, sagt dieser Vers nicht. Vers 12 holt es nach: Er ist das Ganzopfer.
-
 **Für Fortgeschrittene**
 
 - **„Sie sollen nehmen“, „du sollst nehmen“** (we-lakchu … tikkach, וְלָקְחוּ … תִּקַּח): Mitten im Vers wechselt die Person. Ibn Esra gleicht aus: „*Du* nimmst“ heißt „auf deinen Befehl“, denn bringen werden es die Leviten.
@@ -106,9 +102,8 @@ Schlagworte: Reinheit · Formen
 
 **Für Fortgeschrittene**
 
-- **Wie schwingt man Menschen?** Der Text beschreibt es nicht. Luzzatto: Aharon führte sie um den Altar. Milgrom versteht *tenufa* als „Emporheben“ und hält es hier für ein Sinnbild. Zum Wort siehe Levitikus 7,30.
+- **Wie schwingt man Menschen?** Milgrom versteht *tenufa* als „Emporheben“ und hält es hier für ein Sinnbild. Zum Wort siehe Levitikus 7,30.
 - **Übersetzungen:** *Schwingen*: Buber-Rosenzweig. *Wenden*: Hirsch. *Emporheben*: Targum Onkelos. *Absondern*: Peschitta. Die NJPS umschreibt: Aharon „bestimmt“ sie als Gabe der Emporhebung.
-- **Dreimal geboten:** Die Schwingung steht in den Versen 11, 13 und 15. Raschi verteilt sie auf die drei Familien: Kehat, Gerschon, Merari. Milgrom rechnet nur mit einer einzigen, Vers 13 fasse das Vorige zusammen.
 
 Schlagworte: Opfer · Übersetzungsfrage
 
@@ -184,7 +179,7 @@ Schlagworte: Verdopplung · Seltene Formen
 
 **Für Anfänger**
 
-- **Fünfmal „Söhne Jisraels“** (bene jisrael, בְּנֵי יִשְׂרָאֵל): So oft stehen die Worte in diesem einen Vers. Raschi sieht darin Liebe: so viele Male, wie die Tora Bücher hat. Luzzatto erklärt es nüchtern. Bei einem bloßen „sie“ könnte man an Aharon und seine Söhne denken.
+- **Fünfmal „Söhne Jisraels“** (bene jisrael, בְּנֵי יִשְׂרָאֵל): So oft stehen die Worte in diesem einen Vers. Luzzatto: Bei einem bloßen „sie“ könnte man an Aharon und seine Söhne denken.
 - **„Plage“** (negef, נֶגֶף): In dem Wort steckt „stoßen, schlagen“ (נגף). Auch beim Auszug heißt das Sterben so (Exodus 12,13).
 
 **Für Fortgeschrittene**
@@ -235,7 +230,6 @@ Schlagworte: Sühne · Wiederholung
 
 **Für Fortgeschrittene**
 
-- **Fünfundzwanzig oder dreißig?** In 4,3 beginnt der Dienst mit dreißig. Raschi: Fünf Jahre lernt man, dann arbeitet man. Raschbam und Ibn Esra unterscheiden die Aufgaben: ab fünfundzwanzig der Dienst am Zelt, ab dreißig das Tragen. Ramban findet Raschis Lösung mit dem Wortlaut vereinbar, denn der Vers sagt „antreten“ und nicht „Arbeit tun“.
 - **„Dies ist, was den Leviten gilt“** (sot ascher la-lewijim, זֹאת אֲשֶׁר לַלְוִיִּם): Ein Nomen fehlt. Ibn Esra ergänzt „Bestimmung“, die Peschitta „Gesetz“.
 
 Schlagworte: Alter · Wortbedeutung

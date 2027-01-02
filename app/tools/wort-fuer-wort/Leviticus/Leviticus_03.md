@@ -193,7 +193,7 @@ Schlagworte: Bild von Gott · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Dreimal dieselbe Liste** (schete ha-kelajot, שְׁתֵּי הַכְּלָיֹת): Der Vers gleicht den Versen 4 und 10. Warum steht nicht einfach „wie beim Schaf“? So ist klar, dass bei der Ziege genau diese Stücke gemeint sind und der Fettschwanz nicht dazugehört (Hoffmann).
+- **Dreimal dieselbe Liste** (schete ha-kelajot, שְׁתֵּי הַכְּלָיֹת): Der Vers gleicht den Versen 4 und 10.
 
 ## Levitikus 3,16
 

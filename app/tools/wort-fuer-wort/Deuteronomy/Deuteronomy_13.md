@@ -41,7 +41,6 @@
 **Für Fortgeschrittene**
 
 - **„Ob ihr wirklich liebt“** (hajischchem ohawim, הֲיִשְׁכֶם אֹהֲבִים): Vor dem Partizip steht noch *jesch*, „es ist da“. So fragt man nach etwas, dessen man nur halb sicher ist (Joüon S. 542).
-- **Stammt das Zeichen von Gott?** Luzzatto verneint: Gott tut kein Wunder, um eine Lüge zu stützen. Er lässt nur zu, dass der Betrug gelingt.
 
 ## Deuteronomium 13,5
 
@@ -76,17 +75,12 @@
 **Für Fortgeschrittene**
 
 - **„Dein Bruder, der Sohn deiner Mutter“** (achicha wen immecha, אָחִיךָ בֶן־אִמֶּךָ): HALOT liest *eine* Person: den leiblichen Bruder. Raschi liest zwei: „Bruder“ vom Vater her, „Sohn deiner Mutter“ von der Mutter her. Der samaritanische Text und die Septuaginta sagen es ausdrücklich: „Sohn deines Vaters *oder* Sohn deiner Mutter“.
-- **Der Vater fehlt.** Raschi findet ihn im Freund „wie deine Seele“. Luzzatto hält das Schweigen für Absicht. Vielleicht soll ein Kind seinen Vater nicht anzeigen müssen.
 
 ## Deuteronomium 13,8
 
 **Für Anfänger**
 
 - **„Die nahen oder die fernen“** (ha-kerowim … ha-rechokim, הַקְּרֹבִים … הָרְחֹקִים): Zwei Gegensätze stehen für alles dazwischen. Ebenso „von einem Ende der Erde bis zum anderen“.
-
-**Für Fortgeschrittene**
-
-- **Wozu die Aufzählung?** Raschi: Kennst du das Wesen der nahen Götter, so kennst du auch das der fernen. Mit „Ende der Erde“ seien Sonne, Mond und Sterne gemeint, denn sie wandern von einem Ende zum anderen.
 
 ## Deuteronomium 13,9
 
@@ -101,14 +95,10 @@
 
 ## Deuteronomium 13,10
 
-**Für Anfänger**
-
-- **„Zuerst … danach“** (wa-rischona … wa-acharona, בָרִאשׁוֹנָה … בָּאַחֲרֹנָה): Erst deine Hand, dann die des ganzen Volkes. Dieselbe Folge gilt in 17,7 für die Zeugen.
-
 **Für Fortgeschrittene**
 
 - **„Töten, ja töten“** (harog tahargennu, הָרֹג תַּהַרְגֶנּוּ): Nach fünf Verneinungen kommt mit *ki* der Gegensatz. Dort ist das doppelte Verb üblich (Joüon S. 393). *Harag* steht in diesem Buch nur hier. Alter bemerkt, dass es kein Wort für eine Hinrichtung ist.
-- **Auf eigene Faust?** Luzzatto verneint: „Die Hand des ganzen Volkes“ zeigt, dass vorher Richter entschieden haben. Die Septuaginta sagt „du sollst ihn anzeigen“ (ἀναγγέλλων ἀναγγελεῖς). **Davon hängt ab, ob der Einzelne selbst richten oder nur melden soll.**
+- **Auf eigene Faust?** Die Septuaginta sagt „du sollst ihn anzeigen“ (ἀναγγέλλων ἀναγγελεῖς). **Davon hängt ab, ob der Einzelne selbst richten oder nur melden soll.**
 
 ## Deuteronomium 13,11
 

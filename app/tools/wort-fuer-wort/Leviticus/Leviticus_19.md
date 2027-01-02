@@ -415,7 +415,6 @@ Schlagworte: Zauberei · Herkunft · Textvarianten
 **Für Fortgeschrittene**
 
 - **Zwei Verben** (takkifu … taschchit, תַקִּפוּ … תַשְׁחִית): Beim Haupthaar geht es um die Form. Raschi: Wer die Schläfen so kurz schert wie die Stelle hinter dem Ohr, macht den Haarrand kreisrund. Beim Bart steht „verderben, zerstören“ (שׁחת). In 21,5 heißt es bei den Priestern dafür „scheren“.
-- **Allgemein oder nur bei Trauer?** (pe'at sekanecha, פְּאַת זְקָנֶךָ) Luzzatto vergleicht Vers 28 und 21,5: Dort steht das Zerstören des Bartes neben dem Ritzen um einen Toten. Also gehe es um Trauerbräuche. Hoffmann hält dagegen, dass „für einen Toten“ erst in Vers 28 steht.
 
 ## Levitikus 19,28
 

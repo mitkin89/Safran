@@ -117,7 +117,7 @@
 
 **Für Anfänger**
 
-- **Viermal „niemand weiß es“:** „Es ist verborgen“ (ne'elam, נֶעְלַם), „sie hielt sich versteckt“ (nistera, נִסְתְּרָה), „kein Zeuge ist gegen sie“ (ed en bah, עֵד אֵין בָּהּ), „sie wurde nicht ergriffen“ (lo nitpasa, לֹא נִתְפָּשָׂה). Darum kann kein Gericht entscheiden.
+- **Viermal „niemand weiß es“:** „Es ist verborgen“ (ne'elam, נֶעְלַם), „sie hielt sich versteckt“ (nistera, נִסְתְּרָה), „kein Zeuge ist gegen sie“ (ed en bah, עֵד אֵין בָּהּ), „sie wurde nicht ergriffen“ (lo nitpasa, לֹא נִתְפָּשָׂה).
 
 **Für Fortgeschrittene**
 
@@ -268,10 +268,6 @@
 
 ## Numeri 5,27
 
-**Für Anfänger**
-
-- **Erst der Bauch, dann die Hüfte** (bitnah, בִטְנָהּ; jerechah, יְרֵכָהּ): In Vers 21 war es umgekehrt. Raschi: Der Fluch folgt der Tat, das Wasser folgt seinem Weg durch den Körper.
-
 **Für Fortgeschrittene**
 
 - **Noch einmal „er gibt ihr zu trinken“** (we-hischkah, וְהִשְׁקָהּ): Das stand eben schon in Vers 26. In der Septuaginta und der Peschitta fehlt es hier. Milgrom sieht keinen Fehler: Die Verse 27 und 28 fassen den Ausgang für sich zusammen.
@@ -293,10 +289,6 @@
 
 - **„Dies ist die Weisung“** (sot torat, זֹאת תּוֹרַת): *Tora* heißt hier eine einzelne Vorschrift. Mit dieser Formel schließen auch Gesetze in Levitikus, so 15,32.
 
-**Für Fortgeschrittene**
-
-- **Ein Leitwort** (we-nitmaa, וְנִטְמָאָה): „Unrein werden“ steht in den Versen 13 bis 29 siebenmal. Zweimal davon mit „nicht“ (Verse 14 und 28). Um diese eine Frage dreht sich der ganze Abschnitt: unrein oder nicht?
-
 ## Numeri 5,30
 
 **Für Anfänger**
@@ -317,5 +309,6 @@
 
 **Für Fortgeschrittene**
 
-- **Welche Schuld könnte der Mann haben?** (me-awon, מֵעָוֺן) Raschi: Er soll sich nicht vorwerfen, ihren Tod verursacht zu haben. Raschbam nennt das auch, zieht aber etwas anderes vor: Hätte er geschwiegen und die Untreue geduldet, *dann* wäre er schuldig. Milgrom übersetzt *awon* mit „Strafe“: Dem Mann schadet das Verfahren nicht, wie es auch ausgeht.
+- **„Schuld“ oder „Strafe“?** (me-awon, מֵעָוֺן) Milgrom übersetzt *awon* mit „Strafe“: Dem Mann schadet das Verfahren nicht, wie es auch ausgeht.
 - **Dreimal im Tanach** (we-nikka, וְנִקָּה): So zählt die Masora dieses Wort (Vatikan, hebr. Hs. 14). In Exodus 21,19 bleibt ein Schläger straffrei. In 1 Samuel 26,9 fragt David, wer den Gesalbten angreifen und straffrei bleiben könne.
+

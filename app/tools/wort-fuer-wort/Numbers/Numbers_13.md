@@ -185,7 +185,6 @@ Schlagworte: Fragesätze
 **Für Anfänger**
 
 - **„Kinder des Anak“** (jelide ha-anak, יְלִידֵי הָעֲנָק): In *jalid* steckt „gebären“. Anak gilt als Name von Riesen. Dasselbe Wort heißt auch „Halskette“.
-- **„Zoan in Mizrajim“** (zo'an mizrajim, צֹעַן מִצְרָיִם): Eine Stadt im Nildelta, die das Volk kennt. An ihr wird das Alter von Chewron gemessen.
 
 **Für Fortgeschrittene**
 
@@ -329,6 +328,6 @@ Schlagworte: Bild · Mehrzahl
 **Für Fortgeschrittene**
 
 - **Steigerung im Bericht:** In Vers 28 waren es „Kinder des Anak“. Jetzt kommt ein Name aus der Urzeit dazu. Ibn Esra findet den Anschluss in Genesis 6,4: Dort heißt es, die Nefilim waren „auch danach“ auf der Erde.
-- **„In *unseren* Augen … in *ihren* Augen“** (we-chen hajinu, וְכֵן הָיִינוּ): Das Erste können sie wissen, das Zweite nicht. Raschi lässt sie es gehört haben: Die Riesen redeten von Ameisen in den Weinbergen.
 
 Schlagworte: Bild · Namen
+

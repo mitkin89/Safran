@@ -237,12 +237,10 @@ Schlagworte: Klang
 **Für Anfänger**
 
 - **„In Gehöften“** (ba-chazerim, בַּחֲצֵרִים): Offene Siedlungen ohne Mauer.
-- **„Aus Kaftor“** (mi-kaftor, מִכַּפְתּוֹר): Wahrscheinlich Kreta. Die Kaftorim sind wohl die Philister (Tigay, Alter).
 
 **Für Fortgeschrittene**
 
 - **Satzbau:** „Die Awim … Kaftorim vertilgten *sie*“. Die Awim stehen voran, obwohl ihnen etwas angetan wird. Die Endung *-um* (hischmidum, הִשְׁמִידֻם) nimmt sie wieder auf.
-- **Was fehlt?** Bei Esaw, Moaw und Ammon heißt es, *Gott* habe das Land gegeben. Hier nicht. Ramban, Hoffmann und Luzzatto schließen daraus: Dieses Land war für Jisrael nicht verboten.
 
 Schlagworte: Wortstellung · Namen
 

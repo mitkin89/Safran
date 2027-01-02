@@ -27,7 +27,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Ich machte“, dann „ich haute“** (wa'aas, וָאַעַשׂ; wa'efsol, וָאֶפְסֹל): Im Auftrag von Vers 1 stand die Lade zuletzt, hier steht sie zuerst. Raschi zu Vers 1: Mosche wollte wissen, wohin mit den Tafeln, wenn er zurückkommt. Wer an Bezalels Lade denkt, versteht „ich machte“ als „ich ließ machen“.
+- **„Ich machte“, dann „ich haute“** (wa'aas, וָאַעַשׂ; wa'efsol, וָאֶפְסֹל): Im Auftrag von Vers 1 stand die Lade zuletzt, hier steht sie zuerst. Wer an Bezalels Lade denkt, versteht „ich machte“ als „ich ließ machen“.
 
 ## Deuteronomium 10,4
 
@@ -58,7 +58,6 @@
 **Für Fortgeschrittene**
 
 - **„*Dort* starb Aharon“** (scham, שָׁם): In Numeri 33,31 läuft der Weg umgekehrt, von Moserot zu den Söhnen Jaakans, und Aharon stirbt am Berg Hor (33,38). Raschbam bezieht „dort“ darum auf diesen Berg: Die Brunnen sind nur der Ausgangspunkt. Jizchak ibn Ghiat (bei Ibn Esra) versteht *scham* als „damals“.
-- **Warum hier?** Raschbam: Mosche hatte für Aharon gebetet (9,20). Der Vers zeigt, dass Aharon nicht wegen des Kalbes starb.
 
 ## Deuteronomium 10,7
 
@@ -125,7 +124,6 @@
 **Für Fortgeschrittene**
 
 - **Fünf Nennformen:** fürchten, gehen, lieben, dienen, dann in Vers 13 „hüten“. „Nur“ leitet also eine lange Liste ein.
-- **Ist das wenig?** Luzzatto verneint es: Nicht leicht ist das Verlangte. Gott verlangt nur nichts *für sich*. Für ihn läuft der Satz auf „dir zum Guten“ in Vers 13 zu.
 
 ## Deuteronomium 10,13
 
@@ -203,7 +201,7 @@
 **Für Fortgeschrittene**
 
 - **Von der Aussage zum Auftrag:** Gottes Lieben steht im Partizip, das menschliche in einer Form, die daraus die Folge zieht: „*also* sollt ihr lieben“ (Waltke S. 536).
-- **„Denn Fremde wart ihr“** (gerim, גֵרִים): Das Wort steht betont vor dem Verb. Raschi zur Stelle: Wirf einem anderen nicht den Makel vor, den du selbst hast.
+- **„Denn Fremde wart ihr“** (gerim, גֵרִים): Das Wort steht betont vor dem Verb.
 
 ## Deuteronomium 10,20
 

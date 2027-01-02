@@ -367,7 +367,7 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Wunsch oder Bedingung?** (lu, לוּ) Merwe (S. 439): „*Wenn* sie weise wären, würden sie das begreifen“. So auch Hirsch und Buber-Rosenzweig. HALOT versteht einen Wunsch: „Wären sie *doch* weise!“
-- **Wessen Ende?** (le-acharitam, לְאַחֲרִיתָם) Raschi: Jisraels. Die Feinde sollen bedenken, worauf dessen Strafe hinausläuft. Hirsch und Luzzatto: ihr *eigenes*. Luzzatto vergleicht sie mit einer Axt, die man zerbricht, wenn man sie nicht mehr braucht.
+- **Wessen Ende?** (le-acharitam, לְאַחֲרִיתָם) Raschi: Jisraels. Die Feinde sollen bedenken, worauf dessen Strafe hinausläuft. Hirsch und Luzzatto: ihr *eigenes*.
 
 ## Deuteronomium 32,30
 
@@ -498,7 +498,6 @@ Schlagworte: Übersetzungsfrage · Alte Formen
 
 - **Was heißt „ich bin es“?** (ani hu, אֲנִי הוּא) Ibn Esra: Ich bin derselbe und ändere mich nicht. Tigay: Ich allein bestimme, was geschieht. Luzzatto: „Hier bin ich“, als Antwort auf „Wo ist ihr Gott?“.
 - **Erst „ich schlug“, dann „ich heile“** (machazti, מָחַצְתִּי; erpa, אֶרְפָּא): Die Zeiten wechseln. Die Wunde liegt zurück, die Heilung kommt.
-- **Leben nach dem Tod?** (wa-achajje, וַאֲחַיֶּה) Ibn Esra berichtet, dass viele hier die kommende Welt finden, weil „töten“ *vor* „lebendig machen“ steht.
 - **„Niemand rettet aus meiner Hand“** (we-en mi-jadi mazzil, וְאֵין מִיָּדִי מַצִּיל): Genauso noch in Jesaja 43,13, auch dort neben „ich bin es“.
 
 ## Deuteronomium 32,40
@@ -560,7 +559,7 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Warum hier der alte Name?** (we-hoschea, וְהוֹשֵׁעַ) Raschi: Er blieb trotz des neuen Amtes so bescheiden wie am Anfang. Ibn Esra: Unter diesem Namen kannte ihn das Volk. Septuaginta und Peschitta setzen „Jehoschua“ ein.
+- **Der alte Name** (we-hoschea, וְהוֹשֵׁעַ): Septuaginta und Peschitta setzen „Jehoschua“ ein.
 - **„Er und Hoschea“** (hu, הוּא): Das Verb „er kam“ steht in der Einzahl. Der zweite Mann wird erst am Ende nachgetragen.
 
 ## Deuteronomium 32,45
@@ -595,7 +594,7 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„An ebendiesem Tag“** (be-ezem ha-jom ha-se, בְּעֶצֶם הַיּוֹם הַזֶּה): Wörtlich „im *Knochen* dieses Tages“, also in seinem Kern. In diesem Buch steht die Wendung nur hier. Ibn Esra: am Tag des Liedes. Raschi verweist auf Noach und den Auszug. Dort wie hier wollten Menschen es verhindern, und Gott tat es am hellen Tag.
+- **„An ebendiesem Tag“** (be-ezem ha-jom ha-se, בְּעֶצֶם הַיּוֹם הַזֶּה): Wörtlich „im *Knochen* dieses Tages“, also in seinem Kern. In diesem Buch steht die Wendung nur hier. Ibn Esra: am Tag des Liedes.
 
 ## Deuteronomium 32,49
 

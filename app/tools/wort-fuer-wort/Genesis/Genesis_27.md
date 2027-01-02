@@ -211,7 +211,6 @@ Schlagworte: Wortstellung · Plural
 
 **Für Fortgeschrittene**
 
-- **„Wer bist du, mein Sohn?“** (mi atta, מִי אַתָּה): Jizchak hört an der Anrede, dass ein Sohn da ist. Er fragt, welcher. Esaw stellt er in Vers 32 dieselbe Frage, dort aber ohne „mein Sohn“.
 - **Übersetzungen:** „*Welcher* meiner Söhne bist du?“: NJPS, Hamilton, ähnlich Buber-Rosenzweig. „*Wer* bist du?“: Hirsch, Wenham, Alter. Alter findet: Die nackte Frage trifft den, der gerade vorgibt, ein anderer zu sein.
 - **„Er kam“ oder „er brachte“?** (wajawo, וַיָּבֹא): Septuaginta und Peschitta lasen dieselben Buchstaben als *wajawe*: „er *brachte* hinein“ (εἰσήνεγκεν), nämlich das Essen. Genau diese Form steht in Vers 14.
 
@@ -606,7 +605,6 @@ Schlagworte: Fragen
 **Für Fortgeschrittene**
 
 - **„Wozu mir Leben?“** (lamma li chajjim, לָמָּה לִּי חַיִּים): Drei Wörter ohne Verb. „Leben“ steht am Anfang und am Ende ihrer Rede.
-- **Was sie nicht sagt:** Esaws Mordplan erwähnt Riwka vor Jizchak nicht.
 
 **Für Profis**
 

@@ -47,7 +47,6 @@ Schlagworte: Redewendung
 **Für Fortgeschrittene**
 
 - **Ein Begraben vieler** (mekabberim, מְקַבְּרִים): Piel statt des gewöhnlichen Kal. HALOT: mehrere zugleich bestatten. Der Satz ist ein Zustandssatz und erklärt „vor den Augen ganz Mizrajims“ aus Vers 3. Raschi: Sie waren mit ihrer Trauer beschäftigt.
-- **„An ihren Göttern hielt er Gericht“** (schefatim, שְׁפָטִים): So war es in Exodus 12,12 angekündigt. Ibn Esra denkt an zerbrochene Götterbilder und vergleicht den Sturz des Dagon.
 
 ## Numeri 33,5
 
@@ -103,7 +102,7 @@ Schlagworte: Ortsnamen · Masora
 
 **Für Fortgeschrittene**
 
-- **Noch einmal „Schilfmeer“?** (jam suf, יַם־סוּף) Jisrael hatte das Meer doch schon durchquert. *Jam suf* ist ein weiter Name. Er kann auch die beiden langen Meeresarme neben dem Sinai bezeichnen. Hier ist wohl die Ostküste des Golfs von Suez gemeint (Daʿat Mikra, Kitchen). Das Buch Exodus erwähnt dieses Lager nicht.
+- **Noch einmal „Schilfmeer“?** (jam suf, יַם־סוּף) Jisrael hatte das Meer doch schon durchquert. *Jam suf* ist ein weiter Name. Er kann auch die beiden langen Meeresarme neben dem Sinai bezeichnen.
 
 Schlagworte: Ortsnamen
 
@@ -123,7 +122,7 @@ Schlagworte: Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Alusch“** (Alusch, אָלוּשׁ): In Exodus 17,1 geht es von der Wüste Sin gleich nach Refidim. Dort heißt es nur „nach ihren Zügen“. Dofka und Alusch füllen diese Lücke. Ihre Lage ist nicht gesichert (Daʿat Mikra, Milgrom).
+- **„Alusch“** (Alusch, אָלוּשׁ): In Exodus 17,1 geht es von der Wüste Sin gleich nach Refidim. Dort heißt es nur „nach ihren Zügen“. Dofka und Alusch füllen diese Lücke.
 
 ## Numeri 33,14
 
@@ -163,7 +162,7 @@ Schlagworte: Namen · Volksetymologie
 
 **Für Fortgeschrittene**
 
-- **Der Ort der Kundschafter?** (Ritma, רִתְמָה) Nach 12,16 lag das Lager nach Chazerot in der Wüste Paran. Von dort gingen die Kundschafter aus. Raschi schließt: Es war Ritma. Der Name spiele auf ihre böse Zunge an, denn in Psalm 120,4 steht sie neben „Ginsterkohlen“. Daʿat Mikra bleibt beim Strauch, der dort wuchs.
+- **„Ritma“** (Ritma, רִתְמָה): Raschi: Der Name spiele auf die böse Zunge der Kundschafter an, denn in Psalm 120,4 steht sie neben „Ginsterkohlen“. Daʿat Mikra bleibt beim Strauch, der dort wuchs.
 
 Schlagworte: Namen
 
@@ -340,13 +339,13 @@ Schlagworte: Zweideutigkeit
 
 **Für Fortgeschrittene**
 
-- **„Zalmona“** (Zalmona, צַלְמֹנָה): In 21,4–10 führt der Weg vom Berg Hor bis Owot, ohne dass ein Ort dazwischen genannt wird. Zalmona und Punon stehen nur hier. Ramban erklärt das Schweigen: Die Klage, die Schlangen und die Heilung begleiteten das Volk auf dem ganzen Weg.
+- **„Zalmona“** (Zalmona, צַלְמֹנָה): In 21,4–10 führt der Weg vom Berg Hor bis Owot, ohne dass ein Ort dazwischen genannt wird. Zalmona und Punon stehen nur hier.
 
 ## Numeri 33,42
 
 **Für Fortgeschrittene**
 
-- **„Punon“** (Punon, פּוּנֹן): Der Name lebt wohl in *Feinan* fort, östlich der Arawa-Senke. Dort wurde in alter Zeit viel Kupfer verhüttet. Milgrom findet den Ort passend für die Geschichte von der kupfernen Schlange (21,9).
+- **„Punon“** (Punon, פּוּנֹן): Der Name lebt wohl in *Feinan* fort, östlich der Arawa-Senke.
 
 Schlagworte: Ortsnamen
 
@@ -376,7 +375,7 @@ Schlagworte: Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Diwon-*Gad*“** (Diwon Gad, דִּיבֹן גָּד): Der Ort trägt schon den Namen des Stammes, der ihn nach 32,34 ausbaute. Auch darum steht die Liste nach Milgrom erst hinter Kapitel 32.
+- **„Diwon-*Gad*“** (Diwon Gad, דִּיבֹן גָּד): Der Ort trägt schon den Namen des Stammes, der ihn nach 32,34 ausbaute.
 
 ## Numeri 33,46
 
@@ -404,7 +403,7 @@ Schlagworte: Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Steppen Moaws“** (arwot Moaw, עַרְבֹת מוֹאָב): Die Septuaginta hörte darin *ma'araw*, „Westen“ (ἐπὶ δυσμῶν). Der Name Moaw blieb an der Ebene haften, obwohl Sichon sie den Moawitern abgenommen hatte (Daʿat Mikra).
+- **„Steppen Moaws“** (arwot Moaw, עַרְבֹת מוֹאָב): Die Septuaginta hörte darin *ma'araw*, „Westen“ (ἐπὶ δυσμῶν).
 
 ## Numeri 33,49
 
@@ -491,8 +490,5 @@ Schlagworte: Bild · Gleichklang · Nur hier
 - **„Wie ich vorhatte“** (dimmiti, דִּמִּיתִי): Das Verb heißt zuerst „gleichen“ (דמה), hier: sich etwas vorstellen, planen. So auch in Jesaja 14,24.
 - **„Ihnen … euch“** (lahem … lachem, לָהֶם … לָכֶם): Nur ein Buchstabe trennt die beiden Wörter. Dasselbe Verb „tun“ steht bei beiden.
 
-**Für Fortgeschrittene**
-
-- **Maß für Maß:** Jisrael trifft dann genau das, was den Bewohnern bestimmt war. Milgrom sieht darin die Umkehr des Anfangs. In Vers 52 soll Jisrael vertreiben, am Ende wird es selbst vertrieben. Raschbam versteht es schärfer: Es geht um das Leben, nicht nur um das Land.
-
 Schlagworte: Gegensatz
+

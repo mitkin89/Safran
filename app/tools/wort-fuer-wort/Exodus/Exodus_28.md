@@ -140,7 +140,7 @@ Schlagworte: Edelsteine
 
 **Für Fortgeschrittene**
 
-- **„Nach ihrer Geburtsfolge“** (ke-toldotam, כְּתוֹלְדֹתָם): *Toledot* kommt von „gebären“ (ילד). In der Genesis steht das Wort über den Geschlechterlisten. Hier meint es die Reihenfolge. Raschi zählt nach dem Alter auf: Reuwen, Schimon, Lewi, Jehuda, Dan und Naftali auf dem einen Stein, die anderen sechs auf dem zweiten.
+- **„Nach ihrer Geburtsfolge“** (ke-toldotam, כְּתוֹלְדֹתָם): *Toledot* kommt von „gebären“ (ילד). In der Genesis steht das Wort über den Geschlechterlisten. Hier meint es die Reihenfolge.
 
 ## Exodus 28,11
 
@@ -281,10 +281,6 @@ Schlagworte: Edelsteine
 - **Zweimal „zwölf“:** Für die Steine weiblich (schtem esre, שְׁתֵּים עֶשְׂרֵה), für die Stämme männlich (schne asar, שְׁנֵי עָשָׂר). Denn *ewen*, „Stein“, ist weiblich, *schewet*, „Stamm“, männlich.
 - **„Jeder“** (isch, אִישׁ): Eigentlich „Mann“. Das Wort kann auch Dinge verteilen, hier die Steine: „ein jeder mit seinem Namen“.
 
-**Für Fortgeschrittene**
-
-- **Welcher Name auf welchem Stein?** Der Vers sagt nur, dass es zwölf sind. Raschi zur Stelle ergänzt die Reihenfolge der Geburt, wie in Vers 10: Odem für Reuwen, Pitda für Schimon und so weiter.
-
 ## Exodus 28,22
 
 **Für Anfänger**
@@ -390,7 +386,6 @@ Schlagworte: Leitwort
   - *Licht und Vollkommenheit:* Man hört *or* und *tam*. So erklärt der Talmud (Joma 73b): Sie erhellen ihre Worte, und sie führen sie vollständig aus. Ähnlich die Peschitta und Buber-Rosenzweig („die Lichtenden und die Schlichtenden“). Die Septuaginta sagt frei „Offenbarung und Wahrheit“ (δήλωσιν … ἀλήθειαν).
   - *Andere Vermutungen* bei HALOT: „verflucht“ und „unschuldig“ als Gegensatz, oder nur Zeichen für Alef und Taw, den ersten und den letzten Buchstaben.
   - Cassuto hält alle Ableitungen für Vermutung.
-- **Was war es?** Raschi zur Stelle: der geschriebene Gottesname, in die Falten des Brustschilds gelegt. Raschbam: Beschwörungen mit Gottes Namen. Cassuto, Sarna und HALOT denken an zwei Lose. Sie stützen sich auf 1 Samuel 14, wo gelost wird. **Davon hängt ab, ob die Antwort aus Worten kam oder aus einem Ja und Nein.**
 - **Übersetzungen:** Der *mischpat* der Söhne Jisraels ist ihr „Recht“: Hirsch. Das Urteil *für* sie: Alter. Das „*Werkzeug* der Entscheidung“, also der Brustschild selbst: NJPS.
 - **Kein Befehl, sie herzustellen:** Es heißt nur „lege hinein“. Der samaritanische Text hat hier mehr (siehe unten).
 - **In dieser App** heißen nach den beiden Wörtern die Kommentare Urim und Tummim.

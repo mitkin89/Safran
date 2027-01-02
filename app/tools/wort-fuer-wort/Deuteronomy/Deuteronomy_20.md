@@ -83,7 +83,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Damit das Herz nicht schmilzt“** (jimmas et lewaw, יִמַּס אֶת־לְבַב): Das Verb heißt „es wird geschmolzen“. „Das Herz“ ist also Subjekt, trägt aber trotzdem das Objektzeichen *et*. Ibn Esra nennt es überflüssig, Luzzatto liest es hier als Zeichen des Subjekts. Hirsch und Buber-Rosenzweig übersetzen: *Er* soll das Herz nicht schmelzen.
-- **Wovor fürchtet er sich?** Rabbi Akiwa: vor dem gezogenen Schwert. Rabbi Jose der Galiläer: vor seinen Sünden (beides bei Raschi). Ibn Esra trennt: „Furchtsam“ ist, wer nicht zuschlagen kann, „weich“, wer den Schlag nicht erträgt.
+- **„Furchtsam“ und „weich“:** Ibn Esra trennt: „Furchtsam“ ist, wer nicht zuschlagen kann, „weich“, wer den Schlag nicht erträgt.
 
 Schlagworte: Krieg · Objektzeichen
 
@@ -182,7 +182,7 @@ Schlagworte: Krieg · Frieden
 
 **Für Fortgeschrittene**
 
-- **Sechs Völker, drei Paare:** Ein „und“ verbindet je zwei Namen. In 7,1 sind es sieben, hier fehlt der Girgaschi. Raschi findet ihn in „wie dir geboten hat“ mitgemeint. Ibn Esra: Er war der kleinste. Septuaginta und Samaritaner ergänzen den Namen.
+- **Sechs Völker, drei Paare:** Ein „und“ verbindet je zwei Namen. In 7,1 sind es sieben, hier fehlt der Girgaschi. Raschi findet ihn in „wie dir geboten hat“ mitgemeint. Septuaginta und Samaritaner ergänzen den Namen.
 
 Schlagworte: Völkernamen
 

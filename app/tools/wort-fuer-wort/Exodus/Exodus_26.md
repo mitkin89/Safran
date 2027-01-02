@@ -67,7 +67,7 @@ Schlagworte: Handwerk · Stiftszelt · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Und die Wohnung wird eins“** (we-haja ha-mischkan echad, וְהָיָה הַמִּשְׁכָּן אֶחָד): „Eins“ heißt hier „ein Ganzes aus Teilen“. Raschbam zur Stelle: Die zehn Bahnen, die „Wohnung“ heißen, sind jetzt eine. Ibn Esra denkt weiter an die Welt und den Menschen, die auch aus verbundenen Teilen bestehen.
+- **„Und die Wohnung wird eins“** (we-haja ha-mischkan echad, וְהָיָה הַמִּשְׁכָּן אֶחָד): „Eins“ heißt hier „ein Ganzes aus Teilen“. Raschbam zur Stelle: Die zehn Bahnen, die „Wohnung“ heißen, sind jetzt eine.
 
 ## Exodus 26,7
 
@@ -162,7 +162,7 @@ Schlagworte: Seltenes Wort
   - *Rahmen:* Andere, so Propp, denken an zwei Holme mit Sprossen. Das erklärt, warum jedes Stück zwei Zapfen hat und warum man es tragen konnte.
   - **Davon hängt ab, ob die Wände geschlossen waren oder ob man die Kruwim der Decke durch sie hindurch sah.** Sarna lässt es offen.
 - **Übersetzungen:** „Bretter“ oder „Planken“: Hirsch, Alter, NJPS. „Balken“: Buber-Rosenzweig. „Säulen“ (στύλους): Septuaginta.
-- ***Die* Bretter:** Raschi fragt, warum hier der Artikel steht, obwohl sie noch nicht genannt sind. Er antwortet mit dem Midrasch: Jaakow hatte die Bäume in Mizrajim gepflanzt, sie waren schon bestimmt. Abarbanel (bei Sarna) schlichter: Dass ein Heiligtum Bretter hat, versteht sich von selbst.
+- ***Die* Bretter:** Raschi fragt, warum hier der Artikel steht, obwohl sie noch nicht genannt sind. Abarbanel (bei Sarna): Dass ein Heiligtum Bretter hat, versteht sich von selbst.
 - **Herkunft von „keresch“** (קֶרֶשׁ): In Ugarit heißt so die Wohnstätte des Gottes El. Wie beide Wörter zusammenhängen, ist nach HALOT unsicher.
 
 Schlagworte: Stiftszelt · Handwerk · Übersetzungsfrage
@@ -238,7 +238,6 @@ Schlagworte: Himmelsrichtungen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Für die Ecken“** (li-mekuz'ot, לִמְקֻצְעֹת): Die Vokale sind ungewöhnlich. In Vers 24 heißt „Ecken“ *mikzo'ot* (מִקְצֹעֹת), hier steht ein passives Partizip: „die *als Ecken gearbeiteten*“. Es kommt nur hier und in 36,28 vor. Hirsch übersetzt so: „Winkelbretter“.
-- **Die Rechnung:** Sechs Bretter zu anderthalb Ellen sind neun Ellen. Raschi zur Stelle: Von jedem Eckbrett ist innen eine halbe Elle zu sehen, das ergibt zehn. Der Rest verdeckt die Dicke der Seitenwände.
 
 ## Exodus 26,24
 
@@ -253,7 +252,6 @@ Schlagworte: Himmelsrichtungen · Textvarianten
   - *Nur eine andere Form von „Zwillinge“:* So Raschi zur Stelle („wie *to'amim*“). HALOT hält es für möglich. Auch Septuaginta und Targum Onkelos übersetzen beide Male gleich. Zum samaritanischen Text siehe unten.
   - *Ein gewolltes Wortspiel:* unten *doppelt*, oben *ein Ganzes*. Den Gleichklang halten Luzzatto, Cassuto und Sarna für Absicht. Propp: „Zwillinge“ und „ganz“.
   - **Davon hängt ab, ob die Eckbretter überall gleich anschließen oder unten zwei sind und oben eins werden.**
-- **„Zu dem einen Ring“** (el ha-tabbaat ha-echat, אֶל־הַטַּבַּעַת הָאֶחָת): Raschi: Jedes Brett ist oben eingekerbt, ein Ring klammert es an das nächste. Ob die Ringe fest saßen, wisse er nicht. Nach Sarna gibt es für den Vers bis heute keine befriedigende Erklärung.
 
 **Für Profis**
 
@@ -268,7 +266,7 @@ Schlagworte: Wortspiel · Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„So seien es acht Bretter“** (we-haju schmona kerasim, וְהָיוּ שְׁמֹנָה קְרָשִׁים): Eine Summe. Raschi zur Stelle rechnet vor: sechs Bretter aus Vers 22 und zwei Eckbretter aus Vers 23. Dazu gehören sechzehn Sockel, wieder zwei unter jedem Brett.
+- **„So seien es acht Bretter“** (we-haju schmona kerasim, וְהָיוּ שְׁמֹנָה קְרָשִׁים): Eine Summe. Raschi zur Stelle rechnet vor: sechs Bretter aus Vers 22 und zwei Eckbretter aus Vers 23.
 
 ## Exodus 26,26
 
@@ -421,6 +419,3 @@ Schlagworte: Handwerk
 
 - **„Du sollst gießen“** (we-jazakta, וְיָצַקְתָּ): Dasselbe Verb wie bei den Ringen der Lade in 25,12.
 
-**Für Fortgeschrittene**
-
-- **Fünf statt vier, Kupfer statt Silber:** Der innere Vorhang hing an vier Säulen auf silbernen Sockeln. Am Eingang sind es fünf Säulen, und die Sockel sind aus Kupfer (nechoschet, נְחֹשֶׁת). Nach Cassuto gehört der Eingang schon halb zum Vorhof, wo Kupfer das übliche Metall ist.

@@ -129,7 +129,6 @@ Schlagworte: Wortspiel · Infinitiv
 **Für Fortgeschrittene**
 
 - **„Ihr hört … ihr seht nicht“** (schome'im, שֹׁמְעִים; enechem ro'im, אֵינְכֶם רֹאִים): Partizipien statt erzählender Formen. Mosche malt den Augenblick aus. Verneint wird mit *en* (Joüon S. 569).
-- **Gab es keine Gestalt?** Tigay liest genau: Mosche sagt nur, was Jisrael *sah*. Hoffmann hält dagegen, auch in Numeri 12,8 sei kein Sehen mit Augen gemeint. **Davon hängt ab, ob der Vers über Gottes Wesen spricht oder nur über das Erlebnis am Chorew.**
 
 ## Deuteronomium 4,13
 
@@ -146,10 +145,6 @@ Schlagworte: Wortspiel · Infinitiv
 **Für Anfänger**
 
 - **„Mir aber“** (we-oti, וְאֹתִי): Das Wort steht vorn. Gott schrieb (Vers 13), *Mosche* soll lehren.
-
-**Für Fortgeschrittene**
-
-- **Was sollte er lehren?** Raschi: die mündliche Tora. Raschbam: die Zehn Worte. Ibn Esra: alle Satzungen, die Mosche schon am Sinai empfing.
 
 ## Deuteronomium 4,15
 
@@ -266,7 +261,6 @@ Schlagworte: Streitfragen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Ein Zahlenhinweis:** Das Wort hat den Zahlenwert 852. Raschi: Gott führte Jisrael schon nach 850 Jahren fort, damit sich das „ganz zugrunde gehen“ (Vers 26) nicht erfüllt.
 - **„Um ihn zu reizen“** (le-hach'isso, לְהַכְעִיסוֹ): Absicht oder Folge? Joüon (S. 598) denkt eher an die Folge: „sodass ihr ihn reizt“. Sforno und der Netziv verstehen Absicht: Man will Gottes Nähe loswerden.
 
 ## Deuteronomium 4,26
@@ -278,7 +272,6 @@ Schlagworte: Streitfragen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Warum gerade Himmel und Erde?** Ibn Esra: weil sie bleiben und alle Geschlechter sie sehen. Raschbam: weil sie die Strafe vollziehen, ohne Regen und ohne Ertrag.
 - **„Vertilgt“, und doch Überlebende?** Vers 27 kennt einen Rest. Tigay sieht eine Übertreibung. Hoffmann unterscheidet: Das Volk geht unter, Gruppen bleiben.
 
 ## Deuteronomium 4,27
@@ -321,7 +314,7 @@ Schlagworte: Streitfragen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Am Ende der Tage“** (be-acharit ha-jamim, בְּאַחֲרִית הַיָּמִים): Oder nur „in späterer Zeit“? Die NJPS sagt schlicht „am Ende“. Ramban denkt an die Rückkehr aus Babylon.
+- **„Am Ende der Tage“** (be-acharit ha-jamim, בְּאַחֲרִית הַיָּמִים): Oder nur „in späterer Zeit“? Die NJPS sagt schlicht „am Ende“.
 
 ## Deuteronomium 4,31
 

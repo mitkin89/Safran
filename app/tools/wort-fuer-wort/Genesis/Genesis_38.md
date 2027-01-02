@@ -346,7 +346,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 
 **Für Anfänger**
 
-- **„Zwillinge“** (te'omim, תְאוֹמִים): Fast derselbe Satz steht in 25,24 bei Riwka. Auch dort geht es danach um den Vorrang unter Zwillingen.
+- **„Zwillinge“** (te'omim, תְאוֹמִים): Fast derselbe Satz steht in 25,24 bei Riwka.
 
 ## Genesis 38,28
 

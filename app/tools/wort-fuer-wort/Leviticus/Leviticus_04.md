@@ -280,7 +280,6 @@ Schlagworte: Sühne · Passiv
   - *Es heißt hier selbst „wenn“:* So Joüon (S. 593). Ähnlich Ramban: „sobald“, wie in Deuteronomium 11,27.
   - *Etwas ist ergänzt:* „und wenn es der Fürst ist, *der* sündigt“ (Ibn Esra, aus Vers 13).
   - *Ein Anklang:* Raschi hört *aschre*, „wohl dem“: Wohl der Zeit, deren Fürst sogar für ein Versehen Sühne sucht.
-- **„Der EWIGE, *sein Gott*“** (elohaw, אֱלֹהָיו): Der Zusatz steht nur beim Fürsten. Ramban erklärt: Er hat keinen Menschen über sich. Gerade er soll wissen, dass Gott über ihm steht.
 - **Wo beginnt der Hauptsatz?** (we-aschem, וְאָשֵׁם) Hirsch macht daraus schon die Folge: „so lastet auf ihm eine Schuld“. Hoffmann, Buber-Rosenzweig und die NJPS zählen es noch zum „Wenn“-Satz. Dann folgt das Gebot erst in Vers 23.
 
 Schlagworte: Bedingungssatz · Ausleger
@@ -360,7 +359,7 @@ Schlagworte: Geschlecht der Wörter
 
 **Für Anfänger**
 
-- **„Ziege“** (se'irat issim, שְׂעִירַת עִזִּים): Die weibliche Form zu *sa'ir* in Vers 23. Der Fürst bringt ein männliches Tier, der einfache Mensch ein weibliches.
+- **„Ziege“** (se'irat issim, שְׂעִירַת עִזִּים): Die weibliche Form zu *sa'ir* in Vers 23.
 
 **Für Fortgeschrittene**
 
@@ -387,7 +386,6 @@ Schlagworte: Geschlecht der Wörter
 **Für Fortgeschrittene**
 
 - **Einmal so, einmal anders** (husar, הוּסַר): Hier steht das Perfekt, im gleichen Satz in Vers 35 das Imperfekt (יוּסַר). Der Sinn ist derselbe. Das Perfekt kann auf die Vorschrift in Kapitel 3 zurückblicken, das Imperfekt die Regel nennen.
-- **„Zum wohlgefälligen Duft“** (le-reach nichoach, לְרֵיחַ נִיחֹחַ): Die Formel aus 1,9 steht in diesem Kapitel nur hier. Luzzatto: Die Opfer kommen wegen einer Sünde, und doch nimmt Gott sie gern an. Das steht gerade beim einfachen Menschen, damit niemand meint, es liege am hohen Rang.
 
 Schlagworte: Zeitformen · Opfer
 

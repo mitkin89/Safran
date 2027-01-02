@@ -18,7 +18,6 @@
 **Für Fortgeschrittene**
 
 - **„Den Israeliten“, wozu gehört das?** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Die meisten verbinden es mit den Häuptern: „Häupter der Stämme der Israeliten“. Ibn Esra hört einen Auftrag: Sie sollen es *den Israeliten* weitersagen.
-- **Warum fehlt „Gott redete zu Mosche“?** Raschbam wurde das auf einer Reise gefragt. Er findet den Anschluss in 29,39: Dort ist von „euren Gelübden“ die Rede, und Mosche erklärt nun das Gesetz dazu.
 
 ## Numeri 30,3
 

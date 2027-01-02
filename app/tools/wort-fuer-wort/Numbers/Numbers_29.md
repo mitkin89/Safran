@@ -6,7 +6,7 @@
 
 **Für Fortgeschrittene**
 
-- **Eigenes Gebot oder Begleitung der Opfer?** Nach 10,10 bläst man an allen Festen über den Opfern. Ibn Esra wendet ein: Ginge es nur darum, müsste das Blasen auch bei den anderen Festen stehen. Außerdem heißt es in 10,10 anders, nämlich *taka*, „stoßen“, nicht *terua*. Also ist das Blasen hier ein Gebot für sich.
+- **Zwei Wörter für das Blasen:** In 10,10 heißt es anders, nämlich *taka*, „stoßen“, nicht *terua*.
 - **Übersetzungen:** „Tag erschütternden Tones“: Hirsch. „Geschmetters Tag“: Buber-Rosenzweig. An ein Horn denkt die NJPS. Der Vers nennt kein Instrument.
 
 Schlagworte: Feste · Wortbedeutung
@@ -19,7 +19,7 @@ Schlagworte: Feste · Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **Zufall oder Absicht?** Der Jerusalemer Talmud, den der Netziv anführt, hört das Wort als Zusage: An diesem Tag ist es, als würdet ihr neu *gemacht*. Grammatisch heißt „ein Opfer machen“ einfach „zubereiten“.
+- **„Ein Opfer machen“:** Grammatisch heißt das einfach „zubereiten“.
 
 Schlagworte: Wortwahl
 
@@ -70,10 +70,6 @@ Schlagworte: Feste · Wortwahl
 
 - **„Ein Stier“** (par echad, פַּר … אֶחָד): Nur *ein* Stier wie am ersten des Monats (Vers 2). Am Neumond, an Mazzot und am Wochenfest waren es zwei.
 
-**Für Fortgeschrittene**
-
-- **Nicht der Stier des Hohepriesters:** Ibn Esra unterscheidet. In Levitikus 16 bringt Aharon einen Stier für sich selbst. Dieser hier gehört der ganzen Gemeinschaft, ebenso der Widder.
-
 ## Numeri 29,9
 
 **Für Anfänger**
@@ -94,7 +90,6 @@ Schlagworte: Feste · Wortwahl
 
 **Für Fortgeschrittene**
 
-- **Zwei Böcke an einem Tag:** „Außer“ (millewad, מִלְּבַד) trennt sie. Der eine ist das Sündopfer des Festes und wird außen dargebracht. Der andere ist nach Raschi und Ibn Esra der Bock aus Levitikus 16, dessen Blut in das Innere kommt.
 - **„Und ihre Trankopfer“** (we-niskehem, וְנִסְכֵּיהֶם): Wessen? Nach den Akzenten gehört das Wort noch zu „außer“, also zum täglichen Opfer. Raschi löst es davon: Es ist ein Gebot und meint die Festopfer, „bringt diese *und ihre Trankopfer*“. Luzzatto gibt ihm in der Sache recht, obwohl die Akzente anders gliedern.
 
 Schlagworte: Satzbau · Fürwörter
@@ -255,11 +250,7 @@ Schlagworte: Auslegung
 
 **Für Anfänger**
 
-- **„Sieben“** (schiw'a, שִׁבְעָה): Am siebten Tag sieben Stiere. Alle sieben Tage zusammen ergeben siebzig, die Lämmer achtundneunzig. Alle diese Zahlen lassen sich durch sieben teilen.
-
-**Für Fortgeschrittene**
-
-- **Warum siebzig?** Raschi bezieht die Stiere auf die siebzig Völker und die Lämmer auf Jisrael (zu Vers 18).
+- **„Sieben“** (schiw'a, שִׁבְעָה): Am siebten Tag sieben Stiere.
 
 Schlagworte: Zahlen
 
@@ -297,7 +288,7 @@ Schlagworte: Feste · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Einen Stier, einen Widder“** (par echad ajil echad, פַּר אֶחָד אַיִל אֶחָד): Nach sieben Tagen mit vielen Stieren plötzlich nur einer. Raschi erzählt dazu von Kindern, die aufbrechen wollen, und dem Vater, der sagt: Bleibt noch einen Tag, der Abschied fällt mir schwer.
+- **„Einen Stier, einen Widder“** (par echad ajil echad, פַּר אֶחָד אַיִל אֶחָד): Nach sieben Tagen mit vielen Stieren plötzlich nur einer.
 
 ## Numeri 29,37
 

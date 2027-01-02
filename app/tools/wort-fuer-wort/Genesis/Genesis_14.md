@@ -11,7 +11,7 @@
 - **„König von *Gojim*“** (גּוֹיִם): Das kann „Völker“ heißen oder ein Name sein. HALOT nennt es unsicher und denkt eher an einen Ortsnamen. Auch Raschi zur Stelle sagt: Es ist ein Ort. Er heiße so, weil sich dort Menschen aus vielen Völkern sammelten.
 - **Übersetzungen:** Ein Name: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Völker“ (ἐθνῶν): Targum Onkelos, Septuaginta. „Pamphylien“ (Παμφυλίας), eine Landschaft in Kleinasien: der Grieche Symmachus. Auch in diesem Namen steckt „Völker“ (P. R. Berger bei Wenham).
 - **„In den Tagen von“ oder nur „als“?** Hamilton und Speiser vermuten hinter den Worten ein akkadisches „als“. Alter lehnt das ab: Dann ginge verloren, dass hier ein Geschichtsbericht beginnt.
-- **Wer sind die Könige?** Den Namen *Tidal* (תִדְעָל) vergleicht HALOT mit dem hethitischen Königsnamen Tudchalija. *Amrafel* setzte man früher mit Hammurabi von Babylon gleich. Zu einer anderen Form von *Tidal* siehe unten.
+- **Ein hethitischer Name?** Den Namen *Tidal* (תִדְעָל) vergleicht HALOT mit dem hethitischen Königsnamen Tudchalija. Zu einer anderen Form von *Tidal* siehe unten.
 - **Ein Wort oder zwei?** Der samaritanische Text schreibt „Kedor Laomer“ getrennt. Die Masora verlangt *ein* Wort, das nicht auf zwei Zeilen verteilt werden darf (Codex Parma 3289).
 
 **Für Profis**
@@ -216,7 +216,7 @@ Schlagworte: Artikel · Namen
 
 - **„Er ließ ausrücken“** (wajarek, וַיָּרֶק): Wörtlich „er leerte aus“. Das Verb steht auch für das Ziehen des Schwerts. Alter erwägt ein Bild: Awram „zieht“ seine Krieger wie ein Schwert aus der Scheide. Zu einer anderen Lesart siehe unten.
 - **Übersetzungen:** „Bewaffnen“: Targum Onkelos, Raschi zur Stelle. „Hinausführen“: Hirsch. „Mustern, aufbieten“: HALOT, Alter, Wenham.
-- **318 Mann:** Die Zahl beginnt mit dem Kleinen: „achtzehn und dreihundert“. Der Name Elieser (15,2) hat denselben Zahlenwert. Raschi zur Stelle führt dazu aus dem Talmud an (Nedarim 32a): Elieser war allein dabei.
+- **318 Mann:** Die Zahl beginnt mit dem Kleinen: „achtzehn und dreihundert“.
 - **„Bis Dan“** (דָּן): Nach Richter 18,29 bekam die Stadt diesen Namen erst später.
 - **Wer sind diese Männer?** *Geübte*: Wenham, die NIV. Von Awram *Erzogene*: Hirsch. „Gefolgsleute“: HALOT, Alter, Hamilton. HALOT vergleicht ein ähnliches Wort in einem alten Brief aus Taanach in Kenaan. Hamilton hält es für ägyptisch.
 

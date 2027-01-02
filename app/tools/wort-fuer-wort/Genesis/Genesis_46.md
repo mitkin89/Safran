@@ -86,10 +86,6 @@ Schlagworte: Gegensatz
 
 - **„Dies sind die Namen“** (we-elle schemot, וְאֵלֶּה שְׁמוֹת): So beginnt eine Liste. Mit denselben Worten fängt das Buch Exodus an.
 
-**Für Fortgeschrittene**
-
-- **Ordnung der Liste:** Sie geht nach den Müttern: Lea, Silpa, Rachel, Bilha. Nach jeder Gruppe steht eine Summe.
-
 Schlagworte: Namen · Listen
 
 ## Genesis 46,9
@@ -151,13 +147,6 @@ Schlagworte: Textvarianten
 
 - **„Alle Seelen“** (kol nefesch, כָּל־נֶפֶשׁ): *Nefesch* heißt hier „Person“. Das Wort bleibt in der Einzahl.
 
-**Für Fortgeschrittene**
-
-- **Die Summe 33:** Die Verse 9 bis 14 nennen mit Er und Onan genau 33 Namen, ohne Dina. Lässt man die beiden Toten weg und zählt Dina mit, sind es 32.
-  - *Jochewed* ergänzt Raschi zur Stelle: Lewis Tochter, geboren beim Einzug nach Ägypten.
-  - *Jaakow* zählen Ibn Esra, Luzzatto und Daʿat Mikra mit. Sarna wendet ein: Der Satz spricht von *Leas* Kindern.
-  - **Davon hängt ab, wen die Zahl meint: alle Genannten oder nur die, die wirklich ankamen.**
-
 Schlagworte: Zahlen
 
 ## Genesis 46,16
@@ -192,7 +181,7 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Es wurde geboren“** (wajiwaled, וַיִּוָּלֵד): In dem Wort steckt „gebären“ (ילד). Menasche und Efrajim sind schon in Ägypten geboren.
+- **„Es wurde geboren“** (wajiwaled, וַיִּוָּלֵד): In dem Wort steckt „gebären“ (ילד).
 
 **Für Fortgeschrittene**
 

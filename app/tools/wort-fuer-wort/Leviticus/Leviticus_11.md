@@ -16,7 +16,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Getier“ und „Vieh“** (chaja, הַחַיָּה; behema, הַבְּהֵמָה): Oft sind es Gegensätze: *chaja* das wilde, *behema* das zahme Tier. Hier ist *chaja* der weite Begriff für alle Tiere, und die *behema* gehört dazu (Raschi): „das Getier … *von* allem Vieh“. In Vers 27 wird *chaja* wieder enger, dort sind es Tiere mit Pfoten.
-- **Übersetzungen:** Hirsch hört das *Leben* heraus („wenn es lebenskräftig ist“). Dahinter steht wohl die Auslegung der Weisen: Auch ein erlaubtes Tier ist mit einem tödlichen Schaden verboten. Hoffmann („das Gethier“) und die NJPS („Geschöpfe“) übersetzen einen Sammelnamen.
+- **Übersetzungen:** Hirsch hört das *Leben* heraus („wenn es lebenskräftig ist“). Hoffmann („das Gethier“) und die NJPS („Geschöpfe“) übersetzen einen Sammelnamen.
 
 Schlagworte: Wortfeld · Übersetzungsfrage
 
@@ -55,7 +55,6 @@ Schlagworte: Übersetzungsfrage · Gleiche Wurzel · Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Zwar* …, aber“** (ki, כִּי): Nur die zweite Hälfte begründet das Verbot: Es kaut zwar wieder, aber den Huf hat es nicht. Darum steht „Huf“ (u-farsa, וּפַרְסָה) betont voran.
-- **Hat das Kamel keinen Huf?** (enennu mafris, אֵינֶנּוּ מַפְרִיס) Sein Fuß hat vorn zwei Zehen, ruht aber auf einem weichen Ballen. Raschi beschreibt ihn zu Vers 26: oben gespalten, unten verbunden.
 
 **Für Profis**
 
@@ -75,7 +74,6 @@ Schlagworte: Satzbau · Artikel · Textvarianten
 **Für Fortgeschrittene**
 
 - **Klippdachs oder Kaninchen?** (ha-schafan, הַשָּׁפָן) *Klippdachs*: Hoffmann, Buber-Rosenzweig, NJPS. Dafür sprechen die Felsen. *Kaninchen*: Hirsch, Luzzatto. Er hört im Namen „verbergen“ (צפן): das Tier, das sich in Felsspalten versteckt. HALOT leitet den Namen von keinem Verb ab.
-- **„Es kaut wieder“?** HALOT vermerkt, dass der Klippschliefer kein Wiederkäuer ist. Hoffmann und Milgrom erklären: Die Tora nennt, was man *sieht*, nämlich die mahlenden Kiefer.
 
 Schlagworte: Tiernamen · Übersetzungsfrage
 
@@ -92,10 +90,6 @@ Schlagworte: Tiernamen · Übersetzungsfrage
 Schlagworte: Zeitformen · Tiernamen
 
 ## Levitikus 11,7
-
-**Für Anfänger**
-
-- **„Das Schwein“** (ha-chasir, הַחֲזִיר): Nun ist es umgekehrt. Erst kommt der gespaltene Huf, dann das fehlende Wiederkäuen.
 
 **Für Fortgeschrittene**
 
@@ -149,7 +143,6 @@ Schlagworte: Wortfeld · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Wozu die Wiederholung?** Ibn Esra liest den Vers als Erklärung des Wortes. Vers 10 sagt: „ein Abscheu sind sie“. Vers 11 sagt, was das bedeutet: Von ihrem Fleisch sollt ihr nicht essen.
-- **„Ihr Aas sollt ihr verabscheuen“** (et nivlatam, אֶת־נִבְלָתָם): Bei den Landtieren hieß es „nicht berühren“, hier nur „verabscheuen“. Luzzatto hört im einfachen Wortsinn trotzdem, dass auch tote unreine Fische unrein machen. Er sagt aber selbst, dass die Halacha es nicht so lehrt.
 
 ## Levitikus 11,12
 
@@ -440,7 +433,6 @@ Schlagworte: Tiernamen · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Diese sind die Unreinen“** (elle ha-teme'im, אֵלֶּה הַטְּמֵאִים): „Unrein“ hat hier den Artikel. Ibn Esra hört: diese und keine anderen. Nur *diese* Kleintiere machen nach ihrem Tod unrein.
-- **Warum „wenn sie tot sind“?** Lebende Tiere verunreinigen niemanden. Hoffmann und Milgrom geben eine Erklärung von Wessely weiter: Diese Tiere sind so widerwärtig, dass man sonst auch die lebenden für unrein halten könnte.
 
 ## Levitikus 11,32
 
@@ -466,7 +458,7 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Und *es selbst* sollt ihr zerbrechen“** (we-oto tischboru, וְאֹתוֹ תִשְׁבֹּרוּ): „Es“ steht betont vor dem Verb und unterscheidet das Gefäß von seinem Inhalt. Raschi hört darin, dass für Ton das Tauchbad nicht hilft.
+- **„Und *es selbst* sollt ihr zerbrechen“** (we-oto tischboru, וְאֹתוֹ תִשְׁבֹּרוּ): „Es“ steht betont vor dem Verb und unterscheidet das Gefäß von seinem Inhalt.
 - **„Von ihnen“ als Subjekt** (me-hem, מֵהֶם): Es fehlt „eines“. Ibn Esra vergleicht Richter 12,7: Jiftach wird „in *den Städten* Gileads“ begraben, gemeint ist in einer davon.
 
 Schlagworte: Satzbau
@@ -479,8 +471,7 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **Wovon wird die Speise unrein?** Der Vers nennt die Quelle nicht. Raschi schließt ihn an Vers 33 an: Es ist die Speise *in dem Tongefäß*, in das ein totes Tier fiel.
-- **„Auf die Wasser kommt“** (ascher jawo alaw majim, אֲשֶׁר יָבוֹא עָלָיו מַיִם): Eine Bedingung, keine Ursache. Trockene Speise nimmt Unreinheit nicht an. Erst Wasser macht sie dafür empfänglich. Die Weisen nennen das *hechscher*, „tauglich machen“. Raschbam erklärt es aus dem Alltag: Mit dem Wasser beginnt die Zubereitung, erst dann ist es wirklich „Speise“.
+- **„Auf die Wasser kommt“** (ascher jawo alaw majim, אֲשֶׁר יָבוֹא עָלָיו מַיִם): Eine Bedingung, keine Ursache. Trockene Speise nimmt Unreinheit nicht an. Erst Wasser macht sie dafür empfänglich. Die Weisen nennen das *hechscher*, „tauglich machen“.
 - **„In jedem Gefäß“** (be-chol keli, בְּכָל־כְּלִי): *Getrunken* in jedem Gefäß: Buber-Rosenzweig. *Unrein* in jedem Gefäß: Hirsch, Hoffmann, NJPS. Beides ist möglich.
 
 Schlagworte: Satzbau · Übersetzungsfrage
@@ -529,7 +520,6 @@ Schlagworte: Satzbau · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Saatsame“** (sera serua, זֶרַע זֵרוּעַ): *Serua* kommt nur noch in Jesaja 61,11 vor, dort in der Mehrzahl: „was gesät ist“. Raschi und Raschbam verweisen auf die „Gemüse“ in Daniel 1,12. Ibn Esra erwägt auch „gesäter Same“.
-- **Liegt der Same schon im Boden?** Raschbam und Luzzatto verstehen den Vers so: Was mit dem Erdboden verbunden ist, wird nicht unrein. Raschi denkt eher an trockene Körner, auf die noch kein Wasser kam.
 
 Schlagworte: Seltenes Wort · Gleiche Wurzel
 

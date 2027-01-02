@@ -351,7 +351,6 @@ Schlagworte: Schreibung
 **Für Fortgeschrittene**
 
 - **„Nachdem der EWIGE geschlagen hatte“** (achare hakkot, אַחֲרֵי הַכּוֹת): Der Schlagende ist nun der EWIGE, obwohl der Stab in Vers 20 von Menschenhand geführt wurde.
-- **Vierzehnmal „Nil“:** Von Vers 14 bis 25 steht *je'or* vierzehnmal, also zweimal sieben. Das hat Cassuto beobachtet.
 - **Übersetzungen:** Ein eigener Satz: Hirsch, Buber-Rosenzweig, Alter. Mit Vers 26 verbunden, „*als* sieben Tage vergangen waren …, sprach der EWIGE“: NJPS, wohl auch Propp. **Davon hängt ab, ob das Blut sieben Tage blieb oder ob nach sieben Tagen die nächste Plage kam.**
 
 ## Exodus 7,26

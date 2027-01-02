@@ -42,10 +42,6 @@
 
 ## Deuteronomium 14,5
 
-**Für Anfänger**
-
-- **„Hirsch und Gazelle“** (ajjal u-zewi, אַיָּל וּצְבִי): Bekannt aus 12,15. Mit ihnen beginnen sieben Wildtiere. In Levitikus 11 fehlt diese Liste.
-
 **Für Fortgeschrittene**
 
 - **Fünf unsichere Namen:** *Akko* (אַקּוֹ), *dischon* (דִישֹׁן) und *semer* (זָמֶר) stehen nur hier, *jachmur* (יַחְמוּר) und *te'o* (תְאוֹ) noch je einmal. Ibn Esra gibt zu: Nur die beiden ersten Tiere sind bekannt, für die übrigen braucht man Überlieferung. *Akko* gilt seit Targum Onkelos meist als Steinbock. HALOT denkt an die Wildziege.
@@ -273,4 +269,5 @@
 
 **Für Fortgeschrittene**
 
-- **„Damit er dich segnet“** (lema'an jewarechecha, לְמַעַן יְבָרֶכְךָ): In Vers 24 war der Segen der *Anlass*: zu viel Ernte. Hier ist er das *Ziel*. Tigay sieht solche Zusagen vor allem dort, wo Helfen etwas kostet.
+- **„Damit er dich segnet“** (lema'an jewarechecha, לְמַעַן יְבָרֶכְךָ): In Vers 24 war der Segen der *Anlass*: zu viel Ernte. Hier ist er das *Ziel*.
+

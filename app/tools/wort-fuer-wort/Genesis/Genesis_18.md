@@ -51,7 +51,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Anrede
 
 **Für Anfänger**
 
-- **„Ein wenig Wasser“** (me'at majim, מְעַט מַיִם): Wörtlich „ein Weniges *von* Wasser“. Awraham macht sein Angebot klein, wie beim „Bissen Brot“ in Vers 5.
+- **„Ein wenig Wasser“** (me'at majim, מְעַט מַיִם): Wörtlich „ein Weniges *von* Wasser“.
 - **„Lehnt euch an“** (wehischa'anu, וְהִשָּׁעֲנוּ): „Sich stützen“. Gemeint ist das Lagern im Schatten.
 
 **Für Fortgeschrittene**
@@ -337,7 +337,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Gerechter“ und „Frevler“** (zaddik, raschah, צַדִּיק, רָשָׁע): Das Gegensatzpaar dieses Gesprächs. „Gerechter“ steht in den Versen 23 bis 28 siebenmal.
+- **„Gerechter“ und „Frevler“** (zaddik, raschah, צַדִּיק, רָשָׁע): Das Gegensatzpaar dieses Gesprächs.
 
 **Für Fortgeschrittene**
 
@@ -358,7 +358,6 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Vergeben“ oder „verschonen“?** „*Vergeben*“: Hirsch, die NJPS. „*Verschonen*“: Alter, Wenham, Hamilton. In Vers 26 sagt auch Alter „vergeben“.
-- **Was er verlangt:** Er bittet nicht, die Gerechten herauszuholen. Der *ganze Ort* soll ihretwegen verschont werden.
 
 ## Genesis 18,25
 

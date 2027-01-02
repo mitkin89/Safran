@@ -113,7 +113,7 @@ Schlagworte: Plural · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Er nannte“ oder „man nannte“** (wajikra, וַיִּקְרָא): Wer den Namen gibt, steht nicht da. „*Man*“: Joüon (S. 544), Buber-Rosenzweig, Alter. „*Er*“, also Jaakow: Hirsch. Die Septuaginta setzt den Namen Jaakow ein.
-- **Riwkas Tod** wird in der Tora nicht erzählt. Raschi zur Stelle bringt einen Midrasch, der ihn hier angedeutet findet: *Allon* klinge wie das griechische Wort für „ein anderer“ (ἄλλον). Jaakow habe hier also von einem *anderen* Trauerfall erfahren, dem Tod seiner Mutter.
+- **Ein griechischer Anklang?** Raschi zur Stelle bringt einen Midrasch: *Allon* klinge wie das griechische Wort für „ein anderer“ (ἄλλον).
 
 Schlagworte: Namen · Seltene Wörter · Raschi
 
@@ -137,7 +137,6 @@ Schlagworte: Namen · Seltene Wörter · Raschi
 
 **Für Fortgeschrittene**
 
-- **Kein Verbot des alten Namens:** Bei Awraham (17,5) steht fast derselbe Satz, und „Awram“ verschwindet danach aus der Erzählung. „Jaakow“ bleibt, schon in Vers 14.
 - **Vergleich mit 32,29:** Dort hieß es *je'amer*, „gesagt werden“, und der Name wurde erklärt. Hier fehlt eine Erklärung.
 
 Schlagworte: Namen
@@ -188,7 +187,7 @@ Schlagworte: Raschi
 
 **Für Fortgeschrittene**
 
-- **Verglichen mit 28,18:** Dort stellte Jaakow auch einen Stein auf und goss Öl darauf. Neu ist das Trankopfer. *Nesech* steht hier zum ersten Mal in der Tora.
+- **„Trankopfer“:** *Nesech* steht hier zum ersten Mal in der Tora.
 
 ## Genesis 35,15
 
@@ -292,7 +291,6 @@ Schlagworte: Namen · Schreibung
 
 **Für Fortgeschrittene**
 
-- **„Und Jisrael hörte es“:** Mehr steht nicht da. Eine Antwort folgt erst in 49,4. Die Septuaginta füllt das Schweigen (siehe unten).
 - **Ein Absatz mitten im Vers:** Nach „Jisrael hörte es“ lässt die Tora eine Lücke, dann beginnt die Liste der Söhne. Für den Satz gibt es zwei Reihen von Akzenten. Die eine verbindet ihn mit Vers 23, damit die öffentliche Lesung schnell über die unangenehme Nachricht hinweggeht (Gesenius § 15p).
 
 **Für Profis**
@@ -368,5 +366,4 @@ Schlagworte: Namen
 
 - **„Satt an Tagen“** (sewa jamim, שְׂבַע יָמִים): Der Ausdruck heißt „lebenssatt“. In 25,8 stand nur „satt“.
 - **„Esaw und Jaakow, seine Söhne“:** Der Ältere steht zuerst. In 25,9 war es umgekehrt: Jizchak vor Jischmael. Zum Begräbnis kommen beide Brüder noch einmal zusammen.
-- **Reihenfolge der Erzählung:** Nach den Altersangaben lebte Jizchak noch, als Josef verkauft wurde. Der Text schließt sein Leben ab, bevor er Josefs Geschichte beginnt.
 

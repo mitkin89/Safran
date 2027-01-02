@@ -75,10 +75,6 @@
 
 ## Numeri 4,8
 
-**Für Anfänger**
-
-- **„Ein Gewand von karmesinroter Wolle“** (beged tola'at schani, בֶּגֶד תּוֹלַעַת שָׁנִי): Nur der Tisch bekommt ein zweites Tuch. Mit dem Leder hat er drei Hüllen, so viele wie die Lade.
-
 **Für Fortgeschrittene**
 
 - **„Über *sie*“ und „*ihn*“** (alehem, עֲלֵיהֶם; oto, אֹתוֹ): Die Mehrzahl meint Geräte und Brot auf dem Tisch. Die Einzahl meint den Tisch selbst.
@@ -131,7 +127,6 @@
 **Für Fortgeschrittene**
 
 - **Piel des Wegnehmens** (we-dischenu, וְדִשְּׁנוּ): So nur noch in Exodus 27,3 (HALOT).
-- **Und das Feuer?** Raschi: Es lag unter dem Tuch „wie ein Löwe“, von einem kupfernen Gefäß bedeckt. Der Satz selbst nennt nur zwei Schritte, Asche weg und Tuch darüber. Daran hält sich Rabbi Schimon (Jerusalemer Talmud, nach Daʿat Mikra): Man räumte alles ab.
 
 ## Numeri 4,14
 
@@ -147,7 +142,6 @@
 
 **Für Anfänger**
 
-- **„Und erst danach“** (we-achare chen, וְאַחֲרֵי־כֵן): Die Söhne Kehats dürfen kommen, wenn alles verhüllt ist, nicht früher.
 - **„Und sie sterben“** (wa-metu, וָמֵתוּ): Das Hebräische sagt nur „sie sollen nicht berühren *und* sterben“. Gemeint ist: „sonst sterben sie“.
 
 **Für Fortgeschrittene**
@@ -164,14 +158,13 @@
 **Für Fortgeschrittene**
 
 - **Trägt Elasar die Vorräte selbst?** (pekuddat, פְּקֻדַּת) Ibn Esra führt diese Ansicht an und verwirft sie: Elasar ist der Beauftragte, er verteilt nur. Ramban stützt das mit dem Wortlaut. Bei den Lewiten heißt es „sie tragen“, bei Elasar nicht.
-- **Warum gerade diese vier?** Luzzatto: Öl, Räucherwerk und Mehl nehmen täglich ab. Es musste jemand darauf achten, dass nichts davon für Alltägliches verbraucht wird.
 - **„Die Aufsicht über die ganze Wohnung“** (pekuddat kol ha-mischkan, פְּקֻדַּת כָּל־הַמִּשְׁכָּן): Milgrom liest hier eine zweite, größere Aufgabe über alle Lewiten. Ramban begrenzt sie: Gerschon und Merari unterstehen Itamar (Verse 28 und 33).
 
 ## Numeri 4,17
 
 **Für Anfänger**
 
-- **„Zu Mosche und zu Aharon“** (el Mosche we-el Aharon, אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן): Derselbe Satz wie Vers 1. Ibn Esra erklärt, warum Aharon wieder dabei ist: Er und seine Söhne müssen darauf achten, dass die Söhne Kehats nicht umkommen.
+- **„Zu Mosche und zu Aharon“** (el Mosche we-el Aharon, אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן): Derselbe Satz wie Vers 1.
 
 ## Numeri 4,18
 
@@ -305,13 +298,9 @@
 
 **Für Anfänger**
 
-- **Das Gerüst:** „Bretter“ (karsche, קַרְשֵׁי), „Riegel“ (u-werichaw, וּבְרִיחָיו), „Säulen“ (we-ammudaw, וְעַמּוּדָיו) und „Sockel“ (wa-adanaw, וַאֲדָנָיו). Gerschon trägt die Stoffe, Merari das Holz und Metall, das sie hält.
+- **Das Gerüst:** „Bretter“ (karsche, קַרְשֵׁי), „Riegel“ (u-werichaw, וּבְרִיחָיו), „Säulen“ (we-ammudaw, וְעַמּוּדָיו) und „Sockel“ (wa-adanaw, וַאֲדָנָיו).
 
 ## Numeri 4,32
-
-**Für Anfänger**
-
-- **„Mit Namen“** (u-we-schemot, וּבְשֵׁמֹת): Das steht nur bei Merari. Zu seiner Last gehören viele kleine Teile, Pflöcke und Seile. Da geht leicht etwas verloren.
 
 **Für Fortgeschrittene**
 
@@ -334,13 +323,9 @@
 
 **Für Anfänger**
 
-- **„Zum Dienst“** (la-awoda, לַעֲבֹדָה): Aus dem Auftrag in Vers 3 wird der Bericht. „Von dreißig Jahren an“ steht im Kapitel siebenmal: bei jedem Auftrag, bei jedem Ergebnis und in der Summe.
+- **„Zum Dienst“** (la-awoda, לַעֲבֹדָה): Aus dem Auftrag in Vers 3 wird der Bericht.
 
 ## Numeri 4,36
-
-**Für Anfänger**
-
-- **„Ihre Gemusterten“** (fekudehem, פְקֻדֵיהֶם): 2750 Männer. Alle männlichen Kehatiter zusammen waren 8600 (3,28). Dienst tut also nicht einmal jeder dritte.
 
 **Für Fortgeschrittene**
 
@@ -368,7 +353,7 @@
 
 **Für Anfänger**
 
-- **„Nach ihrem Vaterhaus“** (le-wet awotam, לְבֵית אֲבֹתָם): Diese Worte fehlen bei den Summen für Kehat (Vers 36) und Merari (Vers 44). Gerschon stellt 2630 Männer.
+- **„Nach ihrem Vaterhaus“** (le-wet awotam, לְבֵית אֲבֹתָם): Diese Worte fehlen bei den Summen für Kehat (Vers 36) und Merari (Vers 44).
 
 ## Numeri 4,41
 

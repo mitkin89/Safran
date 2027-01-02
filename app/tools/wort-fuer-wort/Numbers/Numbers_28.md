@@ -1,9 +1,5 @@
 ## Numeri 28,1
 
-**Für Anfänger**
-
-- **„Der EWIGE redete zu Mosche“** (wajedabber, וַיְדַבֵּר): Mit dieser Zeile beginnt ein neuer Teil. Die Kapitel 28 und 29 gehen das Jahr durch: jeder Tag, Schabbat, Neumond und dann die Feste.
-
 **Für Fortgeschrittene**
 
 - **Warum gerade hier?** Ibn Esra: Mosche wird nicht in das Land mitkommen. Darum soll er vorher sagen, welche Opfer dort Pflicht sind.
@@ -149,7 +145,6 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Für den EWIGEN“** (la-adonaj, לַיהוָה): Das steht nur bei diesem Bock, bei keinem anderen der beiden Kapitel. Raschi: Er sühnt für Verfehlungen, die niemand bemerkt hat und die nur Gott kennt. Ibn Esra vergleicht den Bock „für den EWIGEN“ in Levitikus 16.
 - **„Und sein Trankopfer“** (we-nisko, וְנִסְכּוֹ): Wessen? Raschi: nicht das des Bocks, denn zum Sündopfer gehört kein Wein. Das „sein“ geht auf das tägliche Opfer, das unmittelbar davor steht.
 
 Schlagworte: Fürwörter
@@ -255,7 +250,6 @@ Schlagworte: Feste · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Wo bleibt „fehlerlos“?** Bei den anderen Festen steht das Wort sofort bei den Tieren. Hier folgt es erst in Vers 31. Septuaginta (ἀμώμους) und samaritanischer Text tragen es schon hier ein.
-- **Dasselbe Opfer wie in Levitikus 23,18?** Die Tiere sind nicht dieselben: dort ein Stier und zwei Widder, hier zwei Stiere und ein Widder. Ibn Esra und Ramban folgern mit den Weisen: Es sind zwei Opfer, eines zu den Broten und eines zum Tag.
 
 ## Numeri 28,28
 
@@ -277,7 +271,7 @@ Schlagworte: Feste · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Ein Lob?** Der Jerusalemer Talmud, den Daʿat Mikra und der Netziv anführen, hört die Lücke so: Weil ihr die Tora angenommen habt, gilt es, als hättet ihr nie gesündigt. Die Septuaginta ergänzt „zum Sündopfer“ (περὶ ἁμαρτίας), ebenso der samaritanische Text.
+- **Lücke:** Die Septuaginta ergänzt „zum Sündopfer“ (περὶ ἁμαρτίας), ebenso der samaritanische Text.
 
 ## Numeri 28,31
 

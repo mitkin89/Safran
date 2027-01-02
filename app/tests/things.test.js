@@ -68,3 +68,13 @@ test('Mischna/Tosefta: Kategorien nach Tanach (SDBH), Löw und Krauss', () => {
   assert(P.ch[2].some(([, , h]) => P.heads[h] === 'מנורה'), 'Kelim 2: Leuchter');
   assert(!W['כוס'].l, 'Glossenregister ist kein Pflanzenregister');
 });
+test('Berichtigte Kategorien: Körperteile, einzelne Wörter, keine Angabe aus wenigen Stellen', async () => {
+  require('../domains/lexicon.js'); const top = async id => (await TH.categoriesOf(id)).map(c => c.top + (c.fine ? ' › ' + c.fine : '')).join(' / ');
+  for (const id of ['3820 a', '3027', '639', '3709']) assert.equal(await top(id), 'Körper', id);
+  assert.equal(await top('3196'), 'Nahrung › Wein'); assert.equal(await top('3685'), 'Land und Natur › Weltall'); assert.equal(await top('120'), 'Wesen › Menschen');
+  for (const id of ['3117', '7307', '5315', '4941']) assert.equal(await top(id), '', id);
+  const hits = await TH.search('001001002'); assert(hits.some(h => h.key === '3820 a') && hits.some(h => h.key === '3027'));
+  assert(hits.every(h => h.code === '001001002') && !hits.some(h => ['120', '929', '5315'].includes(h.key)));
+  assert(!(await TH.search('001001002003')).some(h => h.key === '3820 a'));
+  assert.equal(TH.rabbinicMain({ s: [['001001002003', 601]], sp: { [TH.pointing('לֵב')]: [['001001002003', 601]] } }, 'לֵב').code, '001001002');
+});
