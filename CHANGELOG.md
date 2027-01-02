@@ -3,6 +3,7 @@
 ### Unreleased
 
 - **“Tummim” on Joshua, all 24 chapters (658 verses, in German):** grammar and words, after the modern grammars, HALOT and the linguistic notes of Daʿat Mikra.
+- **Word card, subject categories corrected:** parts of the body (heart, hand, nose …) stand under “Body” instead of “People”, and about 25 single words have a fitting category (Orion, wine, leaven, tin …). A category that fits fewer than half of a word’s occurrences is no longer shown (“day” under “Scrolls”).
 - **Pictures for “Urim” on Jeremiah (German):** 55 free pictures in 37 chapters, e.g. the clay seal impression of Gemariah son of Shaphan, the seal of Jaazaniah from Mizpah, arrowheads from besieged Jerusalem, the window balustrade of Ramat Rahel and the places the book names
 - **Urim on Ezekiel (German):** all 48 chapters, every verse, with an introduction to the book and to the Temple of chapters 40–48; after Moshe Greenberg, Stephen Cook, Daʿat Mikra, Nathaniel Helfgot, Olam ha-Tanakh and Robert Alter, with tags.
 - **List of proper names:** now ordered by kind – people, towns, lands, mountains, waters, peoples and tribes, names of God, foreign gods, months and others – as sections to unfold and as buttons. A name can stand in several (Edom: person, land and people).
