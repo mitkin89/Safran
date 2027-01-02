@@ -9,6 +9,15 @@
 - **„Bis sie hinübergezogen waren“** (ovram, עָבְרָם): Ein Infinitiv mit Endung, „bis zu ihrem Hinüberziehen“. Der erste Vokal ist ein kurzes *o*. Geschrieben steht „bis *wir* …“, *ovrenu* (עברנו). Nach Daʿat Mikra sprechen so die Augenzeugen. Das gelesene „sie“ passt für spätere Leser. In 4,23 stehen „euer“ und „unser Hinüberziehen“ in einem Vers.
 - **Nebensatz, dann Hauptsatz:** „Als sie hörten“ zieht sich über zwei Gruppen von Königen hin. Erst „da schmolz“ (wajimmas, וַיִּמַּס) bringt den Hauptsatz. Das Herz steht in der Einzahl, obwohl es viele Könige sind: jedem das seine.
 
+**Für Profis**
+
+- **Wir oder sie?**
+  - *Lesarten:* Geschrieben ist „bis *wir* hinüberzogen“, gelesen „bis *sie* hinüberzogen“. Die Septuaginta stützt „sie“.
+  - *Wie kam es dazu?* עברנו und עברם: Das Mem am Wortende sieht wie Nun und Waw nebeneinander aus.
+  - *Urteil:* „Sie“ passt zum Zusammenhang. Das „wir“ ist aber reizvoll: Der Erzähler stünde dann selbst am Ufer.
+
+Schlagworte: Textvarianten
+
 ## Josua 5,2
 
 **Für Anfänger**
@@ -20,7 +29,14 @@
 - **Zwei Befehle, eine Handlung** (schuw mol, שׁוּב מֹל): Das erste Verb gibt nur an, *wie* das zweite geschieht. Es steht ohne „und“ davor. Mit *schenit*, „zum zweiten Mal“ (שֵׁנִית), ist die Wiederholung doppelt ausgedrückt. Radak, den Daʿat Mikra anführt, hört auch darin nur „immer wieder“.
 - **„Beschneide!“** (mol, מֹל): Von *mul* (מוּל) erwartet man ein langes *u* im Befehl, wie bei *schuw* daneben. HALOT stellt die Form deshalb zu einer Nebenwurzel mit doppeltem L (מלל). Als Befehl im Kal steht sie nur hier.
 
-Schlagworte: Auffällige Formen
+**Für Profis**
+
+- **Zum zweiten Mal beschnitten?**
+  - *Lesarten:* Der hebräische Text: „beschneide … *zum zweiten Mal*“. In der Septuaginta fehlt „zum zweiten Mal“. Sie schreibt: „*setze dich* und beschneide“ (καθίσας).
+  - *Wie kam es dazu?* שוב ist „wieder“. Mit anderen Vokalen heißt es „setz dich“. Zweimal kann man niemanden beschneiden, und das beschäftigte schon die Alten.
+  - *Urteil:* Viele halten „zum zweiten Mal“ für einen Zusatz, der aus *schuw* herausgelesen wurde. Gemeint ist im hebräischen Text das Volk: Es wird zum zweiten Mal beschnitten, nicht der einzelne Mann.
+
+Schlagworte: Auffällige Formen · Textvarianten
 
 ## Josua 5,3
 
@@ -44,7 +60,14 @@ Schlagworte: Auffällige Formen
 - **„Der Grund, *dass* er beschnitt“** (ascher, אֲשֶׁר): Nach *ascher* fehlt ein „wegen dessen“. Das Hebräische lässt es nach einem Wort wie „Grund“ weg (Joüon S. 562).
 - **Ein Satz mit drei Anläufen:** „Das ganze Volk“, „die Männlichen“, „alle Krieger“. Jedes Glied grenzt das vorige ein, und erst dann kommt „sie starben“ (metu, מֵתוּ). Was vorn steht, bestimmt, für wen die Aussage gilt (Merwe S. 503).
 
-Schlagworte: Wortstellung
+**Für Profis**
+
+- **Waren alle, die auszogen, beschnitten?**
+  - *Lesarten:* Nach dem hebräischen Text waren beim Auszug alle beschnitten, nur die in der Wüste Geborenen nicht (Vers 5). Die Septuaginta erzählt es anders: Auch unter den Ausgezogenen gab es Unbeschnittene.
+  - *Wie kam es dazu?* Die griechische Fassung erklärt, warum eine so große Beschneidung nötig war. Die hebräische wahrt die Ehre der Generation, die das erste Pessach feierte. Dazu musste man nach Exodus 12,48 beschnitten sein.
+  - *Urteil:* Zwei Auslegungen, die beide in den Text geschrieben wurden. Dozeman sieht in dem Abschnitt die Stelle des Buches, an der am meisten weitergeschrieben wurde.
+
+Schlagworte: Wortstellung · Textvarianten
 
 ## Josua 5,5
 
@@ -71,7 +94,14 @@ Schlagworte: Einzahl und Mehrzahl
 - **Dreimal *ascher***: Beim ersten sind die Krieger das Subjekt, „die nicht hörten“. Beim zweiten nimmt „ihnen“ (lahem, לָהֶם) sie als Empfänger auf. Beim dritten ist das Land gemeint, und das aufnehmende „es“ bleibt weg.
 - **„*Uns* zu geben“** (latet lanu, לָתֶת לָנוּ): Mitten im Satz über die Väter steht die erste Person. Daʿat Mikra bezieht sie auf die, die jetzt im Land angekommen sind.
 
-Schlagworte: Relativsätze
+**Für Profis**
+
+- **Vierzig oder zweiundvierzig Jahre?**
+  - *Lesarten:* „Vierzig Jahre“ hat der hebräische Text, „*zweiundvierzig*“ die Septuaginta. Das Wort „Wüste“ übersetzt sie *und* schreibt es ab: „in der Wüste Madbaritis“.
+  - *Wie kam es dazu?* Nach Numeri 10,11 zog Jisrael erst im zweiten Jahr vom Sinai weg. Vielleicht rechnete jemand die vierzig Jahre von dort an.
+  - *Urteil:* „Vierzig“ ist die feste Zahl der Tora.
+
+Schlagworte: Relativsätze · Textvarianten
 
 ## Josua 5,7
 
@@ -170,7 +200,14 @@ Schlagworte: Fragesätze
 - **„Nein, sondern“** (lo ki, לֹא כִּי): Nach einer Verneinung heißt *ki* „sondern“ (Joüon S. 603). Was wird verneint? Daʿat Mikra versteht zuerst die ganze Frage: „nicht so, wie du denkst“. Möglich sei auch nur ihr letztes Glied: „nicht zu den Feinden“. Mit *ani* (אֲנִי), „ich“, beginnt ein neuer Satz.
 - **„Er warf sich nieder“** (wajischtachu, וַיִּשְׁתָּחוּ): Eine verkürzte Form. In der Erzählform fällt der letzte Teil des Verbs weg, und ein *u* bleibt übrig. Es sieht aus wie eine Mehrzahl, ist aber Einzahl.
 
-Schlagworte: Auffällige Formen
+**Für Profis**
+
+- **„Nein“ oder „zu ihm“?**
+  - *Lesarten:* Der hebräische Text: „Und er sagte: *Nein*“ (*lo*, לא). Septuaginta und Peschitta: „und er sagte *zu ihm*“ (*lo*, לו).
+  - *Wie kam es dazu?* Beides klingt genau gleich.
+  - *Urteil:* „Nein“ ist die stärkere Lesart. Auf „Gehörst du zu uns oder zu unseren Feinden?“ antwortet der Fremde: zu keinem von beiden.
+
+Schlagworte: Auffällige Formen · Textvarianten
 
 ## Josua 5,15
 

@@ -74,6 +74,15 @@
 
 - **„Der Menasche“** (ha-menasche, הַמְנַשֶּׁה): Ein Personenname hat sonst keinen Artikel. Hier ist der Name, wie schon in 12,6, wie eine Stammesbezeichnung auf *-i* gebraucht: „der menaschitische halbe Stamm“ (Gesenius § 125k).
 
+**Für Profis**
+
+- **Ein verlorenes Stück**
+  - *Lesarten:* Die Septuaginta fährt fort: „*Vom Jordan bis zum Großen Meer im Westen sollst du es geben; das Große Meer soll die Grenze sein. Den zwei Stämmen aber und dem halben Stamm Manasse* …“. Im hebräischen Text springt der Satz in Vers 8 unvermittelt zu „mit ihm“.
+  - *Wie kam es dazu?* „Der halbe Stamm Menasche“ steht am Ende von Vers 7 und stand noch einmal am Ende des fehlenden Stücks. Das Auge sprang vom ersten zum zweiten.
+  - *Urteil:* Der längere Text ist hier wahrscheinlich ursprünglich, so auch Auld. „Mit ihm“ meint sonst den falschen halben Stamm.
+
+Schlagworte: Textvarianten
+
 ## Josua 13,8
 
 **Für Anfänger**
@@ -300,3 +309,12 @@
 **Für Fortgeschrittene**
 
 - **Andere Endungen als in Vers 14** (nachalatam, נַחֲלָתָם): Dort hieß es „*sein* Erbe“ und „zu *ihm*“, hier heißt es „*ihr* Erbe“ und „zu *ihnen*“. Erst ist der Stamm als Ganzes gemeint, dann sind es die Menschen. Auch ist jetzt gesagt, wer nichts gab: Mosche.
+
+**Für Profis**
+
+- **Der Anteil der Lewijim**
+  - *Lesarten:* Der Vers fehlt in der Septuaginta. Fast dasselbe steht schon in Vers 14.
+  - *Wie kam es dazu?* Der hebräische Text rahmt damit das Ostjordanland: Am Anfang und am Ende steht, was Lewi *nicht* bekam.
+  - *Urteil:* Wahrscheinlich ein Nachtrag, der den Abschnitt abrundet.
+
+Schlagworte: Textvarianten

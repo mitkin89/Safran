@@ -160,7 +160,14 @@ Schlagworte: Richtungsendung
 - **„Bet-Lachem“** (Bet Lachem, בֵית לָחֶם): Der Name lautet sonst *Bet-Lechem*. Hier steht er am Einschnitt des Verses, darum wird das *e* zu langem *a*.
 - **Das erste „und“** (we-Kattat, וְקַטָּת): Der Vers beginnt ohne Verb, mitten in einer Aufzählung. Die Namen hängen noch an „ihre Grenze war“ aus Vers 10.
 
-Schlagworte: Pausa
+**Für Profis**
+
+- **Zahlen, die im Griechischen fehlen**
+  - *Lesarten:* „Zwölf Städte und ihre Gehöfte“ fehlt in der Septuaginta. Ebenso fehlen die Summen bei Jissachar (Vers 22), Ascher (Vers 30) und Naftali (Vers 38).
+  - *Wie kam es dazu?* In den hebräischen Listen stimmen gerade diese Summen nicht immer mit den aufgezählten Namen überein.
+  - *Urteil:* Entweder kamen die Summen später dazu, oder man ließ sie weg, weil sie nicht aufgingen.
+
+Schlagworte: Pausa · Textvarianten
 
 ## Josua 19,16
 
@@ -458,7 +465,14 @@ Schlagworte: Ortsnamen
 - **Übersetzungen:** „Es ging ihnen verloren“: Buber-Rosenzweig („entging ihnen“), NJPS. „Es ging weiter“: Breuer („über diese hinaus“). Für das Ausdehnen verweist Daʿat Mikra auf die Septuaginta, nach der es dem Stamm zu eng wurde.
 - **Acht Verben in einer Kette:** Hinausgehen, hinaufziehen, kämpfen, einnehmen, schlagen, besetzen, wohnen, nennen. Dreimal folgt „sie“ (*otah*, אוֹתָהּ), denn die Stadt ist weiblich. So wird aus der Liste eine Erzählung.
 
-Schlagworte: Wajjiqtol
+**Für Profis**
+
+- **Warum Dan wegzog**
+  - *Lesarten:* Der hebräische Text sagt nur, das Gebiet „*ging hinaus*“ von den Söhnen Dans. Die Septuaginta erklärt es: Die Daniten vertrieben den *Amoriter* nicht. Er ließ sie nicht in die Ebene und engte ihr Gebiet ein.
+  - *Wie kam es dazu?* Die Erklärung stammt fast wörtlich aus Richter 1,34.
+  - *Urteil:* Ein Zusatz. Dozeman bemerkt, dass Dan dadurch schwächer dasteht als Jehuda und Efrajim.
+
+Schlagworte: Wajjiqtol · Textvarianten
 
 ## Josua 19,48
 

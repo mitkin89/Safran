@@ -165,3 +165,12 @@
 
 - **Wo beginnt die Folge?** Auf die Zeitbestimmung „bei eurem Überschreiten“ folgen nur Perfekte mit „und“: gehen, dienen, sich niederwerfen, entbrennen, umkommen. Erst der Sinn zeigt, dass mit „da entbrennt“ (we-chara, וְחָרָה) die Folge einsetzt (Waltke S. 537).
 - **„Schnell“** (mehera, מְהֵרָה): Der Form nach ein Nomen, „Eile“. Es dient als Adverb (HALOT).
+
+**Für Profis**
+
+- **Ein fehlender Schluss**
+  - *Lesarten:* In der Septuaginta fehlt die zweite Hälfte: „dann entbrennt der Zorn des EWIGEN gegen euch, und ihr werdet schnell verschwinden aus dem guten Land“.
+  - *Wie kam es dazu?* Der Satz steht fast gleich in Deuteronomium 11,17.
+  - *Urteil:* Vermutlich ergänzt. Mit ihm endet die Rede auf die Drohung. Ohne ihn endet sie mit dem „wenn“.
+
+Schlagworte: Textvarianten

@@ -223,3 +223,12 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Zwei Namen ohne Ende** (giwat kirjat, גִּבְעַת קִרְיַת): Beide Wörter stehen in der Form, auf die ein Genitiv folgen muss: „Hügel von …, Stadt von …“. Das nächste Wort, „Städte“, gehört aber schon zur Summe. Daʿat Mikra hält *kirjat* für eine Kürzung: gemeint sei der „Hügel von Kirjat-Jearim“.
+
+**Für Profis**
+
+- **Vierzehn oder dreizehn Städte?**
+  - *Lesarten:* Der hebräische Text zählt „vierzehn Städte“, die Septuaginta „*dreizehn*“. Ihr fehlen „Zela, Elef“.
+  - *Wie kam es dazu?* Die Namen stehen ohne „und“ nebeneinander. Man kann „Zela ha-Elef“ auch als *einen* Ort lesen.
+  - *Urteil:* Der hebräische Text ist vollständig. In Zela lag nach 2 Samuel 21,14 das Grab von Schauls Familie.
+
+Schlagworte: Textvarianten

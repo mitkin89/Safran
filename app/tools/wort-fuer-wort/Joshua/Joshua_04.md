@@ -119,6 +119,15 @@
 - **„Das ganze Volk war fertig“** (tam kol ha-am, תַּם כָּל הָעָם): Hier Einzahl, in Vers 1 bei fast gleichem Satz die Mehrzahl *tammu*. Bei Wörtern für eine Menge ist beides richtig.
 - **Zeitfolge:** Joüon zählt den Vers zu den Fällen, in denen die Erzählform nicht streng den nächsten Schritt nennt (S. 364).
 
+**Für Profis**
+
+- **Die Priester oder die Steine?**
+  - *Lesarten:* Der hebräische Text: „die Lade zog hinüber und *die Priester* vor dem Volk“. Die Septuaginta: „und *die Steine* vor ihnen“ (οἱ λίθοι).
+  - *Wie kam es dazu?* והכהנים, „und die Priester“, und והאבנים, „und die Steine“, sehen sich ähnlich, und beide gehören in dieses Kapitel.
+  - *Urteil:* Der hebräische Text ist besser. Erst in Vers 18 steigen die Priester aus dem Jarden. Deshalb wollte der Übersetzer sie hier wohl noch nicht ans Ufer bringen.
+
+Schlagworte: Textvarianten
+
 ## Josua 4,12
 
 **Für Fortgeschrittene**

@@ -150,6 +150,15 @@
 
 - **„Ein König, dem Scharon zugehörig“** (melech la-scharon, מֶלֶךְ לַשָּׁרוֹן): Alle übrigen Könige sind ohne Zwischenwort mit ihrer Stadt verbunden. Hier löst ein *la-* die Verbindung. Darin steckt der Artikel, den Landschaften oft haben. Auch Daʿat Mikra denkt an den Herrscher einer ganzen Gegend.
 
+**Für Profis**
+
+- **Zwei Könige oder einer?**
+  - *Lesarten:* Im hebräischen Text: „der König von Afek, einer; der König *la-scharon*, einer“. Die Septuaginta: „der König von Afek *in der Scharon*“.
+  - *Wie kam es dazu?* *La-scharon* ist eine merkwürdige Ortsangabe. Es gab mehrere Orte namens Afek, der Zusatz sagte, welcher.
+  - *Urteil:* Viele folgen der Septuaginta. Dann war „einer“ dazwischen zu viel, und es entstand ein König zu viel.
+
+Schlagworte: Textvarianten
+
 ## Josua 12,19
 
 **Für Anfänger**
@@ -203,3 +212,12 @@
 **Für Fortgeschrittene**
 
 - **„An Königen insgesamt“** (kol melachim, כָּל־מְלָכִים): Ohne Artikel heißt es nicht „alle Könige“. *Kol* leitet hier eine Summe ein, ebenso in 15,32.
+
+**Für Profis**
+
+- **Einunddreißig oder neunundzwanzig Könige?**
+  - *Lesarten:* „Einunddreißig“ zählt der hebräische Text, „*neunundzwanzig*“ die Septuaginta. Das „einer“ hinter jedem Namen fehlt ihr durchgehend.
+  - *Wie kam es dazu?* Ihre Liste ist anders: Der König von Bet-El und der von Madon fehlen, andere Namen sind geteilt oder zusammengezogen.
+  - *Urteil:* Jede Zahl passt zu ihrer eigenen Liste. Das ständige „einer“ ist eine Zählhilfe, die Schreiber vor solchen Verlusten schützen sollte.
+
+Schlagworte: Textvarianten

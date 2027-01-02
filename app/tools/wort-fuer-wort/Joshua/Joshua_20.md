@@ -36,6 +36,15 @@
 
 - **Wer handelt?** (we-nas … we-jaschaw, וְנָס … וְיָשַׁב): Sechs Perfekta mit *we-* schreiben den Ablauf vor. Viermal handelt der Flüchtling, dazwischen zweimal die Ältesten. Das Subjekt wechselt, ohne dass es genannt wird. Man erkennt es nur an Einzahl und Mehrzahl.
 
+**Für Profis**
+
+- **Wie viel stand ursprünglich hier?**
+  - *Lesarten:* In der Septuaginta fehlen die Verse 4 und 5 und der größte Teil von Vers 6: das Gespräch am Stadttor, die Aufnahme und das Warten bis zum Tod des Hohepriesters.
+  - *Wie kam es dazu?* Der lange hebräische Text verbindet zwei Gesetze der Tora: Numeri 35 (die Gemeinde, der Hohepriester) und Deuteronomium 19 („unwissentlich“).
+  - *Urteil:* Viele, darunter Holmes und Soggin, halten den langen Text für ergänzt. Dozeman widerspricht teilweise: Den Kern der Verse 4 und 5 kenne auch das Griechische, denn es spricht vom Gericht vor der Gemeinde.
+
+Schlagworte: Textvarianten
+
 ## Josua 20,5
 
 **Für Anfänger**

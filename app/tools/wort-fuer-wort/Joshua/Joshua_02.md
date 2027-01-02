@@ -11,6 +11,15 @@
 - **„Das Land und Jericho“** (et ha-arez we-et jericho, אֶת הָאָרֶץ וְאֶת יְרִיחוֹ): Jericho liegt doch im Land. Das „und“ hebt aus dem Ganzen einen Teil hervor. Buber-Rosenzweig sagen „zumal Jericho“.
 - **„Eine Frau, eine *sona*“** (ischa sona, אִשָּׁה זוֹנָה): Zwei Nomen nebeneinander, das zweite nennt den Beruf, wie in „eine Frau, eine Prophetin“ (HALOT, mit Richter 4,4). Sonst heißt das Wort „Dirne“. Nach Daʿat Mikra bezeichnet es hier zugleich eine Wirtin, die Reisende versorgt.
 
+**Für Profis**
+
+- **Zwei Männer oder zwei junge Männer?**
+  - *Lesarten:* In der Septuaginta fehlt „heimlich“. Dafür erzählt sie, wie „die beiden *jungen* Männer nach Jericho kamen“ und dann in das Haus gingen.
+  - *Wie kam es dazu?* Im hebräischen Text fehlt dieser Zwischenschritt: Gerade noch ausgesandt, sind sie schon bei Rachaw.
+  - *Urteil:* Offen. Ein Sprung von einem „und sie kamen“ zum nächsten ist denkbar. Ebenso gut kann das Griechische die Lücke gefüllt haben.
+
+Schlagworte: Textvarianten
+
 ## Josua 2,2
 
 **Für Anfänger**
@@ -166,6 +175,15 @@
 
 - **„An *dem* Seil“** (ba-chewel, בַּחֶבֶל): Der Artikel steht, obwohl von keinem Seil die Rede war. Das Hebräische tut das oft bei Dingen, die man gerade benutzt (Joüon S. 479).
 
+**Für Profis**
+
+- **Seil und Stadtmauer**
+  - *Lesarten:* In der Septuaginta fehlen „an einem Seil“ und der Satz „denn ihr Haus war in der Stadtmauer“.
+  - *Wie kam es dazu?* Beides erklärt, *wie* man durch ein Fenster aus der Stadt kommen kann.
+  - *Urteil:* Solche Erklärungen wachsen einem Text eher zu, als dass man sie streicht. Die kurze Fassung ist hier vermutlich älter.
+
+Schlagworte: Textvarianten
+
 ## Josua 2,16
 
 **Für Anfänger**
@@ -198,6 +216,15 @@
 - **Kein „dann“:** „Siehe, wir kommen ins Land: Die Schnur bindest du …“ Die Sätze stehen ohne Bindewort nebeneinander (Joüon S. 610). Das Objekt ist nach vorn gerückt.
 - **„Du hast uns hinabgelassen“** (horadtenu, הוֹרַדְתֵּנוּ): Die Form ist ganz ungewöhnlich. Nach der Regel müsste sie *horadtinu* lauten (Gesenius § 59h).
 - **„Schnur“** (tikwat, תִּקְוַת): Das seltene Wort gehört nach Daʿat Mikra zu *kaw*, „Leine“. Gemeint ist eine gedrehte Schnur aus rot gefärbten Fäden.
+
+**Für Profis**
+
+- **Schnur oder Zeichen?**
+  - *Lesarten:* „Diese rote Schnur“ heißt in der Septuaginta „*das Zeichen*, diese rote Schnur“ (τὸ σημεῖον). In Vers 12 fehlt ihr dafür „gebt mir ein sicheres Zeichen“.
+  - *Wie kam es dazu?* *Tikwa* ist gewöhnlich die „Hoffnung“. Als „Schnur“ kommt es nur hier und in Vers 21 vor. Das Griechische erklärt, wozu sie dient.
+  - *Urteil:* Eine Deutung, kein anderes hebräisches Wort.
+
+Schlagworte: Textvarianten
 
 ## Josua 2,19
 

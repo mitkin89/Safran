@@ -196,6 +196,15 @@
 - **„Gegen uns“** (we-otanu, וְאֹתָנוּ): „Sich auflehnen“ steht meist mit *be-*, auch eben noch bei „gegen den EWIGEN“. Mit bloßem Objekt nennt HALOT nur diese Stelle.
 - **„Außer“** (mi-bal'ade, מִבַּלְעֲדֵי): Das vorgesetzte *mi-* ändert am Sinn nichts (HALOT).
 
+**Für Profis**
+
+- **Unrein oder zu klein?**
+  - *Lesarten:* Der hebräische Text: „wenn euer Land *unrein* ist“ (*teme'a*, טמאה). Die Septuaginta: „wenn euer Land zu *klein* ist“ (μικρά).
+  - *Wie kam es dazu?* „Klein“ wäre *me'ata*, מעטה. Es sind fast dieselben Buchstaben in anderer Folge.
+  - *Urteil:* „Unrein“ trifft den Streit: Es geht um den Ort des Altars und nicht um Platz. „Klein“ ist die harmlosere Frage.
+
+Schlagworte: Textvarianten
+
 ## Josua 22,20
 
 **Für Anfänger**
@@ -351,3 +360,12 @@ Schlagworte: Schwur
 
 - **Zweimal *ki*** (כִּי): Breuer übersetzt das erste mit „denn“, das zweite mit „daß“. Nach Daʿat Mikra ist der Satz verkürzt: Den Namen „Zeuge“ (ed, עֵד) muss man ergänzen. Buber-Rosenzweig hören beide Male ein bekräftigendes „ja“. Dann ist der Satz ein Ausruf und kein Name.
 - **„Zwischen uns“** (benotenu, בֵּינֹתֵינוּ): In Vers 27 hieß es *benenu*. Die längere Form mit *-ot-* steht so nur noch in Genesis 26,28 und Richter 11,10.
+
+**Für Profis**
+
+- **Wie hieß der Altar?**
+  - *Lesarten:* Der hebräische Text sagt: „Sie benannten den Altar“, nennt aber keinen Namen. Es folgt gleich „denn er ist Zeuge“. Die Peschitta ergänzt den Namen „Zeuge“. In der Septuaginta ist es Jehoschua, der benennt.
+  - *Wie kam es dazu?* Vermutlich stand *ed*, „Zeuge“, einmal doppelt da, als Name und als Erklärung. Dann fiel eines aus.
+  - *Urteil:* Der Name „Ed“ ist die einfachste Lösung, und viele Übersetzungen setzen ihn ein.
+
+Schlagworte: Textvarianten

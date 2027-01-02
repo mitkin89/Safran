@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **“Tummim” on Joshua:** “Für Profis” added in 61 verses: where the Septuagint is shorter, longer or different, with Qumran (4QJoshᵃ) and the Masorah. The other levels are unchanged.
 - **“Tummim” on Judges, all 21 chapters (618 verses, in German):** grammar and words, with related languages for the Song of Deborah, and “Für Profis” on the readings of the Septuagint (both versions), the Peshitta, Qumran and the Masorah in the verses where they matter.
 - **Word card:** without the syntactic role, which belongs to a single passage; it stays in the word window under “More on grammar”.
 - **Pictures for “Urim” on Ezekiel (German):** 56 free pictures in 40 chapters, e.g. the ruins of Nippur near the canal Chebar, the wall painting of Til Barsip, the lion released from its cage, the Dura Europos synagogue painting of chapter 37 and an Egyptian cubit rod

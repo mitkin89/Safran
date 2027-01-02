@@ -10,6 +10,15 @@
 - **„Achan“** (achan, עָכָן): In 1 Chronik 2,7 lautet der Name *Achar*. Daʿat Mikra erwägt, dass N und R in Namen wechseln können, und nennt Luzzattos Vermutung: Voll laute der Name *Achran*, wie in Numeri 7,72.
 - **„Sawdi“** (sawdi, זַבְדִּי): 1 Chronik 2,6 nennt ihn *Simri*. Daʿat Mikra verweist darauf, dass Dalet und Resch einander in der Schrift gleichen und dass B und M nahe Laute sind.
 
+**Für Profis**
+
+- **Achan oder Achar?**
+  - *Lesarten:* „Achan“ hat der hebräische Text, „*Achar*“ die Septuaginta und die Peschitta. Auch der hebräische Text von 1 Chronik 2,7 schreibt „Achar“.
+  - *Wie kam es dazu?* „Achar“ hat dieselben Buchstaben wie *achar*, „ins Unglück stürzen“, und wie das Tal Achor in Vers 26.
+  - *Urteil:* Der Name wurde dem Wortspiel angeglichen, oder das Wortspiel bewahrt den echten Namen. Dozeman lässt die Frage offen.
+
+Schlagworte: Textvarianten
+
 ## Josua 7,2
 
 **Für Anfänger**
@@ -216,7 +225,14 @@ Schlagworte: Redewendungen
 - **„*Sein* Haus“** (beto, בֵּיתוֹ): Das Suffix meint Sawdi, der am Ende von Vers 17 steht, nicht Jehoschua, der zuletzt gehandelt hat.
 - **Kette aus „Sohn“** (ben karmi, בֶּן־כַּרְמִי): Jedes „Sohn“ bezieht sich auf den Namen direkt davor, nicht auf Achan. Erst „vom Stamm Jehuda“ gehört wieder zu ihm.
 
-Schlagworte: Namen
+**Für Profis**
+
+- **Ein übersprungener Satz**
+  - *Lesarten:* In der Septuaginta fehlt „und er ließ sein Haus Mann für Mann herantreten“, dazu „Sohn Karmis“.
+  - *Wie kam es dazu?* „Mann für Mann“ (*la-gewarim*) steht am Ende von Vers 17 und noch einmal in Vers 18. Das Auge sprang vom einen zum anderen (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* Ein Abschreibfehler. Der hebräische Text geht die Stufen vollständig durch: Stamm, Sippe, Haus, Mann.
+
+Schlagworte: Namen · Textvarianten
 
 ## Josua 7,19
 
@@ -302,7 +318,14 @@ Schlagworte: Auffällige Formen · Ketiv und Qere
 - **Steinigen mit und ohne *be-*** (ewen, אֶבֶן; ba-awanim, בָּאֲבָנִים): Beim ersten Verb steht „Stein“ bloß und in der Einzahl. Joüon hält es für ein inneres Objekt, „einen Steinwurf werfen“ (S. 430). Beim zweiten Verb steht „*mit* Steinen“.
 - **Übersetzungen:** „Er *stürzt* dich“, eine Ankündigung: Breuer, die NJPS. „Er *zerrütte* dich“, ein Wunsch: Buber-Rosenzweig. Die Form (ja'korcha, יַעְכֳּרְךָ) erlaubt beides.
 
-Schlagworte: Zeitstufen
+**Für Profis**
+
+- **Gesteinigt, verbrannt, gesteinigt**
+  - *Lesarten:* Der hebräische Text sagt es dreifach: „sie steinigten *ihn* … und verbrannten *sie* … und warfen Steine auf *sie*“. In der Septuaginta fehlen die beiden letzten Sätze.
+  - *Wie kam es dazu?* Erst „ihn“, dann „sie“: Der Text wechselt von einem zu vielen und gebraucht zwei verschiedene Verben für „steinigen“.
+  - *Urteil:* Die Unebenheit spricht dafür, dass der hebräische Text ergänzt wurde, um auch die Familie und den Besitz zu erfassen.
+
+Schlagworte: Zeitstufen · Textvarianten
 
 ## Josua 7,26
 

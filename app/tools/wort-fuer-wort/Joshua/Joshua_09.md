@@ -42,6 +42,15 @@
 - **„Auch sie taten“** (wajaasu gam hemma, וַיַּעֲשׂוּ גַם־הֵמָּה): Das „auch“ hängt am Verb „tun“, das gerade in Vers 3 stand. Daʿat Mikra erwägt zwei Bezüge: wie die Könige, die ebenfalls handelten, oder wie Jisrael, das Ai durch List gewann.
 - **Die Form des seltenen Verbs** (wajiztajaru, וַיִּצְטַיָּרוּ): Ein Hitpael. Das *t* der Vorsilbe wird zu Tet und rückt hinter das Zade, wie bei *hiztajadnu* in Vers 12, dort mit Dalet. HALOT liest darum auch hier Dalet. Daʿat Mikra führt auch die Ableitung von *zir*, „Bote“, an: Sie gaben sich als Gesandte aus.
 
+**Für Profis**
+
+- **Boten oder Proviant?**
+  - *Lesarten:* Der hebräische Text hat *wajiztajjaru*, „sie gaben sich als *Boten* aus“. Septuaginta, Peschitta und einige hebräische Handschriften lesen *wajiztajjadu*, „sie versahen sich mit *Proviant*“.
+  - *Wie kam es dazu?* Der Unterschied ist ein Resch oder ein Dalet: ויצטירו und ויצטידו.
+  - *Urteil:* Die meisten lesen „Proviant“. In Vers 12 sagen die Giwoniter selbst: „Dieses Brot nahmen wir als Proviant mit“ (*hiztajjadnu*), mit demselben Verb. Die Form mit Resch kommt sonst nirgends vor.
+
+Schlagworte: Textvarianten
+
 ## Josua 9,5
 
 **Für Anfänger**
@@ -299,3 +308,12 @@
 
 - **„Den er erwählen wird“** (ascher jiwchar, אֲשֶׁר יִבְחָר): Ein Imperfekt mitten im Rückblick. Breuer lässt es als Zukunft stehen, Buber-Rosenzweig schreiben „wählen würde“. Daʿat Mikra versteht keinen einzelnen Ort, sondern den jeweiligen Platz des Heiligtums.
 - **Ein später Anschluss** (el ha-makom, אֶל־הַמָּקוֹם): „An den Ort“ gehört zu „er gab sie“, steht aber erst nach „bis auf diesen Tag“.
+
+**Für Profis**
+
+- **Warum sie Holz hauen**
+  - *Lesarten:* Die Septuaginta fügt ein: „Deshalb wurden die Bewohner Giwons Holzhauer und Wasserträger für den Altar Gottes *bis auf den heutigen Tag*.“
+  - *Wie kam es dazu?* Der Satz sagt ausdrücklich, was der hebräische Vers andeutet.
+  - *Urteil:* Eine Erläuterung.
+
+Schlagworte: Textvarianten

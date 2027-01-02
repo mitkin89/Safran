@@ -23,6 +23,15 @@
 - **Ein Hauch von Vokal** (kinerot, כִּנֲרוֹת): Unter dem Nun steht nicht das gewöhnliche Schwa, sondern eines mit *a*-Färbung. Gesenius (§ 10g) kennt das nach kurzem *i* vor bestimmten Lauten.
 - **„Nafot-Dor“** (nafot dor, נָפוֹת דּוֹר): Daʿat Mikra übersetzt „Bezirke“, andere nach seiner Auskunft „Höhen“. In 12,23 steht das Wort in der Einzahl.
 
+**Für Profis**
+
+- **Vom Norden oder von Zidon?**
+  - *Lesarten:* Der hebräische Text: „die Könige, die *im Norden* waren“. Die Septuaginta: „bei *Zidon*“ (κατὰ Σιδῶνα). Statt „*südlich* von Kinneret“ hat sie „*gegenüber*“.
+  - *Wie kam es dazu?* מצפון und מצידון ähneln sich, ebenso נגב, „Süden“, und נגד, „gegenüber“.
+  - *Urteil:* Der hebräische Text beschreibt vier Landschaften. Zidon folgt in Vers 8 und kann von dort eingewirkt haben.
+
+Schlagworte: Textvarianten
+
 ## Josua 11,3
 
 **Für Anfänger**
@@ -207,6 +216,15 @@
 
 - **„Frieden schließen *zu*“** (hischlima el, הִשְׁלִימָה אֶל): Hier folgt *el*, in 10,1 und 10,4 steht *et*, „mit“. HALOT führt beides nebeneinander.
 - **„Der Chiwi, die Bewohner“** (ha-chiwi joschewe giwon, הַחִוִּי יֹשְׁבֵי גִבְעוֹן): Die Einzahl „der Chiwi“ meint das Volk. Darum folgt gleich die Mehrzahl.
+
+**Für Profis**
+
+- **Frieden mit Giwon**
+  - *Lesarten:* Der hebräische Text: „Keine Stadt *machte Frieden* mit Jisrael außer den Chiwitern in Giwon.“ Die Septuaginta: „Es gab keine Stadt, die Jisrael nicht *einnahm*.“
+  - *Wie kam es dazu?* In der griechischen Fassung ist von Frieden und von Giwon keine Rede.
+  - *Urteil:* Der hebräische Text erinnert an Kapitel 9. Ohne die Ausnahme wäre der Satz falsch, und deshalb wird sie kaum jemand gestrichen haben. Eher fehlte der ganze Gedanke in der Vorlage.
+
+Schlagworte: Textvarianten
 
 ## Josua 11,20
 

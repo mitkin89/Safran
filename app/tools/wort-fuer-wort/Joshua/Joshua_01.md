@@ -10,6 +10,15 @@
 - **„Und es war“ am Buchanfang** (wajehi, וַיְהִי): Die Erzählform setzt gewöhnlich etwas fort. Joüon zählt Bücher auf, die trotzdem damit anfangen, neben Josua auch Samuel, Ruth und Ester (S. 361).
 - **„Sohn Nuns“** (bin nun, בִּן נוּן): „Sohn“ lautet sonst *ben*. Für Daʿat Mikra ist *bin* nur eine seltenere Nebenform, die auch in „Agur *bin* Jake“ vorkommt (Sprüche 30,1).
 
+**Für Profis**
+
+- **„Knecht des EWIGEN“, einmal oder zweimal?**
+  - *Lesarten:* Im hebräischen Text heißt Mosche hier „Knecht des EWIGEN“. In der Septuaginta fehlt der Titel, ebenso in Vers 15.
+  - *Wie kam es dazu?* Der Titel gehört fest zu Mosches Tod in Deuteronomium 34,5. Schreiber ergänzen solche Titel gern.
+  - *Urteil:* Offen. Auch in 12,6 und 22,4 hat das Griechische ihn seltener. Das ist die erste von vielen Stellen, an denen die Septuaginta zu Jehoschua kürzer ist. Oft vermutet man dahinter eine ältere, knappere hebräische Fassung.
+
+Schlagworte: Textvarianten
+
 ## Josua 1,2
 
 **Für Anfänger**
@@ -42,6 +51,15 @@
 
 - **„Soll euer Gebiet sein“** (jihje gewulchem, יִהְיֶה גְּבוּלְכֶם): Das Verb kommt erst nach der ganzen Kette „von … bis … bis“. *Gewul* ist zugleich die Grenze und das, was sie umschließt. Breuer übersetzt „Gebiet“, Buber-Rosenzweig „Gemarkung“.
 - **„*Dieser* Libanon“** (ha-lewanon ha-se, הַלְּבָנוֹן הַזֶּה): „Dieser“ zeigt auf etwas Nahes. Daʿat Mikra erklärt es damit, dass das Gebirge in Sichtweite kam. Wolf Heidenheim, den es anführt, bezieht „dieser“ auf die Wüste statt auf den Libanon.
+
+**Für Profis**
+
+- **Das Land der Chittiter**
+  - *Lesarten:* „Das ganze Land der Chittiter“ steht nur im hebräischen Text. In der Septuaginta fehlt es.
+  - *Wie kam es dazu?* Die Parallele Deuteronomium 11,24 nennt die Chittiter ebenfalls nicht.
+  - *Urteil:* Wahrscheinlich eine Erläuterung, die später in den Text kam. Sie erklärt, was „bis zum großen Strom“ umfasst.
+
+Schlagworte: Textvarianten
 
 ## Josua 1,5
 
@@ -77,6 +95,15 @@
 
 - **„Weiche nicht davon ab“** (mimmennu, מִמֶּנּוּ): „Davon“ ist männlich, „Tora“ aber weiblich. Daʿat Mikra denkt das männliche „Buch“ (sefer, סֵפֶר) aus Vers 8 hinzu. Auffällig ist auch das Verb: Nach *al* erwartet man die verkürzte Form, hier steht die volle (Gesenius § 107p).
 - **„Erfolg“ oder „Einsicht“?** (taskil, תַּשְׂכִּיל): Daʿat Mikra versteht mit dem Targum „damit es dir gelingt“. So ordnet auch HALOT das Verb mit *be-* ein. Die Septuaginta hat „damit du verständig bist“. Dozeman zieht das vor.
+
+**Für Profis**
+
+- **Die ganze Tora oder Mosches Befehl?**
+  - *Lesarten:* Der hebräische Text: „zu tun nach der *ganzen Tora*, die dir Mosche geboten hat“. Die Septuaginta: „wie dir Mose geboten hat“.
+  - *Wie kam es dazu?* Im hebräischen Text passt das nächste „weiche nicht von *ihm*“ (männlich) schlecht zu *Tora*, das weiblich ist.
+  - *Urteil:* Dieser Bruch spricht für die kürzere Fassung. Die „Tora“ kann aus Vers 8 hierher ergänzt sein.
+
+Schlagworte: Textvarianten
 
 ## Josua 1,8
 

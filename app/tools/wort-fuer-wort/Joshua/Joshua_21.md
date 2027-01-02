@@ -289,7 +289,14 @@ Schlagworte: Ketiv und Qere
 
 - **„Jahza“** (Jahza, יַהְצָה): Der Ort heißt auch *Jahaz* (Jesaja 15,4). Das *-a* war einmal die Endung „nach … hin“. Hier ist es fest mit dem Namen verwachsen, denn „nach“ passt nicht in den Satz.
 
-Schlagworte: Richtungsendung
+**Für Profis**
+
+- **Zwei Verse, die in alten Handschriften fehlen**
+  - *Lesarten:* Die Verse 36 und 37 mit den Städten Reuwens stehen nicht in den besten masoretischen Handschriften. Die Septuaginta hat sie, ebenso 1 Chronik 6,63–64.
+  - *Wie kam es dazu?* Die Verse 36 und 38 beginnen beide mit „und vom Stamm“. Das Auge sprang vom einen „und vom Stamm“ zum nächsten.
+  - *Urteil:* Die Verse sind ursprünglich. Ohne sie ergeben sich nicht die zwölf Städte von Vers 40 und nicht die achtundvierzig von Vers 41. Die Masora zählt im Buch aber nur 656 Verse und rechnet also ohne sie.
+
+Schlagworte: Richtungsendung · Textvarianten
 
 ## Josua 21,37
 
@@ -343,7 +350,14 @@ Schlagworte: Zahlen
 
 - **Das Imperfekt nach der Erzählung** (tihjena, תִּהְיֶינָה): Es kann in der Vergangenheit beschreiben, was für jeden Fall ebenso galt. So fassen es Breuer („gehörten“) und die NJPS auf. Daʿat Mikra erwägt einen Auftrag: Es *sollen* immer achtundvierzig sein, auch wenn eine Stadt verloren geht. Danach wechselt „ihr“ von der Mehrzahl zur Einzahl: Es geht um jede Stadt für sich.
 
-Schlagworte: Nur hier
+**Für Profis**
+
+- **Die steinernen Messer**
+  - *Lesarten:* Die Septuaginta hat hier mehrere Sätze mehr: Jehoschua bekommt seine Stadt Timnat-Serach, baut sie und legt dort „*die steinernen Messer*“ nieder, mit denen er in der Wüste beschnitten hatte.
+  - *Wie kam es dazu?* Das knüpft an 5,2–3 an. Der erste Teil steht im hebräischen Text in 19,50.
+  - *Urteil:* Ein Zusatz nach Ansicht der meisten. Rofé hält die Messer dagegen für alt: Spätere hätten eine solche Reliquie anstößig gefunden und gestrichen.
+
+Schlagworte: Nur hier · Textvarianten
 
 ## Josua 21,43
 

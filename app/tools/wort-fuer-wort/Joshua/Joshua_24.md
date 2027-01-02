@@ -5,6 +5,15 @@
 - **„Nach Schechem“** (schechema, שְׁכֶמָה): Das *-a* am Ende heißt „hin“ (siehe Karte „Die Richtungsendung -a“).
 - **„Sie stellten sich hin“** (wajitjazzewu, וַיִּתְיַצְּבוּ): Nicht bloß „sie standen“. Die Form sagt, dass sie selbst Aufstellung nahmen.
 
+**Für Profis**
+
+- **Schechem oder Schilo?**
+  - *Lesarten:* „Nach *Schechem*“ hat der hebräische Text, „nach *Schilo*“ die Septuaginta, ebenso in Vers 25. Dort fügt sie hinzu: „vor dem Zelt des Gottes Israels“.
+  - *Wie kam es dazu?* In 18,1 stand das Zelt in Schilo. Ein Bundesschluss „vor Gott“ schien dorthin zu gehören.
+  - *Urteil:* „Schechem“ ist ursprünglich, so urteilen die meisten. Auch im Griechischen wird Josef in Vers 32 in Schechem begraben, und dort stehen Stein und Eiche.
+
+Schlagworte: Textvarianten
+
 ## Josua 24,2
 
 **Für Anfänger**
@@ -46,6 +55,15 @@
 
 - **„Wie ich getan habe“** (ka-ascher assiti, כַּאֲשֶׁר עָשִׂיתִי): Wörtlich nur ein Vergleich, dem das Verglichene fehlt. Die Peschitta füllt die Lücke: „und Wunder tat ich unter ihnen“.
 - **„Und danach“** (we-achar, וְאַחַר): Das Wort unterbricht die Erzählformen, darum folgt „ich führte heraus“ im Perfekt.
+
+**Für Profis**
+
+- **Mosche und Aharon**
+  - *Lesarten:* „Und ich sandte *Mosche und Aharon*“ fehlt in der Septuaginta. In Vers 6 fehlt ihr „und ich führte eure Väter heraus“.
+  - *Wie kam es dazu?* Der Anfang von Vers 6, „und ich führte heraus“, wiederholt das Ende von Vers 5. Solche Wiederholungen verleiten zum Überspringen oder zum Kürzen.
+  - *Urteil:* Offen. Im Griechischen wechselt die Rede außerdem vom „ich“ Gottes zum „er“.
+
+Schlagworte: Textvarianten
 
 ## Josua 24,6
 
@@ -120,6 +138,15 @@
 - **Was ist die *zir'a*?** (הַצִּרְעָה): „Hornisse“: Daʿat Mikra, HALOT, Breuer. Der Ortsname *Zor'a* (15,33) hängt vielleicht damit zusammen (Daʿat Mikra). Daʿat Mikra führt auch „Schrecken“ (nach Exodus 23,27) und eine Krankheit an. „Verzagtheit“: Buber-Rosenzweig. „Plage“: die NJPS.
 - **Ein Nachtrag** (schene malche ha-emori, שְׁנֵי מַלְכֵי הָאֱמֹרִי): „Die zwei Könige“ stehen hinter dem „sie“ und erklären es nachträglich. Die NJPS löst sie davon und ergänzt „so wie“.
 - **„*Dein* Schwert“** (charbecha, בְחַרְבְּךָ): Mitten im „ihr“ wechselt der Satz in die Einzahl.
+
+**Für Profis**
+
+- **Zwei oder zwölf Könige?**
+  - *Lesarten:* „*Zwei* Könige der Emoriter“ hat der hebräische Text, „*zwölf*“ die Septuaginta.
+  - *Wie kam es dazu?* „Zwei“ waren Sichon und Og. Die standen aber schon in Vers 8 und lebten östlich des Jarden. Hier ist Jisrael bereits im Westen.
+  - *Urteil:* Dozeman und viele andere halten „zwölf“ für ursprünglich. Wer die zwölf waren, ist unbekannt. Gerade deshalb hätte man sie durch die bekannten zwei ersetzt.
+
+Schlagworte: Textvarianten
 
 ## Josua 24,13
 
@@ -305,6 +332,15 @@ Schlagworte: Schrift und Buch
 - **„Nördlich vom Berg“** (mi-zefon le-har, מִצְּפוֹן לְהַר): Wörtlich „von Norden zum Berg“. *Mi-* gibt die Seite an, *le-* den Punkt, von dem aus man rechnet.
 - **„Timnat-Serach“** (timnat serach, תִמְנַת סֶרַח): Richter 2,9 schreibt die Buchstaben umgekehrt: *Cheres*. Für Daʿat Mikra ist das ein bloßer Tausch, wie bei *kewes* und *kesew*, „Schaf“. Olam ha-Tanach erwägt Absicht, denn *cheres* kann „Sonne“ heißen.
 
+**Für Profis**
+
+- **Die Messer im Grab**
+  - *Lesarten:* Die Septuaginta hat nach dem Begräbnis noch einen Satz: Sie legten „*die steinernen Messer*“ zu ihm ins Grab, und „dort sind sie bis auf den heutigen Tag“. Statt *Timnat-Serach* hat Richter 2,9 *Timnat-Cheres*.
+  - *Wie kam es dazu?* Der Satz führt die Erzählung von 21,42 weiter.
+  - *Urteil:* Mehrheitlich gilt er als Zusatz, Rofé hält ihn für alt.
+
+Schlagworte: Textvarianten
+
 ## Josua 24,31
 
 **Für Anfänger**
@@ -327,9 +363,27 @@ Schlagworte: Schrift und Buch
 - **Das Objekt voran:** „Und die Gebeine Josefs“ (we-et azmot, וְאֶת עַצְמוֹת) steht vor dem Verb, und das Verb ist ein Perfekt. Der Satz führt die Erzählung nicht weiter. Breuer übersetzt deshalb „hatten sie … begraben“.
 - **Was wurde zum Erbbesitz?** (wajihju, וַיִּהְיוּ): Die Mehrzahl „sie wurden“ passt zu den Gebeinen, nicht zum Feld. Daʿat Mikra bezieht sie trotzdem auf das Feld, das beiden Josefstämmen gemeinsam blieb. Andere beziehen sie auf beides.
 
+**Für Profis**
+
+- **Lämmer oder Münzen?**
+  - *Lesarten:* Der hebräische Text: „für hundert *kessita*“. Die Septuaginta, und ähnlich das Targum, übersetzt „hundert *Lämmer*“ (ἀμνάδων).
+  - *Wie kam es dazu?* Niemand wusste mehr, was eine *kessita* war. Das Wort steht nur noch in Genesis 33,19 und Ijow 42,11.
+  - *Urteil:* Eine alte Werteinheit. „Lämmer“ sind geraten, wenn auch nicht schlecht: Vieh war vor den Münzen Zahlungsmittel.
+
+Schlagworte: Textvarianten
+
 ## Josua 24,33
 
 **Für Fortgeschrittene**
 
 - **Ein Nachtrag** (we-elasar … met, מֵת): Auch hier steht das Subjekt voran und das Verb im Perfekt. Breuer: „Auch Eleasar … war gestorben“.
 - **„Der ihm gegeben war“** (nittan lo, נִתַּן לוֹ): Das Verb ist männlich, *giw'a*, „Hügel“, aber weiblich. Es richtet sich nach dem zweiten Wort der Verbindung, „Pinchas“ (Joüon S. 520).
+
+**Für Profis**
+
+- **Wie das Buch im Griechischen endet**
+  - *Lesarten:* Nach Elasars Tod erzählt die Septuaginta weiter: von der Lade, von Pinchas als Priester und seinem Grab, vom Abfall zu den Aschtarot und davon, dass der Herr sie in die Hand *Eglons*, des Königs von Moab, gab.
+  - *Wie kam es dazu?* Der Schluss nimmt Richter 2 und 3 voraus, lässt aber alles dazwischen aus.
+  - *Urteil:* Manche sehen darin die Spur einer alten Fassung, in der auf Jehoschua gleich die Geschichte von Ehud folgte. Andere halten es für eine Zusammenfassung, die zum nächsten Buch überleitet.
+
+Schlagworte: Textvarianten

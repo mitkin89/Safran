@@ -134,7 +134,14 @@
 - **„Sonne“ ohne Artikel** (schemesch, שֶׁמֶשׁ): Die Angeredete hätte sonst den Artikel. Joüon (S. 476) sieht darin gehobene, altertümliche Sprache. In Vers 13 heißt es „*die* Sonne“.
 - **„Steh still!“ oder „schweig!“** (dom, דּוֹם): Das Verb kann beides heißen (1 Samuel 14,9; Levitikus 10,3). Dozeman zieht „stillstehen“ vor. Daʿat Mikra hört beides: Wenn die Sonne nicht mehr läuft, verstummt ihr Lied (vgl. Psalm 19,2). Beim Mond denkt man sich das Verb dazu.
 
-Schlagworte: Dichtung
+**Für Profis**
+
+- **Ein Satz mehr vor dem Lied**
+  - *Lesarten:* Die Septuaginta hat: „*als er sie in Giwon zerschlug und sie zerschlagen wurden* vor den Söhnen Jisraels“. Dafür fehlt ihr „vor den Augen Jisraels“.
+  - *Wie kam es dazu?* Das hebräische „vor den Söhnen Jisraels“ und der Zusatz enden gleich. Ein Stück kann im Hebräischen übersprungen worden sein.
+  - *Urteil:* Offen. Der Sinn bleibt derselbe.
+
+Schlagworte: Dichtung · Textvarianten
 
 ## Josua 10,13
 
@@ -148,7 +155,14 @@ Schlagworte: Dichtung
 - **„Steht das nicht geschrieben?“** (halo hi chetuwa, הֲלֹא־הִיא כְתוּבָה): Die Frage bekräftigt: Es steht ja geschrieben (Gesenius § 150e, Joüon S. 575). Das weibliche „sie“ meint die ganze Sache (Waltke S. 301).
 - **„Wie“ oder „ungefähr“?** (ke-jom tamim, כְּיוֹם תָּמִים): HALOT versteht „*fast* einen ganzen Tag“, die NJPS „einen ganzen Tag lang“. Breuer vergleicht: „wie am vollen Tage“.
 
-Schlagworte: Dichtung
+**Für Profis**
+
+- **Das Buch des Aufrechten**
+  - *Lesarten:* „Steht das nicht im Buch des *Jaschar*?“ fehlt in der Septuaginta. Die Peschitta nennt es „Buch der *Lieder*“.
+  - *Wie kam es dazu?* *Ha-jaschar* ist הישר, „das Lied“ השיר: Die Peschitta vertauschte zwei Buchstaben. Auch in 2 Samuel 1,18 wird das Buch genannt, dort hat es die Septuaginta.
+  - *Urteil:* Die Quellenangabe fehlte wohl in der Vorlage der Septuaginta, oder sie schien überflüssig. Für ein Liederbuch spricht, dass beide Stellen ein Gedicht anführen.
+
+Schlagworte: Dichtung · Textvarianten
 
 ## Josua 10,14
 
@@ -169,6 +183,15 @@ Schlagworte: Dichtung
 **Für Fortgeschrittene**
 
 - **„Und *er* kehrte zurück, und ganz Jisrael“** (wajaschow, וַיָּשָׁב): Das Verb steht voran und richtet sich nur nach dem ersten Subjekt. Im Deutschen müsste es „sie kehrten“ heißen.
+
+**Für Profis**
+
+- **Zurück nach Gilgal und wieder hin?**
+  - *Lesarten:* Der Vers fehlt in der Septuaginta, ebenso der gleich lautende Vers 43.
+  - *Wie kam es dazu?* Nach Vers 15 kehrt Jehoschua ins Lager heim. In Vers 16 und 17 ist er aber noch mitten in der Verfolgung bei Makkeda.
+  - *Urteil:* Viele halten den Vers für eine Vorwegnahme von Vers 43. Ohne ihn läuft die Erzählung glatt. Ob die Septuaginta das Ursprüngliche hat oder die Schwierigkeit beseitigte, bleibt offen.
+
+Schlagworte: Textvarianten
 
 ## Josua 10,16
 
@@ -400,6 +423,15 @@ Schlagworte: Dichtung
 
 - **Eine Kette von Objekten:** Das Verb „sie schlugen“ hat „sie“ schon als Endung bei sich. Mit dreimal „und“ und Objektzeichen kommen König, Städte und Bewohner dazu.
 - **Ein Schlusssatz** (wajacharem, וַיַּחֲרֵם): Die Mehrzahl springt in die Einzahl um. „Und er bannte sie“ zählt keinen weiteren Schritt, er fasst zusammen.
+
+**Für Profis**
+
+- **Ein König, der zweimal stirbt**
+  - *Lesarten:* Im hebräischen Text wird auch „der *König*“ von Chewron erschlagen. In der Septuaginta fehlt dieser Halbsatz.
+  - *Wie kam es dazu?* Der König von Chewron gehörte zu den fünf, die schon in Vers 26 hingerichtet wurden.
+  - *Urteil:* Der hebräische Text folgt dem festen Muster der Liste. Die Septuaginta hat den Widerspruch nicht, vielleicht weil man ihn bemerkte.
+
+Schlagworte: Textvarianten
 
 ## Josua 10,38
 

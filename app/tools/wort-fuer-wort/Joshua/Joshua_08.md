@@ -105,7 +105,14 @@ Schlagworte: Zahlen
 
 - **„Zum Ort des Lauerns“** (ha-ma'araw, הַמַּאְרָב): Die Vorsilbe *ma-* bildet aus einem Verb oft den Ort der Handlung. In Vers 7 stand für dasselbe die Gruppe, *orew*.
 
-Schlagworte: Wortbildung
+**Für Profis**
+
+- **Wo schlief Jehoschua?**
+  - *Lesarten:* „Und Jehoschua blieb jene Nacht inmitten des Volkes“ steht nicht in der Septuaginta. Auch der ganze Vers 13 fehlt ihr, ebenso die meisten Angaben zum Lager in Vers 11.
+  - *Wie kam es dazu?* In Vers 9 und in Vers 13 steht fast derselbe Satz mit „in jener Nacht“. Die Peschitta liest auch dort „mitten im *Volk*“ statt „mitten im *Tal*“, העם statt העמק.
+  - *Urteil:* Der hebräische Text enthält wohl zwei Beschreibungen derselben Vorbereitung.
+
+Schlagworte: Wortbildung · Textvarianten
 
 ## Josua 8,10
 
@@ -142,6 +149,15 @@ Schlagworte: Auffällige Formen · Ketiv und Qere
 - **Zwei Objekte** (wajassem otam orew, וַיָּשֶׂם אוֹתָם אֹרֵב): „Er setzte *sie* (als) *Hinterhalt*“. Das erste Objekt steht in der Mehrzahl, das zweite in der Einzahl. Das zweite sagt, wozu sie gemacht wurden.
 - **Zahl im Verbund** (chameschet alafim isch, חֲמֵשֶׁת אֲלָפִים אִישׁ): „Fünf“ ist eng an „Tausende“ gebunden, „Mann“ steht lose daneben (vgl. Waltke S. 278).
 - **„Stadt“ oder „Ai“?** (la-ir, לָעִיר): Die Handschriften aus Aleppo und Leningrad haben „westlich *der Stadt*“. Ein venezianischer Druck von 1525 schreibt ebenso, lässt aber *la-aj* lesen. So M. Breuer im Anhang zur Einleitung von Daʿat Mikra.
+
+**Für Profis**
+
+- **Dreißigtausend oder fünftausend im Hinterhalt?**
+  - *Lesarten:* In Vers 3 legt Jehoschua dreißigtausend Mann in den Hinterhalt, in Vers 12 noch einmal fünftausend. In der Septuaginta fehlt der zweite Hinterhalt ganz.
+  - *Wie kam es dazu?* Entweder standen zwei Berichte nebeneinander, oder es sind zwei Truppen gemeint. Die Septuaginta kennt nur einen.
+  - *Urteil:* Der kürzere Text erzählt klarer. Gerade deshalb ist nicht sicher, ob er älter ist oder aufgeräumt wurde.
+
+Schlagworte: Textvarianten
 
 ## Josua 8,13
 
@@ -314,6 +330,15 @@ Schlagworte: Pausa
 - **„Die Hand, *die* er ausstreckte mit dem *kidon*“** (ascher nata, אֲשֶׁר נָטָה): In Vers 18 stand „strecke aus mit dem *kidon*“ ohne Objekt. Hier wird es sichtbar: Es ist die Hand.
 - **„Bis dass“** (ad ascher, עַד אֲשֶׁר): *Ad* allein steht vor Nomen und Infinitiven. Mit *ascher* kann ein Verb in gebeugter Form folgen.
 
+**Für Profis**
+
+- **Der ausgestreckte Speer**
+  - *Lesarten:* Der Vers fehlt in der Septuaginta. Nur der hebräische Text sagt, dass Jehoschua die Hand nicht zurückzog, bis alles vorüber war.
+  - *Wie kam es dazu?* In Vers 18 ist der Speer ein Zeichen für den Hinterhalt. In Vers 26 wird er zu etwas anderem: Er erinnert an Mosches erhobene Hand in Exodus 17,11.
+  - *Urteil:* Dozeman sieht darin eine Absicht des hebräischen Textes: Jehoschua soll Mosche ähnlich werden.
+
+Schlagworte: Textvarianten
+
 ## Josua 8,27
 
 **Für Anfänger**
@@ -350,6 +375,15 @@ Schlagworte: Einzahl und Mehrzahl
 - **„An *das* Holz“** (al ha-ez, עַל־הָעֵץ): Der Artikel steht, obwohl das Holz noch nicht erwähnt war. Gemeint ist das, was man eben dazu nimmt. Im Deutschen sagt man „ein“ (Joüon S. 479).
 - **„Sie“ und „ihn“** (otah, אוֹתָהּ; alaw, עָלָיו): Man wirft „*sie*“, denn „Leichnam“ ist weiblich. Der Haufen kommt über „*ihn*“, den König.
 
+**Für Profis**
+
+- **An das Tor oder in die Grube?**
+  - *Lesarten:* Der hebräische Text: sie warfen ihn „an den *Eingang* des Stadttors“ (*petach*, פתח). Die Septuaginta: „in die *Grube*“ (εἰς τὸν βόθρον).
+  - *Wie kam es dazu?* „Grube“ heißt *pachat*, פחת. Es sind dieselben drei Buchstaben in anderer Folge.
+  - *Urteil:* Beides ergibt Sinn. Über den König von Aj häuft man Steine, das passt zu einer Grube. Das Tor ist der öffentliche Ort.
+
+Schlagworte: Textvarianten
+
 ## Josua 8,30
 
 **Für Anfänger**
@@ -360,7 +394,14 @@ Schlagworte: Einzahl und Mehrzahl
 
 - **„Damals *wird* er bauen“?** (as jiwne, אָז יִבְנֶה): Nach *as* steht oft das Imperfekt, obwohl von Vergangenem die Rede ist (Joüon S. 341, Waltke S. 514). Daʿat Mikra hört darin einen feierlichen Einsatz, wie in Exodus 15,1. Danach läuft die Erzählform weiter (Waltke S. 558).
 
-Schlagworte: Zeitstufen
+**Für Profis**
+
+- **Der Altar am falschen Platz?**
+  - *Lesarten:* Im hebräischen Text baut Jehoschua den Altar nach der Eroberung von Aj. In der Septuaginta steht der Abschnitt erst nach 9,2. In einer Rolle aus Qumran (4QJoshᵃ) folgt auf sein Ende gleich die Beschneidung von Kapitel 5.
+  - *Wie kam es dazu?* Der Berg Ewal liegt weit nördlich, mitten in noch nicht erobertem Land. Deuteronomium 27 befiehlt den Altar für den Tag, an dem man den Jarden überschreitet. Der Abschnitt war offenbar beweglich, und man ordnete ihn verschieden ein.
+  - *Urteil:* Offen. In der Rolle ist nur das Ende erhalten, ohne Ortsnamen. Vielleicht wurde dort bloß die Tora vorgelesen, und zwar in Gilgal.
+
+Schlagworte: Zeitstufen · Textvarianten
 
 ## Josua 8,31
 
@@ -422,4 +463,11 @@ Schlagworte: Auffällige Formen
 - **Zwei Verneinungen** (lo haja dawar, לֹא־הָיָה דָבָר): „Es gab kein Wort, das er *nicht* las“. Das sagt stärker als „er las alles“, dass nichts fehlte.
 - **Zweimal *ascher*:** Das erste gehört zu „alles“, „was Mosche gebot“. Das zweite greift über dieses hinweg auf „Wort“ zurück.
 
-Schlagworte: Relativsätze
+**Für Profis**
+
+- **Ein Zusatz aus Qumran**
+  - *Lesarten:* Die Rolle 4QJoshᵃ hat nach „Jehoschua“ noch: „*als er den Jarden überschritt*“ (בעברו את הירדן).
+  - *Wie kam es dazu?* Das verbindet die Lesung der Tora mit dem Übergang, genau wie es Deuteronomium 27 verlangt.
+  - *Urteil:* Der Satz passt dort, wo der Abschnitt in dieser Rolle steht, am Anfang von Kapitel 5. Im überlieferten Text wäre er fehl am Platz.
+
+Schlagworte: Relativsätze · Textvarianten

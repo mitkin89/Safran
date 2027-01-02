@@ -82,3 +82,12 @@ Schlagworte: Nur hier
 
 - **„Sie vertrieben nicht“** (we-lo horischu, וְלֹא הוֹרִישׁוּ): In 15,63 steht „sie *konnten* nicht vertreiben“. Hier fehlt das „können“. Der Satz stellt nur fest und nennt keinen Grund.
 - **Beiwort oder Genitiv?** (mas owed, מַס־עֹבֵד): So heißt die Pflichtarbeit für den Herrn des Landes, zuerst in Genesis 49,15 (Daʿat Mikra). HALOT lässt offen, ob *owed* die Fron näher beschreibt („dienende Fron“) oder von ihr abhängt („Fron eines Dienenden“). Gemeint sei die härteste Art, die völlige Knechtschaft.
+
+**Für Profis**
+
+- **Wie Geser an Schelomo kam**
+  - *Lesarten:* Der hebräische Text endet mit „und wurden fronpflichtig“. Die Septuaginta hat dafür: „bis der *Pharao*, der König von Ägypten, hinaufzog und sie einnahm … und er gab sie seiner Tochter als Mitgift“.
+  - *Wie kam es dazu?* Das steht in 1 Könige 9,16.
+  - *Urteil:* Ein Nachtrag aus Könige, wie die Geschichte von Ozan in 6,26.
+
+Schlagworte: Textvarianten

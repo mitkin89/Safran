@@ -19,6 +19,15 @@
 
 - **„Durch das Los ihres Erbes“** (be-goral nachalatam, בְּגוֹרַל נַחֲלָתָם): *Goral* ist das Los und kann auch den Anteil bezeichnen, der einem dadurch zufällt (Daʿat Mikra). Der Vers hat kein eigenes Hauptverb. Er sagt, wie das „Zuteilen“ aus Vers 1 geschah.
 
+**Für Profis**
+
+- **Durch Mosche oder durch Jehoschua?**
+  - *Lesarten:* „Wie der EWIGE durch *Mosche* geboten hatte“ hat der hebräische Text, „durch *Jehoschua*“ die Septuaginta.
+  - *Wie kam es dazu?* In diesem Kapitel verteilt Jehoschua. Da lag sein Name näher.
+  - *Urteil:* „Mosche“ ist richtig. Gemeint ist der Auftrag in Numeri 34,13.
+
+Schlagworte: Textvarianten
+
 ## Josua 14,3
 
 **Für Anfänger**
@@ -157,3 +166,12 @@
 **Für Fortgeschrittene**
 
 - **„Der große Mann unter den Anakim“** (ha-adam ha-gadol, הָאָדָם הַגָּדוֹל): Eine eigene Form für „der größte“ gibt es nicht. Der Artikel und das *ba-*, „unter“, machen „groß“ zum Höchsten.
+
+**Für Profis**
+
+- **Der größte Mensch oder die Mutterstadt?**
+  - *Lesarten:* Der hebräische Text: Arba war „*der größte Mensch* unter den Anakitern“. Die Septuaginta: Die Stadt war „*die Mutterstadt* der Anakiter“ (μητρόπολις), ebenso in 15,13 und 21,11.
+  - *Wie kam es dazu?* האדם, „der Mensch“, gleicht האם, „die Mutter“. In 15,13 und 21,11 hat der hebräische Text „*Vater* der Anakiter“.
+  - *Urteil:* Viele ziehen „Mutterstadt“ vor. Der hebräische Text versteht *Arba*, „vier“, als Namen eines Mannes.
+
+Schlagworte: Textvarianten

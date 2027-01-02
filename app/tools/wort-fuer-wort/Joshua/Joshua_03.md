@@ -37,6 +37,15 @@
 
 - **„Zwischen euch und ihr“** (benaw, בֵינָיו): Geschrieben ist es wie eine Einzahl, gelesen mit der Endung der Mehrzahl. Joüon hält die gelesene Form für verderbt (S. 318). „Zwischen“ steht im Hebräischen vor jedem der beiden Glieder.
 
+**Für Profis**
+
+- **Messen oder stehen?**
+  - *Lesarten:* Der hebräische Text: „etwa zweitausend Ellen *im Maß*“. Die Septuaginta: „so weit *sollt ihr stehen*“ (στήσεσθε).
+  - *Wie kam es dazu?* במדה, „im Maß“, und תעמדו, „ihr sollt stehen“, haben drei Buchstaben gemeinsam.
+  - *Urteil:* Der hebräische Ausdruck kommt so öfter vor und macht keine Schwierigkeit.
+
+Schlagworte: Textvarianten
+
 ## Josua 3,5
 
 **Für Anfänger**
@@ -170,6 +179,15 @@ Schlagworte: Namen
 - **„Ganz fern“** (harchek me'od, הַרְחֵק מְאֹד): Ein Infinitivus absolutus, der zum bloßen Adverb geworden ist (Joüon S. 397).
 - **„Sie gingen zu Ende, wurden abgeschnitten“** (tammu nichratu, תַּמּוּ נִכְרָתוּ): Zwei Verben ohne „und“. Das erste sagt, *wie* das zweite geschah: „völlig abgeschnitten“ (Joüon S. 611).
 - **„*Von* Adam“ oder „*bei* Adam“?** (me-adam, מֵאָדָם): So wird gelesen, geschrieben steht *be-*, „bei“ (באדם). Daʿat Mikra hört in „von“ vielleicht einen Hinweis: Der Damm stand nicht unmittelbar an der Stadt. Olam ha-Tanach hält „bei“ für richtig.
+
+**Für Profis**
+
+- **Ein Ort namens Adam**
+  - *Lesarten:* „*Bei Adam*, der Stadt“ hat der hebräische Text. Geschrieben ist „*in* Adam“, gelesen „*von* Adam“. Die Septuaginta sagt stattdessen „*sehr, sehr* weit“ (σφοδρῶς).
+  - *Wie kam es dazu?* Mit Alef, Dalet und Mem schreibt man sowohl *adam* als auch *me'od*, „sehr“.
+  - *Urteil:* Der Ortsname ist richtig. Ein Übergang bei Adam am Jarden ist auch sonst bekannt. Für den Übersetzer war es nur das Wort „Mensch“, und das passte nicht.
+
+Schlagworte: Textvarianten
 
 ## Josua 3,17
 

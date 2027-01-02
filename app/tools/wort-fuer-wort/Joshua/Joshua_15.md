@@ -492,6 +492,15 @@
 
 - **„Maarat“** (maarat, מַעֲרָת): Mit *-at* statt *-a* am Ende, wie Maachat in 13,13. HALOT verbindet den Namen mit *me'ara*, das „Höhle“ heißen kann (13,4).
 
+**Für Profis**
+
+- **Elf verschwundene Städte**
+  - *Lesarten:* Die Septuaginta hat am Ende des Verses einen ganzen Bezirk mehr: „Tekoa und Efrata, *das ist Betlehem*, Peor, Etam, Kulon, Tatam, Sores, Karem, Gallim, Beter und Manachat, elf Städte und ihre Gehöfte“.
+  - *Wie kam es dazu?* Jeder Bezirk endet mit „… Städte *und ihre Gehöfte*“. Das Auge sprang von einem „und ihre Gehöfte“ zum nächsten, und elf Städte waren fort.
+  - *Urteil:* Ein klassischer Abschreibfehler im Hebräischen. Ohne das Stück fehlte in der Liste Jehudas ausgerechnet die Gegend um Betlehem.
+
+Schlagworte: Textvarianten
+
 ## Josua 15,60
 
 **Für Anfänger**
@@ -509,6 +518,15 @@
 **Für Anfänger**
 
 - **„Die Salzstadt“** (ir ha-melach, עִיר־הַמֶּלַח): Dasselbe Wort für „Salz“ wie im „Salzmeer“, mit dem die Grenze in Vers 2 begann.
+
+**Für Profis**
+
+- **Salzstadt oder Städte von Sedom?**
+  - *Lesarten:* Der hebräische Text hat *ir ha-melach*, „Salzstadt“. Die Septuaginta hat „die Städte *Sodoms*“ und zählt sieben statt sechs.
+  - *Wie kam es dazu?* Beide Namen gehören ans Salzmeer. Aus dem einen konnte leicht der andere werden.
+  - *Urteil:* Die Salzstadt ist die schwierigere Lesart. Die hebräische Liste geht mit sechs Städten auf.
+
+Schlagworte: Textvarianten
 
 ## Josua 15,63
 

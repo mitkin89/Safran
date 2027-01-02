@@ -105,6 +105,15 @@ Schlagworte: Wortstellung
 - **Ein *et* mitten in der Liste** (we-et joschwe dor, וְאֶת־יֹשְׁבֵי דֹאר): Die ersten Städte sind Subjekt: Sie „wurden“ Menasche. Ab Dor steht das Zeichen des Objekts. Gesenius erklärt, im „es wurde ihm“ höre man „man gab ihm“ (Gesenius § 117l). Für Joüon eröffnet *et* hier eine neue Gruppe (Joüon S. 417).
 - **Ein ungewöhnliches Zahlwort** (scheloschet ha-nafet, שְׁלֹשֶׁת הַנָּפֶת): *Scheloschet* steht sonst bei männlichen Nomen, *nafet* ist aber weiblich (Gesenius § 97c). HALOT erwägt für das Wort „kleiner Hügel“.
 
+**Für Profis**
+
+- **Übersprungene Städte**
+  - *Lesarten:* In der Septuaginta fehlen Jiwleam, En-Dor und Taanach.
+  - *Wie kam es dazu?* „Die Bewohner von … und ihre Tochterstädte“ wiederholt sich im hebräischen Vers mehrmals. Da springt das Auge leicht.
+  - *Urteil:* Der hebräische Text ist vollständig. Richter 1,27 nennt Jiwleam und Taanach in derselben Reihe.
+
+Schlagworte: Textvarianten
+
 ## Josua 17,12
 
 **Für Fortgeschrittene**
@@ -156,6 +165,15 @@ Schlagworte: Infinitiv · Streitfrage
 
 - **„Es reicht nicht für uns“** (lo jimmaze lanu, לֹא־יִמָּצֵא לָנוּ): Wörtlich „wird nicht gefunden“. Dasselbe Verb steht in Numeri 11,22 für „genügen“ (Daʿat Mikra). HALOT nimmt das Nifal mit *le-* als feste Wendung: „ausreichen für“. Nach Waltke nennt *le-* den Handelnden: „von uns“ (Waltke S. 385).
 - **„Sowohl … als auch“** (la-ascher … we-la-ascher, לַאֲשֶׁר … וְלַאֲשֶׁר): Das doppelte *le-* gliedert „alle Kenaanim“ in zwei Gruppen (Gesenius § 143e).
+
+**Für Profis**
+
+- **Wagen aus Eisen oder Städte der Perisiter?**
+  - *Lesarten:* Die Peschitta hat statt „*Wagen von Eisen*“ „*Städte der Perisiter*“.
+  - *Wie kam es dazu?* *Barsel*, „Eisen“, ähnelt *perisi*, und in Vers 15 war gerade von den Perisitern die Rede.
+  - *Urteil:* Ein Lesefehler. Die eisernen Wagen sind in der Ebene gut bezeugt (Richter 1,19 und 4,3).
+
+Schlagworte: Textvarianten
 
 ## Josua 17,17
 

@@ -44,7 +44,14 @@
 - **Zahl und Geschlecht** (schiw'a, שִׁבְעָה; schewa, שֶׁבַע): Bei männlichen Nomen hat das Zahlwort die Endung *-a*, bei weiblichen nicht. Also ist *schofar* männlich, obwohl die Mehrzahl auf *-ot* endet. „Mal“ ist weiblich.
 - **Ein Verb, zwei Gestalten** (tassobbu, תָּסֹבּוּ): In Vers 3 stand *we-sabbotem*. Der verdoppelte Buchstabe bleibt, der Vokal davor wechselt. Das ist typisch für Wurzeln mit zwei gleichen Endbuchstaben (סבב).
 
-Schlagworte: Zahlen
+**Für Profis**
+
+- **Wie viele Priester, wie viele Hörner?**
+  - *Lesarten:* In der Septuaginta fehlt dieser Vers ganz, ebenso ein Teil von Vers 3. Die sieben Priester treten bei ihr erst in Vers 8 auf.
+  - *Wie kam es dazu?* Im hebräischen Text wird fast alles dreimal gesagt: als Befehl Gottes, als Befehl Jehoschuas und als Bericht. Das Griechische hat von dieser Dreiheit weniger.
+  - *Urteil:* Entweder wurde der hebräische Text feierlich ausgebaut oder der griechische gestrafft. Viele Forscher rechnen hier mit zwei Ausgaben des Buches, einer kürzeren und einer längeren.
+
+Schlagworte: Zahlen · Textvarianten
 
 ## Josua 6,5
 
@@ -180,6 +187,15 @@ Schlagworte: Pausa
 
 - **Zwei Formen von „umkreisen“** (wajassobbu, וַיָּסֹבּוּ; sawewu, סָבְבוּ): In der Erzählform sind die beiden gleichen Buchstaben verschmolzen, im Perfekt stehen sie getrennt. Der Wechsel zum Perfekt nach „nur“ zeigt, dass der Satz erklärt und nicht weitererzählt.
 
+**Für Profis**
+
+- **Siebenmal oder sechsmal?**
+  - *Lesarten:* Am siebten Tag umzogen sie die Stadt im hebräischen Text „*siebenmal*“, in der Septuaginta „*sechsmal*“.
+  - *Wie kam es dazu?* Vielleicht glich man an die „sechs Tage“ von Vers 14 an.
+  - *Urteil:* Siebenmal. Im nächsten Vers folgt „beim siebten Mal“, auch im Griechischen.
+
+Schlagworte: Textvarianten
+
 ## Josua 6,16
 
 **Für Anfänger**
@@ -215,6 +231,15 @@ Schlagworte: Auffällige Formen
 - **„Hütet euch“** (schimru min, שִׁמְרוּ מִן): Für „sich hüten“ erwartet man das Nifal. Hier steht das Kal mit „vor“, ohne „euch“ (HALOT).
 - **Was das „damit nicht“ verbietet** (pen tacharimu, פֶּן־תַּחֲרִימוּ): Von *pen* hängen auch die folgenden Perfekte mit „und“ ab. So gelesen, ist erst die ganze Kette verboten: bannen *und dann* nehmen.
 - **Übersetzungen:** So verstehen Breuer und Buber-Rosenzweig. Die NJPS hört in *tacharimu* „selbst dem Bann verfallen“.
+
+**Für Profis**
+
+- **Bannen oder begehren?**
+  - *Lesarten:* Der hebräische Text: „damit ihr nicht *bannt* und doch vom Gebannten nehmt“. Die Septuaginta: „damit ihr nicht *begehrt*“ (ἐνθυμηθέντες).
+  - *Wie kam es dazu?* תחרימו, „ihr bannt“, und תחמדו, „ihr begehrt“, unterscheiden sich vor allem durch Resch und Dalet.
+  - *Urteil:* „Begehren“ passt sehr gut: In 7,21 sagt Achan „ich *begehrte* es und nahm“. Viele ziehen es vor. Der hebräische Text ist schwieriger, aber nicht unmöglich.
+
+Schlagworte: Textvarianten
 
 ## Josua 6,19
 
@@ -313,6 +338,15 @@ Schlagworte: Wortstellung
 
 - **„Er wird sie gründen“** (jejassdenna, יְיַסְּדֶנָּה): Zwischen Verb und „sie“ ist ein N eingeschoben, das sich mit dem H der Endung verbindet. Diese vollere Form steht gern am Ende eines Satzteils.
 - **„Diese Stadt, Jericho“** (et jericho, אֶת־יְרִיחוֹ): Der Name erklärt „diese Stadt“ und bekommt dabei ein eigenes *et* (Waltke S. 232).
+
+**Für Profis**
+
+- **Wer baute Jericho wieder auf?**
+  - *Lesarten:* Die Septuaginta erzählt hier schon, wie der Fluch wahr wurde: „Und so tat *Ozan aus Bet-El*. An Abiron, dem Erstgeborenen, legte er den Grund.“ Im hebräischen Text steht die Erfüllung erst in 1 Könige 16,34, und der Mann heißt dort Chiel. Ihr fehlt auch der Name „Jericho“ im Fluch.
+  - *Wie kam es dazu?* Ein Leser trug nach, was er aus Könige kannte. Die Namen weichen ab, also schrieb er nicht einfach ab.
+  - *Urteil:* Ein Zusatz. Dass „Jericho“ im Fluch fehlt, gilt dagegen vielen als die ältere Form.
+
+Schlagworte: Textvarianten
 
 ## Josua 6,27
 
