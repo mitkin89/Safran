@@ -3268,7 +3268,7 @@
     esc, getGroups: () => groups, openOutlineRef: (ref, event) => jumpTo(ref, BG(event)),
   });
   const searchUI = window.LibrarySearch.create({
-    $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, outlineSearch, concordanceCoverageHtml,
+    $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, outlineSearch, concordanceCoverageHtml, stripHe: h => { try { return displayUI.stripHe(h); } catch { return h; } }, // ohne Vokale, wenn das in der Anzeige so eingestellt ist
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
   window.__safranSearchForm = o => searchUI.searchForm(o); // Wort-Popup → Wortmerkmal-Suche

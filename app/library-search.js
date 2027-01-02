@@ -3,7 +3,7 @@
 // bleiben beim Leser; aktuelle Buch-/Versionslisten werden über Getter bezogen.
 window.LibrarySearch = (() => {
   'use strict';
-  function create({ $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, getGroups, getPreferredVersions, outlineSearch, concordanceCoverageHtml, loadRootFamilies }) {
+  function create({ $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, getGroups, getPreferredVersions, outlineSearch, concordanceCoverageHtml, loadRootFamilies, stripHe = x => x }) {
     const O = window.offline;
     // ---------- Suche ----------
     let sResults = [];
@@ -512,7 +512,7 @@ window.LibrarySearch = (() => {
         return `<div class="muted">${labels.join(' · ')}</div>`;
       }).join('');
       if (r.external) return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)}${r.note ? ' · ' + r.note : ''}</span>${r.tier != null ? ` <span class="tsTier t${r.tier}">${esc(I18N.t(r.tierLabel))}</span>` : ''}<div class="snip" dir="rtl" lang="he">${esc(sn.before)}<mark${r.head ? ` class="wcLink" title="${esc(I18N.t('Wortkarte öffnen'))}"` : ''}>${esc(sn.hit)}</mark>${esc(sn.after)}</div></div>`; // Grammatiksuche in Mischna, Tosefta, Talmud (library-talmud-search.js)
-      return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)} · <span class="badge ${r.kind}">${KIND_LABEL[r.kind]}</span>${esc(shortVer(r.versionTitle))}</span><div class="snip" dir="${r.kind === 'he' ? 'rtl' : 'ltr'}">${r.parts ? r.parts.map(x => x.m ? `<mark>${esc(x.t)}</mark>` : esc(x.t)).join('') : `${esc(sn.before)}<mark>${esc(sn.hit)}</mark>${esc(sn.after)}`}</div>${roles}${window.SyntaxExplanation.render(r.explanation,{esc,t:(...args)=>I18N.t(...args)})}${window.SyntaxTree.render(r.sentenceTree,{esc,t:(...args)=>I18N.t(...args)})}</div>`;
+      return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)} · <span class="badge ${r.kind}">${KIND_LABEL[r.kind]}</span>${esc(shortVer(r.versionTitle))}</span><div class="snip" dir="${r.kind === 'he' ? 'rtl' : 'ltr'}">${stripHe(r.parts ? r.parts.map(x => x.m ? `<mark>${esc(x.t)}</mark>` : esc(x.t)).join('') : `${esc(sn.before)}<mark>${esc(sn.hit)}</mark>${esc(sn.after)}`)}</div>${roles}${window.SyntaxExplanation.render(r.explanation,{esc,t:(...args)=>I18N.t(...args)})}${window.SyntaxTree.render(r.sentenceTree,{esc,t:(...args)=>I18N.t(...args)})}</div>`;
     };
     const sKindOrder = () => (I18N.lang === 'de' ? ['de', 'en', 'he', 'other'] : I18N.lang === 'he' ? ['he', 'de', 'en', 'other'] : ['en', 'de', 'he', 'other']);
     function searchGroups() {

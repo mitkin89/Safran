@@ -140,9 +140,30 @@ function makeMatcher({ terms, fuzzy = false, prefix = false, distance = -1, orde
   };
 }
 
-// Textausschnitt mit markierten Treffern: [{ t, m }]
-function snippetParts(n, m, ctxBefore = 50, ctxAfter = 70) {
-  const sel = m.idx.map(i => m.toks[i]).sort((a, b) => a.s - b.s);
+// Hebräisch mit Vokalen: Verglichen wird ohne Vokalzeichen, gezeigt wird der Text, wie er dasteht (mit Nikkud und Maqaf, ohne Betonungszeichen).
+// n: verglichener Text, hits: Treffer darin [{ s, e }]. Gibt { n, hits } im vokalisierten Text zurück oder null, wenn beide nicht Wort für Wort übereinstimmen.
+const NIKUD = /[\u05b0-\u05bc\u05c1\u05c2\u05c7]/;
+function pointed(raw, n, hits) {
+  if (!NIKUD.test(raw = String(raw || ''))) return null;
+  const clean = s => s.replace(/<sup[^>]*class="footnote-marker"[^>]*>.*?<\/sup>/g, ' ').replace(/<br\s*\/?>/gi, ' ').replace(/<i[^>]*class="footnote"[^>]*>/g, ' ').replace(/<[^>]+>/g, '')
+    .normalize('NFD').replace(/[\u0591-\u05af\u05bd\u05bf\u05c0\u05c3-\u05c6\u034f\u200b-\u200f]/g, '').replace(/\s+/g, ' ').trim();
+  const words = s => [...s.matchAll(/[\p{L}\p{N}][\p{L}\p{N}\p{M}]*/gu)].map(m => ({ w: fold(m[0]).toLowerCase(), s: m.index, e: m.index + m[0].length, t: m[0] }));
+  const a = [...n.matchAll(TOK)].map(m => ({ w: fold(m[0]), s: m.index, e: m.index + m[0].length })), same = b => b.length === a.length && b.every((x, i) => x.w === a[i].w);
+  let out = clean(raw), b = words(out);
+  if (!same(b)) { // nur die bestimmten Wörter (Westminster): was dazwischensteht, zählt beim Vergleich nicht
+    out = [...raw.matchAll(/<span class="w"[^>]*>(.*?)<\/span>/g)].map(m => clean(m[1]).replace(/[^\p{L}\p{N}\p{M}]/gu, '')).filter(Boolean).join(' '); b = words(out); if (!same(b)) return null;
+  }
+  const at = (pos, end) => { // Stelle im verglichenen Text -> Stelle im vokalisierten
+    const i = a.findIndex(x => end ? pos > x.s && pos <= x.e : pos >= x.s && pos < x.e); if (i < 0) return -1;
+    let k = pos - a[i].s, j = b[i].s; while (j < b[i].e && (k > 0 || (end && /\p{M}/u.test(out[j])))) { if (!/\p{M}/u.test(out[j])) k--; j++; } return !end ? (() => { while (j < b[i].e && /\p{M}/u.test(out[j])) j++; return j; })() : j;
+  };
+  const h = hits.map(x => ({ s: at(x.s, false), e: at(x.e, true) })); return h.some(x => x.s < 0 || x.e < 0) ? null : { n: out, hits: h };
+}
+
+// Textausschnitt mit markierten Treffern: [{ t, m }]; raw: der ursprüngliche Text, damit vokalisierter Text vokalisiert erscheint
+function snippetParts(n, m, ctxBefore = 50, ctxAfter = 70, raw = '') {
+  let sel = m.idx.map(i => m.toks[i]).sort((a, b) => a.s - b.s);
+  const P = raw && pointed(raw, n, sel); if (P) { n = P.n; sel = P.hits; ctxBefore *= 2; ctxAfter *= 2; } // Vokale zählen als eigene Zeichen
   const first = sel[0].s, last = sel[sel.length - 1].e;
   const parts = [];
   parts.push({ t: (first - ctxBefore > 0 ? '…' : '') + n.slice(Math.max(0, first - ctxBefore), first), m: false });
@@ -150,7 +171,7 @@ function snippetParts(n, m, ctxBefore = 50, ctxAfter = 70) {
   for (const t of sel) {
     if (t.s > cur) {
       const gap = n.slice(cur, t.s);
-      parts.push({ t: gap.length > 120 ? gap.slice(0, 55) + ' … ' + gap.slice(-55) : gap, m: false });
+      const w = P ? 110 : 55; parts.push({ t: gap.length > w * 2 + 10 ? gap.slice(0, w) + ' … ' + gap.slice(-w) : gap, m: false });
     }
     parts.push({ t: n.slice(t.s, t.e), m: true });
     cur = t.e;
@@ -159,4 +180,4 @@ function snippetParts(n, m, ctxBefore = 50, ctxAfter = 70) {
   return parts;
 }
 
-module.exports = { makeMatcher, snippetParts, lev, fold, compileTerm, parseQuery };
+module.exports = { makeMatcher, snippetParts, pointed, lev, fold, compileTerm, parseQuery };
