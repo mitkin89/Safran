@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Pictures for “Urim” on Jeremiah (German):** 55 free pictures in 37 chapters, e.g. the clay seal impression of Gemariah son of Shaphan, the seal of Jaazaniah from Mizpah, arrowheads from besieged Jerusalem, the window balustrade of Ramat Rahel and the places the book names
 - **List of proper names:** now ordered by kind – people, towns, lands, mountains, waters, peoples and tribes, names of God, foreign gods, months and others – as sections to unfold and as buttons. A name can stand in several (Edom: person, land and people).
 - **Septuagint renderings:** a preposition that is only implied in the Hebrew (“into the house” for plain בית) was counted as the rendering of the noun. Corrected in about 1,100 places: “house” is no longer rendered “into” or “in”.
 - **Clicked word:** the small window shows how often the word stands in the chapter, in the book and in the rest of the Tanakh.
